@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { getSessionUser } from "@/lib/auth/verify.server";
-import { ensureOverlayKey, listPublicMatches, readBoardByOverlayKey, readBoardJoin, readBoardState, saveBoardJoin, writeBoardState } from "@/lib/board-store.server";
+import { getSessionUser, getSessionUserCached } from "@/lib/auth/verify.server";
+import { cachedBoardRev, ensureOverlayKey, listPublicMatches, readBoardByOverlayKey, readBoardJoin, readBoardState, saveBoardJoin, writeBoardState } from "@/lib/board-store.server";
 
 function bearer(request: Request): string | undefined {
   const header = request.headers.get("authorization") || "";
@@ -68,10 +68,13 @@ export const Route = createFileRoute("/api/board/state")({
             return json({ error: "OBS-linket er ugyldigt." }, 404);
           }
         }
-        const user = await getSessionUser(bearer(request));
+        const user = await getSessionUserCached(bearer(request));
         if (!user) return json({ error: "Unauthorized" }, 401);
+        const since = url.searchParams.get("since");
+        // Tavlen poller hvert 3. sekund. Er intet ændret, svarer vi uden at spørge databasen.
+        if (since && (await cachedBoardRev(user.id)) === since) return json({ state: null, updatedAt: since, unchanged: true });
         try {
-          return json(await readBoardState(user.id, url.searchParams.get("since")));
+          return json(await readBoardState(user.id, since));
         } catch (error) {
           return denied(error);
         }
@@ -94,7 +97,7 @@ export const Route = createFileRoute("/api/board/state")({
         }
       },
       PUT: async ({ request }) => {
-        const user = await getSessionUser(bearer(request));
+        const user = await getSessionUserCached(bearer(request));
         if (!user) return json({ error: "Unauthorized" }, 401);
         let body: { state?: unknown };
         try {
