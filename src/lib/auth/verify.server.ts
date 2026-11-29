@@ -1,7 +1,9 @@
 import "@/lib/env-guard";
 import { getRequest } from "@tanstack/react-start/server";
 import { gateIdentityEnabled } from "./gate-identity.server";
-import { auth, authConfigured } from "./server";
+import { createHash } from "node:crypto";
+import { cacheGet, cacheSet } from "@/lib/cache.server";
+import { auth, authConfigured, SESSION_TOKEN_COOKIE } from "./server";
 
 /**
  * Server-side session resolution (server-only).
@@ -69,6 +71,44 @@ export async function getSessionUser(
   const session = await auth.api.getSession({ headers });
   if (!session?.user) return null;
   return { id: session.user.id, email: session.user.email ?? null };
+}
+
+function sessionKey(request: Request, bearerToken?: string): string | null {
+  let raw = bearerToken || "";
+  if (!raw) {
+    const cookie = request.headers.get("cookie") || "";
+    for (const part of cookie.split(";")) {
+      const [name, ...rest] = part.trim().split("=");
+      if (name === SESSION_TOKEN_COOKIE) raw = rest.join("=");
+    }
+  }
+  if (!raw) return null;
+  return `sess:${createHash("sha256").update(raw).digest("hex").slice(0, 40)}`;
+}
+
+/**
+ * Som `getSessionUser`, men husker i op til et minut hvem en gyldig login-cookie tilhører.
+ * Bruges kun til tavlens hyppige polling, så hver 3. sekunds-forespørgsel ikke slår op i
+ * databasen. Kun bekræftede sessioner gemmes – en falsk cookie bliver aldrig cachet.
+ */
+export async function getSessionUserCached(bearerToken?: string): Promise<VerifiedUser | null> {
+  if (!authConfigured && !gateIdentityEnabled()) return null;
+  const request = getRequest();
+  if (!request) return null;
+  const key = sessionKey(request, bearerToken);
+  if (key) {
+    const hit = await cacheGet(key, 30);
+    if (hit) {
+      try {
+        return JSON.parse(hit) as VerifiedUser;
+      } catch {
+        // ignorer
+      }
+    }
+  }
+  const user = await getSessionUser(bearerToken);
+  if (user && key) await cacheSet(key, JSON.stringify(user), 60, 30);
+  return user;
 }
 
 /**

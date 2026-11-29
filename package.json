@@ -51,6 +51,7 @@
     "@tanstack/react-start": "^1.168.60",
     "@tanstack/react-table": "^8.21.0",
     "@tanstack/router-plugin": "^1.168.42",
+    "@vercel/blob": "^1.1.1",
     "@vercel/speed-insights": "^2.0.0",
     "@vitejs/plugin-react": "^5.2.0",
     "better-auth": "~1.6.30",

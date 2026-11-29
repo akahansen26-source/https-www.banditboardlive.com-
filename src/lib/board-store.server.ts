@@ -14,6 +14,8 @@ import {
   type UserRole,
 } from "@/lib/roles";
 import { writeAudit } from "@/lib/audit.server";
+import { externalizeImages } from "@/lib/blob.server";
+import { cacheGet, cacheSet } from "@/lib/cache.server";
 
 export type { UserRole };
 
@@ -485,6 +487,21 @@ function publicHistory(game: Record<string, unknown>): PublicPoint[] {
 const publicCache = new Map<string, { key: string; matches: PublicMatch[] }>();
 
 export async function listPublicMatches(): Promise<PublicMatch[]> {
+  const shared = await cacheGet("public:matches", 3);
+  if (shared) {
+    try {
+      return JSON.parse(shared) as PublicMatch[];
+    } catch {
+      // ødelagt cache – hent fra databasen
+    }
+  }
+  const matches = await listPublicMatchesFromDb();
+  const text = JSON.stringify(matches);
+  if (text.length < 900_000) await cacheSet("public:matches", text, 8, 3);
+  return matches;
+}
+
+async function listPublicMatchesFromDb(): Promise<PublicMatch[]> {
   const sql = await getSql();
   const heads = await sql.query<{ user_id: string; venue_name: string; updated_at: string | null }>(
     `select p.user_id, p.venue_name, b.updated_at::text as updated_at
@@ -685,6 +702,7 @@ export async function readBoardState(userId: string, since?: string | null): Pro
     [userId, since || null],
   );
   if (!rows[0]) return { state: null, updatedAt: null };
+  await rememberBoardRev(userId, rows[0].updated_at);
   if (since && rows[0].updated_at === since) return { state: null, updatedAt: since, unchanged: true };
   return { state: rows[0].state, updatedAt: rows[0].updated_at };
 }
@@ -706,14 +724,43 @@ function scoreLine(raw: string | null | undefined): string {
   }
 }
 
-export async function writeBoardState(userId: string, state: string): Promise<{ updatedAt: string }> {
+/** Scorelinjen før en ændring – uden at hente hele tavlen fra databasen. */
+async function previousScoreLine(userId: string): Promise<string> {
+  const cached = await cacheGet(`score:${userId}`);
+  if (cached !== null) return cached;
+  const sql = await getSql();
+  try {
+    const rows = await sql.query<{ sides: string | null; tour: string | null }>(
+      `select (state::jsonb #> '{game,sides}')::text as sides, state::jsonb #>> '{settings,tourName}' as tour
+       from board_state where user_id = $1`,
+      [userId],
+    );
+    if (!rows[0]) return "";
+    return scoreLine(JSON.stringify({ game: { sides: rows[0].sides ? JSON.parse(rows[0].sides) : [] }, settings: { tourName: rows[0].tour ?? "" } }));
+  } catch {
+    const previous = await sql.query<{ state: string }>(`select state from board_state where user_id = $1`, [userId]);
+    return scoreLine(previous[0]?.state);
+  }
+}
+
+/** Seneste gemte version af en tavle (bruges til at svare "uændret" uden at spørge databasen). */
+export async function cachedBoardRev(userId: string): Promise<string | null> {
+  return cacheGet(`rev:${userId}`);
+}
+
+export async function rememberBoardRev(userId: string, updatedAt: string | null | undefined): Promise<void> {
+  if (updatedAt) await cacheSet(`rev:${userId}`, updatedAt, 6 * 3600);
+}
+
+export async function writeBoardState(userId: string, incoming: string): Promise<{ updatedAt: string }> {
   const profile = await ensureProfile(userId);
   if (!accountOpen(profile)) throw new Error(accountClosedMessage(profile));
   if (!canOpenBoard(profile.role)) throw new Error("Du har ikke rettigheder til at tilgå scoreboardet.");
+  if (incoming.length > 8_000_000) throw new Error("Scoreboardet er for stort til at gemme.");
+  const state = await externalizeImages(incoming);
   if (state.length > 2_000_000) throw new Error("Scoreboardet er for stort til at gemme.");
   const sql = await getSql();
-  const previous = await sql.query<{ state: string }>(`select state from board_state where user_id = $1`, [userId]);
-  const before = scoreLine(previous[0]?.state);
+  const before = await previousScoreLine(userId);
   const after = scoreLine(state);
   const rows = await sql<{ updated_at: string }>`
     insert into board_state (user_id, state, updated_at)
@@ -721,6 +768,8 @@ export async function writeBoardState(userId: string, state: string): Promise<{ 
     on conflict (user_id) do update set state = excluded.state, updated_at = now()
     returning updated_at::text as updated_at
   `;
+  const updatedAt = rows[0]?.updated_at ?? new Date().toISOString();
+  await Promise.all([rememberBoardRev(userId, rows[0]?.updated_at), cacheSet(`score:${userId}`, after, 6 * 3600)]);
   if (after && after !== before) {
     await writeAudit({
       actorId: profile.userId,
@@ -730,7 +779,7 @@ export async function writeBoardState(userId: string, state: string): Promise<{ 
       detail: before ? `Fra ${before}. Til ${after}.` : after,
     });
   }
-  return { updatedAt: rows[0]?.updated_at ?? new Date().toISOString() };
+  return { updatedAt };
 }
 
 export async function ensureOverlayKey(userId: string): Promise<string> {
@@ -749,7 +798,16 @@ export async function ensureOverlayKey(userId: string): Promise<string> {
   return key;
 }
 
+/** OBS/spiller-link: svar "uændret" direkte fra cachen, når tavlen ikke er rørt. */
+async function overlayUnchanged(key: string, since?: string | null): Promise<boolean> {
+  if (!since || !/^[A-Za-z0-9_-]{20,80}$/.test(key)) return false;
+  const userId = await cacheGet(`obsuser:${key}`);
+  if (!userId) return false;
+  return (await cachedBoardRev(userId)) === since;
+}
+
 export async function readBoardByOverlayKey(key: string, since?: string | null): Promise<{ state: string | null; updatedAt: string | null; unchanged?: boolean }> {
+  if (since && (await overlayUnchanged(key, since))) return { state: null, updatedAt: since, unchanged: true };
   const row = await boardByOverlayKey(key, since);
   if (since && row.updatedAt === since) return { state: null, updatedAt: since, unchanged: true };
   return { state: row.state, updatedAt: row.updatedAt };
@@ -791,7 +849,7 @@ function publicPlayers(raw: string | null, venueName: string) {
         const player = item as Record<string, unknown>;
         const id = clip(player.id, 40);
         if (!id) return null;
-        const photo = typeof player.photo === "string" && player.photo.startsWith("data:image/") ? player.photo.slice(0, 140000) : "";
+        const photo = typeof player.photo === "string" && (player.photo.startsWith("data:image/") || player.photo.startsWith("https://")) ? player.photo.slice(0, 140000) : "";
         return {
           id,
           first: clip(player.first, 40),
@@ -828,6 +886,7 @@ async function boardByOverlayKey(key: string, since?: string | null) {
   );
   const row = rows[0];
   if (!row || !row.active || normalizeAccountStatus(row.account_status) !== "approved" || !canRunLiveBoard(normalizeRole(row.role))) throw new Error("Linket er ugyldigt.");
+  await Promise.all([cacheSet(`obsuser:${key}`, row.user_id, 600), rememberBoardRev(row.user_id, row.updated_at)]);
   return {
     userId: row.user_id,
     venueName: row.venue_name || "",
@@ -837,6 +896,7 @@ async function boardByOverlayKey(key: string, since?: string | null) {
 }
 
 export async function readBoardJoin(key: string, since?: string | null) {
+  if (since && (await overlayUnchanged(key, since))) return { updatedAt: since, unchanged: true };
   const row = await boardByOverlayKey(key, since);
   if (since && row.updatedAt === since) return { updatedAt: since, unchanged: true };
   return { updatedAt: row.updatedAt, ...publicPlayers(row.state, row.venueName) };
