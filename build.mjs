@@ -41,6 +41,8 @@ function run(args, env) {
 }
 
 const env = { ...readAppEnv(), ...process.env };
+// Prøveudgaver må aldrig migrere/skrive i den rigtige database (se src/lib/env-guard.ts).
+if (env.VERCEL_ENV === "preview") env.DATABASE_URL = env.banditboardlive_DATABASE_URL || "";
 const viteBin = fileURLToPath(new URL("./node_modules/vite/bin/vite.js", import.meta.url));
 const buildCode = await run([viteBin, "build"], env);
 if (buildCode !== 0) process.exit(buildCode);

@@ -1,3 +1,4 @@
+import "@/lib/env-guard";
 /**
  * Self-hosted Better Auth for THIS app (server-only).
  *

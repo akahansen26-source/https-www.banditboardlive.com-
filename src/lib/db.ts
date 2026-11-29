@@ -1,3 +1,4 @@
+import "./env-guard";
 import { pendingMigrations } from "../../scripts/migration-plan.mjs";
 import { normalizeDatabaseUrl } from "../../scripts/database-url.mjs";
 
