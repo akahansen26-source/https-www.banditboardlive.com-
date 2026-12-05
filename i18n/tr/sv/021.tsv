@@ -1,0 +1,97 @@
+3863	Reservkod
+3864	Slå på tvåstegsinloggning
+3865	Lås upp administrationen
+3866	Du har {0} reservkoder kvar. Skapa nya under Administration → Säkerhet.
+3867	Du har
+3868	reservkoder kvar. Skapa nya under Administration → Säkerhet.
+3869	Koden kunde inte bekräftas.
+3870	Öppna din autentiseringsapp (t.ex. Google Authenticator eller Microsoft Authenticator) och ange den 6-siffriga koden för
+3871	. Du är upplåst i 12 timmar på den här enheten.
+3872	Kontrollerar…
+3873	Använd koden från appen i stället
+3874	Har du inte telefonen? Använd en reservkod
+3875	Konfigurationen kunde inte starta.
+3876	Koden stämmer inte.
+3877	Skanna en ny QR-kod med den nya telefonen. Den gamla fungerar tills den nya är bekräftad.
+3878	Administrationen skyddas med tvåstegsinloggning. Utöver ditt lösenord anger du en kod från telefonen – så kan den som stulit lösenordet inte komma in.
+3879	Hämta en gratis autentiseringsapp till telefonen, t.ex.
+3880	Skanna QR-koden, ange den första koden och spara dina reservkoder på ett säkert ställe.
+3881	Startar…
+3882	Starta konfiguration
+3883	Skanna koden med appen. På telefonen kan du i stället trycka på ”Öppna i app”.
+3884	QR-kod till autentiseringsappen
+3885	Öppna i app
+3886	Eller skriv in nyckeln manuellt:
+3887	Ange den 6-siffriga koden från appen
+3888	Spara dina reservkoder
+3889	Tappar du telefonen kan du komma in med en av dessa koder. Varje kod fungerar en gång. De visas bara nu.
+3890	Skriv ut
+3891	Jag har sparat reservkoderna på ett säkert ställe
+3892	Bekräftat
+3893	Bekräfta med din kod
+3894	Tack. Tryck på knappen igen för att slutföra ändringen. Du behöver inte ange koden igen de närmaste 15 minuterna.
+3895	Ändringar av roller, konton, betalning och rabatter kräver en kod från din autentiseringsapp inom de senaste 15 minuterna.
+3896	Användare och ställen
+3897	Okänd enhet
+3898	Bekräfta med koden från din autentiseringsapp för att fortsätta.
+3899	Endast administratörer har tvåstegsinloggning här.
+3900	För många felaktiga koder. Vänta 15 minuter och försök igen.
+3901	Starta konfigurationen från början.
+3902	Koden stämmer inte. Kontrollera att telefonens klocka går rätt och ange den senaste koden.
+3903	Ny telefon för tvåstegsinloggning
+3904	Tvåstegsinloggning påslagen
+3905	Logga in igen och försök en gång till.
+3906	Tvåstegsinloggning är inte konfigurerad ännu.
+3907	Koden stämmer inte. Ange den senaste koden från appen.
+3908	Den koden har redan använts. Vänta på nästa.
+3909	Administrationen upplåst
+3910	Upplåst med reservkod
+3911	Alla andra enheter utloggade
+3912	Administrationen låst
+3913	Nya reservkoder skapade
+3914	Endast en administratörschef kan återställa andras tvåstegsinloggning.
+3915	Använd ”Byt telefon” för ditt eget konto.
+3916	Tvåstegsinloggning återställd för någon annan
+3917	Administrationen är låst.
+3918	Administration är endast för administratörer.
+3919	Godkänn nya konton, ge roller, skapa pubar och klubbar.
+3920	{0} väntar på godkännande
+3921	väntar på godkännande
+3922	Priser, Revolut, Testpilot, gratis Pro och rabattkoder.
+3923	{0} med Pro
+3924	med Pro
+3925	Startsidan, de fasta sidorna, egna sidor, bilder och video.
+3926	Besvara förfrågningar från pubar, klubbar och spelare.
+3927	{0} öppna ärenden
+3928	öppna ärenden
+3929	Inga öppna ärenden
+3930	Du är inloggad som
+3931	Säkerhet
+3932	Tvåstegsinloggning är påslagen. Den här enheten är upplåst till
+3933	Tvåstegsinloggning är inte konfigurerad.
+3934	Den nya telefonen är klar.
+3935	Lås administrationen nu
+3936	Logga ut alla dina andra enheter (telefoner, surfplattor, andra datorer)? Den här enheten förblir inloggad.
+3937	Alla andra enheter har förlorat admin-åtkomsten och loggas ut helt inom 5 minuter.
+3938	Logga ut alla andra enheter
+3939	Skapa nya reservkoder? De gamla slutar fungera.
+3940	Nya reservkoder
+3941	Byt telefon
+3942	Enheter som är upplåsta just nu
+3943	· går ut
+3944	Administratörer och tvåstegsinloggning
+3945	På
+3946	Inte konfigurerad
+3947	Återställ tvåstegsinloggning för {0}? Använd det bara om personen har tappat sin telefon. Personen måste konfigurera det igen vid nästa inloggning.
+3948	Återställ tvåstegsinloggning för
+3949	? Använd det bara om personen har tappat sin telefon. Personen måste konfigurera det igen vid nästa inloggning.
+3950	Tvåstegsinloggning har återställts för {0}.
+3951	Tvåstegsinloggning har återställts för
+3952	Tappar en administratör sin telefon och sina reservkoder kan du återställa tvåstegsinloggningen här. Är du själv utelåst kan tvåstegsinloggning stängas av tillfälligt genom att sätta
+3953	i Vercel.
+3954	Bekräfta
+3955	kod angiven
+3956	den här enheten
+3957	reservkoder kvar.
+3958	Säkerhetslogg
+3959	6-siffrig kod

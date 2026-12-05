@@ -842,6 +842,7 @@ export async function saveBillingAdmin(
   userId: string,
   input: { mode: BillingMode; vat: boolean; trialDays: number; prices: { period: Period; amountOre: number; active: boolean }[] },
 ): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
   const profile = await requireAdmin(userId);
   const sql = await getSql();
   const before = await readSettings();
@@ -866,6 +867,7 @@ export async function saveBillingAdmin(
 
 /** Registrér webhooken hos Revolut med ét klik og gem signeringsnøglen. */
 export async function connectWebhook(userId: string): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
   const profile = await requireAdmin(userId);
   if (providerKind() === "none") throw new Error("Læg først REVOLUT_SECRET_KEY ind i Vercel.");
   const settings = await readSettings();
@@ -898,6 +900,7 @@ export async function syncNow(userId: string): Promise<BillingAdmin> {
  * Rettighederne følger med automatisk og udløber af sig selv.
  */
 export async function grantAccess(userId: string, targetUserId: string, days: number, kind: "manual" | "trial"): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
   const profile = await requireAdmin(userId);
   const sql = await getSql();
   const current = await readSub(targetUserId);
@@ -932,6 +935,7 @@ export async function createCoupon(
   userId: string,
   input: { code: string; percent: number; duration: "once" | "forever"; maxUses: number | null; validUntil: string; isPublic: boolean; note: string },
 ): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
   const profile = await requireAdmin(userId);
   if (!Number.isInteger(input.percent) || input.percent < 1 || input.percent > 90) throw new Error("Rabatten skal være mellem 1 og 90 %. Brug “Giv Pro gratis” til 100 %.");
   const sql = await getSql();

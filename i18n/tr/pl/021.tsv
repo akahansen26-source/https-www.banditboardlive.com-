@@ -1,0 +1,97 @@
+3863	Kod zapasowy
+3864	Włącz logowanie dwuetapowe
+3865	Odblokuj administrację
+3866	Masz jeszcze {0} kodów zapasowych. Utwórz nowe w Administracja → Bezpieczeństwo.
+3867	Masz jeszcze
+3868	kodów zapasowych. Utwórz nowe w Administracja → Bezpieczeństwo.
+3869	Nie udało się potwierdzić kodu.
+3870	Otwórz aplikację uwierzytelniającą (np. Google Authenticator lub Microsoft Authenticator) i wpisz 6-cyfrowy kod dla
+3871	. Pozostajesz odblokowany przez 12 godzin na tym urządzeniu.
+3872	Sprawdzanie…
+3873	Zamiast tego użyj kodu z aplikacji
+3874	Nie masz telefonu? Użyj kodu zapasowego
+3875	Nie udało się rozpocząć konfiguracji.
+3876	Kod jest nieprawidłowy.
+3877	Zeskanuj nowy kod QR nowym telefonem. Stary działa, dopóki nowy nie zostanie potwierdzony.
+3878	Administracja jest chroniona logowaniem dwuetapowym. Oprócz hasła wpisujesz kod z telefonu – dzięki temu ktoś, kto ukradł hasło, nie wejdzie.
+3879	Pobierz na telefon darmową aplikację uwierzytelniającą, np.
+3880	Zeskanuj kod QR, wpisz pierwszy kod i przechowuj kody zapasowe w bezpiecznym miejscu.
+3881	Uruchamianie…
+3882	Rozpocznij konfigurację
+3883	Zeskanuj kod aplikacją. Na telefonie możesz zamiast tego dotknąć „Otwórz w aplikacji”.
+3884	Kod QR dla aplikacji uwierzytelniającej
+3885	Otwórz w aplikacji
+3886	Albo wpisz klucz ręcznie:
+3887	Wpisz 6-cyfrowy kod z aplikacji
+3888	Zapisz kody zapasowe
+3889	Jeśli zgubisz telefon, wejdziesz jednym z tych kodów. Każdy kod działa raz. Są pokazywane tylko teraz.
+3890	Drukuj
+3891	Zapisałem kody zapasowe w bezpiecznym miejscu
+3892	Potwierdzono
+3893	Potwierdź swoim kodem
+3894	Dziękujemy. Naciśnij przycisk ponownie, aby dokończyć zmianę. Przez następne 15 minut nie musisz ponownie wpisywać kodu.
+3895	Zmiany ról, kont, płatności i rabatów wymagają kodu z aplikacji uwierzytelniającej z ostatnich 15 minut.
+3896	Użytkownicy i miejsca
+3897	Nieznane urządzenie
+3898	Potwierdź kodem z aplikacji uwierzytelniającej, aby kontynuować.
+3899	Tylko administratorzy mają tu logowanie dwuetapowe.
+3900	Zbyt wiele błędnych kodów. Odczekaj 15 minut i spróbuj ponownie.
+3901	Rozpocznij konfigurację od nowa.
+3902	Kod jest nieprawidłowy. Sprawdź, czy zegar w telefonie jest ustawiony poprawnie, i wpisz najnowszy kod.
+3903	Nowy telefon do logowania dwuetapowego
+3904	Logowanie dwuetapowe włączone
+3905	Zaloguj się ponownie i spróbuj jeszcze raz.
+3906	Logowanie dwuetapowe nie jest jeszcze skonfigurowane.
+3907	Kod jest nieprawidłowy. Wpisz najnowszy kod z aplikacji.
+3908	Ten kod został już użyty. Poczekaj na następny.
+3909	Administracja odblokowana
+3910	Odblokowano kodem zapasowym
+3911	Wszystkie inne urządzenia wylogowane
+3912	Administracja zablokowana
+3913	Utworzono nowe kody zapasowe
+3914	Tylko administrator-menedżer może zresetować logowanie dwuetapowe innych osób.
+3915	Użyj „Zmień telefon” dla własnego konta.
+3916	Zresetowano logowanie dwuetapowe innej osoby
+3917	Administracja jest zablokowana.
+3918	Administracja jest tylko dla administratorów.
+3919	Zatwierdzaj nowe konta, nadawaj role, twórz puby i kluby.
+3920	{0} czeka na zatwierdzenie
+3921	czeka na zatwierdzenie
+3922	Ceny, Revolut, Testpilot, darmowe Pro i kody rabatowe.
+3923	{0} z Pro
+3924	z Pro
+3925	Strona główna, stałe strony, własne strony, zdjęcia i wideo.
+3926	Odpowiadaj na zgłoszenia pubów, klubów i graczy.
+3927	{0} otwartych spraw
+3928	otwartych spraw
+3929	Brak otwartych spraw
+3930	Jesteś zalogowany jako
+3931	Bezpieczeństwo
+3932	Logowanie dwuetapowe jest włączone. To urządzenie jest odblokowane do
+3933	Logowanie dwuetapowe nie jest skonfigurowane.
+3934	Nowy telefon jest gotowy.
+3935	Zablokuj administrację teraz
+3936	Wylogować wszystkie pozostałe urządzenia (telefony, tablety, inne komputery)? To urządzenie pozostanie zalogowane.
+3937	Wszystkie inne urządzenia straciły dostęp administratora i zostaną całkowicie wylogowane w ciągu 5 minut.
+3938	Wyloguj wszystkie inne urządzenia
+3939	Utworzyć nowe kody zapasowe? Stare przestaną działać.
+3940	Nowe kody zapasowe
+3941	Zmień telefon
+3942	Urządzenia odblokowane w tej chwili
+3943	· wygasa
+3944	Administratorzy i logowanie dwuetapowe
+3945	Włączone
+3946	Nieskonfigurowane
+3947	Zresetować logowanie dwuetapowe dla {0}? Używaj tylko, gdy osoba zgubiła telefon. Musi skonfigurować je ponownie przy następnym logowaniu.
+3948	Zresetuj logowanie dwuetapowe dla
+3949	? Używaj tylko, gdy osoba zgubiła telefon. Musi skonfigurować je ponownie przy następnym logowaniu.
+3950	Zresetowano logowanie dwuetapowe dla {0}.
+3951	Zresetowano logowanie dwuetapowe dla
+3952	Jeśli administrator zgubi telefon i kody zapasowe, możesz tutaj zresetować jego logowanie dwuetapowe. Jeśli sam nie możesz wejść, logowanie dwuetapowe można tymczasowo wyłączyć, ustawiając
+3953	w Vercel.
+3954	Potwierdź
+3955	wpisano kod
+3956	to urządzenie
+3957	kodów zapasowych.
+3958	Dziennik bezpieczeństwa
+3959	6-cyfrowy kod

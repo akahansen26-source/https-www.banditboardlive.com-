@@ -1,0 +1,97 @@
+3863	Backup code
+3864	Turn on two-step login
+3865	Unlock administration
+3866	You have {0} backup codes left. Create new ones under Administration → Security.
+3867	You have
+3868	backup codes left. Create new ones under Administration → Security.
+3869	The code could not be confirmed.
+3870	Open your authenticator app (e.g. Google Authenticator or Microsoft Authenticator) and enter the 6-digit code for
+3871	. You stay unlocked for 12 hours on this device.
+3872	Checking…
+3873	Use the code from the app instead
+3874	Don't have your phone? Use a backup code
+3875	The setup could not start.
+3876	The code is not correct.
+3877	Scan a new QR code with the new phone. The old one keeps working until the new one is confirmed.
+3878	Administration is protected with two-step login. Besides your password, you enter a code from your phone – so someone who has stolen your password cannot get in.
+3879	Get a free authenticator app on your phone, e.g.
+3880	Scan the QR code, enter the first code, and keep your backup codes somewhere safe.
+3881	Starting…
+3882	Start setup
+3883	Scan the code with the app. On your phone you can tap “Open in app” instead.
+3884	QR code for the authenticator app
+3885	Open in app
+3886	Or enter the key manually:
+3887	Enter the 6-digit code from the app
+3888	Save your backup codes
+3889	If you lose your phone, you can get in with one of these codes. Each code works once. They are only shown now.
+3890	Print
+3891	I have saved the backup codes somewhere safe
+3892	Confirmed
+3893	Confirm with your code
+3894	Thanks. Press the button again to complete the change. You won't need to enter the code again for the next 15 minutes.
+3895	Changes to roles, accounts, payment and discounts require a code from your authenticator app within the last 15 minutes.
+3896	Users and venues
+3897	Unknown device
+3898	Confirm with the code from your authenticator app to continue.
+3899	Only administrators have two-step login here.
+3900	Too many wrong codes. Wait 15 minutes and try again.
+3901	Start the setup again.
+3902	The code is not correct. Check that your phone's clock is right and enter the newest code.
+3903	New phone for two-step login
+3904	Two-step login turned on
+3905	Log in again and try once more.
+3906	Two-step login is not set up yet.
+3907	The code is not correct. Enter the newest code from the app.
+3908	That code has already been used. Wait for the next one.
+3909	Administration unlocked
+3910	Unlocked with backup code
+3911	All other devices logged out
+3912	Administration locked
+3913	New backup codes created
+3914	Only an administrator manager can reset other people's two-step login.
+3915	Use “Change phone” for your own account.
+3916	Two-step login reset for someone else
+3917	Administration is locked.
+3918	Administration is only for administrators.
+3919	Approve new accounts, assign roles, create pubs and clubs.
+3920	{0} awaiting approval
+3921	awaiting approval
+3922	Prices, Revolut, Test pilot, free Pro and discount codes.
+3923	{0} with Pro
+3924	with Pro
+3925	The front page, the fixed pages, your own pages, images and video.
+3926	Answer enquiries from pubs, clubs and players.
+3927	{0} open cases
+3928	open cases
+3929	No open cases
+3930	You are logged in as
+3931	Security
+3932	Two-step login is turned on. This device is unlocked until
+3933	Two-step login is not set up.
+3934	The new phone is ready.
+3935	Lock administration now
+3936	Log out all your other devices (phones, tablets, other computers)? This device stays logged in.
+3937	All other devices have lost admin access and will be fully logged out within 5 minutes.
+3938	Log out all other devices
+3939	Create new backup codes? The old ones stop working.
+3940	New backup codes
+3941	Change phone
+3942	Devices unlocked right now
+3943	· expires
+3944	Administrators and two-step login
+3945	On
+3946	Not set up
+3947	Reset two-step login for {0}? Only use this if the person has lost their phone. They must set it up again at their next login.
+3948	Reset two-step login for
+3949	? Only use this if the person has lost their phone. They must set it up again at their next login.
+3950	Two-step login has been reset for {0}.
+3951	Two-step login has been reset for
+3952	If an administrator loses their phone and backup codes, you can reset their two-step login here. If you are locked out yourself, two-step login can be turned off temporarily by setting
+3953	in Vercel.
+3954	Confirm
+3955	code entered
+3956	this device
+3957	backup codes left.
+3958	Security log
+3959	6-digit code

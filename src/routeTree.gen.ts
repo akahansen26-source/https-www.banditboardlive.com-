@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AbonnementRouteImport } from './routes/abonnement'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AdministrationRouteImport } from './routes/administration'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as BetalingRouteImport } from './routes/betaling'
 import { Route as IndholdRouteImport } from './routes/indhold'
@@ -53,6 +54,11 @@ const AbonnementRoute = AbonnementRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdministrationRoute = AdministrationRouteImport.update({
+  id: '/administration',
+  path: '/administration',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppRoute = AppRouteImport.update({
@@ -195,6 +201,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
+  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -227,6 +234,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
+  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -260,6 +268,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
+  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -294,6 +303,7 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
+    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -326,6 +336,7 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
+    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -358,6 +369,7 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
+    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -391,6 +403,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AbonnementRoute: typeof AbonnementRoute
   AdminRoute: typeof AdminRoute
+  AdministrationRoute: typeof AdministrationRoute
   AppRoute: typeof AppRoute
   BetalingRoute: typeof BetalingRoute
   IndholdRoute: typeof IndholdRoute
@@ -441,6 +454,13 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/administration': {
+      id: '/administration'
+      path: '/administration'
+      fullPath: '/administration'
+      preLoaderRoute: typeof AdministrationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app': {
@@ -639,6 +659,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AbonnementRoute: AbonnementRoute,
   AdminRoute: AdminRoute,
+  AdministrationRoute: AdministrationRoute,
   AppRoute: AppRoute,
   BetalingRoute: BetalingRoute,
   IndholdRoute: IndholdRoute,

@@ -238,6 +238,19 @@ export const auth = betterAuth({
   // flicker-prevention guidance (gate on `isPending`; SSR the session).
   session: { cookieCache: { enabled: true, maxAge: 300 } },
 
+  // Spærring ved for mange login-forsøg pr. IP-adresse. Tælleren ligger i databasen
+  // (tabellen "rateLimit"), så den virker på tværs af Vercels servere.
+  rateLimit: {
+    enabled: true,
+    storage: "database",
+    window: 60,
+    max: 120,
+    customRules: {
+      "/sign-in/email": { window: 15 * 60, max: 20 },
+      "/sign-up/email": { window: 60 * 60, max: 10 },
+    },
+  },
+
   // Local email/password — toggled only via `./email-password` (not a plugin).
   ...(emailAndPasswordEnabled
     ? { emailAndPassword: { enabled: true, minPasswordLength: 8, autoSignIn: true } }
@@ -251,6 +264,8 @@ export const auth = betterAuth({
   // Secure + the names ourselves. (Browsers allow Secure cookies on
   // `http://localhost`, so local dev still works.)
   advanced: {
+    // Vercel sætter selv disse (kan ikke forfalskes af klienten), så IP-spærringen rammer den rigtige afsender.
+    ipAddress: { ipAddressHeaders: ["x-vercel-forwarded-for", "x-real-ip", "x-forwarded-for"] },
     useSecureCookies: false,
     defaultCookieAttributes: { secure: true, sameSite: "lax", path: "/" },
     cookies: {

@@ -1,0 +1,97 @@
+3863	Backup-Code
+3864	Zwei-Faktor-Anmeldung einschalten
+3865	Verwaltung entsperren
+3866	Du hast noch {0} Backup-Codes. Erstelle neue unter Verwaltung → Sicherheit.
+3867	Du hast noch
+3868	Backup-Codes. Erstelle neue unter Verwaltung → Sicherheit.
+3869	Der Code konnte nicht bestätigt werden.
+3870	Öffne deine Authenticator-App (z. B. Google Authenticator oder Microsoft Authenticator) und gib den 6-stelligen Code ein für
+3871	. Du bleibst auf diesem Gerät 12 Stunden entsperrt.
+3872	Prüfe …
+3873	Stattdessen den Code aus der App verwenden
+3874	Telefon nicht zur Hand? Backup-Code verwenden
+3875	Die Einrichtung konnte nicht starten.
+3876	Der Code stimmt nicht.
+3877	Scanne einen neuen QR-Code mit dem neuen Telefon. Das alte funktioniert, bis das neue bestätigt ist.
+3878	Die Verwaltung ist mit Zwei-Faktor-Anmeldung geschützt. Zusätzlich zum Passwort gibst du einen Code vom Telefon ein – so kommt niemand hinein, der dein Passwort gestohlen hat.
+3879	Lade eine kostenlose Authenticator-App auf dein Telefon, z. B.
+3880	Scanne den QR-Code, gib den ersten Code ein und bewahre deine Backup-Codes sicher auf.
+3881	Starte …
+3882	Einrichtung starten
+3883	Scanne den Code mit der App. Auf dem Telefon kannst du stattdessen „In App öffnen“ tippen.
+3884	QR-Code für die Authenticator-App
+3885	In App öffnen
+3886	Oder gib den Schlüssel manuell ein:
+3887	Gib den 6-stelligen Code aus der App ein
+3888	Speichere deine Backup-Codes
+3889	Verlierst du dein Telefon, kommst du mit einem dieser Codes hinein. Jeder Code funktioniert einmal. Sie werden nur jetzt angezeigt.
+3890	Drucken
+3891	Ich habe die Backup-Codes sicher gespeichert
+3892	Bestätigt
+3893	Mit deinem Code bestätigen
+3894	Danke. Drücke den Button erneut, um die Änderung abzuschließen. In den nächsten 15 Minuten musst du den Code nicht erneut eingeben.
+3895	Änderungen an Rollen, Konten, Zahlung und Rabatten erfordern einen Code aus deiner Authenticator-App innerhalb der letzten 15 Minuten.
+3896	Benutzer und Orte
+3897	Unbekanntes Gerät
+3898	Bestätige mit dem Code aus deiner Authenticator-App, um fortzufahren.
+3899	Nur Administratoren haben hier Zwei-Faktor-Anmeldung.
+3900	Zu viele falsche Codes. Warte 15 Minuten und versuche es erneut.
+3901	Starte die Einrichtung neu.
+3902	Der Code stimmt nicht. Prüfe, ob die Uhr des Telefons richtig geht, und gib den neuesten Code ein.
+3903	Neues Telefon für Zwei-Faktor-Anmeldung
+3904	Zwei-Faktor-Anmeldung eingeschaltet
+3905	Melde dich erneut an und versuche es noch einmal.
+3906	Zwei-Faktor-Anmeldung ist noch nicht eingerichtet.
+3907	Der Code stimmt nicht. Gib den neuesten Code aus der App ein.
+3908	Dieser Code wurde bereits verwendet. Warte auf den nächsten.
+3909	Verwaltung entsperrt
+3910	Mit Backup-Code entsperrt
+3911	Alle anderen Geräte abgemeldet
+3912	Verwaltung gesperrt
+3913	Neue Backup-Codes erstellt
+3914	Nur ein Administrator-Manager kann die Zwei-Faktor-Anmeldung anderer zurücksetzen.
+3915	Verwende „Telefon wechseln“ für dein eigenes Konto.
+3916	Zwei-Faktor-Anmeldung für jemand anderen zurückgesetzt
+3917	Die Verwaltung ist gesperrt.
+3918	Die Verwaltung ist nur für Administratoren.
+3919	Neue Konten freigeben, Rollen vergeben, Pubs und Vereine anlegen.
+3920	{0} warten auf Freigabe
+3921	warten auf Freigabe
+3922	Preise, Revolut, Testpilot, kostenloses Pro und Rabattcodes.
+3923	{0} mit Pro
+3924	mit Pro
+3925	Die Startseite, die festen Seiten, eigene Seiten, Bilder und Video.
+3926	Anfragen von Pubs, Vereinen und Spielern beantworten.
+3927	{0} offene Fälle
+3928	offene Fälle
+3929	Keine offenen Fälle
+3930	Du bist angemeldet als
+3931	Sicherheit
+3932	Zwei-Faktor-Anmeldung ist eingeschaltet. Dieses Gerät ist entsperrt bis
+3933	Zwei-Faktor-Anmeldung ist nicht eingerichtet.
+3934	Das neue Telefon ist bereit.
+3935	Verwaltung jetzt sperren
+3936	Alle deine anderen Geräte abmelden (Telefone, Tablets, andere Computer)? Dieses Gerät bleibt angemeldet.
+3937	Alle anderen Geräte haben den Admin-Zugang verloren und werden innerhalb von 5 Minuten vollständig abgemeldet.
+3938	Alle anderen Geräte abmelden
+3939	Neue Backup-Codes erstellen? Die alten funktionieren dann nicht mehr.
+3940	Neue Backup-Codes
+3941	Telefon wechseln
+3942	Gerade entsperrte Geräte
+3943	· läuft ab
+3944	Administratoren und Zwei-Faktor-Anmeldung
+3945	An
+3946	Nicht eingerichtet
+3947	Zwei-Faktor-Anmeldung für {0} zurücksetzen? Nur verwenden, wenn die Person ihr Telefon verloren hat. Sie muss es bei der nächsten Anmeldung neu einrichten.
+3948	Zwei-Faktor-Anmeldung zurücksetzen für
+3949	? Nur verwenden, wenn die Person ihr Telefon verloren hat. Sie muss es bei der nächsten Anmeldung neu einrichten.
+3950	Die Zwei-Faktor-Anmeldung wurde für {0} zurückgesetzt.
+3951	Die Zwei-Faktor-Anmeldung wurde zurückgesetzt für
+3952	Verliert ein Administrator Telefon und Backup-Codes, kannst du die Zwei-Faktor-Anmeldung hier zurücksetzen. Bist du selbst ausgesperrt, lässt sich die Zwei-Faktor-Anmeldung vorübergehend abschalten, indem du
+3953	in Vercel setzt.
+3954	Bestätigen
+3955	Code eingegeben
+3956	dieses Gerät
+3957	Backup-Codes übrig.
+3958	Sicherheitsprotokoll
+3959	6-stelliger Code
