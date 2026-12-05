@@ -1,0 +1,341 @@
+2181	Rack {0} till {1}{2}
+2184	boll på breaken
+2185	motståndaren gjorde förlustgivande fel
+2186	Fel – {0}{1}{2}
+2187	Fel –
+2188	3 fel i rad
+2189	Rack {0} · först till {1}
+2190	· först till
+2191	Fel {0}
+2192	Fel
+2193	{0} fel i rad
+2194	fel i rad
+2201	Ingen har nått det antal racks som krävs.
+2202	Vann rack
+2203	Sätt
+2204	Vanlig
+2205	Avgörande boll på breaken
+2206	Motståndaren förlorade på fel
+2207	Feltyp
+2208	Har break
+2209	Lagligt stöt (nollställ fel i rad)
+2210	Röd
+2211	Gul
+2212	Grön
+2213	Brun
+2214	Blå
+2215	Rosa
+2216	Svart
+2217	Frame {0} till {1} ({2}{3})
+2219	Lika – svart placeras om
+2220	Fel – {0} ({1} till {2})
+2221	Frame {0} · bäst av {1}
+2222	· bäst av
+2227	Högsta break {0}
+2228	Högsta break
+2229	Röda kvar: {0} · poäng kvar på bordet: {1}
+2230	Röda kvar:
+2231	· poäng kvar på bordet:
+2232	Nästa: röd
+2233	Nästa: en färg
+2234	Nästa: {0}
+2235	Nästa:
+2236	Snookers krävs
+2237	Välj boll.
+2238	Det ska spelas på en röd.
+2239	Efter en röd ska det spelas på en färg.
+2240	Nu ska {0} i hål.
+2241	Nu ska
+2242	i hål.
+2243	Det finns inga röda kvar.
+2244	Ett fel ger {0}–7 poäng.
+2245	Ett fel ger
+2246	–7 poäng.
+2247	Ingen har vunnit det antal frames som krävs.
+2248	Bollar
+2249	Fel och byte
+2250	Straffpoäng (4–7)
+2251	En röd försvann i felet
+2252	Ingen boll – byt spelare
+2253	Ger upp frame
+2254	Tilldela frame
+2255	Används om framen avgörs utanför normal ordning
+2256	Runda {0}
+2257	varje motståndare
+2258	{0}: {1} svar ({2}{3})
+2259	svar (
+2260	Korrigering {0}: {1}{2}{3}
+2261	Korrigering
+2262	Först till {0}
+2263	Först till
+2264	Pågår
+2265	{0} händelse(r) väntar på godkännande
+2266	händelse(r) väntar på godkännande
+2267	Delad förstaplats
+2268	Avgjort på poäng
+2269	Välj spelare eller lag.
+2270	Händelsen finns inte i regelverket.
+2271	"{0}" kan bara registreras en gång.
+2272	" kan bara registreras en gång.
+2273	Skriv ett heltal, t.ex. -6 eller 5.
+2274	Talet är för stort.
+2275	Det finns ingen väntande händelse att godkänna.
+2276	till mot.
+2277	Rätt svar
+2278	Svar
+2279	Bonuspoäng
+2280	Fel svar
+2281	Nästa runda
+2282	Rundor
+2283	Ändra poäng (±)
+2284	Tal (t.ex. -6 eller 5)
+2285	Godkänn: {0}
+2286	Godkänn:
+2287	För godkännande
+2288	Avvisa: {0}
+2289	Avvisa:
+2290	Leg {0} till {1} ({2})
+2292	Set {0} till {1}
+2293	Set
+2298	lägsta rest efter
+2299	Set {0} · leg {1}
+2300	· leg
+2302	Set {0} · legs {1}
+2306	Snitt {0}
+2307	Snitt
+2308	Senaste {0}
+2309	Senaste
+2310	Kastar: {0}
+2311	Kastar:
+2314	kan inte stängas med tre pilar
+2315	Set {0}
+2316	Det är {0}s tur.
+2317	Det är
+2318	s tur.
+2319	Ett kast med tre pilar ger 0–180.
+2320	kan inte kastas med tre pilar.
+2321	Antal pilar måste vara 1, 2 eller 3.
+2322	kan inte kastas med
+2323	kan inte stängas med double-out.
+2324	Registrera kast
+2325	Poäng (0–180)
+2326	Antal pilar
+2327	Stängt på dubbel (vid checkout)
+2328	Startar i leg
+2329	Leg {0} till {1}
+2330	{0} används inte i Cricket.
+2331	används inte i Cricket.
+2332	Ogiltigt antal markeringar.
+2333	För många markeringar på {0}.
+2334	För många markeringar på
+2335	Högst tre pilar per tur.
+2336	Registrera tur
+2337	Bull (markeringar)
+2338	{0} (markeringar)
+2339	(markeringar)
+2340	Matchspel · hål {0}
+2341	Matchspel · hål
+2343	{0} slag · {1}/{2} hål{3}
+2344	slag ·
+2345	· {0} pliktslag
+2346	Lika (all square)
+2347	Flest Stableford-poäng
+2348	Minst slag
+2349	Hål måste vara 1–{0}.
+2350	Hål måste vara 1–
+2351	Slag måste vara 1–20.
+2352	Pliktslag måste vara 0–10.
+2353	Hål {0} är redan registrerat för {1}. Annullera den gamla registreringen först.
+2354	Hål
+2355	är redan registrerat för
+2356	Registrera hål
+2357	Scorekort
+2358	Slag (utan pliktslag)
+2359	Pliktslag
+2360	Tidsstraff (sek.)
+2362	Straffvarv
+2363	Placeringsstraff
+2364	Tillagd varvtid (sek.)
+2365	Straffpoäng (ranking)
+2366	Pole position: {0}
+2368	{0}: varv {1} – {2}
+2369	: varv
+2370	{0} i mål: {1}
+2371	i mål:
+2372	{0}: sluttid {1}
+2373	: sluttid
+2374	utgått (DNF)
+2375	ej startat (DNS)
+2376	diskvalificerad (DSQ)
+2377	status nollställd
+2378	Tjuvstart – {0}{1}
+2379	Tjuvstart –
+2380	· diskvalificerad
+2381	· varning
+2382	Straff {0}: {1}{2} – {3}{4}
+2383	föreslaget
+2384	Straff {0}: {1} – {2}
+2385	Lopp
+2386	Lopptid
+2387	+{0} varv
+2388	Bästa varv {0}
+2389	Bästa varv
+2390	Tidsstraff +{0} s
+2391	Tidsstraff +
+2392	Placeringsstraff {0}
+2393	Snabbaste varv: {0} {1}
+2394	Snabbaste varv:
+2395	{0} straff väntar på godkännande
+2396	straff väntar på godkännande
+2397	Tidtagning: manuell inmatning
+2398	Klassificering
+2399	Skriv en giltig varvtid.
+2400	{0} är {1}.
+2401	{0} har redan kört alla {1} varv.
+2402	har redan kört alla
+2403	Skriv en giltig sluttid.
+2404	Starta loppet först – målgång använder loppsklockan.
+2405	Välj strafftyp.
+2406	Skriv ett straffvärde större än 0.
+2407	Skriv orsaken till straffet.
+2408	Straffet finns inte.
+2409	Ogiltig status.
+2410	Varvtid
+2411	Tider
+2412	Tid
+2413	I mål nu (loppsklockan)
+2414	Ange sluttid
+2415	Sluttid
+2417	Status
+2418	Utgått (DNF)
+2419	Ej startat (DNS)
+2420	Diskvalificerad (DSQ)
+2421	Nollställ status
+2422	Värde (sek./placeringar/poäng)
+2423	Tjuvstart
+2425	Straffbeslut
+2426	Avtjänat: {0}
+2427	Avtjänat:
+2428	Annullera: {0}
+2429	Annullera:
+2430	Resultat: {0}{1}
+2431	Resultat:
+2432	{0}+{1} · drag {2}
+2433	· drag
+2434	Vit
+2435	{0} har överskridit tiden (flagga). Registrera resultatet.
+2436	har överskridit tiden (flagga). Registrera resultatet.
+2437	Remi
+2438	Vinst
+2439	Partiet är avgjort.
+2440	Välj 1-0, 0-1 eller ½-½.
+2441	Schackklockan är avstängd.
+2442	Det är inte den spelarens klocka som går.
+2443	Vit vinner (1-0)
+2444	Sätt (matt, uppgivet, tid …)
+2445	Remi (½-½)
+2446	Svart vinner (0-1)
+2447	Tryck på klockan (drag gjort)
+2448	Schackklocka
+2451	Straffpoäng {0} – {1}{2}
+2452	Straffpoäng
+2453	{0} · bäst av {1}
+2454	Rundor {0}
+2457	Välj vinnaren av mappen.
+2458	Serien är avgjord.
+2459	Ingen har vunnit {0} maps än.
+2460	Ingen har vunnit
+2461	maps än.
+2462	Vann map/runda
+2463	Poäng (vinnare)
+2464	Poäng (förlorare)
+2465	Timeout – {0}
+2467	Set {0} till {1} ({2}-{3})
+2468	Match
+2469	Server: {0}
+2471	{0}setboll till {1}
+2472	setboll till
+2473	Avgörande set –
+2474	{0}-{1} i set
+2475	i set
+2476	Välj vem som vann bollen.
+2477	Matchen är avgjord – inga fler poäng kan ges.
+2478	Matchen är pausad.
+2479	Timeouts är avstängda.
+2480	{0} har använt sina timeouts i detta set.
+2481	har använt sina timeouts i detta set.
+2482	Matchen är inte avgjord än. Använd Avbryt eller Walkover vid ett särskilt beslut.
+2484	Serve
+2486	🟨 Gult kort{0} – {1}{2}
+2487	🟨 Gult kort
+2488	(lagledare)
+2489	2:a gula kortet
+2491	rött kort
+2492	🟥 Rött kort – {0}{1}
+2493	🟥 Rött kort –
+2494	(laget)
+2495	Rött kort – laget spelar med en man mindre
+2496	Rött kort (kan ersättas efter 20 min)
+2497	⏱ {0} minuters utvisning – {1}
+2498	minuters utvisning –
+2499	{0}:e utvisningen
+2500	🟥 {0}:e utvisningen ger diskvalificering – {1}
+2501	Dubbelt litet straff
+2502	Matchstraff
+2503	(laget inte i numerärt underläge)
+2504	({0} min)
+2506	Personlig foul
+2507	Teknisk foul
+2508	Osportslig foul
+2509	Diskvalificerande foul
+2510	diskvalificerande foul
+2511	2 tekniska/osportsliga fouls
+2512	🚫 {0} får inte spela vidare ({1})
+2513	får inte spela vidare (
+2514	Byte {0}: {1} ut, {2} in
+2515	Byte
+2516	ut,
+2517	Tilläggstid: +{0} min
+2518	Tilläggstid: +
+2519	missar
+2520	Tilläggstid +{0}
+2521	Tilläggstid +
+2522	{0}: {1} – {2} ({3}:{4} kvar)
+2523	kvar)
+2524	Lagfouls {0}: {1}{2}
+2525	Lagfouls
+2526	– frikast (bonus)
+2527	Efter {0}
+2528	Efter
+2529	Ordinarie tid
+2530	Oavgjort – matchen måste avgöras. Starta {0}.
+2531	Oavgjort – matchen måste avgöras. Starta
+2532	Oavgjort – matchen avgörs genom {0}.
+2533	Oavgjort – matchen avgörs genom
+2534	Välj lag.
+2535	Matchen pågår inte.
+2536	{0} är avstängt i regelverket.
+2537	är avstängt i regelverket.
+2538	{0} är ute ur matchen ({1}) och kan inte göra poäng.
+2539	är ute ur matchen (
+2540	) och kan inte göra poäng.
+2541	avtjänar ett tidsstraff och kan inte göra poäng.
+2542	Kort är avstängda i regelverket.
+2543	är redan ute ur matchen.
+2544	Byten är avstängda.
+2545	Laget har använt alla {0} byten.
+2546	Laget har använt alla
+2547	{0} är utvisad och får inte komma in igen.
+2548	är utvisad och får inte komma in igen.
+2549	Laget har inga fler timeouts.
+2550	{0} är avstängt.
+2551	är avstängt.
+2552	Spela {0} först.
+2553	först.
+2554	Straffläggningen börjar först när speltiden är slut.
+2555	Matchen är inte oavgjord.
+2556	Matchen kan inte sluta oavgjort. Spela {0}.
+2557	Matchen kan inte sluta oavgjort. Spela
+2558	Matchen kan inte sluta oavgjort. Avgör den med {0}.
+2559	Matchen kan inte sluta oavgjort. Avgör den med
+2560	Matchen kan inte sluta oavgjort enligt regelverket.

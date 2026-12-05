@@ -1,0 +1,325 @@
+1061	Tisch entfernt
+1062	TV – Tisch
+1063	Scanne mit TV, Tablet oder Handy, um die Live-Tafel des Tisches zu zeigen. OBS: nutze #overlay/
+1064	als Browserquelle.
+1065	Code eingeben
+1066	Verbinde …
+1067	Spiel pausiert
+1068	Neue Runde gestartet
+1069	Runde {0} – {1} beginnt
+1070	🔄 Runde
+1071	Zum vorherigen Spieler zurück
+1072	Neue Remote-Codes erstellt
+1073	Fernbedienung aktiviert
+1074	Fernbedienung geschlossen
+1075	Neue Codes – Remote-Geräte müssen sich neu anmelden
+1076	🟢 Die Fernbedienung ist aktiv
+1077	🔒 Die Fernbedienung ist geschlossen
+1078	Remote –
+1079	Scannen, um die Tafel als {0} zu steuern. Der Code ist {1}.
+1080	Scannen, um die Tafel zu steuern als
+1081	Turnier speichern
+1082	Als Datei herunterladen
+1083	Auf dem Computer speichern
+1084	Gespeichert als
+1085	Turnier gespeichert
+1086	Turnier als Datei gespeichert
+1087	Das Turnier öffnen? Das aktuelle Turnier wird ersetzt – speichere es zuerst, wenn du es behalten willst.
+1088	Turnier öffnen
+1089	Öffnen fehlgeschlagen
+1090	Das gespeicherte Turnier vom Computer löschen?
+1091	Gespeichertes Turnier gelöscht
+1092	Das Team ist gesperrt
+1093	Aktiven Spieler manuell gesetzt
+1094	{0} ({1}, Spieler {2})
+1095	, Spieler
+1096	ist dran
+1097	Zum nächsten Spieler im Team gewechselt
+1098	Manuell zum nächsten Zug gewechselt
+1099	Mindestens eine Eingabeart muss eingeschaltet sein
+1100	Darts-Eingabe geändert
+1101	pro Pfeil {0}, gesamt {1}, Schnelltasten {2}, Standard {3}
+1102	pro Pfeil
+1103	, gesamt
+1104	, Schnelltasten
+1105	, Standard
+1106	Standard der Darts-Eingabe geändert
+1107	Punktzahl der Aufnahme eingeben
+1108	Aktives Team gewählt
+1109	Ungültige Zahl – gib eine ganze Zahl ein, z. B. 6 oder -6
+1110	Punktetasten geändert
+1111	Gib eine Zahl zwischen -999 und 999 ein (nicht 0)
+1112	Punktetaste hinzugefügt
+1113	wurde hinzugefügt
+1114	Punktetaste entfernt
+1115	Punktetasten zurückgesetzt
+1116	Standard ±2–16
+1117	Medienauswahl geändert
+1118	Medienauswahl gelöscht
+1119	{0} aus dem Ordner löschen?
+1120	aus dem Ordner löschen?
+1121	Datei löschen
+1122	Bild gelöscht
+1123	Löschen fehlgeschlagen
+1124	Ordner konnte nicht geöffnet werden
+1125	Der Ordner ist auf dem Computer geöffnet
+1126	Z. B. Padel
+1127	Erstellt einen Ordner mit den Unterordnern Logos, Sponsoren, Laufbänder und Hintergründe.
+1128	Anlegen
+1129	Sportart im Medienordner angelegt
+1130	Ordner konnte nicht angelegt werden
+1131	Team gelöscht
+1132	Höchstens 4 Teams in einem Spiel
+1133	Admin-Zugang gesperrt
+1134	Gesperrt – Scorekeeper-Modus
+1135	Als Administrator angemeldet
+1136	Admin entsperrt
+1137	Falsche PIN
+1138	Die Spieler scannen den Code, finden sich selbst oder registrieren sich auf BanditBoard Live und melden sich zum Turnier an.
+1139	Scanne mit einem Smart-TV-Browser, Tablet oder Handy, um die Live-Tafel zu öffnen.
+1140	Spieler angemeldet
+1141	Spieler abgemeldet
+1142	Beende zuerst das laufende Spiel
+1143	PIN eingeben
+1144	Altes Spiel auf dem Großbild gezeigt
+1145	Wiederholung auf dem Großbild gestoppt
+1146	Wird jetzt auf dem Großbild gezeigt
+1147	Das Großbild zeigt wieder das aktuelle Spiel
+1148	Verlauf nach Excel exportiert
+1149	Spiel aus dem Verlauf gelöscht
+1150	Alle Spiele im Verlauf löschen?
+1151	Alle Spiele löschen
+1152	Alle Spiele aus dem Verlauf gelöscht
+1153	Verlauf als CSV exportiert
+1154	Einstellung geändert
+1155	Alle Spieler, Teams, Spiele und Einstellungen löschen?
+1156	Alle Daten gelöscht
+1157	Das Aktionsprotokoll bleibt erhalten
+1161	Das Bild konnte nicht gelesen werden
+1162	Tisch umbenannt
+1163	Sponsorenlogo hinzugefügt
+1164	Logo hinzugefügt zu
+1165	Bild konnte nicht gelesen werden
+1166	Datei konnte nicht gelesen werden
+1167	Datum/Zeit/Ort geändert
+1168	Anzeige auf OBS
+1169	Timer-Text
+1170	Runde gewechselt
+1171	Angezeigten Tisch gewechselt
+1172	Turnierregeln geändert
+1173	Anzeige geändert
+1174	Taste geändert
+1175	Datei konnte nicht gelesen werden:
+1176	„{0}“ öffnen? Das aktuelle Turnier wird ersetzt.
+1177	„
+1178	“ öffnen? Das aktuelle Turnier wird ersetzt.
+1179	Die Datei konnte nicht gelesen werden
+1180	Nutze png, svg, webp oder jpg
+1181	Systemlogo ersetzt
+1182	Das Systemlogo wurde auf allen Bildschirmen aktualisiert
+1183	Logo konnte nicht gespeichert werden
+1185	Die Tafel ruht – wird bei der nächsten Änderung wieder aktualisiert
+1186	💤 Das Scoreboard ruht (keine Aktivität seit 30 min). Klicke hier oder irgendwo, um fortzufahren.
+1187	Neue Version des Scoreboards – wird aktualisiert …
+1189	Deine Rolle ist Gast oder hat keinen Zugang zur Tafel.
+1190	Fernbedienung, TV und Overlay erfordern Scoreboard-Admin.
+1191	Scoreboard wird geöffnet…
+1192	Der Spieler-Link ist ungültig. Hol dir einen neuen unter Konto oder per QR im Scoreboard.
+1193	Der OBS-Link ist ungültig. Hol dir einen neuen unter Konto.
+1194	Der Zugang ist gesperrt
+1195	Ein Administrator muss das Konto freigeben, bevor das Scoreboard geöffnet werden kann.
+1196	Kontaktiere BanditBoard, wenn das Scoreboard wieder geöffnet werden soll.
+1197	Nicht beendetes Spiel wiederhergestellt
+1198	Moment…
+1200	Sportarten im Katalog.
+1201	Alle Sportarten und Regeln ansehen
+1202	Die Seite existiert nicht
+1203	Sie wurde vielleicht verschoben oder noch nicht veröffentlicht.
+1204	Zur Startseite
+1210	Meine Tafel
+1211	Sport
+1212	Ergebnisse
+1213	Live
+1214	Turnier
+1215	App
+1216	Mein Konto
+1217	Fernbedienung
+1218	Support
+1219	Admin
+1220	Website bearbeiten
+1221	Kontakt
+1222	Anmelden
+1223	Abmelden…
+1224	Abmelden
+1225	BanditBoard Live, Startseite
+1227	Hauptmenü
+1228	Registrieren
+1230	Menü
+1231	Menü schließen
+1232	Seiten
+1233	Dein Konto
+1234	Konto
+1235	Live-Scoreboard für Billard, Darts und Turniere. Dieselbe Tafel auf Handy, TV und Großbild.
+1236	Startseite
+1237	Sportarten und Regeln
+1238	Mein Support
+1239	Folge uns
+1240	{0} wird unter Admin hinzugefügt
+1241	wird unter Admin hinzugefügt
+1242	Kontakt und soziale Medien werden im Admin-Bereich festgelegt.
+1243	● LIVE
+1244	Wählen …
+1245	Name oder Nummer
+1246	z. B. 1:23.456 oder 10.52
+1247	Fülle „{0}“ aus.
+1248	Fülle „
+1249	„{0}“ muss eine ganze Zahl sein.
+1250	“ muss eine ganze Zahl sein.
+1251	„{0}“ muss eine Zahl sein.
+1252	“ muss eine Zahl sein.
+1253	Gib die Zeit z. B. als 1:23.456 oder 10.52 ein.
+1254	Teilnehmer suchen …
+1255	Erfassen
+1256	Abbrechen
+1257	Anpfiff
+1258	Uhr pausiert
+1259	Uhr fortgesetzt
+1260	Periodenende
+1261	Neue Periode
+1262	Spiel beendet
+1263	Walkover
+1264	Disqualifikation
+1265	Abgebrochen
+1266	Verschoben
+1267	Wieder geöffnet
+1268	Uhr korrigiert
+1269	Noch keine Ereignisse.
+1271	Annulliert:
+1272	Annullieren
+1287	Das Konto wartet auf Freigabe.
+1288	Das Konto wurde abgelehnt.
+1289	Das Konto ist vorübergehend deaktiviert.
+1290	Der Zugang ist gesperrt.
+1291	Der Benutzer wurde nicht gefunden.
+1292	Mein Verein
+1293	Das Profil konnte nicht angelegt werden.
+1294	Das Profil konnte nicht gespeichert werden.
+1295	Nur ein Administrator kann das tun.
+1296	Das Passwort muss 8–40 Zeichen haben: Buchstaben, Zahlen und Bindestrich.
+1297	Es gibt bereits einen Benutzer mit dieser E-Mail.
+1301	Benutzer angelegt
+1302	Unbekannte Rolle.
+1303	Du kannst deine eigene Rolle hier nicht ändern.
+1304	Nur ein Administrator-Manager kann diese Rolle ändern.
+1305	Es muss mindestens einen Administrator geben.
+1306	Rolle geändert
+1307	Du bist der einzige Administrator. Gib die Rolle an jemand anderen, bevor du dich selbst löschst.
+1308	Das Konto hat kein Passwort.
+1309	Das Passwort stimmt nicht.
+1312	Nur der Administrator kann einen Administrator bearbeiten.
+1313	Du kannst deinen eigenen Zugang nicht sperren.
+1314	Nur der Administrator kann einen Administrator sperren.
+1315	Unbekannter Status.
+1316	Du kannst deine eigene Freigabe nicht ändern.
+1317	Nur der Administrator kann den Status eines Administrators ändern.
+1318	Kontostatus geändert
+1319	Nur Scoreboard-Admin kann die Tafel öffentlich zeigen.
+1320	Spieler
+1321	Minuspunkte
+1322	Fouls
+1323	Verein
+1324	Finaltisch
+1325	Livestream
+1326	Tisch 1
+1327	Tisch
+1328	Nur der Administrator kann das Passwort eines Administrators ändern.
+1329	Der Benutzer hat kein Passwort. Lege einen neuen Benutzer mit E-Mail an.
+1330	Das Passwort konnte nicht gespeichert werden.
+1331	Du kannst dein eigenes Konto hier nicht löschen.
+1332	Benutzer gelöscht
+1333	Nur wer die Einstellungen verwaltet, kann das tun.
+1334	Einstellungen geändert
+1335	Fußzeile und soziale Medien
+1336	Du hast keine Berechtigung für das Scoreboard.
+1337	Das Scoreboard ist zu groß zum Speichern.
+1338	Stand geändert
+1339	Von {0}. Zu {1}.
+1340	Von
+1341	Nur Scoreboard-Admin kann einen OBS-Link erstellen.
+1342	Vereinsabend
+1343	Der Link ist ungültig.
+1344	Das Scoreboard konnte nicht gelesen werden.
+1345	Gib mindestens deinen Vornamen ein.
+1346	Falsche PIN.
+1347	Hat sich selbst angelegt
+1348	Eigenes Profil bearbeitet
+1349	Spieler hat sich per Link angemeldet
+1350	Spieler hat sein Profil per Link aktualisiert
+1351	Website: Seite gespeichert
+1352	Website: Seite gelöscht
+1353	Das Bild darf höchstens 2 MB groß sein.
+1354	Website: Bild hochgeladen
+1355	{0} ({1} KB)
+1357	Website: Bild gelöscht
+1358	Du musst mit einem echten Konto angemeldet sein.
+1359	Dein Konto ist nicht freigegeben.
+1360	Du hast keinen Zugang zum Bearbeiten der Website.
+1362	Es gibt bereits eine Seite mit dieser Adresse.
+1363	Die Seite existiert nicht mehr.
+1364	Unbekannte Seite.
+1365	Die Datei konnte nicht gelesen werden. Wähle ein Bild.
+1366	Die Datei ist leer.
+1367	Nur JPG, PNG, WEBP und GIF sind erlaubt (SVG und andere Dateien werden abgelehnt).
+1368	Unbekanntes Bild.
+1369	Top-Banner
+1370	Textabschnitt
+1371	Bild
+1372	Punkte / Karten
+1373	Schritte (1-2-3)
+1374	Sportarten (automatische Liste)
+1375	Regeln / Plaketten
+1376	Aufruf mit Button
+1377	Fragen und Antworten
+1378	Eine Seite kann höchstens {0} Abschnitte haben.
+1379	Eine Seite kann höchstens
+1380	Die Seite braucht einen Titel.
+1381	Die Adresse darf nur a-z, 0-9 und Bindestriche enthalten und keine der eigenen Adressen der App sein.
+1382	Live-Scoreboard
+1383	Das Scoreboard für Verein, Kneipe und Großbild
+1384	BanditBoard Live behält Punkte, Regeln und Turniere in über 35 Sportarten im Blick — von Billard und Darts bis zu Ballsportarten und Kampfsport. Steuere das Spiel vom Handy und zeige es auf dem TV, in OBS und live im Netz.
+1385	So funktioniert es
+1386	Von der Aufstellung zum Großbild in wenigen Minuten
+1387	Benutzer anlegen
+1388	Neue Konten können Live, Ergebnisse und Turniere sehen. Ein Administrator gibt Zugang zum Scoreboard.
+1389	Sportart und Regeln wählen
+1390	Wähle Sportart und Variante, passe die Regeln an und starte ein Spiel oder Turnier.
+1391	Auf dem Bildschirm zeigen
+1392	Steuere die Tafel vom Handy, zeige sie auf dem TV oder in OBS und lass das Publikum live mitverfolgen.
+1393	Funktionen
+1394	Das kann das Scoreboard
+1395	Über 35 Sportarten
+1396	Von Pool, Snooker und Darts bis zu Fußball, Tennis, Kampfsport und Laufen. Jede Sportart hat ihr eigenes Regelwerk und ihre eigene Punkteberechnung.
+1397	Mehrere Tische und Plätze
+1398	Jeder Tisch hat sein eigenes Spiel. Die Übersicht zeigt Teams, Runden, Punkte und Platzierung.
+1399	TV und OBS-Overlay
+1400	Großbildanzeige und Overlay für OBS/Streamlabs: Scoreleiste, Eckbox oder ganze Tafel in 1920×1080.
+1401	Uhr und Phase
+1402	Uhr, die hoch- oder herunterzählt, Datum, Uhrzeit und Ort — auf dem TV und im Overlay.
+1403	Spieler und Teams
+1404	Kartei mit Spielern, Teams und Kapitän, Import aus Excel oder CSV, Rangliste und Verlauf.
+1405	Turniere und Rangliste
+1406	Liga, Gruppen und K.-o.-System mit automatischer Tabelle und wählbarer Platzierung bei Punktgleichheit.
+1407	Freigegebene Ergebnisse
+1408	Ergebnisse können als vorläufig markiert werden, bis eine Turnierleitung sie freigegeben hat.
+1409	Dasselbe Konto überall
+1410	Melde dich auf dem Handy und am TV an. Die Tafel wird im Konto gespeichert und kommt mit.
+1411	Alles wird gespeichert
+1412	Spielverlauf, Punkteverlauf und Turniere, damit ihr dort weitermachen könnt, wo ihr aufgehört habt.
+1413	Sportarten
+1414	Sportarten mit eigenen Regeln
+1415	Regeln in Kürze
+1416	Die Regeln folgen der Sportart — und euch
+1417	Jede Sportart hat ein Standardregelwerk, nach dem die Tafel rechnet: Punkte, Sätze, Legs, Frames, Zeit oder Platzierungen. Vor dem Spiel können die Regeln angepasst und Varianten gewählt werden — z. B. 11er-, 7er- oder 5er-Fußball oder K.-o. mit Verlängerung und Elfmeterschießen.
+1418	Offiziell
+1419	Der Wert folgt der genannten offiziellen Regelquelle. Verbände aktualisieren die Regeln — prüfe immer die neueste Ausgabe.
+1420	Standard

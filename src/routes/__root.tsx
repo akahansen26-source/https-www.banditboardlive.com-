@@ -3,6 +3,7 @@ import { SpeedInsights } from "@vercel/speed-insights/react";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
+import { useStartI18n } from "@/components/language-picker";
 
 const APP_NAME = "BanditBoard Live";
 
@@ -27,9 +28,11 @@ export const Route = createRootRoute({
       { rel: "manifest", href: "/__grok/manifest.webmanifest" },
       { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
     ],
+    scripts: [{ src: "/i18n/runtime.js" }],
   }),
   component: function RootDocument() {
     const route = useRouterState({ select: (s) => s.location.pathname });
+    useStartI18n(2000);
     return (
     <html lang="da" suppressHydrationWarning>
       <head>

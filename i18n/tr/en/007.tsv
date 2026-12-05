@@ -1,0 +1,337 @@
+2181	Rack {0} to {1}{2}
+2184	ball on the break
+2185	opponent committed a losing foul
+2186	Foul – {0}{1}{2}
+2187	Foul –
+2188	3 fouls in a row
+2189	Rack {0} · first to {1}
+2190	· first to
+2191	Foul {0}
+2192	Foul
+2193	{0} fouls in a row
+2194	fouls in a row
+2201	Nobody has reached the required number of racks.
+2202	Won rack
+2203	Method
+2204	Normal
+2205	Deciding ball on the break
+2206	Opponent lost on a foul
+2207	Foul type
+2208	Has the break
+2209	Legal shot (reset fouls in a row)
+2210	Red
+2211	Yellow
+2212	Green
+2213	Brown
+2214	Blue
+2216	Black
+2217	Frame {0} to {1} ({2}{3})
+2219	Equal – black is re-spotted
+2220	Foul – {0} ({1} to {2})
+2221	Frame {0} · best of {1}
+2222	· best of
+2227	Highest break {0}
+2228	Highest break
+2229	Reds left: {0} · points left on the table: {1}
+2230	Reds left:
+2231	· points left on the table:
+2232	Next: red
+2233	Next: a colour
+2234	Next: {0}
+2235	Next:
+2236	Snookers required
+2237	Choose ball.
+2238	A red must be played.
+2239	After a red a colour must be played.
+2240	Now {0} must be potted.
+2241	Now
+2242	must be potted.
+2243	There are no reds left.
+2244	A foul gives {0}–7 points.
+2245	A foul gives
+2246	–7 points.
+2247	Nobody has won the required number of frames.
+2248	Balls
+2249	Foul and change
+2250	Penalty points (4–7)
+2251	A red disappeared in the foul
+2252	No ball – change player
+2253	Concedes frame
+2254	Award frame
+2255	Used if the frame is decided outside the normal order
+2256	Round {0}
+2257	each opponent
+2258	{0}: {1} answers ({2}{3})
+2259	answers (
+2260	Correction {0}: {1}{2}{3}
+2261	Correction
+2262	First to {0}
+2263	First to
+2264	In progress
+2265	{0} event(s) awaiting approval
+2266	event(s) awaiting approval
+2267	Shared first place
+2268	Decided on points
+2269	Choose player or team.
+2270	The event does not exist in the rule set.
+2271	"{0}" can only be recorded once.
+2272	" can only be recorded once.
+2273	Enter a whole number, e.g. -6 or 5.
+2274	The number is too large.
+2275	There is no pending event to approve.
+2276	to opp.
+2277	Correct answer
+2278	Answers
+2279	Bonus points
+2280	Wrong answer
+2281	Next round
+2282	Rounds
+2283	Adjust score (±)
+2284	Number (e.g. -6 or 5)
+2285	Approve: {0}
+2286	Approve:
+2287	For approval
+2288	Reject: {0}
+2289	Reject:
+2290	Leg {0} to {1} ({2})
+2292	Set {0} to {1}
+2293	Set
+2298	lowest remainder after
+2299	Set {0} · leg {1}
+2300	· leg
+2302	Set {0} · legs {1}
+2306	Avg {0}
+2307	Avg
+2308	Latest {0}
+2309	Latest
+2310	Throwing: {0}
+2311	Throwing:
+2314	cannot be checked out with three darts
+2315	Set {0}
+2316	It is {0}'s turn.
+2317	It is
+2318	's turn.
+2319	A throw with three darts gives 0–180.
+2320	cannot be thrown with three darts.
+2321	The number of darts must be 1, 2 or 3.
+2322	cannot be thrown with
+2323	cannot be checked out with double-out.
+2324	Record throw
+2325	Score (0–180)
+2326	Number of darts
+2327	Finished on a double (at checkout)
+2328	Starts in leg
+2329	Leg {0} to {1}
+2330	{0} is not used in Cricket.
+2331	is not used in Cricket.
+2332	Invalid number of marks.
+2333	Too many marks on {0}.
+2334	Too many marks on
+2335	At most three darts per turn.
+2336	Record turn
+2337	Bull (marks)
+2338	{0} (marks)
+2339	(marks)
+2340	Match play · hole {0}
+2341	Match play · hole
+2343	{0} strokes · {1}/{2} holes{3}
+2344	strokes ·
+2345	· {0} penalty strokes
+2346	All square
+2347	Most Stableford points
+2348	Fewest strokes
+2349	Hole must be 1–{0}.
+2350	Hole must be 1–
+2351	Strokes must be 1–20.
+2352	Penalty strokes must be 0–10.
+2353	Hole {0} is already recorded for {1}. Cancel the old entry first.
+2354	Hole
+2355	is already recorded for
+2356	Record hole
+2357	Scorecard
+2358	Strokes (without penalty strokes)
+2359	Penalty strokes
+2360	Time penalty (sec.)
+2362	Penalty lap
+2363	Grid/place penalty
+2364	Added lap time (sec.)
+2365	Penalty points (ranking)
+2368	{0}: lap {1} – {2}
+2369	: lap
+2370	{0} finished: {1}
+2371	finished:
+2372	{0}: finishing time {1}
+2373	: finishing time
+2374	retired (DNF)
+2375	did not start (DNS)
+2376	disqualified (DSQ)
+2377	status reset
+2378	False start – {0}{1}
+2379	False start –
+2380	· disqualified
+2381	· warning
+2382	Penalty {0}: {1}{2} – {3}{4}
+2383	proposed
+2384	Penalty {0}: {1} – {2}
+2385	Race
+2386	Race time
+2387	+{0} laps
+2388	Best lap {0}
+2389	Best lap
+2390	Time penalty +{0} s
+2391	Time penalty +
+2392	Place penalty {0}
+2393	Fastest lap: {0} {1}
+2394	Fastest lap:
+2395	{0} penalty(ies) awaiting approval
+2396	penalty(ies) awaiting approval
+2397	Timing: manual entry
+2398	Classification
+2399	Enter a valid lap time.
+2400	{0} is {1}.
+2401	{0} has already done all {1} laps.
+2402	has already done all
+2403	Enter a valid finishing time.
+2404	Start the race first – finishing uses the race clock.
+2405	Choose penalty type.
+2406	Enter a penalty value greater than 0.
+2407	Enter the reason for the penalty.
+2408	The penalty does not exist.
+2409	Invalid status.
+2410	Lap time
+2411	Times
+2412	Time
+2413	Finished now (race clock)
+2414	Enter finishing time
+2415	Finishing time
+2417	Status
+2418	Retired (DNF)
+2419	Did not start (DNS)
+2420	Disqualified (DSQ)
+2421	Reset status
+2422	Value (sec./places/points)
+2423	False start
+2425	Penalty decisions
+2426	Served: {0}
+2427	Served:
+2428	Cancel: {0}
+2429	Cancel:
+2430	Result: {0}{1}
+2431	Result:
+2432	{0}+{1} · move {2}
+2433	· move
+2434	White
+2435	{0} has exceeded the time (flag). Record the result.
+2436	has exceeded the time (flag). Record the result.
+2437	Draw
+2438	Win
+2439	The game is decided.
+2440	Choose 1-0, 0-1 or ½-½.
+2441	The chess clock is turned off.
+2442	It is not that player's clock that is running.
+2443	White wins (1-0)
+2444	Method (mate, resigned, time …)
+2445	Draw (½-½)
+2446	Black wins (0-1)
+2447	Press the clock (move made)
+2448	Chess clock
+2451	Penalty points {0} – {1}{2}
+2452	Penalty points
+2453	{0} · best of {1}
+2454	Rounds {0}
+2457	Choose the winner of the map.
+2458	The series is decided.
+2459	Nobody has won {0} maps yet.
+2460	Nobody has won
+2461	maps yet.
+2462	Won map/round
+2463	Score (winner)
+2464	Score (loser)
+2467	Set {0} to {1} ({2}-{3})
+2468	Match
+2471	{0}set point to {1}
+2472	set point to
+2473	Deciding set –
+2474	{0}-{1} in sets
+2475	in sets
+2476	Choose who won the rally.
+2477	The match is decided – no more points can be given.
+2478	The match is paused.
+2479	Timeouts are turned off.
+2480	{0} has used its timeouts in this set.
+2481	has used its timeouts in this set.
+2482	The match is not decided yet. Use Abandon or Walkover for a special decision.
+2484	Serve
+2486	🟨 Yellow card{0} – {1}{2}
+2487	🟨 Yellow card
+2488	(team official)
+2489	2nd yellow card
+2491	red card
+2492	🟥 Red card – {0}{1}
+2493	🟥 Red card –
+2494	(team)
+2495	Red card – the team plays with one player fewer
+2496	Red card (can be replaced after 20 min)
+2497	⏱ {0}-minute suspension – {1}
+2498	-minute suspension –
+2499	{0}. suspension
+2500	🟥 {0}. suspension gives disqualification – {1}
+2501	Double minor penalty
+2502	Match penalty
+2503	(team not shorthanded)
+2504	({0} min)
+2506	Personal foul
+2507	Technical foul
+2508	Unsportsmanlike foul
+2509	Disqualifying foul
+2510	disqualifying foul
+2511	2 technical/unsportsmanlike fouls
+2512	🚫 {0} may not play on ({1})
+2513	may not play on (
+2514	Substitution {0}: {1} off, {2} on
+2515	Substitution
+2516	off,
+2517	Stoppage time: +{0} min
+2518	Stoppage time: +
+2519	misses
+2520	Stoppage time +{0}
+2521	Stoppage time +
+2522	{0}: {1} – {2} ({3}:{4} left)
+2523	left)
+2524	Team fouls {0}: {1}{2}
+2525	Team fouls
+2526	– free throws (bonus)
+2527	After {0}
+2528	After
+2529	Regular time
+2530	Draw – the match must be decided. Start {0}.
+2531	Draw – the match must be decided. Start
+2532	Draw – the match is decided by {0}.
+2533	Draw – the match is decided by
+2534	Choose team.
+2535	The match is not in progress.
+2536	{0} is turned off in the rule set.
+2537	is turned off in the rule set.
+2538	{0} is out of the match ({1}) and cannot score.
+2539	is out of the match (
+2540	) and cannot score.
+2541	is serving a time penalty and cannot score.
+2542	Cards are turned off in the rule set.
+2543	is already out of the match.
+2544	Substitutions are turned off.
+2545	The team has used all {0} substitutions.
+2546	The team has used all
+2547	{0} has been sent off and may not come back on.
+2548	has been sent off and may not come back on.
+2549	The team has no more timeouts.
+2550	{0} is turned off.
+2551	is turned off.
+2552	Play {0} first.
+2553	first.
+2554	The penalty shoot-out only starts when the playing time is over.
+2555	The match is not a draw.
+2556	The match cannot end in a draw. Play {0}.
+2557	The match cannot end in a draw. Play
+2558	The match cannot end in a draw. Decide it with {0}.
+2559	The match cannot end in a draw. Decide it with
+2560	The match cannot end in a draw according to the rule set.

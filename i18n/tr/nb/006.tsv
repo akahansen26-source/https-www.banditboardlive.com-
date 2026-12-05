@@ -1,0 +1,268 @@
+1801	Handikaptillegg
+1802	Slagindeks per hull
+1803	Tilpass til banens slagindeks.
+1805	Motorsport og utholdenhet
+1806	Rundetider, plasseringer, tidsstraffer, drive-through, stop-and-go, DSQ og poengtabell.
+1808	International Sporting Code og grenens reglement
+1809	Poengtabellen er et redigerbart eksempel – ikke et universelt offisielt poengsystem.
+1810	Baneracing
+1812	Rally (tid per etappe)
+1818	Annen
+1819	Maksimal løpstid
+1820	Tidsvisning
+1821	Tusendeler
+1822	Hundredeler
+1823	Tideler
+1824	Straffer må godkjennes av dommer/administrator
+1825	Ikke-sonet drive-through/stop-and-go gir (sek.)
+1826	Lik tid gir delt plassering
+1827	Avslutt automatisk når alle er i mål/brutt
+1828	Poeng etter plassering (eksempel)
+1829	Eksempel – tilpass til serien deres.
+1830	Poeng for raskeste runde
+1831	Poeng for pole position
+1832	Sykling
+1833	Landevei, bane, terreng, BMX, sykkelkross og temporitt: tider, runder, straff og DSQ.
+1835	Landevei
+1837	Terrengsykling
+1838	Sykkelkross
+1839	Temporitt
+1840	Straffer må godkjennes
+1841	Poeng etter plassering
+1842	Friidrett – løp
+1843	Friidrett og svømming
+1844	Sprint, mellom- og langdistanse, stafett, hekk og maraton: baner, sluttider, tyvstart, DSQ.
+1847	Mellomdistanse
+1848	Langdistanse/maraton
+1850	Hekkeløp
+1852	Langdistanse
+1853	Maraton
+1854	Tyvstart gir diskvalifikasjon
+1855	Av: første tyvstart gir advarsel, andre gir DSQ.
+1856	Banefordeling
+1857	Friidrett – hopp og kast
+1858	Lengde, tresteg, kule, diskos, spyd, slegge – høyde og stav – og mangekamp.
+1859	Mangekamp: poeng legges inn fra World Athletics' offisielle poengtabeller.
+1860	Lengde-/kastøvelse
+1861	Høydehopp / stavsprang
+1864	Lengde/kast (beste forsøk)
+1865	Høyde/stav (overligger)
+1866	Mangekamp (poeng)
+1867	Øvelsestypen bestemmer resultatberegningen.
+1868	Antall forsøk
+1869	Måleenhet
+1871	Svømming
+1872	Distanser, svømmearter, stafett, heat, finaler, baner, tider og diskvalifikasjon.
+1876	Fri
+1877	Rygg
+1880	Medley
+1882	Diskvalifikasjoner må godkjennes
+1883	Avslutt automatisk når alle er i mål
+1884	Sjakk
+1885	Hvit/svart, 1-0, ½-½, 0-1, tidskontroll med valgfri sjakkklokke, Buchholz og Sonneborn-Berger.
+1887	Hurtigsjakk 15+10
+1888	Lynsjakk 3+2
+1889	Betenkningstid
+1890	Tillegg per trekk
+1891	Bruk sjakkklokke i BanditBoard
+1893	Spill, lag, best av N maps/runder, straffepoeng, diskvalifikasjon og turneringstre.
+1894	Turneringsarrangøren
+1895	Spillets/turneringens regelsett
+1896	E-sportens regler varierer fra spill til spill – still dem inn per turnering.
+1897	Spill
+1898	Best av (maps/runder)
+1899	Poenggiving
+1900	Dommere per runde (10-point must)
+1901	Rundelengde
+1902	Pause mellom runder
+1903	Antall dommere
+1904	10-point must (rundens vinner får 10)
+1905	Maks poeng per runde
+1906	Minste poeng per runde
+1907	Registrer knockdowns
+1908	TKO / dommerstopp
+1909	Teknisk avgjørelse
+1910	Kampen stoppet (ingen avgjørelse)
+1911	Dommeravgjørelse (manuell)
+1912	Tekniske poeng
+1913	Kamptid per runde
+1915	kontroller nyeste utgave og velg regelsett (amatør/profesjonell)
+1916	Boksing
+1917	Runder, dommerkort (10-point must), knockdowns, advarsler, poengtrekk, KO/TKO og avgjørelse.
+1918	IBA / profesjonelle forbund
+1919	Grenens regelsett
+1920	Amatør- og profesjonell boksing har forskjellig antall runder og regler.
+1921	Gitt opp i hjørnet (RTD)
+1923	Profesjonell 12 × 3 min
+1924	3 eller 5 runder à 5 min, dommerkort, KO, TKO, submission og avgjørelse.
+1927	5 × 5 min (tittelkamp)
+1929	Runder, dommerkort, knockdowns, advarsler og avgjørelser.
+1937	Avgjørelse
+1940	Straff gir poeng til motstanderen
+1941	Ved like poeng
+1943	Færrest straffer
+1944	Uavgjort
+1946	Yuko, waza-ari, ippon, poengforskjell og advarsler.
+1950	Poengforskjell
+1951	Hansoku (diskvalifikasjon)
+1952	Dommeravgjørelse (hantei)
+1953	Poeng for yuko
+1954	Poeng for waza-ari
+1955	Poeng for ippon
+1956	Uavgjort / dommeravgjørelse
+1957	Fortsett til første poeng
+1959	Poeng for slag og spark (kropp/hode, snurrespark), gam-jeom og poengforskjell.
+1962	World Taekwondo bruker for tiden best-av-3-runder. Velg 1 runde per kamp eller avgjør manuelt.
+1965	Spark hode
+1966	Snurrespark kropp
+1967	Snurrespark hode
+1970	Poeng for slag
+1971	Poeng for spark mot kropp
+1972	Poeng for spark mot hode
+1973	Poeng for snurrespark mot kropp
+1974	Poeng for snurrespark mot hode
+1975	Gam-jeom gir poeng til motstanderen
+1976	Poeng per gam-jeom
+1978	Bryting
+1979	1-, 2-, 4- og 5-poengshandlinger, passivitet, teknisk overlegenhet og fall.
+1981	Fristil og gresk-romersk har ulik grense for teknisk overlegenhet.
+1982	1 poeng
+1983	2 poeng
+1984	4 poeng
+1985	5 poeng
+1987	Passivitet/advarsel
+1989	Teknisk overlegenhet
+1990	Poeng/kriterier
+1991	Fristil
+1992	Gresk-romersk
+1993	Teknisk overlegenhet ved poengforskjell
+1994	Advarsel gir poeng til motstanderen
+1995	Poeng per advarsel
+1996	Kriterier (siste poeng, største handling)
+1998	Gjenåpne kampen
+1999	Bare ved feil – handlingen logges
+2003	Stopp klokken
+2004	Fortsett klokken
+2005	Slutt {0}. {1}
+2006	Slutt
+2007	Avslutt kampen
+2008	Spesielle avgjørelser
+2009	Årsak
+2010	Avbryt kampen
+2011	Utsett kampen
+2012	Kampen er ikke avsluttet.
+2013	Kampen er avsluttet. Gjenåpne den først hvis det er en feil.
+2015	Kampen er allerede startet.
+2016	Klokken går allerede.
+2017	Klokken står allerede stille.
+2018	Avslutt den aktuelle perioden først.
+2019	Det er ingen periode i gang.
+2020	Velg vinneren.
+2021	Velg hvem som diskvalifiseres.
+2022	Avbrutt kamp
+2023	Utsatt kamp
+2028	{0} må være ja/nei.
+2029	må være ja/nei.
+2030	{0}: velg en av mulighetene.
+2031	: velg en av mulighetene.
+2032	{0} må være tekst (høyst 200 tegn).
+2033	må være tekst (høyst 200 tegn).
+2034	{0} kan bare inneholde tall.
+2035	kan bare inneholde tall.
+2036	{0} har for mange rader.
+2037	har for mange rader.
+2038	{0} må være et tall.
+2039	må være et tall.
+2040	{0} må være et heltall.
+2041	må være et heltall.
+2042	{0} må være minst {1}.
+2043	må være minst
+2044	{0} kan høyst være {1}.
+2045	kan høyst være
+2046	Uavgjort er ikke tillatt, men verken ekstraomganger eller straffesparkkonkurranse er slått på – en uavgjort kamp kan ikke avgjøres.
+2047	Tilleggstid krever kampklokke.
+2048	Hullspill krever nøyaktig to spillere per kamp.
+2049	hull.
+2050	Det er ingen hendelser ennå. Legg til poengreglene deres før regelsettet brukes.
+2051	En hendelse mangler navn.
+2052	Hendelsen «{0}» finnes to ganger.
+2053	Hendelsen «
+2054	» finnes to ganger.
+2055	«{0}»: poengverdien må være 0–10000.
+2056	»: poengverdien må være 0–10000.
+2057	Poengtabellen gir flere poeng til en lavere plassering enn til en høyere.
+2058	Ukjent idrett: {0}
+2059	Ukjent idrett:
+2060	Ukjent deltaker.
+2065	ugyldig (X)
+2066	Høyde {0} {1}
+2067	Høyde
+2068	Høyst {0} forsøk
+2069	Høyst
+2071	Beste resultat
+2072	Velg deltaker.
+2073	Mangekamp registreres per øvelse.
+2074	Sett overliggerhøyden først.
+2075	{0} er ute etter tre rivninger på rad.
+2076	er ute etter tre rivninger på rad.
+2077	{0} har allerede klart {1}.
+2078	har allerede klart
+2079	{0} har brukt alle {1} forsøk.
+2080	har brukt alle
+2082	Skriv resultatet i {0} (f.eks. 6.45).
+2083	Skriv resultatet i
+2084	(f.eks. 6.45).
+2085	Skriv høyden.
+2086	Overliggeren kan bare heves.
+2087	Poeng må være et heltall (0–2000) fra den offisielle poengtabellen.
+2092	Ugyldig forsøk (X)
+2093	Sett overliggerhøyde
+2095	Høyde (m)
+2096	Klart (O)
+2097	Rivning (X)
+2098	Registrer øvelse
+2099	Øvelser
+2101	Poeng (fra offisiell tabell)
+2109	Samlet kjegletall
+2110	Velg spiller.
+2111	har spilt alle serier.
+2112	Spare krever at det er veltet kjegler i første kast.
+2113	Antall veltede kjegler må være 0–10.
+2114	Det står bare {0} kjegler.
+2115	Det står bare
+2117	Veltede kjegler (0–10)
+2120	Renne (0)
+2124	Knockdown – {0} i gulvet
+2127	Advarsel – {0}{1}
+2129	Poengtrekk {0} – {1}
+2130	Poengtrekk
+2132	{0} taper på straffer ({1})
+2133	taper på straffer (
+2136	– vinner {0}
+2137	– vinner
+2138	Uavgjort (enstemmig)
+2140	Enstemmig dommeravgjørelse
+2141	Flertallsavgjørelse
+2142	Split-avgjørelse
+2149	Seier på poengforskjell
+2150	Diskvalifikasjon (straffer)
+2151	Seier på poeng
+2152	Seier på færrest straffer
+2153	Kampen er avgjort.
+2158	Poeng per runde må være {0}–{1}.
+2159	Poeng per runde må være
+2160	10-point must: vinneren av runden må ha {0}.
+2161	10-point must: vinneren av runden må ha
+2162	Dommer {0} har allerede gitt poeng for runde {1}. Annuller den først.
+2164	har allerede gitt poeng for runde
+2165	Velg utøver.
+2166	Mangler dommer {0}s poeng for runde {1}.
+2168	s poeng for runde
+2169	Uavgjort – fortsett i golden score til en utøver scorer.
+2170	Velg avgjørelse.
+2171	Dommerpoeng for runde
+2174	Poeng {0}
+2175	Poeng
+2177	Hendelser
+2179	Straffer
+2180	Avgjør kampen

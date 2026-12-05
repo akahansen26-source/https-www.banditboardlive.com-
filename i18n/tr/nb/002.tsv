@@ -1,0 +1,279 @@
+331	Som laglisten (alfabetisk)
+332	Tilfeldig trekning
+333	Etter plassering (1 mot 2, 3 mot 4 …)
+334	Første bord
+335	Plassering –
+336	Automatisk plassering:
+337	Låst plassering
+338	Ingen bord
+339	Venter på bord
+340	Ingen kamper i runden ennå.
+343	Tap
+344	Plassering etter
+345	Sorter lag
+346	Statistikk
+347	Spill ved start
+348	Runder – én per linje
+349	beregnes automatisk – trykk på et lagnavn for å låse den manuelt.
+350	Poeng, deretter score
+351	Score, deretter poeng
+352	Etter navn
+353	Etter plassering
+355	Kun valgt runde
+357	Åpne på storskjerm
+358	OBS-lenke / QR
+359	Vist bord (aktiv kamp)
+360	Kamper i
+361	⚡ Lag kampprogram
+362	+ Ny kamp
+363	Trykk
+364	, trykk i et tomt felt i oversikten, eller la systemet lage kampprogrammet.
+368	Lag per bord:
+370	Ingen kamper i runden.
+371	Felles
+372	Klassisk bånd
+373	Grønn filt (biljard)
+374	Arena (stadion)
+375	Kobber (dart)
+376	Grønn filt (dart)
+377	Championship – storskjerm
+378	Neon Arena – storskjerm
+380	Kun logoer
+381	Rullende
+382	Galleri (filt)
+383	Bakgrunn topp
+384	Bakgrunn midt
+385	Bakgrunn bunn
+386	Kant / aksent
+387	Lys aksent (aktiv)
+389	Score bunn
+390	Navn
+392	Bånd topp
+393	Bånd bunn
+396	Grønn filt
+397	Arena – blått stadion
+399	Dart – rød/svart
+400	Minimal mørk
+401	Dart – Kobber
+402	Dart – Grønn filt
+405	Innebygd
+406	Egen
+407	Standard (sponsorlisten)
+408	Sponsorgalleri (filt)
+409	Sponsorgalleri
+410	Takk til våre sponsorer
+426	Mappe
+427	Uten navn
+428	🎨 Scoreboard-design og sponsortavle
+429	Velg utseende og sponsorer for hver idrett. Når det spilles dart, brukes dartvalget automatisk – ellers biljard.
+430	Vises nå på OBS/TV
+433	Sponsortavle –
+434	+ Ny sponsortavle
+435	⤓ Eksporter alle egne
+436	Vis sponsortavle alene
+437	Flere design: legg
+438	-filer i
+439	(sponsortavler i
+441	) – de dukker opp her automatisk. Sponsortavle alene til OBS: adressen +
+442	Automatisk (etter spillet)
+443	Lagre som fil
+445	F.eks. Klubbfarger
+446	Mal
+447	Lagre design
+448	Rediger design
+450	Malene «Grønn filt» og «Arena» har faste farger. Velg «Klassisk bånd» for å bestemme fargene selv.
+451	F.eks. Dartsponsorer
+452	Sponsorer – én per linje (logo finnes automatisk ut fra navnet)
+453	Lagre sponsortavle
+454	Rediger sponsortavle
+455	Ny sponsortavle
+457	Filen er ikke gyldig JSON
+458	Fant ingen design eller sponsortavler i filen
+459	Importerte design
+460	{0} design, {1} sponsortavler
+462	Importert: {0} design · {1} sponsortavler
+463	Importert:
+467	Bogey – kan ikke lukkes
+469	Leg {0}{1}
+470	· først til {0}{1}
+473	Sett:
+474	Neste kamp starter snart
+476	· låst nr.
+478	Står for tur
+479	· Sett
+480	er ledig
+481	– reservert av
+482	Dobbelttrykk for fullskjerm
+483	Velg spillere til minst to sider
+484	Velg minst to spillere
+485	Høyst 10 sider i én kamp
+486	Startet kamp
+487	kjegle, mål
+490	Ingenting å angre
+491	Angret siste handling
+492	Siste støt er angret
+493	{0} er låst som nr. {1}{2}
+495	– de neste spiller videre
+496	er låst opp
+497	Grensen kan bare endres når det telles opp
+498	Endret grense fra
+499	Grensen er nå
+500	Ble det veltet kjegler i støtet?
+501	Skomar kan bare avsluttes med et støt som velter kjegler. Uten kjegler teller ikke støtet, og turen går videre.
+502	Nei
+503	Ja, kjegler veltet
+504	Ingen kjegler
+505	Støtet teller ikke – spillet må avsluttes med kjegler
+506	Registrerte
+507	Feilstøt uten skjeve
+508	{0} −{1} skjeve · +{2} til {3}
+509	skjeve · +
+511	Feil uten skjeve
+512	Registrerte serie på
+513	{0} har nådd målet – resten får sin siste serie (nytt utlegg)
+514	har nådd målet – resten får sin siste serie (nytt utlegg)
+515	Dart 501 – kort fortalt
+516	Man må treffe nøyaktig 0, og siste pil må være en dobbel eller bull.
+518	– runden annulleres, og den sist noterte poengsummen gjelder – hvis man går under 0, lander på 1 eller treffer 0 uten dobbel.
+519	Bogey-tall (169, 168, 166, 165, 163, 162, 159) kan ikke lukkes på 3 piler. Kortest mulige leg er 9 piler – en nine-darter.
+520	Poengtavle – slik virker den
+521	Velg lag eller spiller øverst (eller trykk på kortet), og trykk på en poengknapp. Poengsummen endres med en gang på alle skjermer.
+522	Blå knapper legger til, røde trekker fra.
+523	✕ Angre siste poeng
+524	tar den siste registreringen tilbake – den står fortsatt i historikken, så ingenting forsvinner.
+525	Er det satt et mål, låses laget når det nås (utspill), ellers avsluttes kampen. Knappene kan tilpasses under Innstillinger → Poengmotor.
+526	Kjeglebiljard – kort fortalt
+527	Kjegle teller 2 poeng, rødt (rød treffer begge hvite) 4 poeng. Serien fortsetter til det gjøres feil eller distansen er nådd – trykk
+528	Begge spillerne får like mange serier. Når den som la ut, når målet, får motstanderen sin siste serie med nytt utlegg. Når begge målet, er kampen uavgjort.
+529	Tre ganger rødt på rad uten kjegler er feil – appen advarer når du trykker Rødt for tredje gang.
+531	Ett støt per tur. Kjegle 2, konge alene 6, rødt/blekt 4, hvit i hull 2, alle kjegler i ett gjennomløp 16.
+532	Ved feilstøt går poengene til motstanderen som skjeve.
+533	Feil + poeng
+534	: rød velter kjegler etter hvit og vant, eller dyttet inn.
+535	: 2 skjeve + poeng.
+536	: alle andre feil, f.eks. rød i kjegler før hvit, direkte i kjegler, ingen vant, touché.
+537	Spillet kan bare avsluttes ved å velte kjegler, eller når motspilleren gjør de nødvendige skjeve. Det er ikke etterstøt. I parskomar byttes makkerne automatisk.
+538	Utdrag av DDBUs regler via billard.dk.
+539	Vinduet ble blokkert. Kopier lenken under Innstillinger.
+540	Lagre spiller
+541	Rediger spiller
+542	Fornavn
+543	Etternavn
+545	PIN (4 sifre, valgfri)
+546	Slett spiller
+547	Skriv minst et fornavn
+548	PIN må være 4 sifre
+549	Opprettet spiller
+550	Endret spiller
+551	Spiller opprettet
+552	Spiller lagret
+568	La til demospillere
+570	Seks demospillere lagt til
+571	Ingen kamper å eksportere
+575	Opptil to reservasjoner. Den første får bordet når kampen er slutt – det vises også på storskjermen.
+576	Ingen reservasjoner
+577	Tastatur, Neste og skjeve
+578	Støtknapper (kjegle, konge, rødt, hull)
+579	Poenghistorikk og bunnknapper
+580	✎ Rett tall manuelt
+581	Linjene i poenghistorikken
+583	Siste støt på kortene
+585	Slår du av poengknappene, fyller tavlen hele skjermen – poeng kan fortsatt gis fra fjernkontrollen. Hvilke poengknapper som finnes (f.eks. +2 … +16), velges under Innstillinger → Poengmotor.
+586	Taster på tastaturet
+587	Hver tast kan slås av. Vil du bare ha Angre støt og Neste, fjern haken ved resten.
+588	Tilpass visning
+589	Velg hva som skal vises i hver modul. Endringer lagres med en gang.
+590	Slå alt på
+592	for å legge til,
+593	for å trekke fra – eller et tall uten fortegn (f.eks.
+594	) for å sette poengsummen direkte. Trykk Enter for å utføre.
+595	Utfør
+598	Forstår ikke tallet – skriv f.eks. +5, 5- eller 40
+599	Rettet tall manuelt
+600	har nå
+601	Tallene er rettet
+602	Nullstilte tavlen
+603	Tavlen er nullstilt
+604	Minuspoeng / skjeve – hvem gjorde dem?
+605	Skriv minuspoeng, f.eks. -6
+606	Manuelle minuspoeng
+607	og trykk Enter: den valgte spilleren får 6 skjeve (egne poeng endres ikke), og motstanderne får 6 poeng
+608	(trekkes fra resten deres)
+609	skjeve
+611	fra skjeve
+612	Manuelle minuspoeng: {0} −{1}
+613	Manuelle minuspoeng:
+614	Skjeve: {0} gjorde {1}
+615	poeng til
+616	{0}: {1} skjeve · +{2} til {3}
+617	Skriv et minustall, f.eks. -6
+618	Ugyldig inndata – skriv et heltall med minus foran, f.eks. -6
+619	0 poeng registreres ikke
+620	Feltet er bare for minuspoeng – skriv f.eks. -
+621	Tallet er for stort
+622	Angret
+623	Skjeve angret
+624	Angre skjeve
+625	Trykk for logo
+626	Lagnavn
+627	F.eks. Team Sanderum
+628	Spillere på laget
+629	Lagre lag
+630	Rediger lag
+631	Opprett spillere først.
+632	Slett lag
+633	Gi laget et navn
+634	Et lag må ha 2–8 spillere
+635	Opprettet lag
+636	Endret lag
+637	Lag opprettet
+638	Lag lagret
+639	Ingen lag ennå. Opprett f.eks. Team Sanderum eller Team Ebeltoft og velg spillere og kaptein.
+640	seire i
+641	· Kaptein
+642	Slettet lag
+643	Uten klubb
+644	Seier %
+645	Skjeve-saldo
+646	Sesong
+648	Alle spill
+650	Klubber
+652	Ingen avsluttede kamper i den perioden ennå.
+653	Viser de nyeste 400 av
+654	Ingen handlinger funnet.
+657	Objekt
+658	Operatørtilgang
+659	Kun visning
+660	Denne enheten kan styre poeng, spiller og tur. Spillere, lag og innstillinger endres på hoveddatamaskinen eller med en admin-kode.
+661	Denne enheten kan bare vise tavlen. Bruk en fjernkode for å styre.
+663	Skriv admin-PIN for å endre spillere, lag, grenser og innstillinger.
+664	Lenken peker til BanditBoard Live. Spilleren trenger ikke være på klubbens eget nettverk.
+665	Telefoner kan bare lagre endringer hos klubben når BanditBoard Live kjører via serveren på klubbens nettverk (se README).
+666	QR-koden kunne ikke lastes – bruk lenken nedenfor
+667	Ingen spillere funnet.
+668	Koblet til BanditBoard Live. Det du lagrer, kommer med på klubbens tavle.
+669	Endringer lagres bare på denne telefonen.
+670	Forbindelsen til klubbens BanditBoard Live er brutt.
+671	Ikke koblet til klubbens BanditBoard Live.
+672	Finn deg selv
+673	Opprett meg som ny spiller
+674	Spilleren finnes ikke
+676	Skriv PIN-koden din for å redigere profilen din.
+677	Trykk for å ta eller velge bilde
+678	Meld meg på
+679	Registrer deg
+681	Ikke deg? Finn deg selv
+682	Skriv minst fornavnet ditt
+683	Lagret på BanditBoard Live
+684	Kunne ikke lagre
+685	Kunne ikke lagre på BanditBoard Live
+687	Lagret på denne telefonen
+690	Biljard – Kjegle
+691	Biljard – Poengtavle
+692	Biljard – Skomar
+693	Ingen kamper samsvarer med filtrene.
+696	Vis flere (
+697	Storskjermen viser kampen fra
+698	Stopp visning
+699	Søk bruker, handling eller navn
+700	Søk i handlinger

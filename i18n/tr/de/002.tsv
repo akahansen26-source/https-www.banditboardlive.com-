@@ -1,0 +1,334 @@
+331	Wie die Teamliste (alphabetisch)
+332	Zufällige Auslosung
+333	Nach Platzierung (1 gegen 2, 3 gegen 4 …)
+334	Erster Tisch
+335	Platzierung –
+336	Automatische Platzierung:
+337	Gesperrte Platzierung
+338	Kein Tisch
+339	Wartet auf Tisch
+340	Noch keine Spiele in der Runde.
+341	Turnierregeln
+342	Anzahl Tische
+343	Niederlagen
+344	Platzierung nach
+345	Teams sortieren
+346	Statistik
+347	Spiel beim Start
+348	Runden – eine pro Zeile
+349	wird automatisch berechnet – tippe auf einen Teamnamen, um sie manuell zu sperren.
+350	Punkte, dann Stand
+351	Stand, dann Punkte
+352	Nach Name
+353	Nach Platzierung
+354	Das ganze Turnier
+355	Nur gewählte Runde
+356	Turnierübersicht
+357	Auf Großbild öffnen
+358	OBS-Link / QR
+359	Angezeigter Tisch (aktives Spiel)
+360	Spiele in
+361	⚡ Spielplan erstellen
+362	+ Neues Spiel
+363	Tippe
+364	, tippe auf ein leeres Feld in der Übersicht, oder lass das System den Spielplan erstellen.
+365	Tisch:
+366	Runde:
+367	Spieler pro Team:
+368	Teams pro Tisch:
+369	🏆 Turnier
+370	Keine Spiele in der Runde.
+371	Gemeinsam
+372	Klassisches Laufband
+373	Grünes Tuch (Billard)
+374	Arena (Stadion)
+375	Kupfer (Darts)
+376	Grünes Tuch (Darts)
+377	Championship – Großbild
+378	Neon Arena – Großbild
+379	Laufband
+380	Nur Logos
+381	Laufend
+382	Galerie (Tuch)
+383	Hintergrund oben
+384	Hintergrund Mitte
+385	Hintergrund unten
+386	Rand / Akzent
+387	Heller Akzent (aktiv)
+388	Stand oben
+389	Stand unten
+390	Namen
+391	Untertext
+392	Laufband oben
+393	Laufband unten
+394	Laufbandtext
+395	Kupfer Classic
+396	Grünes Tuch
+397	Arena – blaues Stadion
+399	Darts – rot/schwarz
+400	Minimal dunkel
+401	Darts – Kupfer
+402	Darts – Grünes Tuch
+403	Darts – Championship
+404	Darts – Neon Arena
+405	Integriert
+406	Eigenes
+407	Standard (Sponsorenliste)
+408	Sponsorengalerie (Tuch)
+409	Sponsorengalerie
+410	Danke an unsere Sponsoren
+426	Ordner
+427	Ohne Namen
+428	🎨 Scoreboard-Design & Sponsorentafel
+429	Wähle Aussehen und Sponsoren für jede Sportart. Wird Darts gespielt, wird automatisch die Darts-Auswahl genutzt – sonst Billard.
+430	Wird jetzt auf OBS/TV gezeigt
+431	Scoreboard –
+432	+ Neues Design
+433	Sponsorentafel –
+434	+ Neue Sponsorentafel
+435	⤓ Alle eigenen exportieren
+436	Sponsorentafel allein zeigen
+437	Mehr Designs: lege
+438	-Dateien in
+439	(Sponsorentafeln in
+441	) – sie erscheinen hier automatisch. Sponsorentafel allein für OBS: die Adresse +
+442	Automatisch (nach Spiel)
+443	Als Datei speichern
+444	✓ Gewählt
+445	Z. B. Vereinsfarben
+446	Vorlage
+447	Design speichern
+448	Design bearbeiten
+449	Neues Design
+450	Die Vorlagen „Grünes Tuch“ und „Arena“ haben feste Farben. Wähle „Klassisches Laufband“, um die Farben selbst festzulegen.
+451	Z. B. Darts-Sponsoren
+452	Sponsoren – einer pro Zeile (Logo wird automatisch anhand des Namens gefunden)
+453	Sponsorentafel speichern
+454	Sponsorentafel bearbeiten
+455	Neue Sponsorentafel
+456	Text im Laufband
+457	Die Datei ist kein gültiges JSON
+458	Keine Designs oder Sponsorentafeln in der Datei gefunden
+459	Designs importiert
+460	{0} Designs, {1} Sponsorentafeln
+461	Designs,
+462	Importiert: {0} Designs · {1} Sponsorentafeln
+463	Importiert:
+464	Designs ·
+467	Bogey – nicht auscheckbar
+468	Wirft
+469	Leg {0}{1}
+470	· zuerst bis {0}{1}
+471	Leg:
+472	Schnitt:
+473	Satz:
+474	Nächstes Spiel beginnt bald
+475	– du bist dran
+476	· gesperrt Nr.
+477	Gesperrt · Nr.
+478	Ist als Nächstes dran
+479	· Satz
+480	ist frei
+481	– reserviert von
+482	Doppeltippen für Vollbild
+483	Wähle Spieler für mindestens zwei Seiten
+484	Wähle mindestens zwei Spieler
+485	Höchstens 10 Seiten in einem Spiel
+486	Spiel gestartet
+487	Kegel, Ziel
+488	, Ziel
+489	, Ausscheiden
+490	Nichts rückgängig zu machen
+491	Letzte Aktion rückgängig gemacht
+492	Der letzte Stoß wurde rückgängig gemacht
+493	{0} ist als Nr. {1}{2} gesperrt
+494	ist gesperrt als Nr.
+495	– die übrigen spielen weiter
+496	ist entsperrt
+497	Die Grenze kann nur beim Hochzählen geändert werden
+498	Grenze geändert von
+499	Die Grenze ist jetzt
+500	Wurden beim Stoß Kegel umgeworfen?
+501	Skomar kann nur mit einem Stoß beendet werden, der Kegel umwirft. Ohne Kegel zählt der Stoß nicht, und der Zug geht weiter.
+502	Nein
+503	Ja, Kegel umgeworfen
+504	Keine Kegel
+505	Der Stoß zählt nicht – das Spiel muss mit Kegeln beendet werden
+506	Erfasst
+507	Fehlstoß ohne Foulpunkte
+508	{0} −{1} Fouls · +{2} für {3}
+509	Fouls · +
+510	alle anderen
+511	Foul ohne Strafpunkte
+512	Aufnahme erfasst von
+513	{0} hat das Ziel erreicht – die übrigen bekommen ihre letzte Aufnahme (neuer Anstoß)
+514	hat das Ziel erreicht – die übrigen bekommen ihre letzte Aufnahme (neuer Anstoß)
+515	Darts 501 – kurz erklärt
+516	Man muss genau 0 treffen, und der letzte Pfeil muss ein Double oder Bull sein.
+517	Bust
+518	– die Aufnahme wird annulliert, und der zuletzt notierte Stand gilt – wenn man unter 0 geht, auf 1 landet oder 0 ohne Double trifft.
+519	Bogey-Zahlen (169, 168, 166, 165, 163, 162, 159) können nicht mit 3 Pfeilen ausgecheckt werden. Das kürzest mögliche Leg sind 9 Pfeile – ein Nine-Darter.
+520	Punktetafel – so funktioniert sie
+521	Wähle oben Team oder Spieler (oder tippe auf die Karte) und tippe auf eine Punktetaste. Der Stand ändert sich sofort auf allen Bildschirmen.
+522	Blaue Tasten addieren, rote ziehen ab.
+523	✕ Letzte Punkte rückgängig
+524	nimmt die letzte Eingabe zurück – sie bleibt im Verlauf, nichts verschwindet.
+525	Ist ein Ziel gesetzt, wird das Team beim Erreichen gesperrt (Ausscheiden), sonst endet das Spiel. Die Tasten lassen sich unter Einstellungen → Punkte-Engine anpassen.
+526	Kegelbillard – kurz erklärt
+527	Ein Kegel zählt 2 Punkte, Rot (Rot trifft beide Weißen) 4 Punkte. Die Aufnahme geht weiter, bis ein Fehler passiert oder die Distanz erreicht ist – tippe
+528	Beide Spieler bekommen gleich viele Aufnahmen. Erreicht der Anstoßende das Ziel, bekommt der Gegner seine letzte Aufnahme mit neuem Anstoß. Erreichen beide das Ziel, endet das Spiel unentschieden.
+529	Dreimal Rot hintereinander ohne Kegel ist ein Foul – die App warnt, wenn du zum dritten Mal Rot tippst.
+530	Skomar – kurz erklärt
+531	Ein Stoß pro Zug. Kegel 2, König allein 6, Rot/Blass 4, Weiß im Loch 2, alle Kegel in einem Durchgang 16.
+532	Bei einem Fehlstoß gehen die Punkte als Fouls an den Gegner.
+533	Foul + Punkte
+534	: Rot wirft Kegel nach Weiß und Bande um, oder hineingeschoben.
+535	: 2 Fouls + Punkte.
+536	: alle anderen Fouls, z. B. Rot in die Kegel vor Weiß, direkt in die Kegel, keine Bande, Berührung.
+537	Das Spiel kann nur durch Umwerfen von Kegeln beendet werden, oder wenn der Gegner die nötigen Fouls macht. Es gibt keinen Nachstoß. Im Paar-Skomar wechseln die Partner automatisch.
+538	Auszug aus den DDBU-Regeln via billard.dk.
+539	Das Fenster wurde blockiert. Kopiere den Link unter Einstellungen.
+540	Spieler speichern
+541	Spieler bearbeiten
+542	Vorname
+543	Nachname
+544	Sponsor
+545	PIN (4 Ziffern, optional)
+546	Spieler löschen
+547	Gib mindestens einen Vornamen ein
+548	Die PIN muss 4 Ziffern haben
+549	Spieler angelegt
+550	Spieler geändert
+551	Spieler angelegt
+552	Spieler gespeichert
+568	Demo-Spieler hinzugefügt
+569	6 Spieler
+570	Sechs Demo-Spieler hinzugefügt
+571	Keine Spiele zum Exportieren
+572	Turnier / Event
+573	Spieler / Teams
+574	Tisch reservieren
+575	Bis zu zwei Reservierungen. Die erste bekommt den Tisch, wenn das Spiel vorbei ist – das wird auch auf dem Großbild angezeigt.
+576	Keine Reservierungen
+577	Tastatur, Weiter und Fouls
+578	Stoßtasten (Kegel, König, Rot, Loch)
+579	Punkteverlauf und untere Tasten
+580	✎ Zahl manuell korrigieren
+581	Die Zeilen im Punkteverlauf
+582	Panel für aktiven Spieler
+583	Letzter Stoß auf den Karten
+584	Anzeigen
+585	Schaltest du die Punktetasten aus, füllt die Tafel den ganzen Bildschirm – Punkte können weiterhin von der Fernbedienung vergeben werden. Welche Punktetasten es gibt (z. B. +2 … +16), wählst du unter Einstellungen → Punkte-Engine.
+586	Tasten auf der Tastatur
+587	Jede Taste kann ausgeschaltet werden. Willst du nur Stoß rückgängig und Weiter, entferne den Haken bei den anderen.
+588	Anzeige anpassen
+589	Wähle, was in jedem Modul angezeigt wird. Änderungen werden sofort gespeichert.
+590	Alles einschalten
+591	Gib
+592	ein, um zu addieren,
+593	um abzuziehen – oder eine Zahl ohne Vorzeichen (z. B.
+594	), um den Stand direkt zu setzen. Drücke Enter zum Ausführen.
+595	Ausführen
+596	· 🔒 gesperrt
+598	Zahl nicht verstanden – gib z. B. +5, 5- oder 40 ein
+599	Zahl manuell korrigiert
+600	hat jetzt
+601	Die Zahlen wurden korrigiert
+602	Tafel zurückgesetzt
+603	Die Tafel wurde zurückgesetzt
+604	Minuspunkte / Fouls – wer hat sie gemacht?
+605	Minuspunkte eingeben, z. B. -6
+606	Manuelle Minuspunkte
+607	und drücke Enter: Der gewählte Spieler bekommt 6 Fouls (eigene Punkte bleiben unverändert), und die Gegner bekommen 6 Punkte
+608	(von ihrem Rest abgezogen)
+609	Fouls
+610	(manuell)
+611	von Fouls
+612	Manuelle Minuspunkte: {0} −{1}
+613	Manuelle Minuspunkte:
+614	Fouls: {0} machte {1}
+615	Punkte für
+616	{0}: {1} Fouls · +{2} für {3}
+617	Gib eine Minuszahl ein, z. B. -6
+618	Ungültige Eingabe – gib eine ganze Zahl mit Minus davor ein, z. B. -6
+619	0 Punkte werden nicht erfasst
+620	Das Feld ist nur für Minuspunkte – gib z. B. - ein
+621	Die Zahl ist zu groß
+622	Rückgängig gemacht
+623	Fouls rückgängig gemacht
+624	Fouls rückgängig
+625	Tippen für Logo
+626	Teamname
+627	Z. B. Team Sanderum
+628	Spieler im Team
+629	Team speichern
+630	Team bearbeiten
+631	Lege zuerst Spieler an.
+632	Team löschen
+633	Gib dem Team einen Namen
+634	Ein Team muss 2–8 Spieler haben
+635	Team angelegt
+636	Team geändert
+637	Team angelegt
+638	Team gespeichert
+639	Noch keine Teams. Lege z. B. Team Sanderum oder Team Ebeltoft an und wähle Spieler und Kapitän.
+640	Siege in
+641	· Kapitän
+642	Gelöschtes Team
+643	Ohne Verein
+644	Sieg %
+645	Foul-Bilanz
+646	Saison
+647	All-time
+648	Alle Spiele
+649	Skomar
+650	Vereine
+651	Turnier:
+652	Noch keine beendeten Spiele in diesem Zeitraum.
+653	Zeigt die neuesten 400 von
+654	Keine Aktionen gefunden.
+655	Datum/Zeit
+656	Aktion
+657	Objekt
+658	Bedienerzugang
+659	Nur Ansicht
+660	Dieses Gerät kann Punkte, Spieler und Zug steuern. Spieler, Teams und Einstellungen werden am Hauptcomputer oder mit einem Admin-Code geändert.
+661	Dieses Gerät kann die Tafel nur anzeigen. Nutze einen Remote-Code zum Steuern.
+662	Admin-PIN
+663	Gib die Admin-PIN ein, um Spieler, Teams, Grenzen und Einstellungen zu ändern.
+664	Der Link zeigt auf BanditBoard Live. Der Spieler muss nicht im eigenen Netzwerk des Vereins sein.
+665	Handys können Änderungen nur beim Verein speichern, wenn BanditBoard Live über den Server im Vereinsnetzwerk läuft (siehe README).
+666	QR-Code konnte nicht geladen werden – nutze den Link unten
+667	Keine Spieler gefunden.
+668	Mit BanditBoard Live verbunden. Was du speicherst, landet auf der Tafel des Vereins.
+669	Änderungen werden nur auf diesem Handy gespeichert.
+670	Die Verbindung zum BanditBoard Live des Vereins ist unterbrochen.
+671	Nicht mit dem BanditBoard Live des Vereins verbunden.
+672	Finde dich selbst
+673	Mich als neuen Spieler anlegen
+674	Der Spieler existiert nicht
+675	Hallo
+676	Gib deine PIN ein, um dein Profil zu bearbeiten.
+677	Tippen, um ein Foto aufzunehmen oder zu wählen
+678	Mich anmelden
+679	Registrieren
+680	Mein Profil
+681	Nicht du? Finde dich selbst
+682	Gib mindestens deinen Vornamen ein
+683	Auf BanditBoard Live gespeichert
+684	Speichern fehlgeschlagen
+685	Speichern auf BanditBoard Live fehlgeschlagen
+686	Spieler (QR)
+687	Auf diesem Handy gespeichert
+689	Darts – 501
+690	Billard – Kegelbillard
+691	Billard – Punktetafel
+692	Billard – Skomar
+693	Keine Spiele passen zu den Filtern.
+694	Aktionen
+695	Korrigiert
+696	Mehr anzeigen (
+697	Das Großbild zeigt das Spiel von
+698	Anzeige stoppen
+699	Benutzer, Aktion oder Name suchen
+700	Aktionen durchsuchen

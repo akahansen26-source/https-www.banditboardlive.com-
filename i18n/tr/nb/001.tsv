@@ -1,0 +1,257 @@
+6	Ledig
+7	Bord
+8	Ingen kamp
+10	Hvert bord har sin egen kamp, aktiv spiller, runde og sin egen TV- og OBS-overlay. Bruk lenkene i OBS som nettleserkilde (1920×1080).
+11	Åpne «Alle bord» på TV
+13	osv. · Oversikt over alle bord:
+14	+ Legg til bord
+15	Reservert:
+16	Bordet er ledig
+18	Biljard –
+21	Kunne ikke lagre. Lagringen er full – fjern noen bilder.
+22	Denne enheten kan bare vise tavlen – bruk en fjernkode for å styre
+23	Ukjent
+26	Medier
+27	Til kontoen
+30	Henter idretter…
+31	Idrettene kunne ikke hentes. Se dem under
+32	Ingen spillere ennå
+33	Opprett spillere i registeret, eller hent seks demospillere og prøv en kamp med en gang.
+34	Hent demospillere
+35	Åpne registeret
+36	Velg spillere
+37	Trykk i den rekkefølgen de skal støte
+38	Makkerspill – to spillere per side
+39	Spilleregler
+40	Biljard
+41	Skomager · Kjegle · Poengtavle
+44	Rekkefølge
+45	Flere idretter
+46	Fotball, tennis, kampsport, løp og mer
+47	Biljard og dart kjøres her på tavlen. De andre idrettene har hvert sitt regelsett og poengberegning i BanditBoards kampmotor – velg en idrett for å opprette kampen med idretten valgt. Spillene deres her på tavlen blir lagret.
+48	Eller velg lag
+49	Spilltype
+50	Kjeglebiljard
+51	Poengtavle
+53	Utspill – lag/spillere låses ved målet, resten spiller videre
+54	Retning
+55	Avslutt kun med veltede kjegler (DDBU-regel)
+56	Utspill – spillere låses når de når grensen, og resten spiller videre til én er igjen
+57	Tell ned
+58	Tell opp
+59	Frie poeng med knappene fra poengmotoren. Velg lag/spiller og trykk – poengsummen oppdateres med en gang.
+60	Kjegle 2 · rødt 4 · like mange serier til begge
+61	Kjegle 2 · konge alene 6 · rødt/blekt 4 · hvit i hull 2 · alle kjegler 16
+62	Flytt opp
+63	Flytt ned
+64	Velg minst to spillere til venstre.
+65	Siste lag igjen:
+68	Lås opp
+70	Valgt
+71	Din tur
+72	DIN TUR
+74	Skjeve:
+75	Ingen støt ennå
+76	🔒 Ferdig
+77	Kampen er slutt
+80	Siste poeng
+81	Støtets poeng
+83	Bordet er reservert av
+85	Skjeve
+86	Kjegle
+91	Rødt
+92	Skjul støtknapper
+93	Støt
+94	Skjul historikk
+95	Nullstill
+96	Regler
+97	Poenghistorikk er slått av under Tilpass.
+98	Faste tall
+99	Skriv tall
+100	Serie slutt
+101	Neste
+102	Inntastingsfelt
+103	Tall 1–9
+104	Slett siffer
+108	Angre støt
+109	Feilpoeng
+110	Rød i hull
+111	Feil 6 + poeng
+112	minuspoeng ·
+113	får poengene
+114	Legg til serien
+115	Legg tallet til støtet
+119	2 + poeng
+120	6 + poeng
+121	Alle tastene er skjult. Slå dem på igjen nedenfor under Tilpass.
+122	Visning
+123	Velg hva som vises i hver modul
+124	⚙ Tilpass
+125	Dra panelene rundt
+126	Reserver
+127	Storskjermvindu
+128	Sending (OBS)
+129	Tving synk
+130	Avslutt
+131	Klassisk
+135	Senk grensen med 5
+136	Skriv ny grense
+137	Grense
+138	Hev grensen med 5
+139	Ned fra
+140	Opp til
+142	Avslutt med kjegler
+143	✎ Rett tall
+144	↺ Nullstill tavle
+145	▶ Fortsett
+147	⏸ Kampen er satt på pause – poengregistrering er låst.
+148	Ny kamp, samme spillere
+149	Til oppsett
+150	Uavgjort – begge nådde målet
+151	ble sist
+152	Gi bordet til
+154	Tur
+155	Tastatur
+156	Flytt paneler
+157	Hold et panel og dra det til toppen, venstre, høyre eller bunnen.
+158	Ferdig
+159	Ingen spillere samsvarer med «
+160	Opprett lag
+161	Registeret er tomt
+162	Opprett klubbens spillere med navn, klubb, sponsor og bilde – eller la dem registrere seg selv ved å skanne QR-koden.
+163	Opprett spiller
+164	📥 Importer fra fil
+165	QR til spillerne
+166	Søk navn, klubb eller sponsor
+167	📥 Importer spillere
+168	QR til påmelding
+169	Aktuell turnering
+170	Navn – vises på TV og i rankingen
+171	Påmeldte (
+172	Meld på manuelt
+173	🏆 Turneringsoversikt
+174	Kampprogram, bord 1–10, runder (åttedelsfinale til finale), timer og live stilling med skjeve, score, poeng og plassering.
+175	Åpne turneringsoversikten
+176	Vis på storskjerm
+177	Ingen ennå. Spillerne melder seg på ved å skanne QR-koden, eller trykk på dem nedenfor.
+178	Alle spillere er påmeldt.
+179	Utseende
+180	Fargetema
+181	Lys/mørk
+182	Tavlefont
+185	Tittel i midten
+186	Undertittel
+187	Sponsorer – én per linje, høyst seks
+188	Åpne overlay
+189	Åpne med grønn bakgrunn
+190	Åpne storskjerm
+191	Overlay-lenke til nettleserkilde:
+192	Storskjermlenke:
+193	Visning per modul
+194	Slå elementer av og på i Klassisk, 2-spiller, Moderne og TV. Finnes også som ⚙ Tilpass på Spill-fanen.
+195	Brukere og tilgang
+196	Hvem sitter ved datamaskinen – brukes i handlingsloggen
+197	F.eks. Martin
+198	Admin-PIN – tom betyr ingen lås
+199	Med en PIN kan en scorekeeper bare registrere poeng og skjeve. Spillere, lag, grenser, sletting og innstillinger krever PIN.
+200	Nettverk og live
+202	Data
+203	Alt lagres lokalt i denne nettleseren
+204	Slett alle data
+212	Lenkene nedenfor virker bare på denne enheten. Andre enheter (TV, nettbrett, telefoner, OBS på en annen PC) må bruke adressene fra BanditBoard Live-serveren – start den med BanditBoard-Live.zip.
+213	Koblet til BanditBoard Live-serveren – alle enheter oppdateres live.
+214	Bruk den første adressen på telefoner, nettbrett og TV. Virker den ikke, prøv de andre, eller åpne adressen +
+215	for å sjekke forbindelsen.
+216	Live-data (JSON) til OBS og andre systemer:
+217	Datamaskinen er ikke koblet til et nettverk – andre enheter kan ikke koble til.
+218	🌐 Nettversjon (statisk hosting, f.eks. Cloudflare Pages)
+219	Alt lagres i denne nettleseren. TV og OBS-overlay virker i andre faner/vinduer i
+220	nettleseren. Fjernstyring fra telefon, OBS på en annen datamaskin og mediemappen krever den lokale BanditBoard Live-serveren (se README). Tips: i OBS kan du bruke
+221	Vindusopptak
+222	av et nettleservindu med
+223	Kjører lokalt i denne nettleseren
+224	– forbindelsen til serveren er brutt
+226	Skriv sponsorene ovenfor – så kan du gi hver av dem en logo.
+227	Vis navn ved siden av logoen i båndet
+228	Tips: legg også en fil med nøyaktig samme navn (f.eks.
+229	, så blir den funnet automatisk.
+230	Ingen logo
+231	Lastet opp
+232	Fra mediemappen
+233	Bytt logo
+234	Last opp logo
+235	Innledende runde
+236	Åttedelsfinale
+237	Neste kamp
+238	(slettet lag)
+239	Ingen lag ennå – opprett lag under Register → Lag, eller importer spillere med en lagkolonne.
+240	Klar
+241	Kjører
+242	Tiden er ute
+243	Fortsatte timer
+244	Startet timer
+245	Satte timer på pause
+246	Nullstilte timer
+247	Justerte timer
+249	Forstår ikke tiden – skriv f.eks. 10, 10:00, 1:30:00 eller 90 min
+250	Satte timer
+251	Timeren er satt til
+252	Sett timer
+253	Skriv f.eks.
+254	(minutter),
+256	1 time og 30 minutter
+257	Tekst under klokken
+258	F.eks. Neste kamp, Pause, Kampstart
+262	Nullstill går til
+264	Timer – still inn under Innstillinger
+266	søndag
+267	lørdag
+269	⏱ Timer, dato, tid og sted
+270	Én sentral timer: admin, fjernkontroll, TV og OBS viser nøyaktig samme tid. Dato, starttid og sted lagres med turneringen.
+271	F.eks. Hjørnepuben, Bergen
+273	Datoformat
+275	Klokkeslett viser
+276	Tekst ved timeren
+277	F.eks. Neste kamp
+279	Timeren som data til andre programmer:
+281	mandag 28. september
+282	Aktuelt klokkeslett
+283	Turneringens starttid
+284	Klokkeslett
+285	Turneringsnavn
+286	Ingenting valgt – slå på minst én ting.
+291	Timeren har gått ut
+292	En pågående kamp må ha et bord
+293	er opptatt av en annen kamp
+294	Flyttet kamp
+295	ingen bord
+296	Velg et bord til kampen først
+297	Kampen mangler minst to lag med spillere
+298	{0} er opptatt – avslutt kampen der, eller flytt kampen til et annet bord
+299	er opptatt – avslutt kampen der, eller flytt kampen til et annet bord
+300	Startet turneringskamp
+301	Kampen er startet på {0}
+302	Kampen er startet på
+303	Kampen er ikke i gang
+304	Det må være minst to lag uten kamp i runden
+305	Laget kampprogram
+306	{0}: {1} kamper
+308	kamper laget i
+310	Ingen bord ennå
+312	Avsluttet
+313	(registrert)
+314	Planlagt
+315	(velg 2–4
+316	– kan ikke endres mens kampen pågår
+317	Opprett lag først under Register → Lag.
+318	Velg 2–4 lag
+319	Opprettet kamp
+320	Kampen er opprettet
+321	Rettet kamp
+322	Rett resultat
+323	– for kamper som ikke er spilt på tavlen (f.eks. skrevet på papir).
+324	Automatisk (høyeste score)
+325	Lag kampprogram
+326	lag har ennå ingen kamp i runden. Kampene fordeles på de ledige bordene. Er det flere kamper enn bord, settes de i kø på bordene.
+327	Lag per bord
+328	2 lag (1 mot 1)

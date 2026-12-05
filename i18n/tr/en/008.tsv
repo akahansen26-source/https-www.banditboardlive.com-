@@ -1,0 +1,374 @@
+2561	The match has {0} periods. Turn on "can be ended early", or use "Abandon the match".
+2562	The match has
+2563	periods. Turn on "can be ended early", or use "Abandon the match".
+2564	Player (optional)
+2565	Yellow card
+2566	To coach/team official
+2567	Red card
+2568	Warning (yellow)
+2569	min suspension
+2570	Suspension
+2571	Personal
+2572	Technical
+2573	Unsportsmanlike
+2574	Disqualifying
+2575	Off
+2576	On
+2577	Stoppage time
+2578	Minutes
+2579	Penalty shoot-out
+2580	Scored
+2581	Set {0} to {1} ({2}-{3}, tiebreak {4}-{5})
+2583	Set {0}{1}
+2585	Choose who won the point.
+2586	The match is not decided yet.
+2587	First server
+2588	Final
+2589	Semi-final
+2590	Quarter-final
+2591	Round of {0} matches
+2592	Round with
+2593	The account is not active.
+2594	Your role does not have permission to {0}.
+2595	Your role does not have permission to
+2596	Unknown sport.
+2598	The rule set does not exist, or you do not have access.
+2599	change sports rules
+2600	{0} – custom rule set
+2601	– custom rule set
+2602	You can only change your own rule sets.
+2603	The rule set belongs to another sport.
+2604	Saved rule sets ({0})
+2605	Saved rule sets (
+2606	{0} · version {1}{2}
+2607	· version
+2608	· published
+2609	You can only archive your own rule sets.
+2610	Archived rule set
+2611	Standard{0} ({1})
+2612	The rule set has no saved version.
+2613	The match does not exist.
+2614	The match is not public.
+2615	create matches
+2616	{0} requires at least {1} participants.
+2617	requires at least
+2618	is played between two participants/teams.
+2619	Match play requires exactly two players.
+2620	Created match ({0})
+2621	Created match (
+2622	You do not have permission to record events in this match.
+2623	The match is waiting for the participants to be decided in earlier rounds.
+2624	Only a tournament director/referee with permission to approve results can make this decision.
+2625	Decision: {0}
+2626	Decision:
+2627	Match decision ({0})
+2628	Match decision (
+2629	Match finished
+2630	Pending
+2631	You do not have permission to edit this match.
+2632	The event does not exist.
+2633	The event has already been cancelled.
+2634	Enter why the event is cancelled.
+2635	The match is finished. Only a tournament director can correct the result.
+2636	Cannot be cancelled: event #{0} builds on it ({1}) Cancel the later events first.
+2637	Cannot be cancelled: event #
+2638	builds on it (
+2639	) Cancel the later events first.
+2640	Cancelled event #{0} ({1})
+2641	Cancelled event #
+2642	Corrected score
+2643	You do not have permission to approve results.
+2644	Only finished matches can be approved.
+2645	Approved result
+2646	Only the owner can see the result history.
+2647	You do not have permission to delete matches.
+2648	The match belongs to a tournament. Delete the tournament instead.
+2649	Deleted match
+2650	create tournaments
+2651	{0} does not support this tournament format.
+2652	does not support this tournament format.
+2653	A tournament requires at least two participants.
+2654	{0} – round 1
+2655	– round 1
+2656	Round 1
+2657	Competition
+2658	Group {0}
+2659	Group
+2660	Created tournament ({0})
+2661	Created tournament (
+2662	{0} · {1} · {2} participants · {3} matches · {4}
+2663	participants ·
+2664	matches ·
+2665	The tournament does not exist.
+2666	The tournament is not public.
+2667	You can only change your own tournaments.
+2668	Rounds are only used in field competitions.
+2669	{0} – round {1}
+2670	– round
+2671	Round {0}
+2672	Round
+2673	delete tournaments
+2674	You can only delete your own tournaments.
+2675	Archived tournament
+2676	Basic settings
+2677	Match format
+2678	Points system
+2679	Rules and penalties
+2680	Time and match flow
+2681	Participants and teams
+2682	Result calculation
+2683	Tournament format
+2684	Live scoreboard
+2685	OBS overlay
+2686	Advanced settings
+2687	Technical help
+2688	User/account
+2689	Result/points
+2690	LIVE scoreboard
+2691	Mobile app
+2692	Suggestion
+2693	Bug report
+2694	Partnership
+2695	Other
+2696	New
+2697	In progress
+2698	Waiting for user
+2699	Solved
+2700	Closed
+2704	Too many requests. Try again in an hour.
+2705	The attachment must be an image (JPG, PNG, WEBP) or a PDF under 600 KB.
+2706	The message could not be sent.
+2707	Fill in name, email, subject and a message of at least 8 characters.
+2708	Choose a category.
+2710	Created support case
+2712	Only support can see all cases.
+2715	Only support can see staff.
+2716	The case number does not exist.
+2717	You cannot see that case.
+2719	Write a reply.
+2720	You cannot reply to that case.
+2721	Only support can write internal notes.
+2722	Only support can update the case.
+2723	The staff member was not found.
+2724	Assigned support case
+2725	Log in.
+2726	Only the person who manages the scoreboard can edit the tournament.
+2727	You may not delete tournament data.
+2728	Enter your name.
+2729	Enter the name.
+2730	Enter what the match was called.
+2731	Enter a valid email.
+2732	Enter the name of the pub or club.
+2733	"{0}" does not look like a link. Enter e.g. facebook.com/yourpage
+2734	" does not look like a link. Enter e.g. facebook.com/yourpage
+2735	The user is missing.
+2736	Only an administrator can see the log.
+2737	Enter your password.
+2738	The user or role is missing.
+2739	The email address looks wrong.
+2740	Live scoreboard for billiards, darts and over 35 sports. Run the club night, the tournament and the big screen from one account.
+2741	Admin could not be opened.
+2742	Administrator only
+2743	Only an administrator can use this page.
+2744	Back to the account
+2745	The user could not be created.
+2746	The password has been copied.
+2747	Select the password and copy it yourself.
+2748	Pubs and clubs
+2749	Look up a user and choose the role. Guests cannot open the scoreboard.
+2750	You can do what your role gives access to.
+2751	New user
+2752	Pub, club or venue
+2753	The Corner Pub
+2754	Contact person
+2755	Email
+2757	Phone
+2758	Address
+2759	Postcode
+2760	City
+2761	Note
+2762	Lent for club night, collected Friday…
+2763	Password — leave the field empty and it is generated
+2765	Creating…
+2766	Create user and password
+2767	can log in with
+2768	Copy password
+2769	Hide
+2770	Users
+2771	Search
+2772	Name or email, e.g. bro
+2773	No address yet
+2774	· CLOSED
+2775	{0} is now {1}.
+2776	is now
+2777	That's you
+2778	is approved.
+2779	Approve
+2780	is rejected.
+2781	Reject
+2782	Close
+2783	Edit
+2784	New password for {0}: {1}
+2785	New password for
+2786	New password
+2787	Close access
+2788	Open access
+2789	Delete {0}? Their board is deleted too.
+2790	Delete
+2791	? Their board is deleted too.
+2792	The details have been saved.
+2793	No users match the search.
+2794	Log
+2795	No actions yet.
+2796	The footer of the page has been updated.
+2797	Insert links to your pages – https:// is added automatically. The icons are always shown at the bottom — they become clickable when there is a link.
+2798	Phone in the footer
+2799	Email in the footer
+2800	Save footer
+2801	Name
+2802	Saving…
+2803	Save changes
+2804	DATABASE_URL is missing on the live site. In Vercel the variable must be called DATABASE_URL, apply to Production and start with postgresql://. Save, and press Redeploy on the latest deployment.
+2805	Could not save.
+2806	The player link is invalid.
+2807	The OBS link is invalid.
+2808	Invalid content.
+2809	Not found
+2810	Live and tournament
+2811	See matches, tournament schedule, ranking and history. The same as on the website, collected on the phone.
+2812	Same account
+2813	Log in once. The board, players and settings follow along on phone, TV and computer.
+2814	Scoreboard and remote
+2815	If you have access to the board, you can run the match and control it from the phone while the big screen shows the result.
+2816	Players
+2817	Find yourself, sign up via the club's link, and see your position. A guest can see the public content but not control the board.
+2818	Write to BanditBoard Live from inside the app, and follow the reply to your case.
+2820	The latest version has been downloaded. Close the app completely and open it again.
+2821	BanditBoard Live on your phone
+2822	The app is BanditBoard Live, added to the home screen. It uses the same account and the same board as the website. Google Play and the App Store are coming later. Until then you get the app here.
+2823	The app is installed
+2824	Download app
+2825	Downloading…
+2826	Update app
+2827	What the app can do
+2828	How to get the app
+2829	Open banditboardlive.com in Safari.
+2830	Tap the share button.
+2831	Choose Add to Home Screen.
+2832	Tap Add. The icon is called BanditBoard.
+2834	Open banditboardlive.com in Chrome.
+2835	Tap Download app here if the button is shown.
+2836	Otherwise open the menu and choose Install app or Add to Home screen.
+2837	Update app fetches the latest version from the website. If something still looks old, close the app completely and open it from the icon again.
+2838	On your phone you can
+2839	get the app
+2840	and add BanditBoard Live to the home screen.
+2841	Install BanditBoard Live
+2842	Open scoreboard
+2843	See tournament
+2844	See live
+2845	Demo scoreboard with a fictional match
+2846	Live · Demo
+2847	Home
+2848	Away
+2849	TV and OBS
+2850	online
+2851	Illustration — match and result are fictional.
+2852	Edit website · BanditBoard Live
+2853	Heading
+2854	Loading…
+2855	Checking access…
+2856	No access
+2857	Only administrators with permission for the website content can edit pages.
+2858	Something went wrong.
+2859	The page has been published.
+2860	The changes have been saved.
+2861	Delete the page "{0}"? This cannot be undone.
+2862	Delete the page "
+2863	"? This cannot be undone.
+2864	The page has been deleted.
+2865	The menu order has been saved.
+2866	Administration
+2867	Create pages, build them from sections, upload images, and choose what is shown in the menu. The page with the address
+2868	is shown as extra sections on the home page.
+2869	Images (
+2870	New page
+2871	The home page is loaded with the default content. Edit it and press Publish.
+2872	Edit the home page
+2873	All pages
+2874	No pages yet.
+2875	Published
+2876	Draft
+2877	Order in the menu
+2878	(draft)
+2879	Move {0} up
+2880	Move
+2881	Move {0} down
+2882	Choose a page, or create a new one.
+2883	Title
+2884	Shown at {0}. Only a-z, 0-9 and hyphens.
+2885	Shown at
+2886	Short description (for search engines)
+2887	Show in the menu
+2888	Status:
+2889	Draft (only visible here)
+2890	Move section up
+2891	Move section down
+2892	Remove section
+2893	Section type
+2894	Add section
+2895	Save
+2896	changes
+2897	Make draft
+2898	Publish
+2899	View the page
+2900	Delete page
+2901	Upload images first under the Images tab.
+2902	No image
+2903	Small heading
+2904	Text
+2905	Button text
+2906	Button link
+2907	Show login buttons (Sign up / Open scoreboard) and the scoreboard example when no image is chosen
+2908	Heading (optional)
+2909	Alternative text
+2910	Caption (optional)
+2911	Remove item
+2912	Add item
+2913	The list of sports is fetched automatically from the app's sports catalogue.
+2914	Badge, e.g. Official
+2915	Explanation
+2916	Remove question
+2917	Add question
+2918	Introduction (optional)
+2919	Choose a JPG, PNG, WEBP or GIF image.
+2920	The file could not be read.
+2921	The image has been uploaded.
+2922	Description of the image (alternative text)
+2923	Upload image
+2924	JPG, PNG, WEBP or GIF, at most 2 MB. The images are saved in the database and can be chosen in the sections.
+2925	No images yet.
+2926	Delete {0}
+2927	Delete "{0}"? Sections that use the image will no longer show it.
+2928	Delete "
+2929	"? Sections that use the image will no longer show it.
+2930	The image has been deleted.
+2931	Loading match …
+2933	Enter a reason for the correction.
+2934	← The tournament
+2935	← Control panel
+2936	Approved result
+2937	Provisional result
+2938	Private
+2939	Live board ↗
+2940	Copy OBS link
+2941	You can follow the match but not record events.
+2942	The result is provisional. Approve it once it has been checked – then it counts as final in the standings.
+2943	Approve result
+2944	Show result history
+2945	Delete the match permanently?
+2946	Delete match
+2947	No changes yet.
+2948	Cancel event
+2949	The event is not deleted – it is marked as cancelled, and the result is recalculated. The correction is logged with your name.
+2950	Reason

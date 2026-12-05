@@ -1,0 +1,373 @@
+2561	Matchen har {0} perioder. Slå på "kan avslutas i förtid", eller använd "Avbryt matchen".
+2562	Matchen har
+2563	perioder. Slå på "kan avslutas i förtid", eller använd "Avbryt matchen".
+2564	Spelare (valfri)
+2565	Gult kort
+2566	Till tränare/lagledare
+2567	Rött kort
+2568	Varning (gult)
+2569	min utvisning
+2570	Utvisning
+2571	Personlig
+2572	Teknisk
+2573	Osportslig
+2574	Diskvalificerande
+2575	Ut
+2576	In
+2577	Tilläggstid
+2578	Minuter
+2579	Straffläggning
+2580	Gjord
+2581	Set {0} till {1} ({2}-{3}, tiebreak {4}-{5})
+2583	Set {0}{1}
+2585	Välj vem som vann poängen.
+2586	Matchen är inte avgjord än.
+2587	Första server
+2588	Final
+2589	Semifinal
+2590	Kvartsfinal
+2591	Runda med {0} matcher
+2592	Runda med
+2593	Kontot är inte aktivt.
+2594	Din roll har inte behörighet att {0}.
+2595	Din roll har inte behörighet att
+2596	Okänd sport.
+2598	Regelverket finns inte, eller så har du inte åtkomst.
+2599	ändra sportregler
+2600	{0} – eget regelverk
+2601	– eget regelverk
+2602	Du kan bara ändra dina egna regelverk.
+2603	Regelverket tillhör en annan sport.
+2604	Sparade regelverk ({0})
+2605	Sparade regelverk (
+2606	{0} · version {1}{2}
+2608	· publicerad
+2609	Du kan bara arkivera dina egna regelverk.
+2610	Arkiverade regelverk
+2611	Standard{0} ({1})
+2612	Regelverket har ingen sparad version.
+2613	Matchen finns inte.
+2614	Matchen är inte offentlig.
+2615	skapa matcher
+2616	{0} kräver minst {1} deltagare.
+2617	kräver minst
+2618	spelas mellan två deltagare/lag.
+2619	Matchspel kräver exakt två spelare.
+2620	Skapade match ({0})
+2621	Skapade match (
+2622	Du har inte behörighet att registrera händelser i den här matchen.
+2623	Matchen väntar på att deltagarna avgörs i tidigare omgångar.
+2624	Endast en turneringsledare/domare med behörighet att godkänna resultat kan fatta detta beslut.
+2625	Beslut: {0}
+2626	Beslut:
+2627	Matchbeslut ({0})
+2628	Matchbeslut (
+2629	Match avslutad
+2630	Väntar
+2631	Du har inte behörighet att ändra i den här matchen.
+2632	Händelsen finns inte.
+2633	Händelsen är redan annullerad.
+2634	Skriv varför händelsen annulleras.
+2635	Matchen är avslutad. Endast en turneringsledare kan rätta resultatet.
+2636	Kan inte annulleras: händelse #{0} bygger på den ({1}) Annullera de senare händelserna först.
+2637	Kan inte annulleras: händelse #
+2638	bygger på den (
+2639	) Annullera de senare händelserna först.
+2640	Annullerade händelse #{0} ({1})
+2641	Annullerade händelse #
+2642	Rättade poäng
+2643	Du har inte behörighet att godkänna resultat.
+2644	Endast avslutade matcher kan godkännas.
+2645	Godkände resultat
+2646	Endast ägaren kan se resultathistoriken.
+2647	Du har inte behörighet att radera matcher.
+2648	Matchen hör till en turnering. Radera turneringen i stället.
+2649	Raderade match
+2650	skapa turneringar
+2651	{0} stöder inte detta turneringsformat.
+2652	stöder inte detta turneringsformat.
+2653	En turnering kräver minst två deltagare.
+2654	{0} – deltävling 1
+2655	– deltävling 1
+2656	Deltävling 1
+2657	Tävling
+2658	Grupp {0}
+2659	Grupp
+2660	Skapade turnering ({0})
+2661	Skapade turnering (
+2662	{0} · {1} · {2} deltagare · {3} matcher · {4}
+2663	deltagare ·
+2664	matcher ·
+2665	Turneringen finns inte.
+2666	Turneringen är inte offentlig.
+2667	Du kan bara ändra dina egna turneringar.
+2668	Deltävlingar används bara i fälttävlingar.
+2669	{0} – deltävling {1}
+2670	– deltävling
+2671	Deltävling {0}
+2672	Deltävling
+2673	radera turneringar
+2674	Du kan bara radera dina egna turneringar.
+2675	Arkiverade turnering
+2676	Grundinställningar
+2677	Matchformat
+2678	Poängsystem
+2679	Regler och straff
+2680	Tid och matchförlopp
+2681	Deltagare och lag
+2682	Resultatberäkning
+2683	Turneringsformat
+2684	Live-scoreboard
+2685	OBS-overlay
+2686	Avancerade inställningar
+2687	Teknisk hjälp
+2688	Användare/konto
+2689	Resultat/poäng
+2690	LIVE-scoreboard
+2691	Mobilapp
+2692	Förslag
+2693	Felrapport
+2694	Samarbete
+2695	Annat
+2696	Ny
+2697	Under behandling
+2698	Väntar på användare
+2699	Löst
+2700	Stängd
+2704	För många ärenden. Försök igen om en timme.
+2705	Bilagan måste vara en bild (JPG, PNG, WEBP) eller en PDF under 600 KB.
+2706	Meddelandet kunde inte skickas.
+2707	Fyll i namn, e-post, ämne och ett meddelande på minst 8 tecken.
+2708	Välj en kategori.
+2710	Skapade supportärende
+2712	Endast support kan se alla ärenden.
+2715	Endast support kan se medarbetare.
+2716	Ärendenumret finns inte.
+2717	Du kan inte se det ärendet.
+2719	Skriv ett svar.
+2720	Du kan inte svara på det ärendet.
+2721	Endast support kan skriva interna anteckningar.
+2722	Endast support kan uppdatera ärendet.
+2723	Medarbetaren hittades inte.
+2724	Tilldelade supportärende
+2725	Logga in.
+2726	Endast den som hanterar scoreboardet kan ändra turneringen.
+2727	Du får inte radera turneringsdata.
+2728	Skriv ditt namn.
+2729	Skriv namnet.
+2730	Skriv vad matchen hette.
+2731	Skriv en giltig e-postadress.
+2732	Skriv namnet på puben eller klubben.
+2733	"{0}" ser inte ut som en länk. Skriv t.ex. facebook.com/ersida
+2734	" ser inte ut som en länk. Skriv t.ex. facebook.com/ersida
+2735	Användaren saknas.
+2736	Endast en administratör kan se loggen.
+2737	Skriv ditt lösenord.
+2738	Användaren eller rollen saknas.
+2739	E-postadressen ser fel ut.
+2740	Live-scoreboard för biljard, dart och över 35 sporter. Kör klubbkvällen, turneringen och storbilden från ett konto.
+2741	Admin kunde inte öppnas.
+2742	Endast administratör
+2743	Endast en administratör kan använda den här sidan.
+2744	Tillbaka till kontot
+2745	Användaren kunde inte skapas.
+2746	Lösenordet är kopierat.
+2747	Markera lösenordet och kopiera det själv.
+2748	Pubar och klubbar
+2749	Sök fram en användare och välj roll. Gäster kan inte öppna scoreboardet.
+2750	Du kan det din roll ger åtkomst till.
+2751	Ny användare
+2752	Pub, klubb eller plats
+2753	Hörnpuben
+2754	Kontaktperson
+2755	E-post
+2757	Telefon
+2758	Adress
+2759	Postnr
+2760	Ort
+2761	Anteckning
+2762	Utlånad till klubbkväll, hämtas fredag…
+2763	Lösenord — lämna fältet tomt så skapas det automatiskt
+2765	Skapar…
+2766	Skapa användare och lösenord
+2767	kan logga in med
+2768	Kopiera lösenord
+2769	Dölj
+2770	Användare
+2771	Sök
+2772	Namn eller e-post, t.ex. bro
+2773	Ingen adress än
+2774	· STÄNGD
+2775	{0} är nu {1}.
+2776	är nu
+2777	Det är du
+2778	är godkänd.
+2779	Godkänn
+2780	är avvisad.
+2781	Avvisa
+2782	Stäng
+2783	Ändra
+2784	Nytt lösenord för {0}: {1}
+2785	Nytt lösenord för
+2786	Nytt lösenord
+2787	Stäng åtkomst
+2788	Öppna åtkomst
+2789	Radera {0}? Deras tavla raderas också.
+2790	Radera
+2791	? Deras tavla raderas också.
+2792	Uppgifterna är sparade.
+2793	Inga användare matchar sökningen.
+2794	Logg
+2795	Inga åtgärder än.
+2796	Sidfoten är uppdaterad.
+2797	Infoga länkar till era sidor – https:// läggs till automatiskt. Ikonerna visas alltid längst ner — de blir klickbara när det finns en länk.
+2798	Telefon i sidfoten
+2799	E-post i sidfoten
+2800	Spara sidfot
+2801	Namn
+2802	Sparar…
+2803	Spara ändringar
+2804	DATABASE_URL saknas på den live-sidan. I Vercel måste variabeln heta DATABASE_URL, gälla för Production och börja med postgresql://. Spara och tryck Redeploy på den senaste publiceringen.
+2805	Kunde inte spara.
+2806	Spelarlänken är ogiltig.
+2807	OBS-länken är ogiltig.
+2808	Ogiltigt innehåll.
+2809	Hittades inte
+2810	Live och turnering
+2811	Se matcher, turneringsschema, ranking och historik. Samma som på webbplatsen, samlat i telefonen.
+2812	Samma konto
+2813	Logga in en gång. Tavlan, spelarna och inställningarna följer med på telefon, TV och dator.
+2814	Scoreboard och fjärrkontroll
+2815	Har du åtkomst till tavlan kan du köra matchen och styra den från telefonen medan storbilden visar resultatet.
+2816	Spelare
+2817	Hitta dig själv, registrera dig via klubbens länk och se din placering. En gäst kan se det offentliga men inte styra tavlan.
+2818	Skriv till BanditBoard Live inifrån appen och följ svaret på ditt ärende.
+2820	Den senaste versionen är hämtad. Stäng appen helt och öppna den igen.
+2821	BanditBoard Live på telefonen
+2822	Appen är BanditBoard Live, lagd på hemskärmen. Den använder samma konto och samma tavla som webbplatsen. Google Play och App Store kommer senare. Tills dess hämtar du appen här.
+2823	Appen är installerad
+2824	Ladda ner app
+2825	Hämtar…
+2826	Uppdatera app
+2827	Det här kan appen
+2828	Så hämtar du appen
+2829	Öppna banditboardlive.com i Safari.
+2830	Tryck på dela-knappen.
+2831	Välj Lägg till på hemskärmen.
+2832	Tryck Lägg till. Ikonen heter BanditBoard.
+2834	Öppna banditboardlive.com i Chrome.
+2835	Tryck Ladda ner app här om knappen visas.
+2836	Annars öppna menyn och välj Installera app eller Lägg till på startskärmen.
+2837	Uppdatera app hämtar den senaste versionen från webbplatsen. Ser något fortfarande gammalt ut, stäng appen helt och öppna den från ikonen igen.
+2838	På telefonen kan du
+2839	hämta appen
+2840	och lägga BanditBoard Live på hemskärmen.
+2841	Installera BanditBoard Live
+2842	Öppna scoreboard
+2843	Se turnering
+2844	Se live
+2845	Demo-scoreboard med en fiktiv match
+2846	Live · Demo
+2847	Hemma
+2848	Borta
+2849	TV och OBS
+2850	på nätet
+2851	Illustration — match och resultat är fiktiva.
+2852	Redigera webbplats · BanditBoard Live
+2853	Rubrik
+2854	Laddar…
+2855	Kontrollerar åtkomst…
+2856	Ingen åtkomst
+2857	Endast administratörer med behörighet till webbplatsens innehåll kan redigera sidor.
+2858	Något gick fel.
+2859	Sidan är publicerad.
+2860	Ändringarna är sparade.
+2861	Radera sidan "{0}"? Det kan inte ångras.
+2862	Radera sidan "
+2863	"? Det kan inte ångras.
+2864	Sidan är raderad.
+2865	Menyns ordning är sparad.
+2866	Administration
+2867	Skapa sidor, bygg dem av sektioner, ladda upp bilder och välj vad som visas i menyn. Sidan med adressen
+2868	visas som extra sektioner på startsidan.
+2869	Bilder (
+2870	Ny sida
+2871	Startsidan är laddad med standardinnehållet. Ändra det och tryck Publicera.
+2872	Redigera startsidan
+2873	Alla sidor
+2874	Inga sidor än.
+2875	Publicerad
+2876	Utkast
+2877	Ordning i menyn
+2878	(utkast)
+2879	Flytta {0} upp
+2880	Flytta
+2881	Flytta {0} ned
+2882	Välj en sida, eller skapa en ny.
+2883	Titel
+2884	Visas på {0}. Endast a-z, 0-9 och bindestreck.
+2885	Visas på
+2886	Kort beskrivning (för sökmotorer)
+2887	Visa i menyn
+2888	Status:
+2889	Utkast (bara synligt här)
+2890	Flytta sektion upp
+2891	Flytta sektion ned
+2892	Ta bort sektion
+2893	Sektionstyp
+2894	Lägg till sektion
+2895	Spara
+2896	ändringar
+2897	Gör till utkast
+2898	Publicera
+2899	Visa sidan
+2900	Radera sida
+2901	Ladda först upp bilder under fliken Bilder.
+2902	Ingen bild
+2903	Liten rubrik
+2904	Text
+2905	Knapptext
+2906	Knapplänk
+2907	Visa inloggningsknappar (Skapa konto / Öppna scoreboard) och scoreboard-exemplet när ingen bild är vald
+2908	Rubrik (valfri)
+2909	Alternativ text
+2910	Bildtext (valfri)
+2911	Ta bort punkt
+2912	Lägg till punkt
+2913	Listan över sporter hämtas automatiskt från appens sportkatalog.
+2914	Märke, t.ex. Officiell
+2915	Förklaring
+2916	Ta bort fråga
+2917	Lägg till fråga
+2918	Inledning (valfri)
+2919	Välj en JPG-, PNG-, WEBP- eller GIF-bild.
+2920	Filen kunde inte läsas.
+2921	Bilden är uppladdad.
+2922	Beskrivning av bilden (alternativ text)
+2923	Ladda upp bild
+2924	JPG, PNG, WEBP eller GIF, högst 2 MB. Bilderna sparas i databasen och kan väljas i sektionerna.
+2925	Inga bilder än.
+2926	Radera {0}
+2927	Radera "{0}"? Sektioner som använder bilden visar den inte längre.
+2928	Radera "
+2929	"? Sektioner som använder bilden visar den inte längre.
+2930	Bilden är raderad.
+2931	Hämtar match …
+2933	Skriv en motivering till rättelsen.
+2934	← Turneringen
+2935	← Kontrollpanel
+2936	Godkänt resultat
+2937	Preliminärt resultat
+2938	Privat
+2939	Live-tavla ↗
+2940	Kopiera OBS-länk
+2941	Du kan följa matchen men inte registrera händelser.
+2942	Resultatet är preliminärt. Godkänn det när det är kontrollerat – då räknas det som slutgiltigt i ställningen.
+2943	Godkänn resultat
+2944	Visa resultathistorik
+2945	Radera matchen permanent?
+2946	Radera match
+2947	Inga ändringar än.
+2948	Annullera händelse
+2949	Händelsen raderas inte – den markeras som annullerad och resultatet räknas om. Rättelsen loggas med ditt namn.
+2950	Motivering

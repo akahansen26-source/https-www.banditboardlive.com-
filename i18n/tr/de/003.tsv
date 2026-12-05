@@ -1,0 +1,329 @@
+701	Aktionsprotokoll exportieren
+702	Alle Aktionen werden dauerhaft gespeichert und nie automatisch gelöscht.
+703	Noch keine Turniere. Spiele bekommen automatisch den Namen aus dem Turniere-Tab und können auch nachträglich geändert werden.
+704	Tabelle – Spieler
+705	Tabelle – Teams
+706	Verlauf & Ergebnisse
+708	Spieler, Team oder Turnier suchen
+709	Alle Turniere
+710	Alle Tische
+711	Alle
+712	Immer
+713	Heute
+714	Gestern
+715	Woche
+716	Monat
+717	Daten wählen
+718	Filter zurücksetzen
+719	Nr.
+720	Spieler / Team
+721	Stöße / Aufnahmen
+722	· Best of {0} Legs{1} · Ergebnis in {2}
+723	· Ergebnis in
+724	· Ausscheiden
+725	· korrigiert von {0} {1}
+726	· korrigiert von
+727	Spielergebnis bearbeiten
+728	Punkte –
+729	Spielergebnis geändert
+730	Das Ergebnis wurde korrigiert
+731	Wiederholung ·
+732	Gespeichert:
+733	Warte einen Moment und versuche es erneut
+734	Heruntergeladen:
+735	Die Datei konnte hier nicht gespeichert werden
+737	Gewonnen
+738	Ja
+739	Spiel (Datum)
+740	Punkteänderung
+741	Alter Stand
+742	Neuer Stand
+743	Zeitpunkt
+744	Erfasst von
+745	Rückgängig
+746	Fouls (Fehlstöße)
+747	Punkteverlauf
+748	Suche:
+749	– Verlauf & Ergebnisse
+750	Gedruckt
+751	Drucken ist hier nicht erlaubt
+752	Verlauf als PDF exportiert
+753	Logos
+754	Hintergründe
+755	Vereinslogo
+756	Sponsoren-Laufband
+757	Laufband-Hintergrund
+758	Die Mediathek mit Logos, Sponsoren und Laufbändern wird von BanditBoard geladen. Wird sie noch nicht angezeigt, lade die Seite neu.
+759	Keins gewählt
+760	Systemlogo – BanditBoard Live
+761	Wird oben, auf TV/Großbild, beim Login und auf dem Handy angezeigt. Liegt im Ordner
+762	(oder .svg/.webp). Das Logo wird genau wie die Datei angezeigt – ohne Zuschnitt oder Farbänderung.
+763	Ordner auf dem Computer öffnen
+764	Neue Sportart
+765	Wähle Vereinslogo, Laufband und Sponsoren aus der Bibliothek. Die Auswahl wird in eurem Konto gespeichert und gilt auch auf TV und Handy. Eigene Sponsorenlogos können auch unter Einstellungen hinzugefügt werden.
+766	Die Dateien liegen im Ordner
+767	Systemlogo ersetzen
+768	Text aus Einstellungen
+769	Auswahl löschen
+770	Leerer Ordner – füge Bilder hinzu oder lege sie in
+771	Noch keine Sportarten im Ordner.
+772	ist kein Bild
+773	Bild ersetzt
+774	Bild hinzugefügt
+775	Das Bild wurde ersetzt
+776	Bilder hinzugefügt
+777	Aufnahmen
+778	gesamt
+779	Noch keine Aufnahmen.
+780	→ Gegn.
+781	Noch keine Punkte erfasst.
+782	ist gesperrt – die Punkte können nicht geändert werden
+783	Keine Punkte zum Rückgängigmachen
+784	Punkte rückgängig gemacht
+785	{0} an {1} ({2} → {3})
+786	an
+787	Rückgängig {0} – {1} hat {2}
+788	Aktueller Stand
+789	Punkte eingeben, z. B. 6 oder -6
+790	Punkte eingeben – Minus geht an die Gegner
+791	Manuell
+792	· nur ganze Zahlen
+793	Letzte Punkte rückgängig
+794	Punkte anpassen
+795	🔒 Gesperrt als Nr.
+796	– Punkte können nicht geändert werden
+797	· fehlen
+798	Positive Punkte
+799	– die Punkte gehen an die Gegner
+800	zieht ab ·
+801	gibt Punkte
+802	Punkte-Engine – Punkte anpassen
+803	Wähle, welche Tasten in der Punktetafel angezeigt werden (und als feste Zahlen in Skomager). Tippe zum Ein-/Ausschalten.
+804	Minustasten
+805	Neuer Wert, z. B. 18 oder -20
+806	Taste hinzufügen
+807	Auf Standard zurücksetzen
+810	unter 0
+811	Rest 1
+812	kein Double
+816	(Darts 501, Best of {0} Legs{1})
+817	(Darts 501, Best of
+818	, Best of
+819	Aufnahme erfasst
+820	{0}{1} · Rest {2}
+821	· Rest
+822	Bust –
+823	steht weiterhin auf
+827	gewinnt das Spiel
+828	🎯 NINE-DARTER! {0} gewinnt das Leg
+829	gewinnt das Leg
+830	{0} gewinnt Leg {1} mit {2} Pfeilen
+831	gewinnt Leg
+832	Höchstens 180 in einer Aufnahme
+833	kann nicht mit 3 Pfeilen geworfen werden
+834	{0} kann nicht mit 3 Pfeilen ausgecheckt werden – prüfe die Zahl
+835	kann nicht mit 3 Pfeilen ausgecheckt werden – prüfe die Zahl
+836	Checkout auf
+837	Der letzte Pfeil muss in einem Double oder Bull landen. Wie viele Pfeile wurden gebraucht?
+838	Nein – Bust
+839	Darts – Eingabe
+840	Schalte die Eingabearten ein, die ihr an der Tafel nutzen wollt. Sind beide eingeschaltet, kann man während des Spiels wechseln.
+841	Pro Pfeil
+842	Single/Double/Triple + Zahl für jeden Pfeil – gibt Checkout-Hilfe Pfeil für Pfeil
+843	Gib die Summe der 3 Pfeile ein, z. B. 140
+844	Schnelltasten
+845	T20, T19, D20, Bull … und 180, 140, 100 …
+846	Bogey –
+847	kann nicht mit 3 Pfeilen ausgecheckt werden
+848	Kein Checkout mit
+849	Letzte
+850	Pfeile
+851	Beginnt dieses Leg
+852	● Start
+853	Diese Aufnahme:
+854	· Satz
+856	Pfeil
+858	Aufnahme beenden
+859	Keine Punkte
+860	Eingabe
+861	Diese Aufnahme
+862	501 · zuerst bis
+863	Rest
+867	Kommt später
+869	Best of 3
+870	Best of 5
+871	Keine
+872	Jetzt aktiv
+873	Aktives Team
+874	Aktiver Spieler
+875	▶ Zug starten
+876	⏮ Zurück
+877	⏩ Nächster Zug
+878	· Spieler {0} von {1}
+879	(gesperrt)
+880	Beende oder lösche zuerst die Pfeile der laufenden Aufnahme
+881	Bediener
+882	Spiel fortgesetzt
+883	▶ Das Spiel geht weiter
+884	Das Spiel läuft bereits
+885	Neues Spiel von der Fernbedienung gestartet
+886	Gleiche Spieler
+887	Richte das erste Spiel am Hauptcomputer ein
+888	Fernbedienung
+889	Verbinde mit BanditBoard Live …
+890	Die Fernbedienung erfordert, dass das Handy im selben Netzwerk wie der Hauptcomputer ist und die Seite über die Adresse des Servers geöffnet wurde.
+891	Z. B. OP-4827
+892	Remote-Code
+893	Verbinden
+894	Ohne Code kannst du trotzdem mitverfolgen:
+895	TV-Ansicht öffnen
+896	Die Fernbedienung ist am Hauptcomputer geschlossen.
+897	Der Code funktioniert nicht (mehr). Frag den Administrator nach einem neuen Code.
+898	Gib den Code ein, der am Hauptcomputer unter Einstellungen → Fernbedienung angezeigt wird.
+899	Kein aktives Spiel
+900	Starte ein neues Spiel mit der letzten Einrichtung, oder richte ein Spiel am Hauptcomputer ein.
+901	Richte das erste Spiel am Hauptcomputer ein.
+902	▶ Spiel starten
+903	· das Spiel ist vorbei
+904	🟢 Aktiver Spieler
+905	⏭ Nächster Spieler
+906	Spielsteuerung
+907	▶ Neues Spiel
+908	🔄 Neue Runde
+909	🏁 Spiel beenden
+910	Die Fernbedienung erfordert den BanditBoard Live-Server. Starte ihn mit
+911	BanditBoard Live starten
+912	, dann können Handys und Tablets die Tafel steuern.
+913	Öffne
+914	auf Handy/Tablet und gib den Code ein – oder scanne den QR-Code. Der Hauptcomputer ist immer Admin. Geräte ohne Code können nur zuschauen.
+915	Neue Codes erstellen
+916	Neue Codes melden alle Remote-Geräte ab.
+917	Verbundene Geräte (
+918	Aktiv
+919	🔒 Fernbedienung schließen
+920	🟢 Fernbedienung aktivieren
+921	Kann alles ändern
+922	Punkte, Spieler und Zug
+923	Kann nur zuschauen
+924	· seit
+925	Hauptcomputer
+926	Keine gültige xlsx-Datei
+927	Der Browser kann xlsx nicht lesen – speichere die Datei als CSV
+932	Die Datei hat kein Tabellenblatt
+935	vollständiger Name
+936	vollständiger Name
+937	Die Datei ist leer
+938	Falsche Spalten: keine Namensspalte gefunden. Gefundene Spalten: {0}. Erwartet z. B.: Nr, Vorname, Nachname, Team.
+939	Falsche Spalten: keine Namensspalte gefunden. Gefundene Spalten:
+940	(keine)
+941	Keine Team-Spalte – die Spieler werden ohne Team importiert.
+942	Fehlender Name
+943	Ungültige Nummer
+944	Fehlendes Team
+945	Spielernummer
+946	Spieler-ID
+947	{0} bekommt {1} Spieler{2} – ein Team muss 2–8 haben
+948	bekommt
+949	– ein Team muss 2–8 haben
+950	{0} leere Zeilen werden übersprungen.
+951	leere Zeilen werden übersprungen.
+952	Alte .xls-Dateien werden nicht unterstützt – speichere als .xlsx oder CSV
+953	JSON muss eine Liste von Spielern sein
+954	Spieler importieren
+955	Wähle eine Datei mit der Teilnehmerliste:
+957	Nr, Vorname, Nachname, Team
+958	(optional: Verein, Sponsor, ID, PIN).
+959	📂 Datei wählen
+960	Excel-Vorlage herunterladen
+961	CSV-Vorlage herunterladen
+962	Importiere
+963	Andere Datei wählen
+964	· {0} neu, {1} werden aktualisiert (gleiche ID)
+965	neu,
+966	Zeile
+967	hat Fehler – korrigiere die Datei und wähle sie erneut. Nichts wird importiert, bevor alle Fehler behoben sind.
+968	(Zeile
+969	↻ Wird aktualisiert
+970	Spieler importiert
+971	{0} Spieler, {1} Teams aus {2}
+972	Spieler,
+973	Teams aus
+974	Spieler importiert
+975	neu)
+976	Nr
+978	Team 1
+982	Team 2
+985	läuft
+986	Die Datei ist kein BanditBoard-Turnier
+987	Turnier geöffnet
+988	{0} (gespeichert {1})
+989	(gespeichert
+990	Das Turnier „
+991	“ ist geöffnet
+992	Turnierprofil
+993	Speichere das ganze Turnier – Spieler, Teams, IDs, Punkte, Runden, Tisch, aktiven Spieler/Team und Spielstatus – und mach später weiter.
+994	💾 Turnier speichern
+995	📂 Aus Datei öffnen
+996	Auf dem Computer gespeichert
+997	Spieler ·
+998	Teams · Spiel:
+999	Noch keine gespeicherten Turniere.
+1000	⏸ Das Spiel ist pausiert – tippe ▶ Fortsetzen
+1001	Die Panels sind in der Standardposition
+1002	Ausgeblendetes Modul
+1003	Ausgeblendet. Schalte es unter Anpassen wieder ein.
+1004	3-mal Rot hintereinander ohne Kegel ist ein Foul – tippe Aufnahme Ende
+1005	Grenze setzen
+1006	Spieler auf oder über der Grenze
+1007	werden sofort gesperrt
+1008	hat gewonnen
+1009	Gib eine Zahl nach dem Minus ein, z. B. −6
+1010	Gib zuerst eine Zahl ein
+1011	Gib einen Namen ein
+1012	Großbild und Overlay sind aktualisiert
+1013	Spiel jetzt beenden? Die meisten Punkte gewinnen.
+1014	Beenden und Sieger ermitteln
+1015	Spiel ohne Sieger beenden?
+1016	Spiel beenden
+1017	Spiel abgebrochen
+1018	hat jetzt den Tisch
+1019	{0} löschen?
+1020	Spieler gelöscht
+1021	Spieler gelöscht
+1022	Scoreboard-Design gewählt
+1023	Sponsorentafel gewählt
+1024	(Kopie)
+1025	Das Design „{0}“ löschen?
+1026	Das Design „
+1027	Design gelöscht
+1028	Gib dem Design einen Namen
+1029	Design bearbeitet
+1030	Design angelegt
+1031	Das Design wurde gespeichert
+1032	Die Sponsorentafel „{0}“ löschen?
+1033	Die Sponsorentafel „
+1034	Sponsorentafel gelöscht
+1035	Gib der Sponsorentafel einen Namen
+1036	Sponsorentafel bearbeitet
+1037	Sponsorentafel angelegt
+1038	Sponsoren)
+1039	Die Sponsorentafel wurde gespeichert
+1040	Es gibt noch keine eigenen Designs oder Sponsorentafeln
+1041	Höchstens 4 Teams pro Spiel
+1042	Beende das Spiel am Tisch, bevor es gelöscht wird
+1043	Das Spiel {0} löschen?
+1044	Spiel löschen
+1047	Gib mindestens einen Stand ein
+1048	Ergebnis eingetragen
+1049	Das Ergebnis wurde gespeichert
+1050	Ergebnis entfernt
+1051	Platzierung gesperrt
+1052	Nutze den Link als Browserquelle in Streamlabs OBS (1920×1080), oder scanne den QR-Code mit TV/Tablet. Die Übersicht wird live aktualisiert.
+1053	Sponsorenlogo entfernt
+1054	Die ganze Tafel zurücksetzen? Alle Punkte, Fouls und Aufnahmen werden auf den Start zurückgesetzt (
+1055	Tafel zurücksetzen
+1056	Tisch hinzugefügt
+1057	wurde angelegt
+1058	Beende zuerst das Spiel am Tisch
+1059	{0} entfernen?
+1060	Tisch entfernen

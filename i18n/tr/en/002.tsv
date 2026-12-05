@@ -1,0 +1,334 @@
+331	Like the team list (alphabetical)
+332	Random draw
+333	By placing (1 vs 2, 3 vs 4 …)
+334	First table
+335	Placing –
+336	Automatic placing:
+337	Locked placing
+338	No table
+339	Waiting for a table
+340	No matches in the round yet.
+341	Tournament rules
+342	Number of tables
+343	Losses
+344	Rank by
+345	Sort teams
+346	Statistics
+347	Game at start
+348	Rounds – one per line
+349	is calculated automatically – tap a team name to lock it manually.
+350	Points, then score
+351	Score, then points
+352	By name
+353	By placing
+354	The whole tournament
+355	Selected round only
+356	Tournament overview
+357	Open on big screen
+358	OBS link / QR
+359	Shown table (active match)
+360	Matches in
+361	⚡ Make match schedule
+362	+ New match
+363	Tap
+364	, tap an empty field in the overview, or let the system make the match schedule.
+365	Table:
+366	Round:
+367	Players per team:
+368	Teams per table:
+369	🏆 Tournament
+370	No matches in the round.
+371	Shared
+372	Classic ticker
+373	Green cloth (billiards)
+374	Arena (stadium)
+375	Copper (darts)
+376	Green cloth (darts)
+377	Championship – big screen
+378	Neon Arena – big screen
+379	Ticker
+380	Logos only
+381	Scrolling
+382	Gallery (cloth)
+383	Background top
+384	Background middle
+385	Background bottom
+386	Border / accent
+387	Light accent (active)
+388	Score top
+389	Score bottom
+390	Names
+391	Subtitle
+392	Ticker top
+393	Ticker bottom
+394	Ticker text
+395	Copper Classic
+396	Green cloth
+397	Arena – blue stadium
+399	Darts – red/black
+400	Minimal dark
+401	Darts – Copper
+402	Darts – Green cloth
+403	Darts – Championship
+404	Darts – Neon Arena
+405	Built-in
+406	Custom
+407	Standard (sponsor list)
+408	Sponsor gallery (cloth)
+409	Sponsor gallery
+410	Thanks to our sponsors
+426	Folder
+427	Untitled
+428	🎨 Scoreboard design & sponsor board
+429	Choose the look and sponsors for each sport. When darts is played, the darts choice is used automatically – otherwise billiards.
+430	Now showing on OBS/TV
+431	Scoreboard –
+432	+ New design
+433	Sponsor board –
+434	+ New sponsor board
+435	⤓ Export all custom
+436	Show sponsor board alone
+437	More designs: put
+438	files in
+439	(sponsor boards in
+441	) – they show up here automatically. Sponsor board alone for OBS: the address +
+442	Automatic (by game)
+443	Save as file
+444	✓ Selected
+445	E.g. Club colours
+446	Template
+447	Save design
+448	Edit design
+449	New design
+450	The templates "Green cloth" and "Arena" have fixed colours. Choose "Classic ticker" to set the colours yourself.
+451	E.g. Darts sponsors
+452	Sponsors – one per line (logo is found automatically from the name)
+453	Save sponsor board
+454	Edit sponsor board
+455	New sponsor board
+456	Text in the ticker
+457	The file is not valid JSON
+458	Found no designs or sponsor boards in the file
+459	Imported designs
+460	{0} designs, {1} sponsor boards
+461	designs,
+462	Imported: {0} designs · {1} sponsor boards
+463	Imported:
+464	designs ·
+467	Bogey – cannot be checked out
+468	Throwing
+469	Leg {0}{1}
+470	· first to {0}{1}
+471	Leg:
+472	Avg:
+473	Set:
+474	Next match starts soon
+475	– your turn
+476	· locked no.
+477	Locked · no.
+478	Up next
+479	· Set
+480	is free
+481	– reserved by
+482	Double-tap for full screen
+483	Choose players for at least two sides
+484	Choose at least two players
+485	At most 10 sides in one match
+486	Started match
+487	pin, target
+488	, target
+489	, elimination
+490	Nothing to undo
+491	Undid last action
+492	The last shot has been undone
+493	{0} is locked as no. {1}{2}
+494	is locked as no.
+495	– the rest play on
+496	is unlocked
+497	The limit can only be changed when counting up
+498	Changed limit from
+499	The limit is now
+500	Were pins knocked down on the shot?
+501	Skomar can only be finished with a shot that knocks down pins. Without pins the shot does not count, and the turn passes on.
+502	No
+503	Yes, pins knocked down
+504	No pins
+505	The shot does not count – the game must be finished with pins
+506	Recorded
+507	Foul without penalty
+508	{0} −{1} fouls · +{2} to {3}
+509	fouls · +
+510	all others
+511	Foul without penalty
+512	Recorded inning of
+513	{0} has reached the target – the others get their last inning (new break)
+514	has reached the target – the others get their last inning (new break)
+515	Darts 501 – in short
+516	You must hit exactly 0, and the last dart must be a double or bull.
+517	Bust
+518	– the visit is cancelled and the last recorded score stands – if you go below 0, land on 1 or hit 0 without a double.
+519	Bogey numbers (169, 168, 166, 165, 163, 162, 159) cannot be checked out with 3 darts. The shortest possible leg is 9 darts – a nine-darter.
+520	Points board – how it works
+521	Choose team or player at the top (or tap the card), and tap a points button. The score changes instantly on all screens.
+522	Blue buttons add, red ones subtract.
+523	✕ Undo latest points
+524	takes back the last entry – it stays in the history, so nothing disappears.
+525	If a target is set, the team is locked when it is reached (elimination), otherwise the match ends. The buttons can be customized under Settings → Points engine.
+526	Pin billiards – in short
+527	A pin counts 2 points, red (red hits both whites) 4 points. The inning continues until a foul is made or the distance is reached – tap
+528	Both players get the same number of innings. When the player who broke reaches the target, the opponent gets a last inning with a new break. If both reach the target, the match is a draw.
+529	Three reds in a row without pins is a foul – the app warns you when you tap Red for the third time.
+530	Skomar – in short
+531	One shot per turn. Pin 2, king alone 6, red/pale 4, white in pocket 2, all pins in one run 16.
+532	On a foul the points go to the opponent as fouls.
+533	Foul + points
+534	: red knocks down pins after white and cushion, or nudged in.
+535	: 2 fouls + points.
+536	: all other fouls, e.g. red into pins before white, directly into pins, no cushion, touch.
+537	The game can only be finished by knocking down pins, or when the opponent makes the necessary fouls. There is no follow-up shot. In doubles skomar the partners switch automatically.
+538	Excerpt of the DDBU rules via billard.dk.
+539	The window was blocked. Copy the link under Settings.
+540	Save player
+541	Edit player
+542	First name
+543	Last name
+544	Sponsor
+545	PIN (4 digits, optional)
+546	Delete player
+547	Enter at least a first name
+548	PIN must be 4 digits
+549	Created player
+550	Changed player
+551	Player created
+552	Player saved
+568	Added demo players
+569	6 players
+570	Six demo players added
+571	No matches to export
+572	Tournament / event
+573	Players / teams
+574	Reserve the table
+575	Up to two reservations. The first gets the table when the match is over – it is also shown on the big screen.
+576	No reservations
+577	Keypad, Next and fouls
+578	Shot buttons (pin, king, red, pocket)
+579	Points history and bottom buttons
+580	✎ Edit number manually
+581	The lines in the points history
+582	Active player panel
+583	Latest shot on the cards
+584	Show
+585	If you turn off the points buttons, the board fills the whole screen – points can still be given from the remote. Which points buttons exist (e.g. +2 … +16) is chosen under Settings → Points engine.
+586	Keys on the keypad
+587	Each key can be turned off. If you only want Undo shot and Next, untick the rest.
+588	Customize display
+589	Choose what is shown in each module. Changes are saved immediately.
+590	Turn everything on
+591	Type
+592	to add,
+593	to subtract – or a number without a sign (e.g.
+594	) to set the score directly. Press Enter to apply.
+595	Apply
+596	· 🔒 locked
+598	Can't read the number – type e.g. +5, 5- or 40
+599	Edited number manually
+600	now has
+601	The numbers have been corrected
+602	Reset the board
+603	The board has been reset
+604	Minus points / fouls – who made them?
+605	Type minus points, e.g. -6
+606	Manual minus points
+607	and press Enter: the chosen player gets 6 fouls (own points are unchanged), and the opponents get 6 points
+608	(subtracted from their remainder)
+609	fouls
+610	(manual)
+611	from fouls
+612	Manual minus points: {0} −{1}
+613	Manual minus points:
+614	Fouls: {0} made {1}
+615	points to
+616	{0}: {1} fouls · +{2} to {3}
+617	Type a minus number, e.g. -6
+618	Invalid input – type a whole number with a minus in front, e.g. -6
+619	0 points are not recorded
+620	The field is only for minus points – type e.g. -
+621	The number is too large
+622	Undone
+623	Fouls undone
+624	Undo fouls
+625	Tap for logo
+626	Team name
+627	E.g. Team Sanderum
+628	Players on the team
+629	Save team
+630	Edit team
+631	Create players first.
+632	Delete team
+633	Give the team a name
+634	A team must have 2–8 players
+635	Created team
+636	Changed team
+637	Team created
+638	Team saved
+639	No teams yet. Create e.g. Team Sanderum or Team Ebeltoft and choose players and captain.
+640	wins in
+641	· Captain
+642	Deleted team
+643	No club
+644	Win %
+645	Foul balance
+646	Season
+647	All-time
+648	All games
+649	Skomar
+650	Clubs
+651	Tournament:
+652	No finished matches in that period yet.
+653	Showing the latest 400 of
+654	No actions found.
+655	Date/time
+656	Action
+657	Object
+658	Operator access
+659	View only
+660	This device can control points, player and turn. Players, teams and settings are changed on the main computer or with an admin code.
+661	This device can only show the board. Use a remote code to control it.
+662	Admin PIN
+663	Enter the admin PIN to change players, teams, limits and settings.
+664	The link points to BanditBoard Live. The player does not need to be on the club's own network.
+665	Phones can only save changes at the club when BanditBoard Live runs via the server on the club's network (see README).
+666	The QR code could not be loaded – use the link below
+667	No players found.
+668	Connected to BanditBoard Live. What you save is added to the club's board.
+669	Changes are only saved on this phone.
+670	The connection to the club's BanditBoard Live is lost.
+671	Not connected to the club's BanditBoard Live.
+672	Find yourself
+673	Create me as a new player
+674	The player does not exist
+675	Hi
+676	Enter your PIN code to edit your profile.
+677	Tap to take or choose a photo
+678	Sign me up
+679	Sign up
+680	My profile
+681	Not you? Find yourself
+682	Enter at least your first name
+683	Saved on BanditBoard Live
+684	Could not save
+685	Could not save on BanditBoard Live
+686	Player (QR)
+687	Saved on this phone
+689	Darts – 501
+690	Billiards – Pin billiards
+691	Billiards – Points board
+692	Billiards – Skomar
+693	No matches match the filters.
+694	Actions
+695	Edited
+696	Show more (
+697	The big screen shows the match from
+698	Stop showing
+699	Search user, action or name
+700	Search actions

@@ -9,6 +9,7 @@ import { getSiteSettings, getMe, type PublicSettings } from "@/lib/venues";
 import { canOpenBoard, canRunLiveBoard, hasPermission, type UserRole } from "@/lib/roles";
 import { getNavPages } from "@/lib/cms/api";
 import type { NavPage } from "@/lib/cms/schema";
+import { LanguagePicker, useStartI18n } from "@/components/language-picker";
 
 const emptySettings: PublicSettings = {
   facebook: "",
@@ -35,6 +36,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const knownUser = user ?? (isPending && cache.userId ? { id: cache.userId } : null);
 
   const [navPages, setNavPages] = useState<NavPage[]>(cache.nav ?? []);
+  useStartI18n();
 
   useEffect(() => {
     getNavPages()
@@ -115,6 +117,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           ) : !knownUser && !isPending ? (
             <Link to="/opret" className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-primary px-4 font-display text-lg font-bold text-primary-fg">Opret bruger</Link>
           ) : null}
+          <span className="hidden sm:inline-flex"><LanguagePicker compact /></span>
           <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="site-menu" className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl border border-line bg-surface px-3 text-sm font-semibold hover:border-primary">
             <span aria-hidden="true" className="grid gap-1">
               <span className={`block h-0.5 w-5 bg-current transition ${open ? "translate-y-1.5 rotate-45" : ""}`} />
@@ -137,6 +140,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
                   <p className="px-3 text-xs font-semibold uppercase tracking-wider text-muted">{knownUser ? "Din konto" : "Konto"}</p>
                   {extra.map((it) => <Item key={it.label} it={it} cls={`${linkCls(isActive(it))} w-full`} />)}
                   {logout}
+                </div>
+                <div className="grid content-start gap-1 sm:hidden">
+                  <p className="px-3 text-xs font-semibold uppercase tracking-wider text-muted">Sprog</p>
+                  <LanguagePicker />
                 </div>
               </div>
             </div>
@@ -194,6 +201,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 ),
               )}
             </div>
+            <div className="mt-4 max-w-56"><LanguagePicker /></div>
             <p className="mt-4 text-sm text-muted">
               {settings.contactPhone ? <span className="block">{settings.contactPhone}</span> : null}
               {settings.contactEmail ? <span className="block">{settings.contactEmail}</span> : null}

@@ -1,0 +1,344 @@
+1801	Handikapptillägg
+1802	Hcp-index per hål
+1803	Anpassa till banans hcp-index.
+1804	Motorsport och racing
+1805	Motorsport och uthållighet
+1806	Varvtider, placeringar, tidsstraff, drive-through, stop-and-go, DSQ och poängtabell.
+1808	International Sporting Code och grenens reglemente
+1809	Poängtabellen är ett redigerbart exempel – inte ett universellt officiellt poängsystem.
+1810	Banracing
+1812	Rally (tid per etapp)
+1815	Motocross
+1816	Simracing
+1818	Annan
+1819	Maximal racetid
+1820	Tidsvisning
+1821	Tusendelar
+1822	Hundradelar
+1823	Tiondelar
+1824	Straff måste godkännas av domare/administratör
+1825	Ej avtjänad drive-through/stop-and-go ger (sek.)
+1826	Lika tid ger delad placering
+1827	Avsluta automatiskt när alla är i mål/utgått
+1828	Poäng efter placering (exempel)
+1829	Exempel – anpassa till er serie.
+1830	Poäng för snabbaste varv
+1831	Poäng för pole position
+1832	Cykling
+1833	Landsväg, bana, MTB, BMX, cykelcross och tempo: tider, varv, straff och DSQ.
+1835	Landsväg
+1836	Bana
+1837	Mountainbike
+1838	Cykelcross
+1839	Tempolopp
+1840	Straff måste godkännas
+1841	Poäng efter placering
+1842	Friidrott – löpning
+1843	Friidrott och simning
+1844	Sprint, medel- och långdistans, stafett, häck och maraton: banor, sluttider, tjuvstart, DSQ.
+1846	Sprint (100–400 m)
+1847	Medeldistans
+1848	Långdistans/maraton
+1849	Stafett
+1850	Häcklöpning
+1852	Långdistans
+1853	Maraton
+1854	Tjuvstart ger diskvalificering
+1855	Av: första tjuvstarten ger varning, andra ger DSQ.
+1856	Banfördelning
+1857	Friidrott – hopp och kast
+1858	Längd, tresteg, kula, diskus, spjut, slägga – höjd och stav – och mångkamp.
+1859	Mångkamp: poäng anges från World Athletics officiella poängtabeller.
+1860	Längd-/kastgren
+1861	Höjdhopp / stavhopp
+1862	Mångkamp
+1863	Grentyp
+1864	Längd/kast (bästa försök)
+1865	Höjd/stav (ribba)
+1866	Mångkamp (poäng)
+1867	Grentypen avgör resultatberäkningen.
+1868	Antal försök
+1869	Måttenhet
+1870	Meter
+1871	Simning
+1872	Distanser, simsätt, lagkapp, heat, finaler, banor, tider och diskvalificering.
+1875	Simsätt
+1876	Frisim
+1877	Ryggsim
+1878	Bröstsim
+1879	Fjärilsim
+1881	Distans (m)
+1882	Diskvalificeringar måste godkännas
+1883	Avsluta automatiskt när alla är i mål
+1884	Schack
+1885	Vit/svart, 1-0, ½-½, 0-1, tidskontroll med valfri schackklocka, Buchholz och Sonneborn-Berger.
+1886	Klassiskt 90+30
+1887	Snabbschack 15+10
+1888	Blixt 3+2
+1889	Betänketid
+1890	Tillägg per drag
+1891	Använd schackklocka i BanditBoard
+1892	E-sport
+1893	Spel, lag, bäst av N maps/rundor, straffpoäng, diskvalificering och turneringsträd.
+1894	Turneringsarrangören
+1895	Spelets/turneringens regelverk
+1896	E-sportens regler varierar från spel till spel – ställ in dem per turnering.
+1897	Spel
+1898	Bäst av (maps/rundor)
+1899	Poängsättning
+1900	Domare per rond (10-point must)
+1901	Rondlängd
+1902	Paus mellan ronder
+1903	Antal domare
+1904	10-point must (rondens vinnare får 10)
+1905	Max poäng per rond
+1906	Minsta poäng per rond
+1907	Registrera knockdowns
+1908	TKO / domarstopp
+1909	Tekniskt beslut
+1910	Matchen stoppad (inget beslut)
+1911	Domarbeslut (manuellt)
+1912	Tekniska poäng
+1913	Matchtid per rond
+1914	Kampsport
+1915	kontrollera senaste utgåvan och välj regelverk (amatör/professionell)
+1916	Boxning
+1917	Ronder, domarkort (10-point must), knockdowns, varningar, poängavdrag, KO/TKO och beslut.
+1918	IBA / professionella förbund
+1919	Grenens regelverk
+1920	Amatör- och proffsboxning har olika antal ronder och regler.
+1921	Gav upp i hörnan (RTD)
+1922	Amatör 3 × 3 min
+1923	Professionell 12 × 3 min
+1924	3 eller 5 ronder à 5 min, domarkort, KO, TKO, submission och beslut.
+1927	5 × 5 min (titelmatch)
+1929	Ronder, domarkort, knockdowns, varningar och beslut.
+1937	Beslut
+1938	Matchen stoppad
+1939	Shido som ger hansoku-make
+1940	Straff ger poäng till motståndaren
+1941	Vid lika poäng
+1943	Minst straff
+1944	Oavgjort
+1946	Yuko, waza-ari, ippon, poängskillnad och varningar.
+1949	Varning (kategori)
+1950	Poängskillnad
+1951	Hansoku (diskvalificering)
+1952	Domarbeslut (hantei)
+1953	Poäng för yuko
+1954	Poäng för waza-ari
+1955	Poäng för ippon
+1956	Oavgjort / domarbeslut
+1957	Fortsätt till första poäng
+1959	Poäng för slag och sparkar (kropp/huvud, snurrspark), gam-jeom och poängskillnad.
+1962	World Taekwondo använder för närvarande bäst-av-3-ronder. Välj 1 rond per match eller avgör manuellt.
+1963	Slag
+1964	Spark kropp
+1965	Spark huvud
+1966	Snurrspark kropp
+1967	Snurrspark huvud
+1969	Domarstopp (RSC)
+1970	Poäng för slag
+1971	Poäng för spark mot kropp
+1972	Poäng för spark mot huvud
+1973	Poäng för snurrspark mot kropp
+1974	Poäng för snurrspark mot huvud
+1975	Gam-jeom ger poäng till motståndaren
+1976	Poäng per gam-jeom
+1978	Brottning
+1979	1-, 2-, 4- och 5-poängsaktioner, passivitet, teknisk överlägsenhet och fall.
+1981	Fristil och grekisk-romersk har olika gräns för teknisk överlägsenhet.
+1982	1 poäng
+1983	2 poäng
+1984	4 poäng
+1985	5 poäng
+1986	Fall (pin)
+1987	Passivitet/varning
+1988	Fall
+1989	Teknisk överlägsenhet
+1990	Poäng/kriterier
+1991	Fristil
+1992	Grekisk-romersk
+1993	Teknisk överlägsenhet vid poängskillnad
+1994	Varning ger poäng till motståndaren
+1995	Poäng per varning
+1996	Kriterier (sista poäng, största aktion)
+1997	Matchförlopp
+1998	Återöppna matchen
+1999	Endast vid fel – åtgärden loggas
+2000	Starta matchen
+2001	Starta {0}. {1}
+2002	Starta
+2003	Pausa klockan
+2004	Fortsätt klockan
+2005	Slut {0}. {1}
+2006	Slut
+2007	Avsluta matchen
+2008	Särskilda beslut
+2009	Orsak
+2010	Avbryt matchen
+2011	Skjut upp matchen
+2012	Matchen är inte avslutad.
+2013	Matchen är avslutad. Återöppna den först om det finns ett fel.
+2014	Starta matchen först.
+2015	Matchen har redan startat.
+2016	Klockan går redan.
+2017	Klockan står redan still.
+2018	Avsluta den aktuella perioden först.
+2019	Ingen period pågår.
+2020	Välj vinnaren.
+2021	Välj vem som diskvalificeras.
+2022	Avbruten match
+2023	Uppskjuten match
+2024	Inte startad
+2025	Paus
+2026	{0} · paus
+2027	· paus
+2028	{0} måste vara ja/nej.
+2029	måste vara ja/nej.
+2030	{0}: välj ett av alternativen.
+2031	: välj ett av alternativen.
+2032	{0} måste vara text (högst 200 tecken).
+2033	måste vara text (högst 200 tecken).
+2034	{0} får bara innehålla siffror.
+2035	får bara innehålla siffror.
+2036	{0} har för många rader.
+2037	har för många rader.
+2038	{0} måste vara ett tal.
+2039	måste vara ett tal.
+2040	{0} måste vara ett heltal.
+2041	måste vara ett heltal.
+2042	{0} måste vara minst {1}.
+2043	måste vara minst
+2044	{0} får vara högst {1}.
+2045	får vara högst
+2046	Oavgjort är inte tillåtet, men varken förlängning eller straffläggning är påslagen – en oavgjord match kan inte avgöras.
+2047	Tilläggstid kräver matchklocka.
+2048	Matchspel kräver exakt två spelare per match.
+2049	hål.
+2050	Det finns inga händelser än. Lägg till era poängregler innan regelverket används.
+2051	En händelse saknar namn.
+2052	Händelsen "{0}" finns två gånger.
+2053	Händelsen "
+2054	" finns två gånger.
+2055	"{0}": poängvärdet måste vara 0–10000.
+2056	": poängvärdet måste vara 0–10000.
+2057	Poängtabellen ger fler poäng till en lägre placering än till en högre.
+2058	Okänd sport: {0}
+2059	Okänd sport:
+2060	Okänd deltagare.
+2061	Ribba: {0} {1}
+2062	Ribba:
+2063	{0}: försök {1} – {2}
+2064	: försök
+2065	ogiltigt (X)
+2066	Höjd {0} {1}
+2067	Höjd
+2068	Högst {0} försök
+2069	Högst
+2070	försök
+2071	Bästa resultat
+2072	Välj deltagare.
+2073	Mångkamp registreras per gren.
+2074	Sätt ribbhöjden först.
+2075	{0} är ute efter tre rivningar i rad.
+2076	är ute efter tre rivningar i rad.
+2077	{0} har redan klarat {1}.
+2078	har redan klarat
+2079	{0} har använt alla {1} försök.
+2080	har använt alla
+2081	försök.
+2082	Skriv resultatet i {0} (t.ex. 6.45).
+2083	Skriv resultatet i
+2084	(t.ex. 6.45).
+2085	Skriv höjden.
+2086	Ribban får bara höjas.
+2087	Poäng måste vara ett heltal (0–2000) från den officiella poängtabellen.
+2088	Giltigt försök
+2089	Försök
+2090	Resultat ({0})
+2091	Resultat (
+2092	Ogiltigt försök (X)
+2093	Sätt ribbhöjd
+2094	Ribba
+2095	Höjd (m)
+2096	Klarad (O)
+2097	Rivning (X)
+2098	Registrera gren
+2099	Grenar
+2100	Resultat
+2101	Poäng (från officiell tabell)
+2102	1 serie
+2105	Serie {0}/{1}
+2106	Serie
+2107	Lag {0}: {1}
+2108	Lag
+2109	Totalt antal käglor
+2110	Välj spelare.
+2111	har spelat alla serier.
+2112	Spare kräver att käglor fällts i första slaget.
+2113	Antal fällda käglor måste vara 0–10.
+2114	Det står bara {0} käglor.
+2115	Det står bara
+2116	Slag
+2117	Fällda käglor (0–10)
+2120	Ränna (0)
+2121	Rond {0}, domare {1}: {2} {3} – {4} {5}
+2122	Rond
+2123	, domare
+2124	Knockdown – {0} i golvet
+2125	Knockdown –
+2126	i golvet
+2127	Varning – {0}{1}
+2128	Varning –
+2129	Poängavdrag {0} – {1}
+2130	Poängavdrag
+2131	Straff
+2132	{0} förlorar på straff ({1})
+2133	förlorar på straff (
+2134	Matchen stoppad: {0}{1}
+2135	Matchen stoppad:
+2136	– vinnare {0}
+2137	– vinnare
+2138	Oavgjort (enhälligt)
+2139	Oavgjort (split)
+2140	Enhälligt domarbeslut
+2141	Majoritetsbeslut
+2142	Splitbeslut
+2143	Före matchen
+2144	Golden score / extra
+2145	Rond {0} av {1}
+2147	Varn. {0}
+2148	Varn.
+2149	Vinst på poängskillnad
+2150	Diskvalificering (straff)
+2151	Vinst på poäng
+2152	Vinst på minst straff
+2153	Matchen är avgjord.
+2154	Rond måste vara 1–{0}.
+2155	Rond måste vara 1–
+2156	Domare måste vara 1–{0}.
+2157	Domare måste vara 1–
+2158	Poäng per rond måste vara {0}–{1}.
+2159	Poäng per rond måste vara
+2160	10-point must: rondens vinnare måste ha {0}.
+2161	10-point must: rondens vinnare måste ha
+2162	Domare {0} har redan poängsatt rond {1}. Annullera den först.
+2163	Domare
+2164	har redan poängsatt rond
+2165	Välj utövare.
+2166	Saknar domare {0}s poäng för rond {1}.
+2167	Saknar domare
+2168	s poäng för rond
+2169	Oavgjort – fortsätt i golden score tills en utövare gör poäng.
+2170	Välj beslut.
+2171	Domarpoäng för rond
+2172	Domarkort
+2173	Domare nr
+2174	Poäng {0}
+2175	Poäng
+2176	Knockdown (i golvet)
+2177	Händelser
+2178	Varning
+2179	Straff
+2180	Avgör matchen

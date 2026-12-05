@@ -1,0 +1,329 @@
+701	Export action log
+702	All actions are saved permanently and are never deleted automatically.
+703	No tournaments yet. Matches automatically get their name from the Tournaments tab, and can also be edited afterwards.
+704	Standings – players
+705	Standings – teams
+706	History & results
+708	Search player, team or tournament
+709	All tournaments
+710	All tables
+711	All
+712	Always
+713	Today
+714	Yesterday
+715	Week
+716	Month
+717	Choose dates
+718	Reset filters
+719	No.
+720	Player / team
+721	Shots / innings
+722	· best of {0} legs{1} · result in {2}
+723	· result in
+724	· elimination
+725	· edited by {0} {1}
+726	· edited by
+727	Edit match result
+728	Points –
+729	Changed match result
+730	The result has been corrected
+731	Replay ·
+732	Saved:
+733	Wait a moment and try again
+734	Downloaded:
+735	The file could not be saved here
+737	Won
+738	Yes
+739	Match (date)
+740	Points change
+741	Old score
+742	New score
+743	Time
+744	Recorded by
+745	Undo
+746	Fouls (foul shots)
+747	Points history
+748	Search:
+749	– history & results
+750	Printed
+751	Printing is not allowed here
+752	Exported history as PDF
+753	Logos
+754	Backgrounds
+755	Club logo
+756	Sponsor ticker
+757	Ticker background
+758	The media library with logos, sponsors and tickers is loaded from BanditBoard. If it is not shown yet, reload the page.
+759	None selected
+760	System logo – BanditBoard Live
+761	Shown at the top, on TV/big screen, login and mobile. Located in the folder
+762	(or .svg/.webp). The logo is shown exactly as the file is – without cropping or colour changes.
+763	Open the folder on the computer
+764	New sport
+765	Choose club logo, ticker and sponsors from the library. The choice is saved on your account and follows along on TV and phone. Your own sponsor logos can also be added under Settings.
+766	The files are in the folder
+767	Replace system logo
+768	Text from Settings
+769	Clear selection
+770	Empty folder – add images or put them in
+771	No sports in the folder yet.
+772	is not an image
+773	Replaced image
+774	Added image
+775	The image has been replaced
+776	Images added
+777	Visits
+778	total
+779	No visits yet.
+780	→ opp.
+781	No points recorded yet.
+782	is locked – the points cannot be changed
+783	No points to undo
+784	Undid points
+785	{0} on {1} ({2} → {3})
+786	on
+787	Undone {0} – {1} has {2}
+788	Current score
+789	Enter points, e.g. 6 or -6
+790	Enter points – minus goes to the opponents
+791	Manual
+792	· whole numbers only
+793	Undo latest points
+794	Customize points
+795	🔒 Locked as no.
+796	– points cannot be changed
+797	· remaining
+798	Positive points
+799	– the points go to the opponents
+800	subtracts ·
+801	gives points
+802	Points engine – customize points
+803	Choose which buttons are shown in the Points board (and as fixed numbers in Skomager). Tap to turn on/off.
+804	Minus buttons
+805	New value, e.g. 18 or -20
+806	Add button
+807	Reset to default
+810	below 0
+811	1 left
+812	not a double
+816	(darts 501, best of {0} legs{1})
+817	(darts 501, best of
+818	, best of
+819	Recorded visit
+820	{0}{1} · {2} left
+821	· left
+822	Bust –
+823	still stands on
+827	wins the match
+828	🎯 NINE-DARTER! {0} wins the leg
+829	wins the leg
+830	{0} wins leg {1} in {2} darts
+831	wins leg
+832	At most 180 in one visit
+833	cannot be thrown with 3 darts
+834	{0} cannot be checked out with 3 darts – check the number
+835	cannot be checked out with 3 darts – check the number
+836	Checkout on
+837	The last dart must be in a double or bull. How many darts were used?
+838	No – bust
+839	Darts – input
+840	Turn on the methods you want to use at the board. If both inputs are on, you can switch during the match.
+841	Per dart
+842	Single/Double/Triple + number for each dart – gives checkout help dart by dart
+843	Enter the sum of the 3 darts, e.g. 140
+844	Quick buttons
+845	T20, T19, D20, Bull … and 180, 140, 100 …
+846	Bogey –
+847	cannot be checked out with 3 darts
+848	No checkout with
+849	Last
+850	Darts
+851	Starts this leg
+852	● start
+853	This visit:
+854	· set
+856	Dart
+858	End visit
+859	No score
+860	Input
+861	This visit
+862	501 · first to
+863	Remaining
+867	Coming later
+869	Best of 3
+870	Best of 5
+871	None
+872	Active now
+873	Active team
+874	Active player
+875	▶ Start turn
+876	⏮ Previous
+877	⏩ Next turn
+878	· player {0} of {1}
+879	(locked)
+880	Finish or delete the darts in the current visit first
+881	Operator
+882	Resumed the match
+883	▶ The match continues
+884	The match is already in progress
+885	Started a new match from remote
+886	Same players
+887	Set up the first match on the main computer
+888	Remote control
+889	Connecting to BanditBoard Live …
+890	Remote requires the phone to be on the same network as the main computer, and the page to be opened via the server's address.
+891	E.g. OP-4827
+892	Remote code
+893	Connect
+894	Without a code you can still follow along:
+895	open TV view
+896	Remote control is closed on the main computer.
+897	The code does not work (anymore). Ask the administrator for a new code.
+898	Enter the code shown on the main computer under Settings → Remote control.
+899	No active match
+900	Start a new match with the last setup, or set up a match on the main computer.
+901	Set up the first match on the main computer.
+902	▶ Start match
+903	· the match is over
+904	🟢 Active player
+905	⏭ Next player
+906	Match control
+907	▶ New match
+908	🔄 New round
+909	🏁 End match
+910	Remote control requires the BanditBoard Live server. Start it with
+911	Start BanditBoard Live
+912	, then phones and tablets can control the board.
+913	Open
+914	on a phone/tablet and enter the code – or scan the QR code. The main computer is always admin. Devices without a code can only view.
+915	Make new codes
+916	New codes log out all remote devices.
+917	Connected devices (
+918	Active
+919	🔒 Close remote control
+920	🟢 Activate remote control
+921	Can change everything
+922	Points, player and turn
+923	Can only view
+924	· since
+925	Main computer
+926	Not a valid xlsx file
+927	The browser cannot read xlsx – save the file as CSV
+932	The file has no spreadsheet
+935	full name
+936	full name
+937	The file is empty
+938	Wrong columns: found no name column. Columns found: {0}. Expected e.g.: No, First name, Last name, Team.
+939	Wrong columns: found no name column. Columns found:
+940	(none)
+941	No Team column – the players are imported without teams.
+942	Missing name
+943	Invalid number
+944	Missing team
+945	Player number
+946	Player ID
+947	{0} gets {1} player{2} – a team must have 2–8
+948	gets
+949	– a team must have 2–8
+950	{0} empty rows are skipped.
+951	empty rows are skipped.
+952	Old .xls files are not supported – save as .xlsx or CSV
+953	JSON must be a list of players
+954	Import players
+955	Choose a file with the participant list:
+957	No, First name, Last name, Team
+958	(optional: Club, Sponsor, ID, PIN).
+959	📂 Choose file
+960	Download Excel template
+961	Download CSV template
+962	Importing
+963	Choose another file
+964	· {0} new, {1} updated (same ID)
+965	new,
+966	row
+967	has errors – fix the file and choose it again. Nothing is imported until all errors are fixed.
+968	(line
+969	↻ Updated
+970	Imported players
+971	{0} players, {1} teams from {2}
+972	players,
+973	teams from
+974	players imported
+975	new)
+976	No
+978	Team 1
+982	Team 2
+985	in progress
+986	The file is not a BanditBoard tournament
+987	Opened tournament
+988	{0} (saved {1})
+989	(saved
+990	The tournament "
+991	" is opened
+992	Tournament profile
+993	Save the whole tournament – players, teams, IDs, points, rounds, table, active player/team and match status – and continue later.
+994	💾 Save tournament
+995	📂 Open from file
+996	Saved on the computer
+997	players ·
+998	teams · match:
+999	No saved tournaments yet.
+1000	⏸ The match is paused – tap ▶ Resume
+1001	The panels are in their default position
+1002	Hidden module
+1003	Hidden. Turn it on again under Customize.
+1004	3 reds in a row without pins is a foul – tap End of inning
+1005	Set limit
+1006	Players at or above the limit
+1007	are locked immediately
+1008	has won
+1009	Type a number after the minus, e.g. −6
+1010	Type a number first
+1011	Enter a name
+1012	Big screen and overlay are updated
+1013	End the match now? Most points wins.
+1014	End and find winner
+1015	End the match without a winner?
+1016	End match
+1017	Aborted match
+1018	now has the table
+1019	Delete {0}?
+1020	Deleted player
+1021	Player deleted
+1022	Chose scoreboard design
+1023	Chose sponsor board
+1024	(copy)
+1025	Delete the design "{0}"?
+1026	Delete the design "
+1027	Deleted design
+1028	Give the design a name
+1029	Edited design
+1030	Created design
+1031	The design has been saved
+1032	Delete the sponsor board "{0}"?
+1033	Delete the sponsor board "
+1034	Deleted sponsor board
+1035	Give the sponsor board a name
+1036	Edited sponsor board
+1037	Created sponsor board
+1038	sponsors)
+1039	The sponsor board has been saved
+1040	There are no custom designs or sponsor boards yet
+1041	At most 4 teams per match
+1042	End the match on the table before deleting it
+1043	Delete the match {0}?
+1044	Delete the match
+1047	Enter at least one score
+1048	Entered result
+1049	The result has been saved
+1050	Removed result
+1051	Locked placing
+1052	Use the link as a browser source in Streamlabs OBS (1920×1080), or scan the QR code with a TV/tablet. The overview updates live.
+1053	Removed sponsor logo
+1054	Reset the whole board? All points, fouls and innings are set back to the start (
+1055	Reset board
+1056	Added table
+1057	has been created
+1058	End the match on the table first
+1059	Remove {0}?
+1060	Remove table

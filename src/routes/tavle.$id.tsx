@@ -4,6 +4,7 @@ import { fetchMatch, type MatchView } from "@/lib/sports/api";
 import { sportById } from "@/lib/sports/engine";
 import { ClockView, ScoreView } from "@/components/sports/match-ui";
 import { markActive, pollAllowed } from "@/lib/idle";
+import { useStartI18n } from "@/components/language-picker";
 
 type Search = { obs?: number; k?: string };
 
@@ -18,6 +19,7 @@ function LiveBoard() {
   const { obs, k } = Route.useSearch();
   const [m, setM] = useState<MatchView | null>(null);
   const [err, setErr] = useState("");
+  useStartI18n();
   useEffect(() => {
     let stop = false;
     let lastSig = "";

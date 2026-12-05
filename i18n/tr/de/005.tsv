@@ -1,0 +1,354 @@
+1421	Übliche Praxis in Ligen und Vereinen, z. B. 3-1-0 Punkte für Sieg, Unentschieden und Niederlage. Keine offizielle Spielregel.
+1422	Eure eigenen
+1423	Skomager und eigene Sportarten haben keine gemeinsamen Regeln. Ihr bestimmt Ereignisse, Bonus- und Minuspunkte selbst.
+1424	Platzierung
+1425	Bei Punktgleichheit wählt das Turnier die Reihenfolge, z. B. Punkte → direkter Vergleich → Tordifferenz.
+1426	Verleih
+1427	Die Tafel an Kneipe oder Verein verleihen
+1428	Gast
+1429	Neue Konten starten als Gast und können Turnier, Rangliste und Verlauf sehen.
+1430	Rolle
+1431	Im Admin-Bereich suchst du sie heraus und gibst ihnen eine Rolle, z. B. Benutzer oder Scoreboard-Admin.
+1432	Eigene Tafel
+1433	Sie melden sich mit ihrem eigenen Konto an und nutzen nur ihre eigene Tafel.
+1434	Fragen
+1435	Gut zu wissen
+1436	Sind die Regeln offiziell?
+1437	Jede Regel ist als offiziell, übliche Praxis oder BanditBoard-Funktion gekennzeichnet. Die Standardwerte folgen der genannten Regelquelle, aber Verbände und Turniere können eigene Ausgaben haben — prüfe immer die gültige Ausgabe und passe die Regeln vor dem Spiel an.
+1438	Können wir unsere eigenen Kneipenregeln nutzen?
+1439	Ja. Skomager und „Eigene Sportart“ haben keine gemeinsamen offiziellen Regeln — ihr legt Ereignisse, Bonus- und Minuspunkte selbst an. Beispiele wie „Kegel“ und „Foul“ sind nur Vorschläge, die geändert werden können.
+1440	Müssen wir etwas installieren?
+1441	Nein. BanditBoard Live läuft im Browser auf Handy, Tablet, Computer und TV. Auf dem Handy kann die Seite als App auf den Startbildschirm gelegt werden.
+1442	Kann die Kneipe die Tafel ausleihen?
+1443	Ja. Ein Administrator legt die Kneipe oder den Verein mit E-Mail und Ansprechpartner an und vergibt eine Rolle. Sie melden sich an und nutzen nur ihre eigene Tafel.
+1444	Zum Bearbeiten der Website ist ein Login mit einem echten Administratorkonto nötig.
+1446	Wartet auf Freigabe
+1447	Freigegeben
+1448	Abgelehnt
+1449	Vorübergehend deaktiviert
+1450	Deaktiviert
+1451	Benutzer
+1452	Scoreboard-Admin
+1453	Scoreboard verwalten
+1454	Administrator-Manager
+1455	Einstellungen verwalten
+1456	Vermietung
+1457	Nur öffentliche Ansicht. Kein Scoreboard.
+1458	Eigene Tafel und eigene Funktionen. Keine Verwaltung.
+1459	Live-Scoreboard betreiben: Punkte, Spieler, Timer, Spiele und Fernbedienung.
+1460	Alles, was Scoreboard-Admin kann, plus Turniere, Spieler und Import.
+1461	Benutzer, Kneipen, Einstellungen und Scoreboard. Keine anderen Manager.
+1462	Voller Zugang, auch zu anderen Administratoren und Managern.
+1463	Das Ergebnis muss freigegeben werden
+1464	Das Spiel wird als vorläufig markiert, bis eine Turnierleitung das Ergebnis freigibt.
+1465	Automatische Rangliste aktivieren
+1466	Live-Aktualisierung aktivieren
+1467	Die Live-Seite lädt neue Ereignisse automatisch.
+1468	Anzeige auf Großbild
+1469	Einfach
+1470	Detaillierte TV-Ansicht
+1471	Ereignisprotokoll auf der Tafel zeigen
+1472	OBS-Overlay aktivieren
+1473	Overlay-Stil
+1474	Scoreleiste oben
+1475	Box in der Ecke
+1476	Ganze Tafel (1920×1080)
+1477	Uhr/Phase im Overlay zeigen
+1478	Punkte für Sieg
+1479	Punkte für Unentschieden
+1480	Punkte für Niederlage
+1481	Platzierung bei Punktgleichheit
+1482	Punkte → Tordifferenz → erzielte Tore → direkter Vergleich
+1483	Punkte → direkter Vergleich → Tordifferenz → erzielte Tore
+1484	Punkte → Anzahl Siege → Tordifferenz → erzielte
+1486	Punkte → Siege → Satzquotient → Punktquotient → direkter Vergleich
+1488	Punkte → direkter Vergleich → Satzquotient
+1489	Punkte → Leg-/Frame-Differenz → gewonnene → direkter Vergleich
+1491	Punkte → direkter Vergleich → Differenz
+1493	Punkte → Buchholz → Sonneborn-Berger → Siege
+1495	Punkte → Sonneborn-Berger → Buchholz → direkter Vergleich
+1497	Punkte → direkter Vergleich → Siege
+1499	Punkte → Siege → Podestplätze → bestes Ergebnis
+1501	Punkte → bestes Einzelergebnis
+1502	Spieluhr aktivieren
+1503	Ohne Spieluhr werden Ereignisse ohne Minute erfasst, und Zeitstrafen können nicht heruntergezählt werden.
+1504	Anzahl {0}
+1505	Anzahl
+1506	Länge pro {0} (Minuten)
+1507	Länge pro
+1508	(Minuten)
+1509	Pausenlänge
+1510	Die Uhr zählt
+1511	Hoch (0 → Ende)
+1512	Runter (Restzeit)
+1513	Nachspielzeit aktivieren
+1514	Verlängerung aktivieren
+1515	Ohne Verlängerung müssen unentschiedene K.-o.-Spiele anders entschieden werden.
+1516	Anzahl Perioden in der Verlängerung
+1517	Länge pro Verlängerungsperiode
+1518	Elfmeterschießen aktivieren
+1519	Das Spiel darf unentschieden enden
+1520	Ist ein Unentschieden nicht erlaubt, müssen Verlängerung oder Elfmeterschießen eingeschaltet sein.
+1521	Das Spiel kann vorzeitig beendet werden
+1522	Das Spiel hat einen Schiedsrichter/Spielleiter
+1523	Tor
+1524	Elfmetertor
+1525	Eigentor
+1526	Eigentor
+1527	Elfmeter gegeben
+1528	Elfmeter verschossen
+1529	Elfmeter gehalten
+1530	Elfmeter wird wiederholt
+1531	Freistoß
+1532	Indirekter Freistoß
+1533	Eckstoß
+1534	Abstoß
+1535	Einwurf
+1536	Verlängerung
+1537	Elfmeterschießen
+1538	Laws of the Game
+1539	2025/26 (neueste Ausgabe prüfen)
+1540	Die Spielregeln folgen dem IFAB. Ligapunkte (3-1-0) und Tie-Break sind Turnierregeln, keine IFAB-Regeln.
+1541	Kegel (Beispiel)
+1542	Beispiel – ändere Name und Wert für eure eigenen Regeln
+1543	Foul (Beispiel)
+1544	Beispiel für Minuspunkte: Die Punkte gehen an die Gegner
+1545	Fußball
+1546	Ballsport und Mannschaftssport
+1547	Tore
+1548	Tore, Spieluhr, Halbzeiten, Nachspielzeit, Karten, Elfmeter und Elfmeterschießen.
+1549	11er · 2 × 45 min
+1550	7er · 2 × 25 min
+1551	5er · 2 × 20 min
+1552	Lokales Turnier · 2 × 20 min
+1553	K.-o. · Verlängerung + Elfmeter
+1554	Spieler pro Team auf dem Platz
+1555	Auswechslungen aktivieren
+1556	Das IFAB erlaubt in vielen Wettbewerben bis zu fünf – das Turnier entscheidet.
+1557	Gelbe und rote Karten aktivieren
+1558	Die zweite gelbe Karte bedeutet Platzverweis
+1559	Karten für Trainer/Teamoffizielle
+1560	Elfmeter aktivieren
+1561	Freistöße, Ecken, Einwürfe usw. zeigen
+1562	In einem einfachen Turnier nicht nötig.
+1563	Futsal
+1564	Hallenfußball: 2 × 20 min effektive Spielzeit, fliegende Wechsel, Auszeiten.
+1566	neueste Ausgabe prüfen
+1567	Auszeiten pro Team
+1568	Freistöße, Ecken usw. zeigen
+1569	Handball
+1570	Tore, 2 × 30 min, Auszeiten, 2-Minuten-Strafen, rote Karten und 7-Meter.
+1572	Anzahl der Auszeiten und Verlängerung hängen von den Turnierregeln ab.
+1573	7-Meter-Tor
+1574	7-Meter gegeben
+1575	7-Meter verworfen
+1576	Auswechslungen aktivieren (Protokoll)
+1577	Wechsel sind im Handball frei – einschalten, um sie zu protokollieren.
+1578	Team-Auszeiten pro Team im Spiel
+1579	Verwarnungen und rote Karten aktivieren
+1580	Dauer der Zeitstrafe
+1581	Anzahl Zeitstrafen bis zur Disqualifikation
+1582	Basketball
+1583	1-, 2- und 3-Punkte, 4 Viertel, Verlängerung, Spieler- und Teamfouls, Freiwürfe und Auszeiten.
+1585	2024 (neueste Ausgabe prüfen)
+1586	Die NBA nutzt andere Viertellängen und Foulgrenzen – stelle das Regelwerk entsprechend ein.
+1587	Freiwurf (1)
+1588	Freiwurf verfehlt
+1589	Verlängerung
+1590	Punkte für Freiwurf
+1591	Punkte für Korb innerhalb der 3-Punkte-Linie
+1592	Punkte für 3-Punkte-Wurf
+1593	Auszeiten pro Halbzeit (2. Halbzeit)
+1594	FIBA: 2 in der ersten Halbzeit, 3 in der zweiten, 1 pro Verlängerung.
+1595	Persönliche Fouls, bevor ein Spieler das Feld verlassen muss
+1596	Teamfouls pro Viertel vor Freiwürfen (Bonus)
+1597	Eishockey
+1598	3 × 20 min, kleine/große Strafen und Powerplay, Verlängerung und Penaltyschießen.
+1600	Das Punktesystem 3-2-1-0 ist eine Turnierregel (IIHF-Standard).
+1601	Penalty gegeben
+1602	Penaltyschießen
+1603	Spieler auf dem Eis (inkl. Torhüter)
+1604	Kleine Strafe
+1605	Große Strafe
+1606	Disziplinarstrafe
+1607	Sonderpunkte nach Verlängerung/Penaltyschießen
+1608	Punkte für Sieg nach Verlängerung/Penaltyschießen
+1609	Punkte für Niederlage nach Verlängerung/Penaltyschießen
+1610	Rugby (Union)
+1611	Versuch, Erhöhung, Straftritt und Dropgoal, Sin Bin, rote Karten und Bonuspunkte.
+1614	Bonuspunkte (4 Versuche / Niederlage mit höchstens 7) sind eine Turnierregel.
+1615	Versuch (Try)
+1616	Erhöhung
+1617	Straftritt
+1618	Dropgoal
+1619	Strafversuch
+1622	Spieler pro Team
+1623	Punkte für Versuch
+1624	Punkte für Erhöhung
+1625	Punkte für Straftritt
+1626	Punkte für Dropgoal
+1627	Punkte für Strafversuch
+1628	Zeitstrafe bei gelber Karte (Sin Bin)
+1629	Rote Karte kann nach 20 min ersetzt werden (Testregel)
+1630	Wird in einigen Turnieren genutzt – prüft euer Regelwerk.
+1631	Scrum und Gasse zeigen
+1632	Bonuspunkt für viele Versuche
+1633	Anzahl Versuche für Bonuspunkt
+1634	Bonuspunkt für knappe Niederlage
+1635	Volleyball
+1636	Sätze
+1637	Rally-Point bis 25, Entscheidungssatz bis 15, Best of 5, Auszeiten und Aufschlag.
+1639	2025–2028 (neueste Ausgabe prüfen)
+1640	Best of 5 Sätze
+1641	Best of 3 Sätze (lokal)
+1642	Punkte für einen Satzgewinn
+1643	Ein Satz wird gewonnen mit mindestens
+1644	Sätze zum Spielgewinn
+1645	Die Anzahl der Sätze bestimmt, wann das Spiel vorbei ist.
+1646	Punkte im Entscheidungssatz
+1647	Auszeiten pro Team pro Satz
+1648	Der Aufschlag geht an den, der den Ballwechsel gewonnen hat
+1649	Aufschlaginformationen zeigen
+1650	Punkte nach Satzergebnis (3-2 ergibt 2-1)
+1651	Punkte für Sieg 3-2
+1652	Punkte für Niederlage 2-3
+1653	Beachvolleyball
+1654	2 gegen 2, Sätze bis 21, Entscheidungssatz bis 15, Best of 3.
+1656	Tennis
+1657	Rückschlagsportarten
+1658	15-30-40, Vorteil oder No-Ad, Spiele, Sätze, Tiebreak und Entscheidungssatz. Einzel oder Doppel.
+1659	Der Entscheidungssatz variiert: normaler Tiebreak, 10-Punkte-Match-Tiebreak oder Vorteilssatz – wähle nach Turnier.
+1660	Best of 3 Sätze
+1661	Match-Tiebreak im 3. Satz
+1662	Disziplin
+1663	Einzel
+1664	Doppel
+1665	Spiele für einen Satzgewinn
+1666	No-Ad (entscheidender Punkt bei 40-40)
+1667	Tiebreak aktivieren
+1668	Tiebreak bei
+1669	Punkte im Tiebreak
+1670	Entscheidungssatz
+1671	Normaler Satz mit Tiebreak
+1672	Match-Tiebreak
+1673	Vorteilssatz (kein Tiebreak)
+1674	Punkte im Match-Tiebreak
+1675	Padel
+1676	Doppel, Tenniszählung, Tiebreak und optionaler Golden Point.
+1678	Golden Point bei 40-40
+1679	Vorteilssatz
+1680	Badminton
+1681	Rally-Point bis 21, mit 2 gewinnen, Obergrenze 30, Best of 3. Einzel und Doppel.
+1682	Mixed
+1683	Punkteobergrenze
+1684	Tischtennis
+1685	Sätze bis 11, mit 2 gewinnen, Aufschlagwechsel alle 2 Punkte, Best of 5 oder 7.
+1686	Aufschlagwechsel nach Anzahl Punkte
+1687	Auszeiten pro Team im Spiel
+1688	Squash
+1689	Punkt bei jedem Ballwechsel bis 11, mit 2 gewinnen, Best of 5 Spiele.
+1691	Punkte für einen Spielgewinn
+1692	Ein Spiel wird gewonnen mit mindestens
+1693	Spiele für den Matchgewinn
+1694	Darts (301 / 501)
+1695	Darts, Billard und Kneipenspiele
+1696	Restpunkte, Bust, Double-in/-out, Checkout-Hilfe, Legs und Sets.
+1699	Anzahl Legs/Sets und Finish-Regel bestimmt das Turnier.
+1700	501 Double-out
+1701	701 (Teams)
+1702	501 Straight-out (Kneipe)
+1703	Startpunktzahl
+1704	Start (in)
+1705	Finish (out)
+1706	Double-out (Bull zählt als Double)
+1707	Master-out (Double oder Triple)
+1708	Straight-out
+1709	Die Finish-Regel entscheidet, ob ein Checkout gültig ist.
+1710	Legs zum Gewinn (Set oder Spiel)
+1711	In Sets spielen
+1712	Sets zum Spielgewinn
+1713	Abwechselnder Beginner in jedem Leg
+1714	Bei max. Runden gewinnt der niedrigste Rest.
+1715	Wurfreihenfolge prüfen
+1716	Checkout-Vorschläge zeigen
+1717	Darts – Cricket
+1718	15–20 und Bull schließen, auf offenen Zahlen punkten. Standard oder No-Score.
+1719	Cricket (Spielvariante)
+1720	lokale Regeln variieren
+1721	Cricket ist keine standardisierte Turnierdisziplin – die Regeln werden lokal vereinbart.
+1722	Variante
+1723	Standard (mit Punkten)
+1724	No-Score (nur schließen)
+1725	Legs zum Gewinn
+1726	Pool – 8-Ball
+1727	Racks, zuerst bis N, Break-Regel, Fouls und Ball in Hand.
+1729	Kneipenregeln (Blackball/englisches 8-Ball) weichen ab – stelle das Regelwerk ein.
+1730	Racks zum Gewinn (Race to)
+1731	Bestimmt, wann das Spiel vorbei ist.
+1732	Wer bricht an
+1733	Abwechselnd
+1734	Der Gewinner des Racks
+1735	Der Verlierer des Racks
+1736	Ball in Hand nach Foul
+1737	Drei Fouls hintereinander verlieren das Rack
+1738	Pool – 9-Ball
+1739	Racks, zuerst bis N, drei Fouls hintereinander, Golden Break.
+1740	Pool – 10-Ball
+1741	Call Shot, Racks, zuerst bis N.
+1742	Snooker
+1743	Punkte pro Kugel, richtige Reihenfolge, Fouls 4–7, Break und Frames.
+1744	15 Rote
+1745	6-Rote-Snooker
+1746	10 Rote
+1747	Anzahl Rote
+1748	Frames zum Gewinn
+1749	Mindeststrafpunkte bei Foul
+1750	Reihenfolge der Kugeln prüfen
+1751	Schwarz wird bei Gleichstand neu aufgesetzt
+1752	Skomager
+1753	Eure eigenen Punkteregeln: Kegel, Kugeln, Kombinationen, Bonus- und Minuspunkte.
+1754	Lokale Regeln
+1755	Keine offizielle Regelquelle
+1756	Skomager hat keine gemeinsamen offiziellen Regeln. Die Ereignisse (z. B. Kegel und Fouls) legt ihr selbst an, und sie werden nicht mit Pool vermischt.
+1757	Sieger
+1758	Höchster Stand
+1759	Niedrigster Stand
+1760	Negativen Stand erlauben
+1761	Bei Minuspunkten verliert der Ausführende ebenfalls die Punkte
+1762	Aus: Nur die Gegner bekommen die Punkte. An: Dem Ausführenden wird zusätzlich abgezogen.
+1763	Automatisch beenden, wenn das Ziel erreicht ist
+1764	Ranglistenpunkte nach Platzierung
+1765	Quiz
+1766	Denksport und E-Sport
+1767	Teams, Runden, Punkte pro Antwort, Bonus- und Minuspunkte, Gesamtrangliste.
+1768	Typ
+1769	Anzahl Runden
+1770	Punkte für richtige Antwort
+1771	Zeitlimit nutzen (Uhr)
+1772	Nach der letzten Runde automatisch beenden
+1773	Eigene Sportart
+1774	Benutzerdefiniert
+1775	Baue ein Regelwerk von Grund auf mit eigenen Punkten, Strafen und Zeitlimits.
+1776	Euer eigenes Regelwerk
+1777	Bei Punkten für den Gegner verliert der Ausführende ebenfalls die Punkte
+1778	Spieluhr nutzen
+1779	Bowling
+1780	Bowling und Golf
+1781	10 Frames, Strike und Spare mit Bonus, 10. Frame, Serien, Handicap und Teamergebnis.
+1784	Anzahl Serien
+1785	Handicap aktivieren
+1786	Handicap pro Serie wird pro Teilnehmer angegeben.
+1787	Teamergebnisse zeigen
+1788	Golf
+1789	Zählspiel, Stableford und Lochspiel, Par pro Loch, Handicap mit Vorgabeverteilung und Strafschläge.
+1790	2023 (neueste Ausgabe prüfen)
+1791	Gib Par und Vorgabeverteilung des Platzes ein.
+1792	Zählspiel
+1793	Stableford
+1794	Lochspiel
+1795	Spielform
+1796	Lochspiel (2 Spieler)
+1797	Die Spielform bestimmt die gesamte Ergebnisberechnung.
+1798	Anzahl Löcher
+1799	Par pro Loch
+1800	An die Scorekarte des Platzes anpassen.

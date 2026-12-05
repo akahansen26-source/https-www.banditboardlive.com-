@@ -1,0 +1,299 @@
+2561	Kampen har {0} perioder. Slå på «kan avsluttes før tiden», eller bruk «Avbryt kampen».
+2563	perioder. Slå på «kan avsluttes før tiden», eller bruk «Avbryt kampen».
+2564	Spiller (valgfri)
+2566	Til trener/lagleder
+2569	min utvisning
+2570	Utvisning
+2573	Usportslig
+2574	Diskvalifiserende
+2576	Inn
+2577	Tilleggstid
+2578	Minutter
+2579	Straffesparkkonkurranse
+2581	Sett {0} til {1} ({2}-{3}, tiebreak {4}-{5})
+2583	Sett {0}{1}
+2585	Velg hvem som vant poenget.
+2586	Kampen er ikke avgjort ennå.
+2589	Semifinale
+2590	Kvartfinale
+2591	Runde med {0} kamper
+2594	Rollen din har ikke rettighet til å {0}.
+2595	Rollen din har ikke rettighet til å
+2596	Ukjent idrett.
+2598	Regelsettet finnes ikke, eller du har ikke tilgang.
+2599	endre idrettsregler
+2602	Du kan bare endre dine egne regelsett.
+2603	Regelsettet tilhører en annen idrett.
+2604	Lagrede regelsett ({0})
+2605	Lagrede regelsett (
+2606	{0} · versjon {1}{2}
+2607	· versjon
+2608	· publisert
+2609	Du kan bare arkivere dine egne regelsett.
+2610	Arkiverte regelsett
+2612	Regelsettet har ingen lagret versjon.
+2613	Kampen finnes ikke.
+2614	Kampen er ikke offentlig.
+2615	opprette kamper
+2616	{0} krever minst {1} deltakere.
+2617	krever minst
+2618	spilles mellom to deltakere/lag.
+2619	Hullspill krever nøyaktig to spillere.
+2620	Opprettet kamp ({0})
+2621	Opprettet kamp (
+2622	Du har ikke rettighet til å registrere hendelser i denne kampen.
+2623	Kampen venter på at deltakerne er funnet i tidligere runder.
+2624	Bare en turneringsleder/dommer med rettighet til å godkjenne resultater kan ta denne avgjørelsen.
+2625	Avgjørelse: {0}
+2626	Avgjørelse:
+2627	Kampavgjørelse ({0})
+2628	Kampavgjørelse (
+2630	Venter
+2631	Du har ikke rettighet til å rette i denne kampen.
+2632	Hendelsen finnes ikke.
+2633	Hendelsen er allerede annullert.
+2634	Skriv hvorfor hendelsen annulleres.
+2635	Kampen er avsluttet. Bare en turneringsleder kan rette resultatet.
+2636	Kan ikke annulleres: hendelse #{0} bygger på den ({1}) Annuller de senere hendelsene først.
+2637	Kan ikke annulleres: hendelse #
+2639	) Annuller de senere hendelsene først.
+2640	Annullerte hendelse #{0} ({1})
+2641	Annullerte hendelse #
+2642	Rettet score
+2643	Du har ikke rettighet til å godkjenne resultater.
+2644	Bare avsluttede kamper kan godkjennes.
+2645	Godkjente resultat
+2646	Bare eieren kan se resultathistorikken.
+2647	Du har ikke rettighet til å slette kamper.
+2648	Kampen hører til en turnering. Slett turneringen i stedet.
+2649	Slettet kamp
+2650	opprette turneringer
+2651	{0} støtter ikke dette turneringsformatet.
+2652	støtter ikke dette turneringsformatet.
+2653	En turnering krever minst to deltakere.
+2654	{0} – runde 1
+2655	– runde 1
+2656	Runde 1
+2657	Konkurranse
+2658	Gruppe {0}
+2659	Gruppe
+2660	Opprettet turnering ({0})
+2661	Opprettet turnering (
+2662	{0} · {1} · {2} deltakere · {3} kamper · {4}
+2663	deltakere ·
+2664	kamper ·
+2665	Turneringen finnes ikke.
+2667	Du kan bare endre dine egne turneringer.
+2668	Runder brukes bare i feltkonkurranser.
+2669	{0} – runde {1}
+2670	– runde
+2671	Runde {0}
+2672	Runde
+2673	slette turneringer
+2674	Du kan bare slette dine egne turneringer.
+2675	Arkiverte turnering
+2676	Grunninnstillinger
+2678	Poengsystem
+2679	Regler og straffer
+2680	Tid og kampforløp
+2681	Deltakere og lag
+2686	Avanserte innstillinger
+2687	Teknisk hjelp
+2689	Resultat/poeng
+2693	Feilrapport
+2695	Annet
+2697	Under behandling
+2698	Venter på bruker
+2699	Løst
+2700	Lukket
+2704	For mange henvendelser. Prøv igjen om en time.
+2705	Vedlegget må være et bilde (JPG, PNG, WEBP) eller en PDF under 600 KB.
+2706	Meldingen kunne ikke sendes.
+2707	Fyll ut navn, e-post, emne og en melding på minst 8 tegn.
+2708	Velg en kategori.
+2710	Opprettet supportsak
+2712	Bare support kan se alle saker.
+2715	Bare support kan se medarbeidere.
+2716	Saksnummeret finnes ikke.
+2717	Du kan ikke se den saken.
+2719	Skriv et svar.
+2720	Du kan ikke svare på den saken.
+2721	Bare support kan skrive interne notater.
+2722	Bare support kan oppdatere saken.
+2723	Medarbeideren ble ikke funnet.
+2724	Tildelte supportsak
+2725	Logg inn.
+2726	Bare den som administrerer scoreboardet, kan rette turneringen.
+2727	Du kan ikke slette turneringsdata.
+2728	Skriv navnet ditt.
+2730	Skriv hva kampen het.
+2731	Skriv en gyldig e-post.
+2733	«{0}» ser ikke ut som en lenke. Skriv f.eks. facebook.com/deresside
+2734	» ser ikke ut som en lenke. Skriv f.eks. facebook.com/deresside
+2736	Bare en administrator kan se loggen.
+2737	Skriv passordet ditt.
+2739	E-postadressen ser feil ut.
+2740	Live scoreboard for biljard, dart og over 35 idretter. Kjør klubbkvelden, turneringen og storskjermen fra én konto.
+2741	Admin kunne ikke åpnes.
+2742	Kun administrator
+2743	Bare en administrator kan bruke denne siden.
+2744	Tilbake til kontoen
+2745	Brukeren kunne ikke opprettes.
+2746	Passordet er kopiert.
+2747	Marker passordet og kopier det selv.
+2748	Puber og klubber
+2749	Søk opp en bruker og velg rollen. Gjester kan ikke åpne scoreboardet.
+2750	Du kan det rollen din gir tilgang til.
+2752	Pub, klubb eller sted
+2753	Hjørnepuben
+2755	E-post
+2757	Telefon
+2758	Adresse
+2760	Sted
+2762	Lånt ut til klubbkveld, hentes fredag…
+2763	Passord — la feltet stå tomt, så lages det automatisk
+2765	Oppretter…
+2766	Opprett bruker og passord
+2767	kan logge inn med
+2768	Kopier passord
+2772	Navn eller e-post, f.eks. bror
+2773	Ingen adresse ennå
+2774	· STENGT
+2775	{0} er nå {1}.
+2776	er nå
+2778	er godkjent.
+2779	Godkjenn
+2782	Lukk
+2784	Nytt passord til {0}: {1}
+2785	Nytt passord til
+2786	Nytt passord
+2787	Steng tilgang
+2788	Åpne tilgang
+2789	Slette {0}? Tavlen deres slettes også.
+2791	? Tavlen deres slettes også.
+2792	Opplysningene er lagret.
+2793	Ingen brukere samsvarer med søket.
+2794	Logg
+2795	Ingen handlinger ennå.
+2796	Bunnteksten er oppdatert.
+2797	Sett inn lenker til sidene deres – https:// legges til automatisk. Ikonene vises alltid nederst — de blir klikkbare når det står en lenke.
+2798	Telefon i bunnteksten
+2799	E-post i bunnteksten
+2800	Lagre bunntekst
+2801	Navn
+2802	Lagrer…
+2803	Lagre endringer
+2804	DATABASE_URL mangler på live-siden. I Vercel må variabelen hete DATABASE_URL, gjelde for Production og starte med postgresql://. Lagre, og trykk Redeploy på den nyeste publiseringen.
+2805	Kunne ikke lagre.
+2806	Spillerlenken er ugyldig.
+2807	OBS-lenken er ugyldig.
+2808	Ugyldig innhold.
+2809	Ikke funnet
+2811	Se kamper, turneringsplan, rangering og historikk. Det samme som på nettsiden, samlet på telefonen.
+2813	Logg inn én gang. Tavlen, spillerne og innstillingene følger med på telefon, TV og datamaskin.
+2814	Scoreboard og fjernkontroll
+2815	Har du tilgang til tavlen, kan du kjøre kampen og styre den fra telefonen mens storskjermen viser resultatet.
+2817	Finn deg selv, registrer deg via klubbens lenke, og se plassen din. En gjest kan se det offentlige, men ikke styre tavlen.
+2818	Skriv til BanditBoard Live fra appen, og følg svaret på saken din.
+2820	Den nyeste versjonen er hentet. Lukk appen helt, og åpne den igjen.
+2822	Appen er BanditBoard Live, lagt på hjemskjermen. Den bruker samme konto og samme tavle som nettsiden. Google Play og App Store kommer senere. Inntil da henter du appen her.
+2823	Appen er installert
+2824	Last ned app
+2826	Oppdater app
+2827	Dette kan appen
+2828	Slik henter du appen
+2829	Åpne banditboardlive.com i Safari.
+2830	Trykk på del-knappen.
+2831	Velg Legg til på Hjem-skjerm.
+2832	Trykk Legg til. Ikonet heter BanditBoard.
+2834	Åpne banditboardlive.com i Chrome.
+2835	Trykk Last ned app her hvis knappen vises.
+2836	Ellers åpne menyen og velg Installer app eller Legg til på startskjermen.
+2837	Oppdater app henter den nyeste versjonen fra nettsiden. Ser noe fortsatt gammelt ut, lukk appen helt og åpne den fra ikonet igjen.
+2838	På telefonen kan du
+2839	hente appen
+2840	og legge BanditBoard Live på hjemskjermen.
+2842	Åpne scoreboard
+2846	Live · Demo
+2847	Hjemme
+2848	Borte
+2850	på nettet
+2851	Illustrasjon — kamp og resultat er fiktive.
+2852	Rediger nettside · BanditBoard Live
+2854	Laster…
+2855	Sjekker tilgang…
+2856	Ingen tilgang
+2857	Bare administratorer med rettighet til nettsidens innhold kan redigere sider.
+2858	Noe gikk galt.
+2859	Siden er publisert.
+2860	Endringene er lagret.
+2861	Slette siden «{0}»? Det kan ikke angres.
+2862	Slette siden «
+2863	»? Det kan ikke angres.
+2865	Menyens rekkefølge er lagret.
+2866	Administrasjon
+2867	Opprett sider, bygg dem opp av seksjoner, last opp bilder, og velg hva som vises i menyen. Siden med adressen
+2868	vises som ekstra seksjoner på forsiden.
+2869	Bilder (
+2871	Forsiden er lastet med standardinnholdet. Rett det, og trykk Publiser.
+2873	Alle sider
+2874	Ingen sider ennå.
+2875	Publisert
+2878	(kladd)
+2876	Kladd
+2877	Rekkefølge i menyen
+2879	Flytt {0} opp
+2880	Flytt
+2881	Flytt {0} ned
+2882	Velg en side, eller opprett en ny.
+2883	Tittel
+2884	Vises på {0}. Bare a-z, 0-9 og bindestrek.
+2886	Kort beskrivelse (til søkemotorer)
+2889	Kladd (bare synlig her)
+2890	Flytt seksjon opp
+2891	Flytt seksjon ned
+2892	Fjern seksjon
+2893	Seksjonstype
+2894	Legg til seksjon
+2895	Lagre
+2896	endringer
+2897	Gjør til kladd
+2898	Publiser
+2901	Last først opp bilder under fanen Bilder.
+2902	Ikke noe bilde
+2903	Liten overskrift
+2905	Knappetekst
+2906	Knappelenke
+2907	Vis innloggingsknapper (Opprett bruker / Åpne scoreboard) og scoreboard-eksempelet når det ikke er valgt bilde
+2908	Overskrift (valgfri)
+2910	Bildetekst (valgfri)
+2912	Legg til punkt
+2913	Listen over idretter hentes automatisk fra appens idrettskatalog.
+2914	Merke, f.eks. Offisiell
+2916	Fjern spørsmål
+2917	Legg til spørsmål
+2918	Innledning (valgfri)
+2919	Velg et JPG-, PNG-, WEBP- eller GIF-bilde.
+2920	Filen kunne ikke leses.
+2921	Bildet er lastet opp.
+2922	Beskrivelse av bildet (alternativ tekst)
+2923	Last opp bilde
+2924	JPG, PNG, WEBP eller GIF, høyst 2 MB. Bildene lagres i databasen og kan velges i seksjonene.
+2925	Ingen bilder ennå.
+2927	Slette «{0}»? Seksjoner som bruker bildet, viser det ikke lenger.
+2928	Slette «
+2929	»? Seksjoner som bruker bildet, viser det ikke lenger.
+2930	Bildet er slettet.
+2933	Skriv en begrunnelse for rettelsen.
+2936	Godkjent resultat
+2937	Foreløpig resultat
+2940	Kopier OBS-lenke
+2941	Du kan følge kampen, men ikke registrere hendelser.
+2942	Resultatet er foreløpig. Godkjenn det når det er kontrollert – da teller det som endelig i stillingen.
+2943	Godkjenn resultat
+2944	Vis resultathistorikk
+2945	Slette kampen permanent?
+2947	Ingen endringer ennå.
+2948	Annuller hendelse
+2949	Hendelsen slettes ikke – den merkes som annullert, og resultatet beregnes på nytt. Rettelsen logges med navnet ditt.
+2950	Begrunnelse

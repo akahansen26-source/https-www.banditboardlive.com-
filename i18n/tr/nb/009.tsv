@@ -1,0 +1,290 @@
+2951	F.eks. feil spiller registrert
+2952	Annuller hendelsen
+2953	Angre
+2954	Liga / alle mot alle
+2955	Grupper
+2957	Individuell konkurranse (alle i samme felt)
+2961	{0} spilles mellom nøyaktig to {1}.
+2962	spilles mellom nøyaktig to
+2963	Skriv minst {0} deltakere – én per linje.
+2965	deltakere – én per linje.
+2966	Høyst {0} deltakere.
+2967	Logg inn først
+2968	Du må være logget inn for å opprette kamper og turneringer.
+2971	Enkeltkamp
+2972	Idrett
+2973	Regelsett
+2976	Reglene låses når
+2977	Se eller tilpass reglene
+2978	Turneringens navn
+2979	Tittel (valgfri)
+2980	F.eks. Semifinale
+2981	Deltakere
+2982	– én per linje
+2983	Skriv evt. spillere etter kolon: «Lagnavn: spiller1, spiller2» – så kan mål og kort registreres på spillere.
+2984	Handikap kan skrives som «Navn (hcp 12)».
+2986	Dobbel serie (hjemme og borte)
+2987	Antall grupper
+2988	Serie: runde 1 opprettes nå – flere runder legges til fra turneringssiden, og poeng legges sammen i stillingen.
+2989	Offentlig – vis på Resultater og live-tavlen uten innlogging
+2990	Oppretter …
+2991	Opprett turnering
+2992	Opprett kamp
+2993	Filen kan være høyst 600 KB.
+2996	Har du spørsmål, problemer eller forslag? Send oss en melding, så svarer vi så raskt som mulig.
+2997	Takk for meldingen din. Henvendelsen din er mottatt.
+2998	Saken din:
+2999	Ta vare på nummeret. Svaret ligger på saken. E-post og push sendes når de er koblet på.
+3000	Åpne saken
+3002	Emne
+3003	Turnering (valgfri)
+3004	Kamp eller bord (valgfritt)
+3005	Melding
+3006	Legg ved fil (valgfritt)
+3007	Sender…
+3008	Send melding
+3009	Spill, poeng, skjeve og aktiv spiller.
+3010	Register
+3011	Spillere, lag og import.
+3013	Lagre, åpne og kjør turneringen.
+3015	Lag, bord og kampprogram.
+3016	Storskjerm til bord 1.
+3018	Turneringsskjerm
+3019	Oversikten til storskjerm.
+3021	Sponsortavlen alene.
+3022	Historikk
+3023	Kamper, poeng og eksport.
+3024	Innstillinger
+3025	Design, timer, bord og fjernkontroll.
+3026	Koder til telefonen på kvelden.
+3028	QR, så spillerne kan se seg selv.
+3029	Kontoen kunne ikke hentes.
+3032	Slå det på hvis gjester uten innlogging kan se kampene på Live-siden. E-post, passord og adminopplysninger vises ikke.
+3034	Tavlen er skjult for gjester.
+3035	Skjul tavlen
+3036	Vis tavlen offentlig
+3037	Sett denne adressen i OBS under Browser. Bredde 1920, høyde 1080. OBS er ikke logget inn, derfor virker ikke den vanlige overlay-lenken der.
+3038	Lenken er kopiert.
+3039	Kopier
+3040	Spillerlenke
+3041	Send lenken eller vis QR-koden fra scoreboardet. Spilleren registrerer seg på BanditBoard Live uten å være på klubbens nettverk og uten å logge inn.
+3042	Spillerlenken er kopiert.
+3043	Tilgangen er stengt. Kontakt administratoren.
+3044	Admin — brukere og roller
+3046	Meld deg på
+3047	Registrer deg som spiller.
+3048	Rangering
+3049	Poeng og seire.
+3052	Passordet deres:
+3053	Lagre opplysninger
+3054	Slette kontoen helt? Tavle, påmelding og innlogging forsvinner.
+3055	Kontoen kunne ikke slettes.
+3056	Slett konto
+3057	Kontoen fjernes fra brukere, tavle og turnering. Det kan ikke angres.
+3058	Passord
+3061	Spiller nå
+3062	Poenghistorikk
+3063	Siste støt
+3064	Ingen støt ennå
+3068	Historikken vises når det første støtet er registrert.
+3070	Her kan alle se hvem som spiller. Navn, bilde, klubb og score oppdateres av seg selv.
+3071	Forbindelsen er brutt. Tallene kan være utdaterte.
+3072	Sist oppdatert: {0}.
+3073	Sist oppdatert:
+3074	Oppdatert
+3075	Ingen offentlig tavle ennå
+3076	Når en scoreboard-admin slår på «Vis tavlen offentlig» under Konto, kommer kampene hit.
+3077	Innlogging virker ikke ennå. Databasen er ikke koblet til live-siden.
+3078	E-post eller passord stemmer ikke.
+3079	Ingen konto ennå?
+3080	Den e-posten er allerede registrert. Logg inn i stedet.
+3081	Siden avviste registreringen. Åpne banditboardlive.com og prøv igjen.
+3082	Kontoen kan ikke lagres ennå. Databasen er ikke koblet til live-siden.
+3083	Kontoen kunne ikke opprettes. Prøv igjen om et øyeblikk.
+3084	Skriv navnet på klubben, puben eller stedet.
+3085	Passordet må være minst 8 tegn.
+3086	Passordene er ikke like.
+3087	Kontoen kunne ikke opprettes. Sjekk forbindelsen og prøv igjen.
+3088	Har du allerede en konto?
+3089	Klubb, pub eller sted
+3091	deg@epost.no
+3092	Gjenta passord
+3093	Vis passord
+3094	Passordet er langt nok.
+3096	Passordene er ikke like.
+3097	Passordene samsvarer.
+3099	Live-resultater, kamper og turneringsstillinger fra BanditBoard Live.
+3100	Endelig
+3101	Foreløpig
+3103	Filtrer idrett
+3104	Alle idretter
+3108	Siste kamper
+3112	Offisiell regel
+3113	Turneringstilpasning
+3114	BanditBoard-funksjon
+3115	Hjemmelag
+3116	Bortelag
+3119	Testspiller 1
+3125	Ukjent idrett
+3127	Hendelser og poeng
+3129	Lagre og versjoner
+3132	Nytt regelsett – en kopi av standarden. Rett det til, og lagre.
+3133	Lagret som versjon {0}{1}.{2}
+3134	Lagret som versjon
+3135	og publisert
+3136	Merk: {0}
+3137	Merk:
+3138	← Alle idretter
+3143	Merker:
+3144	A · Standard regelsett
+3145	– kan ikke endres
+3146	Turneringsregelsett
+3147	+ Turneringsregelsett (B)
+3148	+ Brukerdefinert regelsett (C)
+3149	Rollen din kan se og teste reglene. Endringer krever rollen Administrer scoreboard.
+3150	Logg inn for å lagre egne regelsett.
+3151	Du ser det standard regelsettet. Lag et turneringsregelsett for å tilpasse reglene til turneringen deres – standarden for alle andre endres ikke.
+3152	Seksjoner
+3153	innstilling(er) er skjult fordi regelen de hører til, er slått av.
+3154	Regelsettet kan ikke brukes ennå:
+3157	B · Turneringsregelsett (kopi av standard)
+3158	C · Brukerdefinert regelsett
+3159	Notat til versjonen (hva er endret?)
+3160	Hver lagring lager en ny, låst versjon. Turneringer og kamper bruker den versjonen som gjaldt da de ble opprettet – senere endringer endrer ikke spilte kamper.
+3161	Lagre ny versjon
+3162	Lagre og publiser
+3163	Arkiver
+3164	Kopier til eget turneringsregelsett
+3165	Versjonshistorikk
+3166	Versjon {0} er hentet inn i editoren. Lagre for å gjøre den til en ny versjon.
+3167	Versjon
+3168	er hentet inn i editoren. Lagre for å gjøre den til en ny versjon.
+3170	Slå av «
+3171	»?
+3172	Slå av likevel
+3176	Nødvendig for resultatet
+3177	Må være et tall
+3180	Opprett deres egne hendelser – f.eks. veltet kjegle, bestemt kule i hull, kombinasjoner, bonus- og minuspoeng. Det finnes ingen faste regler: bare det dere oppretter her, brukes.
+3181	Poengverdi
+3182	Beskrivelse
+3184	Legger poeng til utøveren
+3185	Trekker poeng fra utøveren
+3186	Gir poengene til motstanderne
+3187	Kan registreres flere ganger
+3188	Krever godkjenning
+3191	Ny hendelse
+3192	+ Legg til hendelse
+3194	Testmodus: alt her kjører bare i nettleseren din. Ingenting lagres, og ekte turneringer og resultater påvirkes ikke.
+3195	Testdeltakere (én per linje)
+3196	+ Deltaker
+3197	Nullstill test
+3198	Forhåndsvisning av scoreboardet
+3199	Rangering (beregnet fra testkampen)
+3201	IDRETTER OG REGLER
+3203	Velg idrett, tilpass reglene, test dem og start en kamp eller turnering. Hver idrett har sitt eget regelsett og sin egen beregning.
+3205	for å opprette kamper og turneringer.
+3206	Mine kamper og turneringer
+3208	Foreløpig
+3209	Velg idrett
+3210	Søk idrett …
+3211	Søk idrett
+3212	Du har ikke tilgang til Support Center.
+3213	ADMINISTRASJON
+3216	Løste
+3218	Alle kategorier
+3219	Søk navn, e-post eller sak
+3220	Tildel
+3221	Ikke tildelt
+3222	Fjern tildeling
+3223	Ingen saker samsvarer.
+3224	Svaret kunne ikke sendes.
+3226	Mine saker
+3227	Ny melding
+3228	Du har ingen saker ennå.
+3229	Logg inn for å se sakene dine, eller åpne lenken fra kvitteringen.
+3230	Velg en sak, eller send en ny melding.
+3233	· Internt notat
+3234	Internt notat. Brukeren kan ikke se det.
+3236	Internt notat
+3237	Lagre notat
+3240	Endelig resultat
+3242	Du kunne ikke meldes på.
+3243	GJEST
+3244	Meld deg på som spiller, og se turneringsplan, rangering og historikk.
+3245	Planen er ikke lagt ennå.
+3247	Lagre plan
+3248	Meld deg på som spiller
+3249	Registrer deg som gjest
+3250	logg inn
+3251	for å melde deg på.
+3252	Du er påmeldt.
+3253	Meld meg av
+3255	Meld på
+3256	Ingen er påmeldt ennå.
+3257	poeng ·
+3258	Ingen rangering ennå.
+3259	Seire
+3260	Legg til
+3261	Ingen kamper i historikken ennå.
+3262	Lagre i historikk
+3263	Ikke spilt
+3265	Pallplasser
+3266	Raskeste runde
+3267	Kjegler
+3271	Individuell
+3273	+ Ny runde
+3274	Arkivere turneringen? Den forsvinner fra oversiktene.
+3276	Inneholder foreløpige resultater
+3278	Kamper
+3279	{0} møter vinneren fra forrige runde
+3280	møter vinneren fra forrige runde
+3281	Venter på vinnere fra forrige runde
+3283	. Logoer til sponsorene lastes opp under Livestream nedenfor.
+3284	. Siden henter nye poeng selv.
+3285	0 = ingen grense
+3289	{0} min
+3291	= biljardpoeng i kampene.
+3292	= skjeve lagets spillere har gjort.
+3293	= turneringspoeng for seier/uavgjort/tap.
+3294	{0} i 2-spiller
+3298	Alt lagres lokalt i denne nettleseren. Handlingsloggen slettes aldri automatisk – heller ikke av knappen nedenfor
+3299	{0} · Innebygd
+3301	Bord {0}
+3302	Bruk e-posten og passordet du har fått — eller din egen konto.
+3304	Eksempel – lokale sponsorer
+3305	Går til motstanderne
+3310	Ingen kamper i runden ennå. Trykk
+3311	Kamper i {0}
+3312	Klubbfarger – burgunder
+3313	Kontoen starter som gjest og venter på godkjenning. Inntil da kan du se den offentlige live-siden.
+3314	Maks bytter (0 = ubegrenset)
+3315	Navn på {0}
+3316	Nullstill går til {0}
+3319	Scoreboard – {0}
+3320	Sponsortavle – {0}
+3321	Språk
+3322	Sesong {0}
+3323	Totalt for runden
+3324	Trekkes fra egen score (kun poengtavle)
+3326	deltakere
+3328	kampen
+3332	idretter
+3333	varierer
+3334	⏱ Neste kamp ·
+3335	📥 Importer design/sponsortavle (.json)
+3309	Påmeldte ({0})
+3307	Lag ({0})
+3306	Handlinger ({0})
+3308	Spillere ({0})
+3297	{0} i TV
+3295	{0} i Klassisk
+3296	{0} i Moderne
+3290	2-spiller
+3300	{0} · Mappe
+3303	{0} · {1} sponsorer
+3286	{0} filer
+3287	{0} t
+3288	{0} t {1}
+3317	Ny tid
+3318	Ny tid: 10 · 1:30:00 · 90 min
+3282	(tom = dagens dato)

@@ -1,0 +1,325 @@
+1061	Removed table
+1062	TV – table
+1063	Scan with a TV, tablet or phone to show the live board for the table. OBS: use #overlay/
+1064	as a browser source.
+1065	Enter the code
+1066	Connecting …
+1067	Paused the match
+1068	Started new round
+1069	Round {0} – {1} starts
+1070	🔄 Round
+1071	Went back to the previous player
+1072	Made new remote codes
+1073	Activated remote control
+1074	Closed remote control
+1075	New codes – remote devices must log in again
+1076	🟢 Remote control is active
+1077	🔒 Remote control is closed
+1078	Remote –
+1079	Scan to control the board as {0}. The code is {1}.
+1080	Scan to control the board as
+1081	Save tournament
+1082	Download as file
+1083	Save on the computer
+1084	Saved as
+1085	Saved tournament
+1086	Saved tournament as file
+1087	Open the tournament? The current tournament will be replaced – save it first if you want to keep it.
+1088	Open tournament
+1089	Could not open
+1090	Delete the saved tournament from the computer?
+1091	Deleted saved tournament
+1092	The team is locked
+1093	Set active player manually
+1094	{0} ({1}, player {2})
+1095	, player
+1096	is up
+1097	Switched to the next player on the team
+1098	Moved on to the next turn manually
+1099	At least one input method must be on
+1100	Changed darts input
+1101	per dart {0}, total {1}, quick buttons {2}, default {3}
+1102	per dart
+1103	, total
+1104	, quick buttons
+1105	, default
+1106	Changed default darts input
+1107	Enter the visit score
+1108	Chose active team
+1109	Invalid number – enter a whole number, e.g. 6 or -6
+1110	Changed points buttons
+1111	Enter a number between -999 and 999 (not 0)
+1112	Added points button
+1113	has been added
+1114	Removed points button
+1115	Reset points buttons
+1116	Default ±2–16
+1117	Changed media selection
+1118	Cleared media selection
+1119	Delete {0} from the folder?
+1120	from the folder?
+1121	Delete file
+1122	Deleted image
+1123	Could not delete
+1124	Could not open the folder
+1125	The folder is opened on the computer
+1126	E.g. padel
+1127	Creates a folder with the subfolders logos, sponsors, tickers and backgrounds.
+1128	Create
+1129	Created sport in the media folder
+1130	Could not create the folder
+1131	Deleted team
+1132	At most 4 teams in one match
+1133	Locked admin access
+1134	Locked – scorekeeper mode
+1135	Logged in as administrator
+1136	Admin unlocked
+1137	Wrong PIN
+1138	The players scan the code, find themselves or sign up on BanditBoard Live, and register for the tournament.
+1139	Scan with a smart TV browser, tablet or phone to open the live board.
+1140	Signed up player
+1141	Unregistered player
+1142	Finish the match in progress first
+1143	Enter PIN
+1144	Showed an old match on the big screen
+1145	Stopped replay on the big screen
+1146	Now shown on the big screen
+1147	The big screen shows the current match again
+1148	Exported history to Excel
+1149	Deleted match from the history
+1150	Delete all matches in the history?
+1151	Delete all matches
+1152	Deleted all matches from the history
+1153	Exported history as CSV
+1154	Changed setting
+1155	Delete all players, teams, matches and settings?
+1156	Deleted all data
+1157	The action log is kept
+1161	The image could not be read
+1162	Renamed table
+1163	Added sponsor logo
+1164	Logo added to
+1165	Could not read the image
+1166	Could not read the file
+1167	Changed date/time/venue
+1168	Display on OBS
+1169	Timer text
+1170	Changed round
+1171	Changed shown table
+1172	Changed tournament rules
+1173	Changed display
+1174	Changed key
+1175	Could not read the file:
+1176	Open "{0}"? The current tournament will be replaced.
+1177	Open "
+1178	"? The current tournament will be replaced.
+1179	The file could not be read
+1180	Use png, svg, webp or jpg
+1181	Replaced system logo
+1182	The system logo has been updated on all screens
+1183	Could not save the logo
+1185	The board is resting – updates again at the next change
+1186	💤 The scoreboard is resting (no activity for 30 min). Click here or anywhere to continue.
+1187	New version of the scoreboard – updating …
+1189	Your role is guest or does not have access to the board.
+1190	Remote, TV and overlay require scoreboard admin.
+1191	Opening scoreboard…
+1192	The player link is invalid. Get a new one under Account or via QR in the scoreboard.
+1193	The OBS link is invalid. Get a new one under Account.
+1194	Access is closed
+1195	An administrator must approve the account before the scoreboard can be opened.
+1196	Contact BanditBoard if the scoreboard should be opened again.
+1197	Unfinished match restored
+1198	Wait…
+1200	sports in the catalogue.
+1201	See all sports and rules
+1202	The page does not exist
+1203	It may have been moved or not published yet.
+1204	To the home page
+1210	My board
+1211	Sport
+1212	Results
+1213	Live
+1214	Tournament
+1215	App
+1216	My account
+1217	Remote
+1218	Support
+1219	Admin
+1220	Edit website
+1221	Contact
+1222	Log in
+1223	Logging out…
+1224	Log out
+1225	BanditBoard Live, home page
+1227	Main menu
+1228	Sign up
+1230	Menu
+1231	Close menu
+1232	Pages
+1233	Your account
+1234	Account
+1235	Live scoreboard for billiards, darts and tournaments. The same board on phone, TV and big screen.
+1236	Home
+1237	Sports and rules
+1238	My support
+1239	Follow us
+1240	{0} is added under Admin
+1241	is added under Admin
+1242	Contact and social media are set in the admin panel.
+1243	● LIVE
+1244	Choose …
+1245	Name or number
+1246	e.g. 1:23.456 or 10.52
+1247	Fill in "{0}".
+1248	Fill in "
+1249	"{0}" must be a whole number.
+1250	" must be a whole number.
+1251	"{0}" must be a number.
+1252	" must be a number.
+1253	Enter the time as e.g. 1:23.456 or 10.52.
+1254	Find participant …
+1255	Record
+1256	Cancel
+1257	Kick-off
+1258	Clock paused
+1259	Clock resumed
+1260	End of period
+1261	New period
+1262	Match finished
+1263	Walkover
+1264	Disqualification
+1265	Abandoned
+1266	Postponed
+1267	Reopened
+1268	Clock corrected
+1269	No events yet.
+1271	Cancelled:
+1272	Cancel
+1287	The account is awaiting approval.
+1288	The account has been rejected.
+1289	The account is temporarily deactivated.
+1290	Access is closed.
+1291	The user was not found.
+1292	My club
+1293	The profile could not be created.
+1294	The profile could not be saved.
+1295	Only an administrator can do that.
+1296	The password must be 8–40 characters: letters, numbers and hyphen.
+1297	A user with that email already exists.
+1301	Created user
+1302	Unknown role.
+1303	You cannot change your own role here.
+1304	Only an administrator manager can change that role.
+1305	There must be at least one administrator.
+1306	Changed role
+1307	You are the only administrator. Give the role to someone else before you delete yourself.
+1308	The account has no password.
+1309	The password does not match.
+1312	Only the administrator can edit an administrator.
+1313	You cannot close your own access.
+1314	Only the administrator can close an administrator.
+1315	Unknown status.
+1316	You cannot change your own approval.
+1317	Only the administrator can change an administrator's status.
+1318	Changed account status
+1319	Only scoreboard admin can show the board publicly.
+1320	Player
+1321	Minus points
+1322	Fouls
+1323	Club
+1324	Final table
+1325	Livestream
+1326	Table 1
+1327	Table
+1328	Only the administrator can change an administrator's password.
+1329	The user does not have a password. Create a new user with email.
+1330	The password could not be saved.
+1331	You cannot delete your own account here.
+1332	Deleted user
+1333	Only the person who manages settings can do that.
+1334	Changed settings
+1335	Footer and social media
+1336	You do not have permission to access the scoreboard.
+1337	The scoreboard is too large to save.
+1338	Changed score
+1339	From {0}. To {1}.
+1340	From
+1341	Only scoreboard admin can create an OBS link.
+1342	Club night
+1343	The link is invalid.
+1344	The scoreboard could not be read.
+1345	Enter at least your first name.
+1346	Wrong PIN.
+1347	Signed up themselves
+1348	Edited own profile
+1349	Player signed up via link
+1350	Player updated their profile via link
+1351	Website: page saved
+1352	Website: page deleted
+1353	The image may be at most 2 MB.
+1354	Website: image uploaded
+1355	{0} ({1} KB)
+1357	Website: image deleted
+1358	You must be logged in with a real account.
+1359	Your account is not approved.
+1360	You do not have access to edit the website.
+1362	A page with that address already exists.
+1363	The page no longer exists.
+1364	Unknown page.
+1365	The file could not be read. Choose an image.
+1366	The file is empty.
+1367	Only JPG, PNG, WEBP and GIF are allowed (SVG and other files are rejected).
+1368	Unknown image.
+1369	Top banner
+1370	Text section
+1371	Image
+1372	Points / cards
+1373	Steps (1-2-3)
+1374	Sports (automatic list)
+1375	Rules / badges
+1376	Call to action with button
+1377	Questions and answers
+1378	A page can have at most {0} sections.
+1379	A page can have at most
+1380	The page must have a title.
+1381	The address may only contain a-z, 0-9 and hyphens and must not be one of the app's own addresses.
+1382	Live scoreboard
+1383	The scoreboard for the club, the pub and the big screen
+1384	BanditBoard Live keeps track of points, rules and tournaments in over 35 sports — from billiards and darts to ball games and combat sports. Run the match from your phone, and show it on TV, in OBS and live online.
+1385	How it works
+1386	From setup to big screen in a few minutes
+1387	Create a user
+1388	New accounts can see live, results and tournaments. An administrator gives access to the scoreboard.
+1389	Choose sport and rules
+1390	Choose sport and variant, adjust the rules, and start a match or tournament.
+1391	Show it on the screen
+1392	Run the board from your phone, show it on TV or in OBS, and let the audience follow along live.
+1393	Features
+1394	What the scoreboard can do
+1395	Over 35 sports
+1396	From pool, snooker and darts to football, tennis, combat sports and racing. Each sport has its own rules and its own scoring.
+1397	Several tables and courts
+1398	Each table has its own match. The overview shows teams, rounds, points and placing.
+1399	TV and OBS overlay
+1400	Big-screen view and overlay for OBS/Streamlabs: score bar, corner box or full board in 1920×1080.
+1401	Clock and phase
+1402	A clock that counts up or down, date, time and venue — shown on TV and in the overlay.
+1403	Players and teams
+1404	Register of players, teams and captain, import from Excel or CSV, ranking and history.
+1405	Tournaments and ranking
+1406	League, groups and knockout with automatic standings and selectable tiebreaks.
+1407	Approved results
+1408	Results can be marked as provisional until a tournament director has approved them.
+1409	The same account everywhere
+1410	Log in on the phone and on the TV. The board is saved on the account and follows along.
+1411	Everything is saved
+1412	Match history, points history and tournaments, so you can continue where you left off.
+1413	Sports
+1414	Sports with their own rules
+1415	Rules in brief
+1416	The rules follow the sport — and you
+1417	Each sport has a standard rule set that the board calculates by: points, sets, legs, frames, time or placings. Before the match the rules can be adjusted and variants chosen — e.g. 11-, 7- or 5-a-side football or knockout with extra time and penalties.
+1418	Official
+1419	The value follows the named official rule source. Federations update the rules — always check the latest edition.
+1420	Standard

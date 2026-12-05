@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="BanditBoard Live">
 <meta name="description" content="BanditBoard Live – live scoreboard til billard, skomar og kegle billard">
 <link rel="icon" id="favicon" href="/favicon.png">
+<script src="/i18n/runtime.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
@@ -58,6 +59,7 @@ h1{font-size:40px}h2{font-size:26px}h3{font-size:19px}
 .nav.on{color:var(--text);background:var(--panel2)}
 .nav.on svg{color:var(--a1)}
 .bbmenu{position:relative;margin-left:auto;flex:none}
+.langsel{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.6em;padding:.45em .6em;cursor:pointer;max-width:100%}.langsel.nav{width:calc(100% - 1em);margin:.25em .5em;opacity:.9}.langsel option{color:#111;background:#fff}
 .menubtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);font:700 15px var(--body);cursor:pointer}
 .menubtn:hover,.menubtn[aria-expanded="true"]{border-color:var(--a1)}
 .menubtn:focus-visible,.menulist .nav:focus-visible{outline:2px solid var(--a2);outline-offset:2px}
@@ -1109,9 +1111,10 @@ function applyTheme(){const d=document.documentElement.dataset,st=S.settings;d.s
 
 /* ---------- views ---------- */
 function header(){const tabs=[['game','Spil'],['players','Kartotek'],['tour','Turneringer'],['matrix','Oversigt'],['rank','Rangliste'],['history','Historik'],['media','Medier'],['settings','Indstillinger']];
-return `<header class="top"><div class="brand"><a href="/konto" class="brandhome" title="Til kontoen">${brandMark('hdr')}</a>${clubLogo()?`<img class="clublogo" src="${clubLogo()}" alt="Klublogo">`:''}</div><div class="bbmenu"><button type="button" class="menubtn" id="bbmenubtn" data-act="menu" aria-haspopup="true" aria-expanded="${menuOpen}" aria-controls="bbmenulist"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span><span class="menucur">${esc((tabs.find(t=>t[0]===tab)||[,''])[1])}</span></button><nav id="bbmenulist" class="menulist" aria-label="Sider"${menuOpen?'':' hidden'}><ul><li><a class="nav navhome" href="/">${ic('home')}<span class="app-nav-label">Forside</span></a></li><li class="menusep" role="separator"></li>${tabs.map(([k,l])=>`<li><button type="button" class="nav ${tab===k?'on':''}" data-act="tab" data-v="${k}"${tab===k?' aria-current="page"':''}>${ic(k)}<span class="app-nav-label">${l}</span></button></li>`).join('')}</ul></nav></div>${S.settings.adminPin?`<button class="rolechip ${adminOk?'on':''}" data-act="role">${adminOk?'Admin':'Scorekeeper'}</button>`:''}${net!=='lokal'?`<span class="net ${net}">${net==='live'?'Live':'Offline'}</span>`:''}<div class="venue">${esc(tableName())}</div></header>`}
+return `<header class="top"><div class="brand"><a href="/konto" class="brandhome" title="Til kontoen">${brandMark('hdr')}</a>${clubLogo()?`<img class="clublogo" src="${clubLogo()}" alt="Klublogo">`:''}</div><div class="bbmenu"><button type="button" class="menubtn" id="bbmenubtn" data-act="menu" aria-haspopup="true" aria-expanded="${menuOpen}" aria-controls="bbmenulist"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span><span class="menucur">${esc((tabs.find(t=>t[0]===tab)||[,''])[1])}</span></button><nav id="bbmenulist" class="menulist" aria-label="Sider"${menuOpen?'':' hidden'}><ul><li><a class="nav navhome" href="/">${ic('home')}<span class="app-nav-label">Forside</span></a></li><li class="menusep" role="separator"></li>${tabs.map(([k,l])=>`<li><button type="button" class="nav ${tab===k?'on':''}" data-act="tab" data-v="${k}"${tab===k?' aria-current="page"':''}>${ic(k)}<span class="app-nav-label">${l}</span></button></li>`).join('')}<li class="menusep" role="separator"></li><li data-no-i18n>${langSelect('nav')}</li></ul></nav></div>${S.settings.adminPin?`<button class="rolechip ${adminOk?'on':''}" data-act="role">${adminOk?'Admin':'Scorekeeper'}</button>`:''}${net!=='lokal'?`<span class="net ${net}">${net==='live'?'Live':'Offline'}</span>`:''}<div class="venue">${esc(tableName())}</div></header>`}
 
 /* Menu-knap med rulleliste i toppen. Åbn/luk ændrer kun DOM'en, så en kamp aldrig gen-tegnes. */
+function langSelect(cls){const I=window.bbI18n;if(!I)return'';return `<select class="langsel ${cls}" aria-label="Sprog / Language" onchange="bbI18n.setLang(this.value)">${I.langs.map(l=>`<option value="${l.code}"${l.code===I.lang?' selected':''}>${l.flag} ${l.name}</option>`).join('')}</select>`}
 function syncMenu(){const b=document.getElementById('bbmenubtn'),l=document.getElementById('bbmenulist');if(b)b.setAttribute('aria-expanded',String(menuOpen));if(l)l.hidden=!menuOpen}
 function setMenu(open,focus){menuOpen=open;syncMenu();if(focus==='btn')document.getElementById('bbmenubtn')?.focus();else if(focus==='item'){const l=document.getElementById('bbmenulist');(l?.querySelector('[aria-current="page"]')||l?.querySelector('button, a'))?.focus()}}
 /* Flere sportsgrene: hentes fra den fælles sportskatalog-API og åbner en rigtig kamp i kampmotoren. */
@@ -1305,7 +1308,7 @@ const base=baseURL();
 return `<h1>Indstillinger</h1><div class="sgrid">
 <section class="card"><h2>Udseende</h2>
 <div class="fldrow"><span>Farvetema</span>${seg('scheme',[['bandit','Arena Live'],['navy','Navy'],['ocean','Ocean'],['ember','Ember'],['neon','Neon']])}</div>
-<div class="fldrow"><span>Lys/mørk</span>${seg('mode',[['dark','Mørk'],['light','Lys']])}</div>
+<div class="fldrow"><span>Sprog</span><span data-no-i18n>${langSelect('fld')}</span></div><div class="fldrow"><span>Lys/mørk</span>${seg('mode',[['dark','Mørk'],['light','Lys']])}</div>
 <div class="fldrow"><span>Tavle-font</span>${seg('font',[['classic','Klassisk'],['modern','Moderne']])}</div>
 <label class="fld"><span>Sted</span><input data-set="venue" value="${esc(st.venue)}"></label>
 </section>
@@ -2938,7 +2941,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-11-29-billeder-cache';
+const BOARD_BUILD='2026-12-05-sprog';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
@@ -3136,5 +3139,6 @@ startApp();
 
 })();
 </script>
+<script>window.bbI18n&&bbI18n.start()</script>
 </body>
 </html>

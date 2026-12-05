@@ -1,0 +1,273 @@
+2184	kule på break
+2185	motstander gjorde tapsgivende feil
+2188	3 feil på rad
+2193	{0} feil på rad
+2194	feil på rad
+2201	Ingen har nådd antall racks som kreves.
+2203	Måte
+2204	Vanlig
+2205	Avgjørende kule på break
+2206	Motstander tapte på feil
+2208	Har break
+2209	Lovlig støt (nullstill feil på rad)
+2210	Rød
+2212	Grønn
+2214	Blå
+2215	Rosa
+2216	Svart
+2219	Likt – svart plasseres på nytt
+2221	Frame {0} · best av {1}
+2222	· best av
+2227	Høyeste break {0}
+2228	Høyeste break
+2229	Røde igjen: {0} · poeng igjen på bordet: {1}
+2230	Røde igjen:
+2231	· poeng igjen på bordet:
+2232	Neste: rød
+2233	Neste: en farge
+2234	Neste: {0}
+2235	Neste:
+2237	Velg kule.
+2238	Det må spilles på en rød.
+2239	Etter en rød må det spilles på en farge.
+2240	Nå skal {0} i hull.
+2241	Nå skal
+2242	i hull.
+2243	Det er ingen røde igjen.
+2244	En feil gir {0}–7 poeng.
+2245	En feil gir
+2246	–7 poeng.
+2247	Ingen har vunnet antall frames som kreves.
+2248	Kuler
+2249	Feil og bytte
+2250	Straffepoeng (4–7)
+2251	En rød forsvant i feilen
+2252	Ingen kule – bytt spiller
+2253	Gir opp frame
+2254	Tildel frame
+2255	Brukes hvis framen avgjøres utenfor normal rekkefølge
+2257	hver motstander
+2262	Først til {0}
+2263	Først til
+2264	I gang
+2265	{0} hendelse(r) venter på godkjenning
+2266	hendelse(r) venter på godkjenning
+2267	Delt førsteplass
+2268	Avgjort på poeng
+2269	Velg spiller eller lag.
+2270	Hendelsen finnes ikke i regelsettet.
+2271	«{0}» kan bare registreres én gang.
+2272	» kan bare registreres én gang.
+2273	Skriv et heltall, f.eks. -6 eller 5.
+2275	Det er ingen ventende hendelse å godkjenne.
+2276	til motst.
+2277	Riktig svar
+2279	Bonuspoeng
+2280	Feil svar
+2281	Neste runde
+2283	Rett score (±)
+2284	Tall (f.eks. -6 eller 5)
+2285	Godkjenn: {0}
+2286	Godkjenn:
+2287	Til godkjenning
+2288	Avvis: {0}
+2289	Avvis:
+2292	Sett {0} til {1}
+2293	Sett
+2298	laveste rest etter
+2299	Sett {0} · leg {1}
+2302	Sett {0} · legs {1}
+2315	Sett {0}
+2316	Det er {0}s tur.
+2317	Det er
+2319	Et kast med tre piler gir 0–180.
+2320	kan ikke kastes med tre piler.
+2321	Antall piler må være 1, 2 eller 3.
+2314	kan ikke lukkes med tre piler
+2323	kan ikke lukkes med double-out.
+2324	Registrer kast
+2326	Antall piler
+2327	Lukket på dobbel (ved checkout)
+2330	{0} brukes ikke i Cricket.
+2331	brukes ikke i Cricket.
+2332	Ugyldig antall markeringer.
+2333	For mange markeringer på {0}.
+2334	For mange markeringer på
+2335	Høyst tre piler per tur.
+2336	Registrer tur
+2340	Hullspill · hull {0}
+2341	Hullspill · hull
+2343	{0} slag · {1}/{2} hull{3}
+2345	· {0} straffeslag
+2346	Likt (all square)
+2347	Flest Stableford-poeng
+2348	Færrest slag
+2349	Hull må være 1–{0}.
+2350	Hull må være 1–
+2352	Straffeslag må være 0–10.
+2353	Hull {0} er allerede registrert for {1}. Annuller den gamle registreringen først.
+2354	Hull
+2355	er allerede registrert for
+2356	Registrer hull
+2358	Slag (uten straffeslag)
+2359	Straffeslag
+2362	Strafferunde
+2363	Plasseringstap
+2364	Lagt til rundetid (sek.)
+2365	Straffepoeng (rangering)
+2368	{0}: runde {1} – {2}
+2369	: runde
+2374	brutt (DNF)
+2375	ikke startet (DNS)
+2376	diskvalifisert (DSQ)
+2377	status nullstilt
+2380	· diskvalifisert
+2383	foreslått
+2385	Løp
+2386	Løpstid
+2387	+{0} runder
+2388	Beste runde {0}
+2389	Beste runde
+2392	Plasseringstap {0}
+2393	Raskeste runde: {0} {1}
+2394	Raskeste runde:
+2395	{0} straff(er) venter på godkjenning
+2396	straff(er) venter på godkjenning
+2397	Tidtaking: manuell inntasting
+2398	Klassifisering
+2399	Skriv en gyldig rundetid.
+2401	{0} har allerede kjørt alle {1} runder.
+2402	har allerede kjørt alle
+2404	Start løpet først – målgang bruker løpsklokken.
+2405	Velg straffetype.
+2406	Skriv en straffeverdi større enn 0.
+2407	Skriv årsaken til straffen.
+2408	Straffen finnes ikke.
+2409	Ugyldig status.
+2410	Rundetid
+2413	I mål nå (løpsklokken)
+2414	Skriv inn sluttid
+2418	Brutt (DNF)
+2420	Diskvalifisert (DSQ)
+2421	Nullstill status
+2422	Verdi (sek./plasseringer/poeng)
+2425	Straffeavgjørelser
+2426	Sonet: {0}
+2427	Sonet:
+2428	Annuller: {0}
+2429	Annuller:
+2432	{0}+{1} · trekk {2}
+2433	· trekk
+2435	{0} har overskredet tiden (flagg). Registrer resultatet.
+2436	har overskredet tiden (flagg). Registrer resultatet.
+2438	Seier
+2440	Velg 1-0, 0-1 eller ½-½.
+2441	Sjakkklokken er slått av.
+2442	Det er ikke den spillerens klokke som går.
+2444	Måte (matt, gitt opp, tid …)
+2447	Trykk klokken (trekk utført)
+2448	Sjakkklokke
+2451	Straffepoeng {0} – {1}{2}
+2452	Straffepoeng
+2453	{0} · best av {1}
+2457	Velg vinneren av mappet.
+2459	Ingen har vunnet {0} maps ennå.
+2460	Ingen har vunnet
+2461	maps ennå.
+2467	Sett {0} til {1} ({2}-{3})
+2471	{0}settball til {1}
+2472	settball til
+2473	Avgjørende sett –
+2474	{0}-{1} i sett
+2475	i sett
+2476	Velg hvem som vant ballen.
+2477	Kampen er avgjort – det kan ikke gis flere poeng.
+2478	Kampen er satt på pause.
+2479	Timeouts er slått av.
+2480	{0} har brukt sine timeouts i dette settet.
+2481	har brukt sine timeouts i dette settet.
+2482	Kampen er ikke avgjort ennå. Bruk Avbryt eller Walkover ved en spesiell avgjørelse.
+2486	🟨 Gult kort{0} – {1}{2}
+2487	🟨 Gult kort
+2488	(lagleder)
+2489	2. gule kort
+2492	🟥 Rødt kort – {0}{1}
+2493	🟥 Rødt kort –
+2494	(laget)
+2495	Rødt kort – laget spiller med én mindre
+2496	Rødt kort (kan erstattes etter 20 min)
+2497	⏱ {0} minutters utvisning – {1}
+2498	minutters utvisning –
+2501	Dobbel liten straff
+2502	Matchstraff
+2503	(laget ikke i undertall)
+2506	Personlig feil
+2507	Teknisk feil
+2508	Usportslig feil
+2509	Diskvalifiserende feil
+2510	diskvalifiserende feil
+2511	2 tekniske/usportslige feil
+2512	🚫 {0} får ikke spille videre ({1})
+2513	får ikke spille videre (
+2514	Bytte {0}: {1} ut, {2} inn
+2515	Bytte
+2517	Tilleggstid: +{0} min
+2518	Tilleggstid: +
+2519	bommer
+2520	Tilleggstid +{0}
+2521	Tilleggstid +
+2522	{0}: {1} – {2} ({3}:{4} igjen)
+2523	igjen)
+2524	Lagfeil {0}: {1}{2}
+2525	Lagfeil
+2526	– straffekast (bonus)
+2527	Etter {0}
+2528	Etter
+2529	Ordinær tid
+2530	Uavgjort – kampen må avgjøres. Start {0}.
+2531	Uavgjort – kampen må avgjøres. Start
+2532	Uavgjort – kampen avgjøres ved {0}.
+2533	Uavgjort – kampen avgjøres ved
+2534	Velg lag.
+2536	{0} er slått av i regelsettet.
+2537	er slått av i regelsettet.
+2538	{0} er ute av kampen ({1}) og kan ikke score.
+2539	er ute av kampen (
+2541	soner en tidsstraff og kan ikke score.
+2542	Kort er slått av i regelsettet.
+2544	Bytter er slått av.
+2545	Laget har brukt alle {0} bytter.
+2546	Laget har brukt alle
+2547	{0} er utvist og kan ikke komme inn igjen.
+2548	er utvist og kan ikke komme inn igjen.
+2549	Laget har ikke flere timeouts.
+2550	{0} er slått av.
+2551	er slått av.
+2552	Spill {0} først.
+2553	først.
+2554	Straffesparkkonkurransen starter først når spilletiden er slutt.
+2555	Kampen er ikke uavgjort.
+2556	Kampen kan ikke ende uavgjort. Spill {0}.
+2557	Kampen kan ikke ende uavgjort. Spill
+2558	Kampen kan ikke ende uavgjort. Avgjør den med {0}.
+2559	Kampen kan ikke ende uavgjort. Avgjør den med
+2560	Kampen kan ikke ende uavgjort etter regelsettet.
+2186	Feil – {0}{1}{2}
+2187	Feil –
+2191	Feil {0}
+2192	Feil
+2202	Vant rack
+2207	Feiltype
+2213	Brun
+2220	Feil – {0} ({1} til {2})
+2260	Korreksjon {0}: {1}{2}{3}
+2261	Korreksjon
+2360	Tidsstraff (sek.)
+2390	Tidsstraff +{0} s
+2391	Tidsstraff +
+2419	Ikke startet (DNS)
+2434	Hvit
+2443	Hvit vinner (1-0)
+2446	Svart vinner (0-1)
+2462	Vant map/runde
+2491	rødt kort

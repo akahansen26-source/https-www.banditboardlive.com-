@@ -1,0 +1,329 @@
+701	Exportera händelselogg
+702	Alla åtgärder sparas permanent och raderas aldrig automatiskt.
+703	Inga turneringar än. Matcher får automatiskt namnet från fliken Turneringar och kan också ändras efteråt.
+704	Ställning – spelare
+705	Ställning – lag
+706	Historik & resultat
+708	Sök spelare, lag eller turnering
+709	Alla turneringar
+710	Alla bord
+711	Alla
+712	Alltid
+713	Idag
+714	Igår
+715	Vecka
+716	Månad
+717	Välj datum
+718	Nollställ filter
+719	Nr
+720	Spelare / lag
+721	Stötar / serier
+722	· bäst av {0} legs{1} · resultat i {2}
+723	· resultat i
+724	· utslagning
+725	· ändrad av {0} {1}
+726	· ändrad av
+727	Redigera matchresultat
+728	Poäng –
+729	Ändrade matchresultat
+730	Resultatet är rättat
+731	Repris ·
+732	Sparat:
+733	Vänta en stund och försök igen
+734	Hämtat:
+735	Filen kunde inte sparas här
+737	Vann
+738	Ja
+739	Match (datum)
+740	Poängändring
+741	Gammal poäng
+742	Ny poäng
+743	Tidpunkt
+744	Registrerat av
+745	Ångring
+746	Fel (felstötar)
+747	Poänghistorik
+748	Sökning:
+749	– historik & resultat
+750	Utskrivet
+751	Utskrift är inte tillåten här
+752	Exporterade historik som PDF
+753	Logotyper
+754	Bakgrunder
+755	Klubblogotyp
+756	Sponsorband
+757	Bandbakgrund
+758	Mediebiblioteket med logotyper, sponsorer och band hämtas från BanditBoard. Visas det inte än, ladda om sidan.
+759	Ingen vald
+760	Systemlogotyp – BanditBoard Live
+761	Visas överst, på TV/storbild, inloggning och mobil. Ligger i mappen
+762	(eller .svg/.webp). Logotypen visas exakt som filen är – utan beskärning eller färgändring.
+763	Öppna mappen på datorn
+764	Ny sport
+765	Välj klubblogotyp, band och sponsorer från biblioteket. Valet sparas på ert konto och följer med på TV och telefon. Egna sponsorlogotyper kan också läggas in under Inställningar.
+766	Filerna ligger i mappen
+767	Byt systemlogotyp
+768	Text från Inställningar
+769	Rensa val
+770	Tom mapp – lägg till bilder eller lägg dem i
+771	Inga sporter i mappen än.
+772	är inte en bild
+773	Bytte bild
+774	Lade till bild
+775	Bilden är bytt
+776	Bilder tillagda
+777	Besök
+778	totalt
+779	Inga besök än.
+780	→ mostånd.
+781	Inga poäng registrerade än.
+782	är låst – poängen kan inte ändras
+783	Inga poäng att ångra
+784	Ångrade poäng
+785	{0} på {1} ({2} → {3})
+786	på
+787	Ångrat {0} – {1} har {2}
+788	Aktuell poäng
+789	Skriv poäng, t.ex. 6 eller -6
+790	Skriv poäng – minus går till motståndarna
+791	Manuell
+792	· endast heltal
+793	Ångra senaste poäng
+794	Anpassa poäng
+795	🔒 Låst som nr
+796	– poäng kan inte ändras
+797	· återstår
+798	Positiva poäng
+799	– poängen går till motståndarna
+800	drar ifrån ·
+801	ger poäng
+802	Poängmotor – anpassa poäng
+803	Välj vilka knappar som visas i Poängtavlan (och som fasta tal i Skomager). Tryck för att slå på/av.
+804	Minusknappar
+805	Nytt värde, t.ex. 18 eller -20
+806	Lägg till knapp
+807	Återställ till standard
+810	under 0
+811	rest 1
+812	inte dubbel
+816	(dart 501, bäst av {0} legs{1})
+817	(dart 501, bäst av
+818	, bäst av
+819	Registrerade besök
+820	{0}{1} · rest {2}
+821	· rest
+822	Bust –
+823	står fortfarande på
+827	vinner matchen
+828	🎯 NINE-DARTER! {0} vinner leget
+829	vinner leget
+830	{0} vinner leg {1} på {2} pilar
+831	vinner leg
+832	Högst 180 på ett besök
+833	kan inte kastas med 3 pilar
+834	{0} kan inte stängas med 3 pilar – kontrollera talet
+835	kan inte stängas med 3 pilar – kontrollera talet
+836	Checkout på
+837	Sista pilen måste vara i en dubbel eller bull. Hur många pilar användes?
+838	Nej – bust
+839	Dart – inmatning
+840	Slå på de sätt ni vill använda vid tavlan. Är båda inmatningarna på kan man byta under matchen.
+841	Per pil
+842	Single/Double/Triple + tal för varje pil – ger checkout-hjälp pil för pil
+843	Skriv summan av de 3 pilarna, t.ex. 140
+844	Snabbknappar
+845	T20, T19, D20, Bull … och 180, 140, 100 …
+846	Bogey –
+847	kan inte stängas på 3 pilar
+848	Ingen checkout med
+849	Senaste
+850	Pilar
+851	Startar detta leg
+852	● start
+853	Detta besök:
+854	· set
+856	Pil
+858	Avsluta besök
+859	Inga poäng
+860	Inmatning
+861	Detta besök
+862	501 · först till
+863	Rest
+867	Kommer senare
+869	Bäst av 3
+870	Bäst av 5
+871	Ingen
+872	Aktiv nu
+873	Aktivt lag
+874	Aktiv spelare
+875	▶ Starta tur
+876	⏮ Föregående
+877	⏩ Nästa tur
+878	· spelare {0} av {1}
+879	(låst)
+880	Avsluta eller radera pilarna i det pågående besöket först
+881	Operatör
+882	Återupptog matchen
+883	▶ Matchen fortsätter
+884	Matchen pågår redan
+885	Startade ny match från fjärrkontroll
+886	Samma spelare
+887	Ställ in den första matchen på huvuddatorn
+888	Fjärrkontroll
+889	Ansluter till BanditBoard Live …
+890	Fjärrkontrollen kräver att telefonen är på samma nätverk som huvuddatorn och att sidan öppnats via serverns adress.
+891	T.ex. OP-4827
+892	Fjärrkod
+893	Anslut
+894	Utan kod kan du ändå följa med:
+895	öppna TV-visning
+896	Fjärrkontrollen är stängd på huvuddatorn.
+897	Koden fungerar inte (längre). Be administratören om en ny kod.
+898	Skriv koden som visas på huvuddatorn under Inställningar → Fjärrkontroll.
+899	Ingen aktiv match
+900	Starta en ny match med senaste inställning, eller ställ in en match på huvuddatorn.
+901	Ställ in den första matchen på huvuddatorn.
+902	▶ Starta match
+903	· matchen är slut
+904	🟢 Aktiv spelare
+905	⏭ Nästa spelare
+906	Matchkontroll
+907	▶ Ny match
+908	🔄 Ny omgång
+909	🏁 Avsluta match
+910	Fjärrkontroll kräver BanditBoard Live-servern. Starta den med
+911	Starta BanditBoard Live
+912	, så kan telefoner och surfplattor styra tavlan.
+913	Öppna
+914	på telefon/surfplatta och skriv koden – eller skanna QR-koden. Huvuddatorn är alltid admin. Enheter utan kod kan bara titta.
+915	Skapa nya koder
+916	Nya koder loggar ut alla fjärrenheter.
+917	Anslutna enheter (
+918	Aktiv
+919	🔒 Stäng fjärrkontrollen
+920	🟢 Aktivera fjärrkontrollen
+921	Kan ändra allt
+922	Poäng, spelare och tur
+923	Kan bara titta
+924	· sedan
+925	Huvuddator
+926	Inte en giltig xlsx-fil
+927	Webbläsaren kan inte läsa xlsx – spara filen som CSV
+932	Filen har inget kalkylblad
+935	fullständigt namn
+936	fullständigt namn
+937	Filen är tom
+938	Fel kolumner: hittade ingen namnkolumn. Hittade kolumner: {0}. Förväntat t.ex.: Nr, Förnamn, Efternamn, Lag.
+939	Fel kolumner: hittade ingen namnkolumn. Hittade kolumner:
+940	(inga)
+941	Ingen lagkolumn – spelarna importeras utan lag.
+942	Saknat namn
+943	Ogiltigt nummer
+944	Saknat lag
+945	Spelarnummer
+946	Spelar-ID
+947	{0} får {1} spelare{2} – ett lag måste ha 2–8
+948	får
+949	– ett lag måste ha 2–8
+950	{0} tomma rader hoppas över.
+951	tomma rader hoppas över.
+952	Gamla .xls-filer stöds inte – spara som .xlsx eller CSV
+953	JSON måste vara en lista med spelare
+954	Importera spelare
+955	Välj en fil med deltagarlistan:
+957	Nr, Förnamn, Efternamn, Lag
+958	(valfritt: Klubb, Sponsor, ID, PIN).
+959	📂 Välj fil
+960	Hämta Excel-mall
+961	Hämta CSV-mall
+962	Importerar
+963	Välj en annan fil
+964	· {0} nya, {1} uppdateras (samma ID)
+965	nya,
+966	rad
+967	har fel – rätta filen och välj den igen. Inget importeras förrän alla fel är rättade.
+968	(rad
+969	↻ Uppdateras
+970	Importerade spelare
+971	{0} spelare, {1} lag från {2}
+972	spelare,
+973	lag från
+974	spelare importerade
+975	nya)
+976	Nr
+978	Lag 1
+982	Lag 2
+985	pågår
+986	Filen är inte en BanditBoard-turnering
+987	Öppnade turnering
+988	{0} (sparad {1})
+989	(sparad
+990	Turneringen "
+991	" är öppnad
+992	Turneringsprofil
+993	Spara hela turneringen – spelare, lag, ID:n, poäng, omgångar, bord, aktiv spelare/lag och matchstatus – och fortsätt senare.
+994	💾 Spara turnering
+995	📂 Öppna från fil
+996	Sparade på datorn
+997	spelare ·
+998	lag · match:
+999	Inga sparade turneringar än.
+1000	⏸ Matchen är pausad – tryck ▶ Fortsätt
+1001	Panelerna står i standardläge
+1002	Dold modul
+1003	Dold. Slå på den igen under Anpassa.
+1004	3 gånger rött i rad utan käglor är fel – tryck Serie slut
+1005	Sätt gräns
+1006	Spelare på eller över gränsen
+1007	låses direkt
+1008	har vunnit
+1009	Skriv ett tal efter minus, t.ex. −6
+1010	Skriv ett tal först
+1011	Skriv ett namn
+1012	Storbild och overlay är uppdaterade
+1013	Avsluta matchen nu? Flest poäng vinner.
+1014	Avsluta och hitta vinnare
+1015	Avsluta matchen utan vinnare?
+1016	Avsluta match
+1017	Avbröt match
+1018	har nu bordet
+1019	Radera {0}?
+1020	Raderade spelare
+1021	Spelare raderad
+1022	Valde scoreboard-design
+1023	Valde sponsortavla
+1024	(kopia)
+1025	Radera designen "{0}"?
+1026	Radera designen "
+1027	Raderade design
+1028	Ge designen ett namn
+1029	Ändrade design
+1030	Skapade design
+1031	Designen är sparad
+1032	Radera sponsortavlan "{0}"?
+1033	Radera sponsortavlan "
+1034	Raderade sponsortavla
+1035	Ge sponsortavlan ett namn
+1036	Ändrade sponsortavla
+1037	Skapade sponsortavla
+1038	sponsorer)
+1039	Sponsortavlan är sparad
+1040	Det finns inga egna designer eller sponsortavlor än
+1041	Högst 4 lag per match
+1042	Avsluta matchen på bordet innan den raderas
+1043	Radera matchen {0}?
+1044	Radera matchen
+1047	Skriv minst en poäng
+1048	Matade in resultat
+1049	Resultatet är sparat
+1050	Tog bort resultat
+1051	Låste placering
+1052	Använd länken som webbläsarkälla i Streamlabs OBS (1920×1080), eller skanna QR-koden med TV/surfplatta. Översikten uppdateras live.
+1053	Tog bort sponsorlogotyp
+1054	Nollställa hela tavlan? Alla poäng, fel och serier återställs till start (
+1055	Nollställ tavla
+1056	Lade till bord
+1057	är skapat
+1058	Avsluta matchen på bordet först
+1059	Ta bort {0}?
+1060	Ta bort bord

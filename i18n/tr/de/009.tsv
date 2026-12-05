@@ -1,0 +1,374 @@
+2951	Z. B. falscher Spieler erfasst
+2952	Ereignis annullieren
+2953	Rückgängig
+2954	Liga / jeder gegen jeden
+2955	Gruppen
+2956	K.-o. / Pokal
+2957	Einzelwettbewerb (alle im selben Feld)
+2960	Spieler 1 Spieler 2 Spieler 3
+2961	{0} wird zwischen genau zwei {1} gespielt.
+2962	wird gespielt zwischen genau zwei
+2963	Gib mindestens {0} Teilnehmer ein – einen pro Zeile.
+2964	Gib mindestens ein
+2965	Teilnehmer – einen pro Zeile.
+2966	Höchstens {0} Teilnehmer.
+2967	Zuerst anmelden
+2968	Du musst angemeldet sein, um Spiele und Turniere anzulegen.
+2969	Neues Turnier
+2970	Neues Spiel
+2971	Einzelspiel
+2972	Sportart
+2973	Regelwerk
+2974	Standard –
+2975	Eigenes
+2976	Die Regeln werden gesperrt, wenn
+2977	Regeln ansehen oder anpassen
+2978	Name des Turniers
+2979	Titel (optional)
+2980	Z. B. Halbfinale
+2981	Teilnehmer
+2982	– einer pro Zeile
+2983	Schreibe ggf. Spieler nach einem Doppelpunkt: „Teamname: Spieler1, Spieler2“ – dann können Tore und Karten Spielern zugeordnet werden.
+2984	Handicap kann als „Name (hcp 12)“ geschrieben werden.
+2985	Format
+2986	Doppelrunde (Hin- und Rückspiel)
+2987	Anzahl Gruppen
+2988	Serie: Lauf 1 wird jetzt angelegt – weitere Läufe werden auf der Turnierseite hinzugefügt, und die Punkte werden in der Tabelle addiert.
+2989	Öffentlich – auf Ergebnisse und der Live-Tafel ohne Login zeigen
+2990	Wird angelegt …
+2991	Turnier anlegen
+2992	Spiel anlegen
+2993	Die Datei darf höchstens 600 KB groß sein.
+2994	SUPPORT
+2995	BanditBoard Live kontaktieren
+2996	Hast du Fragen, Probleme oder Vorschläge? Schick uns eine Nachricht, wir melden uns so schnell wie möglich.
+2997	Danke für deine Nachricht. Deine Anfrage ist eingegangen.
+2998	Dein Fall:
+2999	Bewahre die Nummer auf. Die Antwort steht im Fall. E-Mail und Push werden gesendet, sobald sie angebunden sind.
+3000	Fall öffnen
+3001	Kategorie
+3002	Betreff
+3003	Turnier (optional)
+3004	Spiel oder Tisch (optional)
+3005	Nachricht
+3006	Datei anhängen (optional)
+3007	Wird gesendet…
+3008	Nachricht senden
+3009	Spiel, Punkte, Fouls und aktiver Spieler.
+3010	Kartei
+3011	Spieler, Teams und Import.
+3012	Turniere
+3013	Turnier speichern, öffnen und durchführen.
+3014	Übersicht
+3015	Teams, Tische und Spielplan.
+3016	Großbild für Tisch 1.
+3017	Overlay in 1920×1080.
+3018	Turnierbildschirm
+3019	Die Übersicht fürs Großbild.
+3020	Sponsoren
+3021	Die Sponsorentafel allein.
+3022	Verlauf
+3023	Spiele, Punkte und Export.
+3024	Einstellungen
+3025	Design, Timer, Tische und Fernbedienung.
+3026	Codes fürs Handy am Abend.
+3027	Seite der Spieler
+3028	QR, damit die Spieler sich selbst sehen können.
+3029	Das Konto konnte nicht geladen werden.
+3030	ANGEMELDET
+3031	Öffentlich live
+3032	Schalte es ein, wenn Gäste ohne Login die Spiele auf der Live-Seite sehen dürfen. E-Mail, Passwörter und Admin-Angaben werden nicht gezeigt.
+3033	Die Tafel wird auf der Live-Seite gezeigt.
+3034	Die Tafel ist für Gäste verborgen.
+3035	Tafel verbergen
+3036	Tafel öffentlich zeigen
+3037	Trage diese Adresse in OBS unter Browser ein. Breite 1920, Höhe 1080. OBS ist nicht angemeldet, deshalb funktioniert der normale Overlay-Link dort nicht.
+3038	Der Link wurde kopiert.
+3039	Kopieren
+3040	Spieler-Link
+3041	Schicke den Link oder zeige den QR-Code aus dem Scoreboard. Der Spieler registriert sich auf BanditBoard Live, ohne im Vereinsnetzwerk zu sein und ohne sich anzumelden.
+3042	Der Spieler-Link wurde kopiert.
+3043	Der Zugang ist gesperrt. Kontaktiere den Administrator.
+3044	Admin — Benutzer und Rollen
+3045	Turnierplan
+3046	Anmelden
+3047	Als Spieler registrieren.
+3048	Rangliste
+3049	Punkte und Siege.
+3050	Frühere Spiele.
+3051	Ort und Kontakt
+3052	Euer Passwort:
+3053	Angaben speichern
+3054	Das Konto ganz löschen? Tafel, Anmeldung und Login verschwinden.
+3055	Das Konto konnte nicht gelöscht werden.
+3056	Konto löschen
+3057	Das Konto wird aus Benutzern, Tafel und Turnier entfernt. Das kann nicht rückgängig gemacht werden.
+3058	Passwort
+3059	Wird gelöscht…
+3060	Mein Konto löschen
+3061	Spielt jetzt
+3062	Punkteverlauf
+3063	Letzte Stöße
+3064	Noch keine Stöße
+3068	Der Verlauf erscheint, sobald der erste Stoß erfasst ist.
+3069	ÖFFENTLICH
+3070	Hier sieht jeder, wer spielt. Name, Foto, Verein und Stand aktualisieren sich von selbst.
+3071	Die Verbindung ist unterbrochen. Die Zahlen können veraltet sein.
+3072	Zuletzt aktualisiert: {0}.
+3073	Zuletzt aktualisiert:
+3074	Aktualisiert
+3075	Noch keine öffentliche Tafel
+3076	Wenn ein Scoreboard-Admin unter Konto „Tafel öffentlich zeigen“ einschaltet, erscheinen die Spiele hier.
+3077	Login funktioniert noch nicht. Die Datenbank ist nicht mit der Live-Seite verbunden.
+3078	E-Mail oder Passwort stimmt nicht.
+3079	Noch kein Konto?
+3080	Diese E-Mail ist bereits registriert. Melde dich stattdessen an.
+3081	Die Seite hat die Registrierung abgelehnt. Öffne banditboardlive.com und versuche es erneut.
+3082	Das Konto kann noch nicht gespeichert werden. Die Datenbank ist nicht mit der Live-Seite verbunden.
+3083	Das Konto konnte nicht angelegt werden. Versuche es gleich noch einmal.
+3084	Gib den Namen des Vereins, der Kneipe oder des Ortes ein.
+3085	Das Passwort muss mindestens 8 Zeichen haben.
+3086	Die Passwörter stimmen nicht überein.
+3087	Das Konto konnte nicht angelegt werden. Prüfe die Verbindung und versuche es erneut.
+3088	Hast du schon ein Konto?
+3089	Verein, Kneipe oder Ort
+3090	Optional
+3091	du@mail.de
+3092	Passwort wiederholen
+3093	Passwort anzeigen
+3094	Das Passwort ist lang genug.
+3095	Mindestens 8 Zeichen.
+3096	Die Passwörter stimmen nicht überein.
+3097	Die Passwörter stimmen überein.
+3098	Ergebnisse – BanditBoard Live
+3099	Live-Ergebnisse, Spiele und Turniertabellen von BanditBoard Live.
+3100	Endgültig
+3101	Vorläufig
+3102	ÖFFENTLICHE ERGEBNISSE
+3103	Sportart filtern
+3104	Alle Sportarten
+3105	Wird geladen …
+3106	Es gibt noch keine öffentlichen Spiele.
+3107	Jetzt live
+3108	Letzte Spiele
+3111	Die Seite existiert nicht · BanditBoard Live
+3112	Offizielle Regel
+3113	Turnieranpassung
+3114	BanditBoard-Funktion
+3115	Heimteam
+3116	Gastteam
+3117	Team 3
+3118	Team 4
+3119	Testspieler 1
+3120	Testspieler 2
+3121	Testspieler 3
+3122	Testspieler 4
+3123	Testspieler 5
+3124	Testspieler 6
+3125	Unbekannte Sportart
+3126	Zurück
+3127	Ereignisse und Punkte
+3128	Regeltest
+3129	Speichern und Versionen
+3130	{0} – Turnierregeln
+3131	– Turnierregeln
+3132	Neues Regelwerk – eine Kopie des Standards. Passe es an und speichere.
+3133	Als Version {0}{1} gespeichert.{2}
+3134	Gespeichert als Version
+3135	und veröffentlicht
+3136	Hinweis: {0}
+3137	Hinweis:
+3138	← Alle Sportarten
+3139	Spiel starten
+3140	Turnier starten
+3141	Regelquelle:
+3142	· Ausgabe:
+3143	Plaketten:
+3144	A · Standardregelwerk
+3145	– kann nicht geändert werden
+3146	Turnierregelwerk
+3147	+ Turnierregelwerk (B)
+3148	+ Benutzerdefiniertes Regelwerk (C)
+3149	Deine Rolle kann die Regeln ansehen und testen. Änderungen erfordern die Rolle Scoreboard verwalten.
+3150	Melde dich an, um eigene Regelwerke zu speichern.
+3151	Du siehst das Standardregelwerk. Erstelle ein Turnierregelwerk, um die Regeln an euer Turnier anzupassen – der Standard für alle anderen bleibt unverändert.
+3152	Abschnitte
+3153	Einstellung(en) sind ausgeblendet, weil die zugehörige Regel ausgeschaltet ist.
+3154	Das Regelwerk kann noch nicht genutzt werden:
+3155	Das Regelwerk ist gültig.
+3156	Ebene
+3157	B · Turnierregelwerk (Kopie des Standards)
+3158	C · Benutzerdefiniertes Regelwerk
+3159	Notiz zur Version (was wurde geändert?)
+3160	Jedes Speichern erzeugt eine neue, gesperrte Version. Turniere und Spiele nutzen die Version, die beim Anlegen galt – spätere Änderungen betreffen keine gespielten Spiele.
+3161	Neue Version speichern
+3162	Speichern und veröffentlichen
+3163	Archivieren
+3164	In eigenes Turnierregelwerk kopieren
+3165	Versionsverlauf
+3166	Version {0} wurde in den Editor geladen. Speichere, um sie zu einer neuen Version zu machen.
+3167	Version
+3168	wurde in den Editor geladen. Speichere, um sie zu einer neuen Version zu machen.
+3169	Laden
+3170	„
+3171	“ ausschalten?
+3172	Trotzdem ausschalten
+3173	Behalten
+3176	Für das Ergebnis erforderlich
+3177	Muss eine Zahl sein
+3178	Aktiviert
+3179	z. B. 25, 18, 15, 12
+3180	Legt eure eigenen Ereignisse an – z. B. umgeworfener Kegel, bestimmte Kugel versenkt, Kombinationen, Bonus- und Minuspunkte. Es gibt keine festen Regeln: Nur was ihr hier anlegt, wird genutzt.
+3181	Punktwert
+3182	Beschreibung
+3183	Wirkung
+3184	Gibt dem Ausführenden Punkte
+3185	Zieht dem Ausführenden Punkte ab
+3186	Gibt die Punkte den Gegnern
+3187	Darf mehrfach erfasst werden
+3188	Erfordert Freigabe
+3189	Auf dem Scoreboard zeigen
+3190	Entfernen
+3191	Neues Ereignis
+3192	+ Ereignis hinzufügen
+3193	Test
+3194	Testmodus: Alles hier läuft nur in deinem Browser. Nichts wird gespeichert, und echte Turniere und Ergebnisse sind nicht betroffen.
+3195	Testteilnehmer (einer pro Zeile)
+3196	+ Teilnehmer
+3197	Test zurücksetzen
+3198	Vorschau des Scoreboards
+3199	Rangliste (aus dem Testspiel berechnet)
+3200	Stand
+3201	SPORTARTEN UND REGELN
+3202	Kontrollzentrum
+3203	Wähle eine Sportart, passe die Regeln an, teste sie und starte ein Spiel oder Turnier. Jede Sportart hat ihr eigenes Regelwerk und ihre eigene Berechnung.
+3204	Du kannst die Regelwerke ansehen und im Testmodus ausprobieren.
+3205	um Spiele und Turniere anzulegen.
+3206	Meine Spiele und Turniere
+3207	· Turnier ·
+3208	Vorläufig
+3209	Sportart wählen
+3210	Sportart suchen …
+3211	Sportart suchen
+3212	Du hast keinen Zugang zum Support Center.
+3213	VERWALTUNG
+3214	Support Center
+3215	Neu
+3216	Gelöst
+3217	Alle Status
+3218	Alle Kategorien
+3219	Name, E-Mail oder Fall suchen
+3220	Zuweisen
+3221	Nicht zugewiesen
+3222	Zuweisung entfernen
+3223	Keine Fälle passen.
+3224	Die Antwort konnte nicht gesendet werden.
+3225	MEIN SUPPORT
+3226	Meine Fälle
+3227	Neue Nachricht
+3228	Du hast noch keine Fälle.
+3229	Melde dich an, um deine Fälle zu sehen, oder öffne den Link aus der Bestätigung.
+3230	Wähle einen Fall oder sende eine neue Nachricht.
+3231	· Zugewiesen {0}
+3232	· Zugewiesen
+3233	· Interne Notiz
+3234	Interne Notiz. Der Benutzer kann sie nicht sehen.
+3235	Schreibe eine Antwort
+3236	Interne Notiz
+3237	Notiz speichern
+3238	Antwort senden
+3240	Endgültiges Ergebnis
+3241	Das Turnier konnte nicht geladen werden.
+3242	Du konntest nicht angemeldet werden.
+3243	GAST
+3244	Melde dich als Spieler an und sieh Turnierplan, Rangliste und Verlauf.
+3245	Der Plan steht noch nicht.
+3246	Plan
+3247	Plan speichern
+3248	Als Spieler anmelden
+3249	Als Gast registrieren
+3250	anmelden
+3251	um dich anzumelden.
+3252	Du bist angemeldet.
+3253	Mich abmelden
+3254	Team, Niveau oder Tisch
+3255	Anmelden
+3256	Noch niemand angemeldet.
+3257	Punkte ·
+3258	Noch keine Rangliste.
+3259	Siege
+3260	Hinzufügen
+3261	Noch keine Spiele im Verlauf.
+3262	Im Verlauf speichern
+3263	Nicht gespielt
+3264	Buchholz
+3265	Podestplätze
+3266	Schnellste Rd.
+3267	Kegel
+3268	Bonus
+3269	Liga
+3270	K.-o.
+3271	Einzel
+3272	Turnier wird geladen …
+3273	+ Neuer Lauf
+3274	Turnier archivieren? Es verschwindet aus den Übersichten.
+3275	Tabelle
+3276	Enthält vorläufige Ergebnisse
+3277	Spielplan
+3278	Spiele
+3279	{0} trifft auf den Sieger der vorigen Runde
+3280	trifft auf den Sieger der vorigen Runde
+3281	Wartet auf Sieger der vorigen Runde
+3282	(leer = heutiges Datum)
+3283	. Logos der Sponsoren werden unten unter Livestream hochgeladen.
+3284	. Die Seite lädt neue Punkte selbst.
+3285	0 = keine Grenze
+3286	{0} Dateien
+3287	{0} Std.
+3288	{0} Std. {1}
+3289	{0} min
+3290	2-Spieler
+3291	= Billardpunkte in den Spielen.
+3292	= Fouls, die die Spieler des Teams gemacht haben.
+3293	= Turnierpunkte für Sieg/Unentschieden/Niederlage.
+3294	{0} in 2-Spieler
+3295	{0} in Klassisch
+3296	{0} in Modern
+3297	{0} in TV
+3298	Alles wird lokal in diesem Browser gespeichert. Das Aktionsprotokoll wird nie automatisch gelöscht – auch nicht durch die Taste unten
+3299	{0} · Integriert
+3300	{0} · Ordner
+3301	Tisch {0}
+3302	Nutze die E-Mail und das Passwort, die du bekommen hast — oder dein eigenes Konto.
+3303	{0} · {1} Sponsoren
+3304	Beispiel – lokale Sponsoren
+3305	Geht an die Gegner
+3306	Aktionen ({0})
+3307	Teams ({0})
+3308	Spieler ({0})
+3309	Angemeldet ({0})
+3310	Noch keine Spiele in der Runde. Tippe
+3311	Spiele in {0}
+3312	Vereinsfarben – Bordeaux
+3313	Das Konto startet als Gast und wartet auf Freigabe. Bis dahin kannst du die öffentliche Live-Seite sehen.
+3314	Max. Wechsel (0 = unbegrenzt)
+3315	Name von {0}
+3316	Zurücksetzen auf {0}
+3317	Neue Zeit
+3318	Neue Zeit: 10 · 1:30:00 · 90 min
+3319	Scoreboard – {0}
+3320	Sponsorentafel – {0}
+3321	Sprache
+3322	Saison {0}
+3323	Gesamt der Aufnahme
+3324	Wird vom eigenen Stand abgezogen (nur Punktetafel)
+3326	Teilnehmer
+3327	oder
+3328	das Spiel
+3329	wird angelegt.
+3330	gleich
+3331	wie
+3332	Sportarten
+3333	variieren
+3334	⏱ Nächstes Spiel ·
+3335	📥 Design/Sponsorentafel importieren (.json)

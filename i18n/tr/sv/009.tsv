@@ -1,0 +1,369 @@
+2951	T.ex. fel spelare registrerad
+2952	Annullera händelsen
+2953	Ångra
+2954	Liga / alla mot alla
+2955	Grupper
+2956	Utslagsspel / cup
+2957	Individuell tävling (alla i samma fält)
+2960	Spelare 1 Spelare 2 Spelare 3
+2961	{0} spelas mellan exakt två {1}.
+2962	spelas mellan exakt två
+2963	Skriv minst {0} deltagare – en per rad.
+2964	Skriv minst
+2965	deltagare – en per rad.
+2966	Högst {0} deltagare.
+2967	Logga in först
+2968	Du måste vara inloggad för att skapa matcher och turneringar.
+2969	Ny turnering
+2970	Ny match
+2971	Enskild match
+2972	Sport
+2973	Regelverk
+2974	Standard –
+2975	Eget
+2976	Reglerna låses när
+2977	Se eller anpassa reglerna
+2978	Turneringens namn
+2979	Titel (valfri)
+2980	T.ex. Semifinal
+2981	Deltagare
+2982	– en per rad
+2983	Skriv ev. spelare efter kolon: "Lagnamn: spelare1, spelare2" – så kan mål och kort registreras på spelare.
+2984	Handikapp kan skrivas som "Namn (hcp 12)".
+2985	Format
+2986	Dubbelserie (hemma och borta)
+2987	Antal grupper
+2988	Serie: deltävling 1 skapas nu – fler deltävlingar läggs till från turneringssidan, och poängen läggs ihop i ställningen.
+2989	Offentlig – visa på Resultat och live-tavlan utan inloggning
+2990	Skapar …
+2991	Skapa turnering
+2992	Skapa match
+2993	Filen får vara högst 600 KB.
+2995	Kontakta BanditBoard Live
+2996	Har du frågor, problem eller förslag? Skicka ett meddelande så återkommer vi så snart som möjligt.
+2997	Tack för ditt meddelande. Ditt ärende har tagits emot.
+2998	Ditt ärende:
+2999	Spara numret. Svaret finns på ärendet. E-post och push skickas när de är kopplade.
+3000	Öppna ärendet
+3001	Kategori
+3002	Ämne
+3003	Turnering (valfri)
+3004	Match eller bord (valfritt)
+3005	Meddelande
+3006	Bifoga fil (valfritt)
+3007	Skickar…
+3008	Skicka meddelande
+3009	Spel, poäng, fel och aktiv spelare.
+3010	Register
+3011	Spelare, lag och import.
+3012	Turneringar
+3013	Spara, öppna och kör turneringen.
+3014	Översikt
+3015	Lag, bord och matchprogram.
+3016	Storbild för bord 1.
+3017	Overlay i 1920×1080.
+3018	Turneringsskärm
+3019	Översikten för storbild.
+3020	Sponsorer
+3021	Sponsortavlan ensam.
+3022	Historik
+3023	Matcher, poäng och export.
+3024	Inställningar
+3025	Design, timer, bord och fjärrkontroll.
+3026	Koder till telefonen på kvällen.
+3027	Spelarnas sida
+3028	QR så spelarna kan se sig själva.
+3029	Kontot kunde inte hämtas.
+3030	INLOGGAD
+3031	Offentlig live
+3032	Slå på det om gäster utan inloggning får se matcherna på Live-sidan. E-post, lösenord och adminuppgifter visas inte.
+3033	Tavlan visas på Live-sidan.
+3034	Tavlan är dold för gäster.
+3035	Dölj tavlan
+3036	Visa tavlan offentligt
+3037	Lägg den här adressen i OBS under Browser. Bredd 1920, höjd 1080. OBS är inte inloggat, därför fungerar inte den vanliga overlay-länken där.
+3038	Länken är kopierad.
+3039	Kopiera
+3040	Spelarlänk
+3041	Skicka länken eller visa QR-koden från scoreboardet. Spelaren registrerar sig på BanditBoard Live utan att vara på klubbens nätverk och utan att logga in.
+3042	Spelarlänken är kopierad.
+3043	Åtkomsten är stängd. Kontakta administratören.
+3044	Admin — användare och roller
+3045	Turneringsschema
+3046	Anmäl dig
+3047	Registrera dig som spelare.
+3048	Ranking
+3049	Poäng och vinster.
+3050	Tidigare matcher.
+3051	Plats och kontakt
+3052	Ert lösenord:
+3053	Spara uppgifter
+3054	Radera kontot helt? Tavla, anmälan och inloggning försvinner.
+3055	Kontot kunde inte raderas.
+3056	Radera konto
+3057	Kontot tas bort från användare, tavla och turnering. Det kan inte ångras.
+3058	Lösenord
+3059	Raderar…
+3060	Radera mitt konto
+3061	Spelar nu
+3062	Poänghistorik
+3063	Senaste stötar
+3064	Inga stötar än
+3068	Historiken visas när den första stöten är registrerad.
+3069	OFFENTLIG
+3070	Här kan alla se vem som spelar. Namn, foto, klubb och poäng uppdateras av sig själva.
+3071	Anslutningen har brutits. Siffrorna kan vara inaktuella.
+3072	Senast uppdaterad: {0}.
+3073	Senast uppdaterad:
+3074	Uppdaterad
+3075	Ingen offentlig tavla än
+3076	När en scoreboard-admin slår på ”Visa tavlan offentligt” under Konto kommer matcherna hit.
+3077	Inloggning fungerar inte än. Databasen är inte kopplad till live-sidan.
+3078	E-post eller lösenord stämmer inte.
+3079	Inget konto än?
+3080	Den e-postadressen är redan registrerad. Logga in i stället.
+3081	Sidan avvisade registreringen. Öppna banditboardlive.com och försök igen.
+3082	Kontot kan inte sparas än. Databasen är inte kopplad till live-sidan.
+3083	Kontot kunde inte skapas. Försök igen om en stund.
+3084	Skriv namnet på klubben, puben eller platsen.
+3085	Lösenordet måste vara minst 8 tecken.
+3086	Lösenorden är inte lika.
+3087	Kontot kunde inte skapas. Kontrollera anslutningen och försök igen.
+3088	Har du redan ett konto?
+3089	Klubb, pub eller plats
+3090	Valfritt
+3091	du@mail.se
+3092	Upprepa lösenord
+3093	Visa lösenord
+3094	Lösenordet är tillräckligt långt.
+3095	Minst 8 tecken.
+3096	Lösenorden är inte lika.
+3097	Lösenorden matchar.
+3098	Resultat – BanditBoard Live
+3099	Live-resultat, matcher och turneringsställningar från BanditBoard Live.
+3100	Slutgiltigt
+3101	Preliminärt
+3102	OFFENTLIGA RESULTAT
+3103	Filtrera sport
+3104	Alla sporter
+3105	Hämtar …
+3106	Det finns inga offentliga matcher än.
+3107	Live nu
+3108	Senaste matcher
+3111	Sidan finns inte · BanditBoard Live
+3112	Officiell regel
+3113	Turneringsanpassning
+3114	BanditBoard-funktion
+3115	Hemmalag
+3116	Bortalag
+3117	Lag 3
+3118	Lag 4
+3119	Testspelare 1
+3120	Testspelare 2
+3121	Testspelare 3
+3122	Testspelare 4
+3123	Testspelare 5
+3124	Testspelare 6
+3125	Okänd sport
+3126	Tillbaka
+3127	Händelser och poäng
+3128	Test av regler
+3129	Spara och versioner
+3130	{0} – turneringsregler
+3131	– turneringsregler
+3132	Nytt regelverk – en kopia av standarden. Anpassa det och spara.
+3133	Sparat som version {0}{1}.{2}
+3134	Sparat som version
+3135	och publicerat
+3136	Obs: {0}
+3137	Obs:
+3138	← Alla sporter
+3139	Starta match
+3140	Starta turnering
+3141	Regelkälla:
+3142	· utgåva:
+3143	Märken:
+3144	A · Standardregelverk
+3145	– kan inte ändras
+3146	Turneringsregelverk
+3147	+ Turneringsregelverk (B)
+3148	+ Användardefinierat regelverk (C)
+3149	Din roll kan se och testa reglerna. Ändringar kräver rollen Hantera scoreboard.
+3150	Logga in för att spara egna regelverk.
+3151	Du ser standardregelverket. Skapa ett turneringsregelverk för att anpassa reglerna till er turnering – standarden för alla andra ändras inte.
+3152	Sektioner
+3153	inställning(ar) är dolda eftersom regeln de hör till är avstängd.
+3154	Regelverket kan inte användas än:
+3155	Regelverket är giltigt.
+3156	Nivå
+3157	B · Turneringsregelverk (kopia av standard)
+3158	C · Användardefinierat regelverk
+3159	Anteckning till versionen (vad har ändrats?)
+3160	Varje sparning skapar en ny, låst version. Turneringar och matcher använder den version som gällde när de skapades – senare ändringar påverkar inte spelade matcher.
+3161	Spara ny version
+3162	Spara och publicera
+3163	Arkivera
+3164	Kopiera till eget turneringsregelverk
+3165	Versionshistorik
+3166	Version {0} har laddats in i redigeraren. Spara för att göra den till en ny version.
+3168	har laddats in i redigeraren. Spara för att göra den till en ny version.
+3169	Ladda in
+3170	Stäng av "
+3171	"?
+3172	Stäng av ändå
+3173	Behåll
+3176	Nödvändig för resultatet
+3177	Måste vara ett tal
+3178	Aktiverad
+3179	t.ex. 25, 18, 15, 12
+3180	Skapa era egna händelser – t.ex. fälld kägla, viss boll i hål, kombinationer, bonus- och minuspoäng. Det finns inga fasta regler: bara det ni skapar här används.
+3181	Poängvärde
+3182	Beskrivning
+3183	Effekt
+3184	Lägger poäng till utövaren
+3185	Drar poäng från utövaren
+3186	Ger poängen till motståndarna
+3187	Får registreras flera gånger
+3188	Kräver godkännande
+3189	Visa på scoreboardet
+3190	Ta bort
+3191	Ny händelse
+3192	+ Lägg till händelse
+3193	Test
+3194	Testläge: allt här körs bara i din webbläsare. Inget sparas, och riktiga turneringar och resultat påverkas inte.
+3195	Testdeltagare (en per rad)
+3196	+ Deltagare
+3197	Nollställ test
+3198	Förhandsvisning av scoreboardet
+3199	Ranking (beräknad från testmatchen)
+3200	Poäng
+3201	SPORTER OCH REGLER
+3202	Kontrollpanel
+3203	Välj sport, anpassa reglerna, testa dem och starta en match eller turnering. Varje sport har sitt eget regelverk och sin egen beräkning.
+3204	Du kan se regelverken och prova dem i testläge.
+3205	för att skapa matcher och turneringar.
+3206	Mina matcher och turneringar
+3207	· turnering ·
+3208	Preliminär
+3209	Välj sport
+3210	Sök sport …
+3211	Sök sport
+3212	Du har inte åtkomst till Support Center.
+3213	ADMINISTRATION
+3215	Nya
+3216	Lösta
+3217	Alla statusar
+3218	Alla kategorier
+3219	Sök namn, e-post eller ärende
+3220	Tilldela
+3221	Inte tilldelad
+3222	Ta bort tilldelning
+3223	Inga ärenden matchar.
+3224	Svaret kunde inte skickas.
+3225	MIN SUPPORT
+3226	Mina ärenden
+3227	Nytt meddelande
+3228	Du har inga ärenden än.
+3229	Logga in för att se dina ärenden, eller öppna länken från kvittot.
+3230	Välj ett ärende, eller skicka ett nytt meddelande.
+3231	· Tilldelad {0}
+3232	· Tilldelad
+3233	· Intern anteckning
+3234	Intern anteckning. Användaren kan inte se den.
+3235	Skriv ett svar
+3236	Intern anteckning
+3237	Spara anteckning
+3238	Skicka svar
+3240	Slutgiltigt resultat
+3241	Turneringen kunde inte hämtas.
+3242	Du kunde inte anmälas.
+3243	GÄST
+3244	Anmäl dig som spelare och se turneringsschema, ranking och historik.
+3245	Schemat är inte lagt än.
+3246	Schema
+3247	Spara schema
+3248	Anmäl dig som spelare
+3249	Registrera dig som gäst
+3250	logga in
+3251	för att anmäla dig.
+3252	Du är anmäld.
+3253	Avanmäl mig
+3254	Lag, nivå eller bord
+3255	Anmäl
+3256	Ingen är anmäld än.
+3257	poäng ·
+3258	Ingen ranking än.
+3259	Vinster
+3260	Lägg till
+3261	Inga matcher i historiken än.
+3262	Spara i historik
+3263	Inte spelad
+3265	Pallplatser
+3266	Snabbaste varv
+3267	Käglor
+3269	Liga
+3270	Utslagsspel
+3271	Individuell
+3272	Hämtar turnering …
+3273	+ Ny deltävling
+3274	Arkivera turneringen? Den försvinner från översikterna.
+3275	Ställning
+3276	Innehåller preliminära resultat
+3277	Matchprogram
+3278	Matcher
+3279	{0} möter vinnaren från föregående omgång
+3280	möter vinnaren från föregående omgång
+3281	Väntar på vinnare från föregående omgång
+3282	(tom = dagens datum)
+3283	. Logotyper till sponsorerna laddas upp under Livestream nedan.
+3284	. Sidan hämtar själv nya poäng.
+3285	0 = ingen gräns
+3286	{0} filer
+3287	{0} h
+3288	{0} h {1}
+3289	{0} min
+3290	2-spelare
+3291	= biljardpoäng i matcherna.
+3292	= fel som lagets spelare har gjort.
+3293	= turneringspoäng för vinst/oavgjort/förlust.
+3294	{0} i 2-spelare
+3295	{0} i Klassisk
+3296	{0} i Modern
+3297	{0} i TV
+3298	Allt sparas lokalt i den här webbläsaren. Händelseloggen raderas aldrig automatiskt – inte ens av knappen nedan
+3299	{0} · Inbyggd
+3300	{0} · Mapp
+3301	Bord {0}
+3302	Använd den e-post och det lösenord du fått — eller ditt eget konto.
+3303	{0} · {1} sponsorer
+3304	Exempel – lokala sponsorer
+3305	Går till motståndarna
+3306	Åtgärder ({0})
+3307	Lag ({0})
+3308	Spelare ({0})
+3309	Anmälda ({0})
+3310	Inga matcher i omgången än. Tryck
+3311	Matcher i {0}
+3312	Klubbfärger – vinröd
+3313	Kontot börjar som gäst och väntar på godkännande. Tills dess kan du se den offentliga live-sidan.
+3314	Max byten (0 = obegränsat)
+3315	Namn på {0}
+3316	Nollställ går till {0}
+3317	Ny tid
+3318	Ny tid: 10 · 1:30:00 · 90 min
+3319	Scoreboard – {0}
+3320	Sponsortavla – {0}
+3321	Språk
+3322	Säsong {0}
+3323	Totalt för besöket
+3324	Dras från egen poäng (endast poängtavla)
+3326	deltagare
+3327	eller
+3328	matchen
+3329	skapas.
+3330	samma
+3331	som
+3332	sporter
+3333	varierar
+3334	⏱ Nästa match ·
+3335	📥 Importera design/sponsortavla (.json)

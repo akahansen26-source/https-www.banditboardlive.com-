@@ -1,0 +1,331 @@
+1421	Vanlig praxis i ligor och klubbar, t.ex. 3-1-0 poäng för vinst, oavgjort och förlust. Inte en officiell spelregel.
+1422	Era egna
+1423	Skomager och egna sporter har inga gemensamma regler. Ni bestämmer själva händelser, bonus- och minuspoäng.
+1424	Placering
+1425	Vid lika poäng väljer turneringen ordningen, t.ex. poäng → inbördes möte → målskillnad.
+1426	Utlåning
+1427	Låna ut tavlan till pub eller klubb
+1428	Gäst
+1429	Nya konton börjar som gäst och kan se turnering, ranking och historik.
+1430	Roll
+1431	I admin söker du fram dem och ger dem en roll, t.ex. användare eller scoreboard-admin.
+1432	Egen tavla
+1433	De loggar in med sitt eget konto och använder bara sin egen tavla.
+1434	Frågor
+1435	Bra att veta
+1436	Är reglerna officiella?
+1437	Varje regel är märkt som officiell, vanlig standard eller BanditBoard-funktion. Standardvärdena följer den angivna regelkällan, men förbund och turneringar kan ha egna utgåvor — kontrollera alltid gällande utgåva och anpassa reglerna före matchen.
+1438	Kan vi använda våra egna pubregler?
+1439	Ja. Skomager och "Egen sport" har inga gemensamma officiella regler — ni skapar själva händelser, bonus- och minuspoäng. Exemplen som "kägla" och "fel" är bara förslag som kan ändras.
+1440	Behöver vi installera något?
+1441	Nej. BanditBoard Live körs i webbläsaren på telefon, surfplatta, dator och TV. På telefonen kan sidan läggas på hemskärmen som en app.
+1442	Kan puben låna tavlan?
+1443	Ja. En administratör skapar puben eller klubben med e-post och kontaktperson och ger en roll. De loggar in och använder bara sin egen tavla.
+1444	Redigering av webbplatsen kräver inloggning med ett riktigt administratörskonto.
+1446	Väntar på godkännande
+1447	Godkänd
+1448	Avvisad
+1449	Tillfälligt inaktiverad
+1450	Inaktiverad
+1451	Användare
+1452	Scoreboard-admin
+1453	Hantera scoreboard
+1454	Administratörsmanager
+1455	Hantera inställningar
+1456	Uthyrning
+1457	Endast offentlig visning. Inget scoreboard.
+1458	Egen tavla och egna funktioner. Ingen administration.
+1459	Köra live-scoreboard: poäng, spelare, timer, matcher och fjärrkontroll.
+1460	Allt som scoreboard-admin kan, plus turneringar, spelare och import.
+1461	Användare, pubar, inställningar och scoreboard. Inte andra managers.
+1462	Full åtkomst, även andra administratörer och managers.
+1463	Resultatet måste godkännas
+1464	Matchen markeras som preliminär tills en turneringsledare godkänner resultatet.
+1465	Aktivera automatisk ranking
+1466	Aktivera liveuppdatering
+1467	Live-sidan hämtar nya händelser automatiskt.
+1468	Visning på storbild
+1469	Enkel
+1470	Detaljerad TV-visning
+1471	Visa händelselogg på tavlan
+1472	Aktivera OBS-overlay
+1473	Overlay-stil
+1474	Poängrad överst
+1475	Ruta i hörnet
+1476	Hel tavla (1920×1080)
+1477	Visa klocka/fas i overlay
+1478	Poäng för vinst
+1479	Poäng för oavgjort
+1480	Poäng för förlust
+1481	Placering vid lika poäng
+1482	Poäng → målskillnad → gjorda mål → inbördes
+1483	Poäng → inbördes möte → målskillnad → gjorda mål
+1484	Poäng → antal vinster → målskillnad → gjorda
+1486	Poäng → vinster → setkvot → poängkvot → inbördes
+1488	Poäng → inbördes → setkvot
+1489	Poäng → leg-/frameskillnad → vunna → inbördes
+1491	Poäng → inbördes → skillnad
+1493	Poäng → Buchholz → Sonneborn-Berger → vinster
+1495	Poäng → Sonneborn-Berger → Buchholz → inbördes
+1497	Poäng → inbördes → vinster
+1499	Poäng → vinster → pallplatser → bästa resultat
+1501	Poäng → bästa enskilda resultat
+1502	Aktivera matchklocka
+1503	Utan matchklocka registreras händelser utan minuttal, och tidsstraff kan inte räknas ned.
+1504	Antal {0}
+1505	Antal
+1506	Längd per {0} (minuter)
+1507	Längd per
+1508	(minuter)
+1509	Pausens längd
+1510	Klockan räknar
+1511	Upp (0 → slut)
+1512	Ned (återstående tid)
+1513	Aktivera tilläggstid
+1514	Aktivera förlängning
+1515	Utan förlängning måste oavgjorda utslagsmatcher avgöras på annat sätt.
+1516	Antal perioder i förlängning
+1517	Längd per förlängningsperiod
+1518	Aktivera straffläggning
+1519	Matchen får sluta oavgjort
+1520	Om oavgjort inte är tillåtet måste förlängning eller straffläggning vara påslagen.
+1521	Matchen kan avslutas i förtid
+1522	Matchen har domare/matchansvarig
+1523	Mål
+1524	Straffmål
+1525	Självmål
+1526	självmål
+1527	Straff tilldelad
+1528	Straff missad
+1529	Straff räddad
+1530	Straff tas om
+1531	Frispark
+1532	Indirekt frispark
+1533	Hörna
+1534	Inspark
+1535	Inkast
+1536	Förlängning
+1537	Straffläggning
+1539	2025/26 (kontrollera senaste utgåvan)
+1540	Spelreglerna följer IFAB. Ligapoäng (3-1-0) och tiebreak är turneringsregler, inte IFAB-regler.
+1541	Kägla (exempel)
+1542	Exempel – ändra namn och värde till era egna regler
+1543	Fel (exempel)
+1544	Exempel på minuspoäng: poängen ges till motståndarna
+1545	Fotboll
+1546	Bollsporter och lagsport
+1547	mål
+1548	Mål, matchklocka, halvlekar, tilläggstid, kort, straffar och straffläggning.
+1549	11-manna · 2 × 45 min
+1550	7-manna · 2 × 25 min
+1551	5-manna · 2 × 20 min
+1552	Lokal turnering · 2 × 20 min
+1553	Utslagsspel · förlängning + straffar
+1554	Spelare per lag på planen
+1555	Aktivera byten
+1556	IFAB tillåter upp till fem i många tävlingar – turneringen bestämmer.
+1557	Aktivera gula och röda kort
+1558	Andra gula kortet ger utvisning
+1559	Kort till tränare/lagledare
+1560	Aktivera straffar
+1561	Visa frisparkar, hörnor, inkast m.m.
+1562	Inte nödvändigt i en enkel turnering.
+1564	Inomhusfotboll: 2 × 20 min effektiv tid, flygande byten, timeouts.
+1566	kontrollera senaste utgåvan
+1567	Timeouts per lag
+1568	Visa frisparkar, hörnor m.m.
+1569	Handboll
+1570	Mål, 2 × 30 min, timeouts, 2 minuters utvisningar, röda kort och 7-metersstraffar.
+1572	Antal timeouts och förlängning beror på turneringens regler.
+1573	7-metersmål
+1574	7-metersstraff tilldelad
+1575	7-metersstraff missad
+1576	Aktivera byten (logg)
+1577	Byten är fria i handboll – slå på för att logga dem.
+1578	Lag-timeouts per lag i matchen
+1579	Aktivera varningar och röda kort
+1580	Utvisningens längd
+1581	Antal utvisningar som ger diskvalificering
+1583	1-, 2- och 3-poängare, 4 perioder, förlängning, spelar- och lagfoul, frikast och timeouts.
+1585	2024 (kontrollera senaste utgåvan)
+1586	NBA använder andra periodlängder och foulgränser – ställ in regelverket därefter.
+1587	Frikast (1)
+1588	Frikast missat
+1589	Förlängning
+1590	Poäng för frikast
+1591	Poäng för korg innanför 3-poängslinjen
+1592	Poäng för 3-poängsskott
+1593	Timeouts per halvlek (2:a halvlek)
+1594	FIBA: 2 i första halvlek, 3 i andra, 1 per förlängning.
+1595	Personliga fouls innan en spelare måste lämna planen
+1596	Lagfouls per period före frikast (bonus)
+1597	Ishockey
+1598	3 × 20 min, små/stora straff och powerplay, förlängning och straffläggning.
+1600	Poängsystemet 3-2-1-0 är en turneringsregel (IIHF-standard).
+1601	Straffslag tilldelat
+1602	Straffläggning
+1603	Spelare på isen (inkl. målvakt)
+1604	Litet straff
+1605	Stort straff
+1607	Särskilda poäng efter förlängning/straffar
+1608	Poäng för vinst efter förlängning/straffar
+1609	Poäng för förlust efter förlängning/straffar
+1611	Försök, conversion, straffspark och droppmål, sin bin, röda kort och bonuspoäng.
+1614	Bonuspoäng (4 försök / förlust med högst 7) är en turneringsregel.
+1615	Försök (try)
+1617	Straffspark
+1618	Droppmål
+1619	Straffförsök
+1622	Spelare per lag
+1623	Poäng för försök
+1624	Poäng för conversion
+1625	Poäng för straffspark
+1626	Poäng för droppmål
+1627	Poäng för straffförsök
+1628	Utvisning vid gult kort (sin bin)
+1629	Rött kort kan ersättas efter 20 min (försöksregel)
+1630	Används i vissa turneringar – kontrollera ert regelverk.
+1631	Visa scrum och line-out
+1632	Bonuspoäng för många försök
+1633	Antal försök för bonuspoäng
+1634	Bonuspoäng för knapp förlust
+1635	Volleyboll
+1636	set
+1637	Rallypoäng till 25, avgörande set till 15, bäst av 5, timeouts och serve.
+1639	2025–2028 (kontrollera senaste utgåvan)
+1640	Bäst av 5 set
+1641	Bäst av 3 set (lokal)
+1642	Poäng för att vinna ett set
+1643	Set vinns med minst
+1644	Set för att vinna matchen
+1645	Antal set avgör när matchen är slut.
+1646	Poäng i avgörande set
+1647	Timeouts per lag per set
+1648	Serven följer den som vann bollen
+1649	Visa serveinformation
+1650	Poäng efter setsiffror (3-2 ger 2-1)
+1651	Poäng för vinst 3-2
+1652	Poäng för förlust 2-3
+1653	Beachvolleyboll
+1654	2 mot 2, set till 21, avgörande set till 15, bäst av 3.
+1657	Racketsporter
+1658	15-30-40, fördel eller no-ad, games, set, tiebreak och avgörande set. Singel eller dubbel.
+1659	Avgörande set varierar: vanlig tiebreak, 10-poängs match-tiebreak eller fördelsset – välj efter turneringen.
+1660	Bäst av 3 set
+1661	Match-tiebreak i 3:e set
+1662	Disciplin
+1663	Singel
+1664	Dubbel
+1665	Games för att vinna ett set
+1666	No-ad (avgörande poäng vid 40-40)
+1667	Aktivera tiebreak
+1668	Tiebreak vid
+1669	Poäng i tiebreak
+1670	Avgörande set
+1671	Vanligt set med tiebreak
+1672	Match-tiebreak
+1673	Fördelsset (ingen tiebreak)
+1674	Poäng i match-tiebreak
+1676	Dubbel, tennisräkning, tiebreak och valfri golden point.
+1678	Golden point vid 40-40
+1679	Fördelsset
+1681	Rallypoäng till 21, vinn med 2, tak på 30, bäst av 3. Singel och dubbel.
+1682	Mixed dubbel
+1683	Poängtak
+1684	Bordtennis
+1685	Set till 11, vinn med 2, servebyte varannan boll, bäst av 5 eller 7.
+1686	Servebyte efter antal poäng
+1687	Timeouts per lag i matchen
+1689	Poäng på varje boll till 11, vinn med 2, bäst av 5 games.
+1691	Poäng för att vinna ett game
+1692	Game vinns med minst
+1693	Games för att vinna matchen
+1694	Dart (301 / 501)
+1695	Dart, biljard och pubspel
+1696	Återstående poäng, bust, double-in/-out, checkout-hjälp, legs och set.
+1699	Antal legs/set och avslutningsregel bestäms av turneringen.
+1701	701 (lag)
+1703	Startpoäng
+1704	Start (in)
+1705	Avslutning (out)
+1706	Double-out (bull räknas som dubbel)
+1707	Master-out (dubbel eller trippel)
+1709	Avslutningsregeln avgör om en checkout är giltig.
+1710	Legs för att vinna (set eller match)
+1711	Spela i set
+1712	Set för att vinna matchen
+1713	Växlande start i varje leg
+1714	Vid max antal rundor vinner lägsta rest.
+1715	Kontrollera turordning
+1716	Visa checkout-förslag
+1717	Dart – Cricket
+1718	Stäng 15–20 och bull, gör poäng på öppna nummer. Standard eller no-score.
+1719	Cricket (spelvariant)
+1720	lokala regler varierar
+1721	Cricket är ingen standardiserad turneringsgren – reglerna bestäms lokalt.
+1723	Standard (med poäng)
+1724	No-score (bara stänga)
+1725	Legs för att vinna
+1727	Racks, först till N, break-regel, fel och ball in hand.
+1729	Pubregler (blackball/engelsk 8-ball) avviker – ställ in regelverket.
+1730	Racks för att vinna (race to)
+1731	Avgör när matchen är slut.
+1732	Vem breakar
+1733	Växelvis
+1734	Vinnaren av racket
+1735	Förloraren av racket
+1736	Ball in hand efter fel
+1737	Tre fel i rad förlorar racket
+1739	Racks, först till N, tre fel i rad, golden break.
+1741	Call shot, racks, först till N.
+1743	Poäng per boll, korrekt ordning, fel 4–7, break och frames.
+1744	15 röda
+1745	6-röda snooker
+1746	10 röda
+1747	Antal röda
+1748	Frames för att vinna
+1749	Minsta straffpoäng vid fel
+1750	Kontrollera bollarnas ordning
+1751	Svart placeras om vid lika poäng
+1753	Era egna poängregler: käglor, bollar, kombinationer, bonus- och minuspoäng.
+1754	Lokala regler
+1755	Ingen officiell regelkälla
+1756	Skomager har inga gemensamma officiella regler. Händelserna (t.ex. käglor och fel) skapas av er och blandas inte med pool.
+1757	Vinnare
+1758	Högsta poäng
+1759	Lägsta poäng
+1760	Tillåt negativ poäng
+1761	Vid minuspoäng förlorar utövaren också poängen
+1762	Av: bara motståndarna får poängen. På: utövaren dras dessutom.
+1763	Avsluta automatiskt när målet är nått
+1764	Rankingpoäng efter placering
+1766	Tankesport och e-sport
+1767	Lag, rundor, poäng per svar, bonus- och minuspoäng, total ranking.
+1768	Typ
+1769	Antal rundor
+1770	Poäng för rätt svar
+1771	Använd tidsgräns (klocka)
+1772	Avsluta automatiskt efter sista rundan
+1773	Egen sport
+1774	Användardefinierad
+1775	Bygg ett regelverk från grunden med egna poäng, straff och tidsgränser.
+1776	Ert eget regelverk
+1777	Vid poäng till motståndaren förlorar utövaren också poängen
+1778	Använd matchklocka
+1780	Bowling och golf
+1781	10 rutor, strike och spare med bonus, 10:e rutan, serier, handikapp och lagresultat.
+1784	Antal serier
+1785	Aktivera handikapp
+1786	Handikapp per serie anges per deltagare.
+1787	Visa lagresultat
+1789	Slagspel, Stableford och matchspel, par per hål, handikapp med hcp-index och plikt.
+1790	2023 (kontrollera senaste utgåvan)
+1791	Ange banans par och hcp-index.
+1792	Slagspel
+1794	Matchspel
+1795	Spelform
+1796	Matchspel (2 spelare)
+1797	Spelformen avgör hela resultatberäkningen.
+1798	Antal hål
+1799	Par per hål
+1800	Anpassa till banans scorekort.

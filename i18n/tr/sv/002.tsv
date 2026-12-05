@@ -1,0 +1,334 @@
+331	Som laglistan (alfabetiskt)
+332	Slumpmässig lottning
+333	Efter placering (1 mot 2, 3 mot 4 …)
+334	Första bord
+335	Placering –
+336	Automatisk placering:
+337	Låst placering
+338	Inget bord
+339	Väntar på bord
+340	Inga matcher i omgången än.
+341	Turneringsregler
+342	Antal bord
+343	Förluster
+344	Placering efter
+345	Sortera lag
+346	Statistik
+347	Spel vid start
+348	Omgångar – en per rad
+349	beräknas automatiskt – tryck på ett lagnamn för att låsa den manuellt.
+350	Tabellpoäng, sedan poäng
+351	Poäng, sedan tabellpoäng
+352	Efter namn
+353	Efter placering
+354	Hela turneringen
+355	Endast vald omgång
+356	Turneringsöversikt
+357	Öppna på storbild
+358	OBS-länk / QR
+359	Visat bord (aktiv match)
+360	Matcher i
+361	⚡ Skapa matchprogram
+362	+ Ny match
+363	Tryck
+364	, tryck i ett tomt fält i översikten, eller låt systemet skapa matchprogrammet.
+365	Bord:
+366	Omgång:
+367	Spelare per lag:
+368	Lag per bord:
+369	🏆 Turnering
+370	Inga matcher i omgången.
+371	Gemensam
+372	Klassiskt band
+373	Grön filt (biljard)
+374	Arena (stadion)
+375	Koppar (dart)
+376	Grön filt (dart)
+377	Championship – storbild
+378	Neon Arena – storbild
+379	Band
+380	Endast logotyper
+381	Rullande
+382	Galleri (filt)
+383	Bakgrund topp
+384	Bakgrund mitt
+385	Bakgrund botten
+386	Kant / accent
+387	Ljus accent (aktiv)
+388	Poäng topp
+389	Poäng botten
+390	Namn
+391	Undertext
+392	Band topp
+393	Band botten
+394	Bandtext
+395	Koppar Classic
+396	Grön filt
+397	Arena – blå stadion
+399	Dart – röd/svart
+400	Minimal mörk
+401	Dart – Koppar
+402	Dart – Grön filt
+403	Dart – Championship
+404	Dart – Neon Arena
+405	Inbyggd
+406	Egen
+407	Standard (sponsorlistan)
+408	Sponsorgalleri (filt)
+409	Sponsorgalleri
+410	Tack till våra sponsorer
+426	Mapp
+427	Utan namn
+428	🎨 Scoreboard-design & sponsortavla
+429	Välj utseende och sponsorer för varje sport. När det spelas dart används dartvalet automatiskt – annars biljard.
+430	Visas nu på OBS/TV
+431	Scoreboard –
+432	+ Ny design
+433	Sponsortavla –
+434	+ Ny sponsortavla
+435	⤓ Exportera alla egna
+436	Visa sponsortavla ensam
+437	Fler designer: lägg
+438	-filer i
+439	(sponsortavlor i
+441	) – de dyker upp här automatiskt. Sponsortavla ensam för OBS: adressen +
+442	Automatiskt (efter spel)
+443	Spara som fil
+444	✓ Vald
+445	T.ex. Klubbfärger
+446	Mall
+447	Spara design
+448	Redigera design
+449	Ny design
+450	Mallarna "Grön filt" och "Arena" har fasta färger. Välj "Klassiskt band" för att bestämma färgerna själv.
+451	T.ex. Dartsponsorer
+452	Sponsorer – en per rad (logotyp hittas automatiskt utifrån namnet)
+453	Spara sponsortavla
+454	Redigera sponsortavla
+455	Ny sponsortavla
+456	Text i bandet
+457	Filen är inte giltig JSON
+458	Hittade inga designer eller sponsortavlor i filen
+459	Importerade designer
+460	{0} designer, {1} sponsortavlor
+461	designer,
+462	Importerat: {0} designer · {1} sponsortavlor
+463	Importerat:
+464	designer ·
+467	Bogey – kan inte stängas
+468	Kastar
+469	Leg {0}{1}
+470	· först till {0}{1}
+471	Leg:
+472	Snitt:
+473	Set:
+474	Nästa match startar snart
+475	– din tur
+476	· låst nr
+477	Låst · nr
+478	Står på tur
+479	· Set
+480	är ledigt
+481	– reserverat av
+482	Dubbeltryck för helskärm
+483	Välj spelare till minst två sidor
+484	Välj minst två spelare
+485	Högst 10 sidor i en match
+486	Startade match
+487	kägla, mål
+488	, mål
+489	, utslagning
+490	Inget att ångra
+491	Ångrade senaste åtgärd
+492	Senaste stöten är ångrad
+493	{0} är låst som nr {1}{2}
+494	är låst som nr
+495	– de övriga spelar vidare
+496	är upplåst
+497	Gränsen kan bara ändras när det räknas uppåt
+498	Ändrade gräns från
+499	Gränsen är nu
+500	Fälldes käglor i stöten?
+501	Skomar kan bara avslutas med en stöt som fäller käglor. Utan käglor räknas inte stöten, och turen går vidare.
+502	Nej
+503	Ja, käglor fällda
+504	Inga käglor
+505	Stöten räknas inte – spelet måste avslutas med käglor
+506	Registrerade
+507	Felstöt utan fel
+508	{0} −{1} fel · +{2} till {3}
+509	fel · +
+510	alla andra
+511	Fel utan straff
+512	Registrerade serie på
+513	{0} har nått målet – resten får sin sista serie (ny utlägg)
+514	har nått målet – resten får sin sista serie (ny utlägg)
+515	Dart 501 – i korthet
+516	Man måste träffa exakt 0, och sista pilen måste vara en dubbel eller bull.
+517	Bust
+518	– besöket annulleras, och den senast noterade poängen gäller – om man går under 0, hamnar på 1 eller når 0 utan dubbel.
+519	Bogey-tal (169, 168, 166, 165, 163, 162, 159) kan inte stängas på 3 pilar. Kortast möjliga leg är 9 pilar – en nine-darter.
+520	Poängtavla – så fungerar den
+521	Välj lag eller spelare överst (eller tryck på kortet), och tryck på en poängknapp. Poängen ändras direkt på alla skärmar.
+522	Blå knappar lägger till, röda drar ifrån.
+523	✕ Ångra senaste poäng
+524	tar tillbaka den senaste registreringen – den står kvar i historiken, så inget försvinner.
+525	Är ett mål satt låses laget när det nås (utslagning), annars avslutas matchen. Knapparna kan anpassas under Inställningar → Poängmotor.
+526	Kägelbiljard – i korthet
+527	Kägla ger 2 poäng, rött (röd träffar båda vita) 4 poäng. Serien fortsätter tills ett fel görs eller distansen nås – tryck
+528	Båda spelarna får lika många serier. När den som stötte ut når målet får motståndaren sin sista serie med ny utlägg. Når båda målet blir matchen oavgjord.
+529	Tre gånger rött i rad utan käglor är fel – appen varnar när du trycker Rött för tredje gången.
+530	Skomar – i korthet
+531	En stöt per tur. Kägla 2, kung ensam 6, rött/blekt 4, vit i hål 2, alla käglor i ett genomlopp 16.
+532	Vid felstöt går poängen till motståndaren som fel.
+533	Fel + poäng
+534	: röd fäller käglor efter vit och vall, eller nickad in.
+535	: 2 fel + poäng.
+536	: alla andra fel, t.ex. röd i käglor före vit, direkt i käglor, ingen vall, touché.
+537	Spelet kan bara avslutas genom att fälla käglor, eller när motspelaren gör de nödvändiga felen. Det finns ingen efterstöt. I parskomar byter partnerna automatiskt.
+538	Utdrag ur DDBU:s regler via billard.dk.
+539	Fönstret blockerades. Kopiera länken under Inställningar.
+540	Spara spelare
+541	Redigera spelare
+542	Förnamn
+543	Efternamn
+544	Sponsor
+545	PIN (4 siffror, valfri)
+546	Radera spelare
+547	Skriv minst ett förnamn
+548	PIN måste vara 4 siffror
+549	Skapade spelare
+550	Ändrade spelare
+551	Spelare skapad
+552	Spelare sparad
+568	Lade till demospelare
+569	6 spelare
+570	Sex demospelare tillagda
+571	Inga matcher att exportera
+572	Turnering / event
+573	Spelare / lag
+574	Reservera bordet
+575	Upp till två reservationer. Den första får bordet när matchen är slut – det visas också på storbilden.
+576	Inga reservationer
+577	Tangentbord, Nästa och fel
+578	Stötknappar (kägla, kung, rött, hål)
+579	Poänghistorik och bottenknappar
+580	✎ Ändra tal manuellt
+581	Raderna i poänghistoriken
+582	Panel för aktiv spelare
+583	Senaste stöt på korten
+584	Visa
+585	Stänger du av poängknapparna fyller tavlan hela skärmen – poäng kan fortfarande ges från fjärrkontrollen. Vilka poängknappar som finns (t.ex. +2 … +16) väljs under Inställningar → Poängmotor.
+586	Tangenter på tangentbordet
+587	Varje tangent kan stängas av. Vill du bara ha Ångra stöt och Nästa, avmarkera resten.
+588	Anpassa visning
+589	Välj vad som ska visas i varje modul. Ändringar sparas direkt.
+590	Slå på allt
+591	Skriv
+592	för att lägga till,
+593	för att dra ifrån – eller ett tal utan tecken (t.ex.
+594	) för att sätta poängen direkt. Tryck Enter för att utföra.
+595	Utför
+596	· 🔒 låst
+598	Förstår inte talet – skriv t.ex. +5, 5- eller 40
+599	Ändrade tal manuellt
+600	har nu
+601	Talen är rättade
+602	Nollställde tavlan
+603	Tavlan är nollställd
+604	Minuspoäng / fel – vem gjorde dem?
+605	Skriv minuspoäng, t.ex. -6
+606	Manuella minuspoäng
+607	och tryck Enter: den valda spelaren får 6 fel (egna poäng ändras inte), och motståndarna får 6 poäng
+608	(dras från deras rest)
+609	fel
+610	(manuellt)
+611	från fel
+612	Manuella minuspoäng: {0} −{1}
+613	Manuella minuspoäng:
+614	Fel: {0} gjorde {1}
+615	poäng till
+616	{0}: {1} fel · +{2} till {3}
+617	Skriv ett minustal, t.ex. -6
+618	Ogiltig inmatning – skriv ett heltal med minus framför, t.ex. -6
+619	0 poäng registreras inte
+620	Fältet är bara för minuspoäng – skriv t.ex. -
+621	Talet är för stort
+622	Ångrat
+623	Fel ångrade
+624	Ångra fel
+625	Tryck för logotyp
+626	Lagnamn
+627	T.ex. Team Sanderum
+628	Spelare i laget
+629	Spara lag
+630	Redigera lag
+631	Skapa spelare först.
+632	Radera lag
+633	Ge laget ett namn
+634	Ett lag måste ha 2–8 spelare
+635	Skapade lag
+636	Ändrade lag
+637	Lag skapat
+638	Lag sparat
+639	Inga lag än. Skapa t.ex. Team Sanderum eller Team Ebeltoft och välj spelare och kapten.
+640	segrar i
+641	· Kapten
+642	Raderat lag
+643	Utan klubb
+644	Vinst %
+645	Felsaldo
+646	Säsong
+647	All-time
+648	Alla spel
+649	Skomar
+650	Klubbar
+651	Turnering:
+652	Inga avslutade matcher under den perioden än.
+653	Visar de senaste 400 av
+654	Inga åtgärder hittades.
+655	Datum/tid
+656	Åtgärd
+657	Objekt
+658	Operatörsåtkomst
+659	Endast visning
+660	Den här enheten kan styra poäng, spelare och tur. Spelare, lag och inställningar ändras på huvuddatorn eller med en adminkod.
+661	Den här enheten kan bara visa tavlan. Använd en fjärrkod för att styra.
+662	Admin-PIN
+663	Skriv admin-PIN för att ändra spelare, lag, gränser och inställningar.
+664	Länken pekar på BanditBoard Live. Spelaren behöver inte vara på klubbens eget nätverk.
+665	Telefoner kan bara spara ändringar hos klubben när BanditBoard Live körs via servern på klubbens nätverk (se README).
+666	QR-koden kunde inte laddas – använd länken nedan
+667	Inga spelare hittades.
+668	Ansluten till BanditBoard Live. Det du sparar kommer med på klubbens tavla.
+669	Ändringar sparas bara på den här telefonen.
+670	Anslutningen till klubbens BanditBoard Live har brutits.
+671	Inte ansluten till klubbens BanditBoard Live.
+672	Hitta dig själv
+673	Skapa mig som ny spelare
+674	Spelaren finns inte
+675	Hej
+676	Skriv din PIN-kod för att redigera din profil.
+677	Tryck för att ta eller välja en bild
+678	Anmäl mig
+679	Registrera dig
+680	Min profil
+681	Inte du? Hitta dig själv
+682	Skriv minst ditt förnamn
+683	Sparat på BanditBoard Live
+684	Kunde inte spara
+685	Kunde inte spara på BanditBoard Live
+686	Spelare (QR)
+687	Sparat på den här telefonen
+689	Dart – 501
+690	Biljard – Kägelbiljard
+691	Biljard – Poängtavla
+692	Biljard – Skomar
+693	Inga matcher matchar filtren.
+694	Åtgärder
+695	Ändrad
+696	Visa fler (
+697	Storbilden visar matchen från
+698	Stoppa visning
+699	Sök användare, åtgärd eller namn
+700	Sök i åtgärder
