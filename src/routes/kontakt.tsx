@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
 import { SiteShell } from "@/components/site-shell";
+import { FixedSections, FixedTop } from "@/components/cms-blocks";
+import { loadFixedPage } from "@/lib/cms/fixed";
 import { Field, inputClass } from "@/components/auth-card";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getMe, getSiteSettings, type PublicSettings } from "@/lib/venues";
@@ -9,7 +11,7 @@ import { companyCityLine, hasCompanyInfo } from "@/lib/company";
 import { SUPPORT_CATEGORIES } from "@/lib/support-shared";
 import { sendSupportMessage, supportBoardHints } from "@/lib/support";
 
-export const Route = createFileRoute("/kontakt")({ component: ContactPage });
+export const Route = createFileRoute("/kontakt")({ loader: () => loadFixedPage("kontakt"), component: ContactPage });
 
 function readUpload(file: File) {
   return new Promise<{ name: string; type: string; data: string }>((resolve, reject) => {
@@ -51,6 +53,7 @@ function CompanyCard() {
 }
 
 function ContactPage() {
+  const fixed = Route.useLoaderData();
   const { user } = useCurrentUserState();
   const [form, setForm] = useState({
     name: "",
@@ -101,9 +104,8 @@ function ContactPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-10">
-        <p className="font-display text-lg tracking-widest text-primary">SUPPORT</p>
-        <h1 className="mt-1 font-display text-5xl">Kontakt BanditBoard Live</h1>
-        <p className="mt-3 text-muted">Har du spørgsmål, problemer eller forslag? Send os en besked, så vender vi tilbage hurtigst muligt.</p>
+        <FixedTop page={fixed} h1Class="mt-1 font-display text-5xl" eyebrow="SUPPORT" heading="Kontakt BanditBoard Live" text="Har du spørgsmål, problemer eller forslag? Send os en besked, så vender vi tilbage hurtigst muligt." />
+        <FixedSections page={fixed} where="over" />
         <CompanyCard />
         {done ? (
           <div className="mt-8 rounded-card border border-line bg-surface p-6">
@@ -150,6 +152,7 @@ function ContactPage() {
           </form>
         )}
       </div>
+    <FixedSections page={fixed} where="under" />
     </SiteShell>
   );
 }

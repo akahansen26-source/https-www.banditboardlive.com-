@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
+import { FixedSections, FixedTop } from "@/components/cms-blocks";
+import { loadFixedPage } from "@/lib/cms/fixed";
 import { BillingNotice } from "@/components/billing-notice";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getBillingPublic, getMySubscription, previewCoupon, startCheckout } from "@/lib/billing";
@@ -18,6 +20,7 @@ import {
 } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/priser")({
+  loader: () => loadFixedPage("priser"),
   validateSearch: (search: Record<string, unknown>): { betaling: string; kode?: string } => ({
     betaling: search.betaling === "annulleret" ? "annulleret" : "",
     kode: typeof search.kode === "string" ? search.kode.toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 32) || undefined : undefined,
@@ -26,6 +29,7 @@ export const Route = createFileRoute("/priser")({
 });
 
 function PricesPage() {
+  const fixed = Route.useLoaderData();
   const { betaling, kode } = Route.useSearch();
   const { user, isPending } = useCurrentUserState();
   const [info, setInfo] = useState<BillingPublic | null>(null);
@@ -104,11 +108,8 @@ function PricesPage() {
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-10">
         <BillingNotice info={info} />
-        <p className="font-display text-lg tracking-widest text-primary">PRISER</p>
-        <h1 className="mt-1 font-display text-5xl sm:text-6xl">Vælg abonnement</h1>
-        <p className="mt-3 max-w-2xl text-muted">
-          Ét abonnement pr. pub eller klub. Betal månedligt, kvartalsvis, halvårligt eller årligt – jo længere periode, jo billigere pr. måned. Rettighederne låses op, så snart betalingen er gået igennem.
-        </p>
+        <FixedTop page={fixed} eyebrow="PRISER" heading="Vælg abonnement" text="Ét abonnement pr. pub eller klub. Betal månedligt, kvartalsvis, halvårligt eller årligt – jo længere periode, jo billigere pr. måned. Rettighederne låses op, så snart betalingen er gået igennem." />
+        <FixedSections page={fixed} where="over" />
         {betaling === "annulleret" ? (
           <p className="mt-4 rounded-xl border border-line bg-surface px-4 py-3 text-sm">Betalingen blev afbrudt. Der er ikke trukket noget.</p>
         ) : null}
@@ -236,6 +237,7 @@ function PricesPage() {
           </section>
         </div>
       </div>
+    <FixedSections page={fixed} where="under" />
     </SiteShell>
   );
 }

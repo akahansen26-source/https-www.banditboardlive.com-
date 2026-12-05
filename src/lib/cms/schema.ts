@@ -6,7 +6,10 @@
  * ingen rå HTML. Links tillades kun som interne stier, https/http eller mailto.
  */
 
-export const BLOCK_TYPES = ["hero", "stats", "text", "image", "slideshow", "features", "steps", "sports", "rules", "venues", "cta", "faq"] as const;
+export const BLOCK_TYPES = [
+  "hero", "stats", "text", "mediatext", "image", "video", "slideshow", "quote", "notice", "buttons",
+  "features", "steps", "sports", "rules", "venues", "cta", "faq", "pagetop", "pagecontent",
+] as const;
 export type BlockType = (typeof BLOCK_TYPES)[number];
 
 export const BLOCK_LABEL: Record<BlockType, string> = {
@@ -16,6 +19,13 @@ export const BLOCK_LABEL: Record<BlockType, string> = {
   text: "Tekstafsnit",
   image: "Billede",
   slideshow: "Diashow (billeder og video)",
+  mediatext: "Tekst + billede/video",
+  video: "Video",
+  quote: "Citat / anmeldelse",
+  notice: "Infoboks",
+  buttons: "Knaprække",
+  pagetop: "Sidens top (overskrift og indledning)",
+  pagecontent: "Sidens faste indhold",
   features: "Punkter / kort",
   steps: "Trin (1-2-3)",
   sports: "Sportsgrene (automatisk liste)",
@@ -46,11 +56,25 @@ export type SlideshowBlock = {
   seconds: number;
   items: SlideItem[];
 };
+export type MediaTextBlock = {
+  id: string; type: "mediatext"; eyebrow: string; heading: string; body: string;
+  imageId: string; videoUrl: string; alt: string; side: "left" | "right"; ctaLabel: string; ctaHref: string;
+};
+export type VideoBlock = { id: string; type: "video"; heading: string; text: string; videoUrl: string; caption: string };
+export type QuoteBlock = { id: string; type: "quote"; text: string; name: string; role: string; imageId: string };
+export type NoticeTone = "info" | "success" | "warning" | "accent";
+export type NoticeBlock = { id: string; type: "notice"; tone: NoticeTone; heading: string; body: string };
+export type ButtonItem = { label: string; href: string; style: "primary" | "ghost" };
+export type ButtonsBlock = { id: string; type: "buttons"; align: "left" | "center"; items: ButtonItem[] };
+/** Kun på faste sider: erstatter sidens egen overskrift/indledning. Tomme felter = standardteksten. */
+export type PageTopBlock = { id: string; type: "pagetop"; eyebrow: string; heading: string; text: string; imageId: string; videoUrl: string };
+/** Kun på faste sider: markerer hvor sidens eget indhold (resultater, formular …) står. */
+export type PageContentBlock = { id: string; type: "pagecontent" };
 export type StatsBlock = { id: string; type: "stats"; eyebrow: string; heading: string };
 export type VenueItem = { name: string; imageId: string; href: string };
 export type VenuesBlock = { id: string; type: "venues"; eyebrow: string; heading: string; text: string; items: VenueItem[] };
 export type FaqBlock = { id: string; type: "faq"; eyebrow: string; heading: string; items: { q: string; a: string }[] };
-export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | SlideshowBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
+export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | SlideshowBlock | MediaTextBlock | VideoBlock | QuoteBlock | NoticeBlock | ButtonsBlock | PageTopBlock | PageContentBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
 
 export type PageStatus = "draft" | "published";
 
@@ -71,6 +95,28 @@ export type MediaInfo = { id: string; name: string; mime: string; size: number; 
 
 /** Forsiden kan suppleres med sektioner fra siden med denne adresse. */
 export const HOME_SLUG = "forside";
+
+/** Appens faste sider, hvis top og ekstra sektioner kan redigeres. Gemmes som siden "fast-<key>". */
+export const FIXED_PAGES = [
+  { key: "sport", label: "Sportsgrene og regler", path: "/sport", eyebrow: "SPORTSGRENE OG REGLER", heading: "Kontrolpanel", text: "Vælg sportsgren, tilpas reglerne, test dem og start en kamp eller turnering. Hver sport har sit eget regelsæt og sin egen beregning." },
+  { key: "resultater", label: "Resultater", path: "/resultater", eyebrow: "OFFENTLIGE RESULTATER", heading: "Resultater", text: "" },
+  { key: "live", label: "Live", path: "/live", eyebrow: "OFFENTLIG", heading: "Live", text: "Her kan alle se, hvem der spiller. Navn, foto, klub og score opdateres af sig selv." },
+  { key: "priser", label: "Priser", path: "/priser", eyebrow: "PRISER", heading: "Vælg abonnement", text: "Ét abonnement pr. pub eller klub. Betal månedligt, kvartalsvis, halvårligt eller årligt – jo længere periode, jo billigere pr. måned. Rettighederne låses op, så snart betalingen er gået igennem." },
+  { key: "app", label: "App", path: "/app", eyebrow: "APP", heading: "BanditBoard Live på telefonen", text: "Appen er BanditBoard Live, lagt på hjemmeskærmen. Den bruger den samme konto og den samme tavle som hjemmesiden. Google Play og App Store kommer senere. Indtil da henter du appen her." },
+  { key: "kontakt", label: "Kontakt", path: "/kontakt", eyebrow: "SUPPORT", heading: "Kontakt BanditBoard Live", text: "Har du spørgsmål, problemer eller forslag? Send os en besked, så vender vi tilbage hurtigst muligt." },
+] as const;
+export type FixedPageKey = (typeof FIXED_PAGES)[number]["key"];
+export const fixedSlug = (key: FixedPageKey) => `fast-${key}`;
+export const fixedPageFor = (slug: string) => FIXED_PAGES.find((p) => fixedSlug(p.key) === slug) ?? null;
+export const isFixedSlug = (slug: string) => slug.startsWith("fast-");
+/** Sektionstyper, som kun hører til de faste sider. */
+export const FIXED_ONLY: BlockType[] = ["pagetop", "pagecontent"];
+export function defaultFixedBlocks(): Block[] {
+  return [
+    { id: "fixedtop01", type: "pagetop", eyebrow: "", heading: "", text: "", imageId: "", videoUrl: "" },
+    { id: "fixedmain01", type: "pagecontent" },
+  ];
+}
 
 /** Adresser, der allerede bruges af appen, kan ikke vælges til egne sider. */
 export const RESERVED_SLUGS = new Set([
@@ -102,6 +148,7 @@ export function slugify(value: string): string {
 }
 
 export function validSlug(slug: string): boolean {
+  if (isFixedSlug(slug)) return fixedPageFor(slug) !== null;
   return SLUG.test(slug) && !RESERVED_SLUGS.has(slug);
 }
 
@@ -187,6 +234,29 @@ export function sanitizeBlock(raw: unknown, index: number): Block | null {
       };
     case "stats":
       return { id, type: "stats", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140) };
+    case "mediatext":
+      return {
+        id, type: "mediatext", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), body: clip(b.body, 4000),
+        imageId: mediaId(b.imageId), videoUrl: videoHref(b.videoUrl), alt: clip(b.alt, 200), side: b.side === "left" ? "left" : "right",
+        ctaLabel: clip(b.ctaLabel, 40), ctaHref: safeHref(b.ctaHref),
+      };
+    case "video":
+      return { id, type: "video", heading: clip(b.heading, 140), text: clip(b.text, 600), videoUrl: videoHref(b.videoUrl), caption: clip(b.caption, 200) };
+    case "quote":
+      return { id, type: "quote", text: clip(b.text, 800), name: clip(b.name, 80), role: clip(b.role, 120), imageId: mediaId(b.imageId) };
+    case "notice": {
+      const tone = (["info", "success", "warning", "accent"] as const).find((t) => t === b.tone) ?? "info";
+      return { id, type: "notice", tone, heading: clip(b.heading, 140), body: clip(b.body, 2000) };
+    }
+    case "buttons":
+      return {
+        id, type: "buttons", align: b.align === "left" ? "left" : "center",
+        items: list(b.items, 6, (x) => ({ label: clip(x.label, 40), href: safeHref(x.href), style: x.style === "ghost" ? "ghost" : "primary" }) as ButtonItem, (x) => Boolean(x.label && x.href)),
+      };
+    case "pagetop":
+      return { id, type: "pagetop", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 1200), imageId: mediaId(b.imageId), videoUrl: videoHref(b.videoUrl) };
+    case "pagecontent":
+      return { id, type: "pagecontent" };
     case "slideshow": {
       const seconds = Math.round(Number(b.seconds));
       return {
@@ -237,10 +307,21 @@ export function sanitizePageInput(raw: unknown): PageInput {
     title,
     description: clip(p.description, 300),
     status: p.status === "published" ? "published" : "draft",
-    showInNav: p.showInNav === true && slug !== HOME_SLUG,
+    showInNav: p.showInNav === true && slug !== HOME_SLUG && !isFixedSlug(slug),
     navOrder: Number.isFinite(order) ? Math.max(0, Math.min(999, order)) : 0,
-    blocks: sanitizeBlocks(p.blocks),
+    blocks: fixBlocksFor(slug, sanitizeBlocks(p.blocks)),
   };
+}
+
+/** Faste sider har altid præcis én top (først) og ét "faste indhold"; andre sider har ingen. */
+function fixBlocksFor(slug: string, blocks: Block[]): Block[] {
+  if (!isFixedSlug(slug)) return blocks.filter((b) => !FIXED_ONLY.includes(b.type));
+  const top = blocks.find((b) => b.type === "pagetop") ?? defaultFixedBlocks()[0];
+  let rest: Block[] = blocks.filter((b) => b.type !== "pagetop");
+  if (!rest.some((b) => b.type === "pagecontent")) rest = [...rest, defaultFixedBlocks()[1]];
+  let seenMain = false;
+  rest = rest.filter((b) => b.type !== "pagecontent" || (!seenMain && (seenMain = true)));
+  return [top, ...rest];
 }
 
 /** Kontrollér billedets "magic bytes", så filtypen ikke kun er en påstand fra browseren. */

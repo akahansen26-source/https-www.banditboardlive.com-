@@ -1,9 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/site-shell";
+import { FixedSections, FixedTop } from "@/components/cms-blocks";
+import { loadFixedPage } from "@/lib/cms/fixed";
 import { markActive, pollAllowed } from "@/lib/idle";
 
-export const Route = createFileRoute("/live")({ component: LivePage });
+export const Route = createFileRoute("/live")({ loader: () => loadFixedPage("live"), component: LivePage });
 
 type Side = { name: string; club: string; score: number; photo: string; playing: boolean };
 type Point = { name: string; delta: string; detail: string; time: string; tone: "plus" | "minus" | "undo" };
@@ -148,6 +150,7 @@ function MatchBoard({ match }: { match: Match }) {
 }
 
 function LivePage() {
+  const fixed = Route.useLoaderData();
   const [matches, setMatches] = useState<Match[] | null>(null);
   const [offline, setOffline] = useState(false);
   const [seenAt, setSeenAt] = useState("");
@@ -186,11 +189,8 @@ function LivePage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <p className="font-display text-lg tracking-widest text-primary">OFFENTLIG</p>
-        <h1 className="mt-1 font-display text-5xl sm:text-6xl">Live</h1>
-        <p className="mt-2 max-w-2xl text-muted">
-          Her kan alle se, hvem der spiller. Navn, foto, klub og score opdateres af sig selv.
-        </p>
+        <FixedTop page={fixed} eyebrow="OFFENTLIG" heading="Live" text="Her kan alle se, hvem der spiller. Navn, foto, klub og score opdateres af sig selv." />
+        <FixedSections page={fixed} where="over" />
         {offline ? (
           <p className="mt-4 rounded-xl border border-danger/40 bg-surface px-4 py-3 text-sm text-danger">
             Forbindelsen er mistet. Tallene kan være forældede.{seenAt ? ` Sidst opdateret: ${seenAt}.` : ""}
@@ -225,6 +225,7 @@ function LivePage() {
           ))}
         </div>
       </div>
+    <FixedSections page={fixed} where="under" />
     </SiteShell>
   );
 }
