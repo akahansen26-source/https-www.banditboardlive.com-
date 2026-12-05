@@ -442,6 +442,46 @@ export type BillingAdminRow = {
   hasAccess: boolean;
 };
 
+export type BillingAccountRow = {
+  userId: string;
+  venueName: string;
+  email: string;
+  role: string;
+  staff: boolean;
+  createdAt: string;
+  plan: "pro" | "basis";
+  status: string;
+  statusLabel: string;
+  source: string;
+  livemode: boolean;
+  period: string;
+  amountOre: number;
+  proSince: string;
+  endedAt: string;
+  currentPeriodEnd: string;
+  cancelAtPeriodEnd: boolean;
+};
+
+export type BillingStats = {
+  customers: number;
+  pro: number;
+  free: number;
+  paying: number;
+  manual: number;
+  demo: number;
+  trialing: number;
+  pastDue: number;
+  cancelling: number;
+  /** Stripe-abonnementer omregnet til en måned (øre). */
+  mrrOre: number;
+  mrrTestOre: number;
+  byPeriod: Record<Period, number>;
+  newPro30: number;
+  ended30: number;
+  avgProDays: number;
+  staff: number;
+};
+
 export type BillingAdmin = {
   mode: BillingMode;
   vat: boolean;
@@ -451,6 +491,8 @@ export type BillingAdmin = {
   webhookUrl: string;
   prices: PriceRow[];
   subscriptions: BillingAdminRow[];
+  accounts: BillingAccountRow[];
+  stats: BillingStats;
   events: { kind: string; detail: string; venueName: string; createdAt: string }[];
 };
 
@@ -473,7 +515,78 @@ export async function billingAdmin(userId: string): Promise<BillingAdmin> {
     select e.kind, e.detail, p.venue_name, e.created_at from billing_events e
     left join profiles p on p.user_id = e.user_id order by e.id desc limit 40
   `;
+  const accRows = await sql<{
+    user_id: string; venue_name: string | null; email: string; role: string; created_at: string | Date;
+    status: string | null; source: string | null; livemode: boolean | null; period: string | null; amount_ore: number | null;
+    current_period_end: string | Date | null; cancel_at_period_end: boolean | null; pro_since: string | Date | null; ended_at: string | Date | null;
+  }>`
+    select p.user_id, p.venue_name, u.email, p.role, p.created_at, s.status, s.source, s.livemode, s.period, s.amount_ore,
+           s.current_period_end, s.cancel_at_period_end, s.pro_since, s.ended_at
+    from profiles p join "user" u on u.id = p.user_id
+    left join subscriptions s on s.user_id = p.user_id
+    order by p.created_at desc limit 3000
+  `;
+  const STAFF = ["admin", "administrator_manager", "administrer_indstillinger"];
+  const accounts: BillingAccountRow[] = accRows.map((r) => {
+    const sub = r.status ? ({ status: r.status, current_period_end: r.current_period_end } as SubRow) : null;
+    const pro = hasAccess(sub);
+    return {
+      userId: r.user_id,
+      venueName: r.venue_name || "",
+      email: r.email,
+      role: r.role,
+      staff: STAFF.includes(r.role),
+      createdAt: iso(r.created_at),
+      plan: pro ? "pro" : "basis",
+      status: r.status || "",
+      statusLabel: r.status ? STATUS_LABEL[r.status] ?? r.status : "",
+      source: r.source || "",
+      livemode: Boolean(r.livemode),
+      period: r.period || "",
+      amountOre: Number(r.amount_ore ?? 0),
+      proSince: pro ? iso(r.pro_since) : "",
+      endedAt: iso(r.ended_at),
+      currentPeriodEnd: iso(r.current_period_end),
+      cancelAtPeriodEnd: Boolean(r.cancel_at_period_end),
+    };
+  });
+  const day = 24 * 3600 * 1000;
+  const now = Date.now();
+  const customers = accounts.filter((a) => !a.staff);
+  const pros = customers.filter((a) => a.plan === "pro");
+  const byPeriod = Object.fromEntries(PERIODS.map((p) => [p, 0])) as Record<Period, number>;
+  let mrrOre = 0;
+  let mrrTestOre = 0;
+  for (const a of pros) {
+    if (isPeriod(a.period) && a.source === "stripe") byPeriod[a.period] += 1;
+    if (a.source === "stripe" && isPeriod(a.period) && a.amountOre && a.status !== "trialing") {
+      const monthly = Math.round(a.amountOre / PERIOD_MONTHS[a.period]);
+      if (a.livemode) mrrOre += monthly; else mrrTestOre += monthly;
+    }
+  }
+  const proDays = pros.filter((a) => a.proSince).map((a) => (now - new Date(a.proSince).getTime()) / day);
+  const stats: BillingStats = {
+    customers: customers.length,
+    pro: pros.length,
+    free: customers.length - pros.length,
+    paying: pros.filter((a) => a.source === "stripe").length,
+    manual: pros.filter((a) => a.source === "manual").length,
+    demo: pros.filter((a) => a.source === "demo").length,
+    trialing: pros.filter((a) => a.status === "trialing").length,
+    pastDue: pros.filter((a) => a.status === "past_due").length,
+    cancelling: pros.filter((a) => a.cancelAtPeriodEnd).length,
+    mrrOre,
+    mrrTestOre,
+    byPeriod,
+    newPro30: pros.filter((a) => a.proSince && now - new Date(a.proSince).getTime() < 30 * day).length,
+    ended30: customers.filter((a) => a.plan === "basis" && a.endedAt && now - new Date(a.endedAt).getTime() < 30 * day).length,
+    avgProDays: proDays.length ? Math.round(proDays.reduce((x, y) => x + y, 0) / proDays.length) : 0,
+    staff: accounts.length - customers.length,
+  };
+
   return {
+    accounts,
+    stats,
     mode: settings.mode,
     vat: settings.vat,
     trialDays: settings.trialDays,

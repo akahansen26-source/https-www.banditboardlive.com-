@@ -140,6 +140,8 @@ function BillingAdminPage() {
         {error ? <p role="alert" className="mt-4 rounded-xl border border-red-400/50 bg-surface px-4 py-3 text-sm text-red-300">{error}</p> : null}
         {note ? <p role="status" className="mt-4 rounded-xl border border-primary/50 bg-surface px-4 py-3 text-sm">{note}</p> : null}
 
+        <StatTiles admin={admin} />
+
         <div className="mt-6 grid gap-5 lg:grid-cols-2">
           <section className="rounded-card border border-line bg-surface p-5">
             <h2 className="font-display text-3xl">Status</h2>
@@ -226,31 +228,7 @@ function BillingAdminPage() {
           ) : null}
         </section>
 
-        <section className="mt-5 rounded-card border border-line bg-surface p-5">
-          <h2 className="font-display text-3xl">Abonnenter ({admin.subscriptions.filter((s) => s.hasAccess).length} aktive)</h2>
-          {admin.subscriptions.length === 0 ? <p className="mt-2 text-sm text-muted">Ingen abonnementer endnu.</p> : (
-            <div className="mt-3 overflow-x-auto">
-              <table className="w-full min-w-[720px] text-left text-sm">
-                <thead className="text-muted">
-                  <tr><th className="py-2 pr-3">Konto</th><th className="pr-3">Status</th><th className="pr-3">Periode</th><th className="pr-3">Pris</th><th className="pr-3">Udløb/fornyelse</th><th className="pr-3">Type</th><th /></tr>
-                </thead>
-                <tbody>
-                  {admin.subscriptions.map((s) => (
-                    <tr key={s.userId} className="border-t border-line">
-                      <td className="py-2 pr-3"><b>{s.venueName || s.email}</b><span className="block text-xs text-muted">{s.email}</span></td>
-                      <td className="pr-3">{s.statusLabel}{s.cancelAtPeriodEnd ? " · opsagt" : ""}{s.hasAccess ? "" : " · ingen adgang"}</td>
-                      <td className="pr-3">{PERIOD_LABEL[s.period as Period] ?? s.period}</td>
-                      <td className="pr-3">{s.amountOre ? kr(s.amountOre) : "—"}</td>
-                      <td className="pr-3">{when(s.currentPeriodEnd)}</td>
-                      <td className="pr-3">{SOURCE_LABEL[s.source] ?? s.source}{s.source === "stripe" && !s.livemode ? " (test)" : ""}</td>
-                      <td>{s.source !== "stripe" && s.hasAccess ? <button type="button" className="min-h-11 text-primary" onClick={() => grant(s.userId, 0, s.venueName || s.email)}>Fjern Pro</button> : null}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
-        </section>
+        <BillingStatsView admin={admin} onRemove={(id, label) => grant(id, 0, label)} />
 
         <section className="mt-5 rounded-card border border-line bg-surface p-5">
           <h2 className="font-display text-3xl">Seneste hændelser</h2>
@@ -264,5 +242,138 @@ function BillingAdminPage() {
         </section>
       </div>
     </SiteShell>
+  );
+}
+
+function duration(fromIso: string) {
+  if (!fromIso) return "";
+  const days = Math.max(0, Math.floor((Date.now() - new Date(fromIso).getTime()) / 86400000));
+  if (days < 1) return "under 1 dag";
+  if (days < 31) return `${days} dage`;
+  const months = Math.floor(days / 30.44);
+  if (months < 12) return `${months} mdr.`;
+  const years = Math.floor(months / 12);
+  const rest = months % 12;
+  return rest ? `${years} år ${rest} mdr.` : `${years} år`;
+}
+
+function day(value: string) {
+  if (!value) return "—";
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? value : d.toLocaleDateString("da-DK", { day: "numeric", month: "short", year: "numeric" });
+}
+
+function Tile({ label, value, sub, strong }: { label: string; value: string | number; sub?: string; strong?: boolean }) {
+  return (
+    <div className={`rounded-card border bg-surface p-4 ${strong ? "border-primary" : "border-line"}`}>
+      <p className="text-sm text-muted">{label}</p>
+      <p className="mt-1 font-display text-4xl">{value}</p>
+      {sub ? <p className="mt-1 text-xs text-muted">{sub}</p> : null}
+    </div>
+  );
+}
+
+function StatTiles({ admin }: { admin: Admin }) {
+  const st = admin.stats;
+  const share = st.customers ? Math.round((st.pro / st.customers) * 100) : 0;
+  const periodMax = Math.max(1, ...PERIODS.map((p) => st.byPeriod[p]));
+  return (
+    <section className="mt-6" aria-labelledby="stat-h">
+      <h2 id="stat-h" className="font-display text-3xl">Statistik</h2>
+      <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <Tile label="Pro" value={st.pro} sub={`${share} % af ${st.customers} kunder`} strong />
+        <Tile label="Gratis (Basis)" value={st.free} sub={st.staff ? `${st.staff} administratorer tælles ikke med` : undefined} />
+        <Tile label="Månedlig omsætning" value={kr(st.mrrOre)} sub={st.mrrTestOre ? `Test: ${kr(st.mrrTestOre)} · ekskl. moms` : "Betalende kunder, omregnet pr. måned"} />
+        <Tile label="Gennemsnitlig tid som Pro" value={st.avgProDays ? duration(new Date(Date.now() - st.avgProDays * 86400000).toISOString()) : "—"} />
+        <Tile label="Betaler via Stripe" value={st.paying} sub={`${st.manual} givet gratis · ${st.demo} test uden Stripe`} />
+        <Tile label="Nye Pro (30 dage)" value={st.newPro30} sub={`${st.ended30} stoppet de sidste 30 dage`} />
+        <Tile label="Opsagt, løber stadig" value={st.cancelling} sub={st.trialing ? `${st.trialing} i prøveperiode` : undefined} />
+        <Tile label="Betaling mangler" value={st.pastDue} sub="Stripe prøver kortet igen" />
+      </div>
+      <div className="mt-3 rounded-card border border-line bg-surface p-4">
+        <p className="text-sm text-muted">Betalende fordelt på periode</p>
+        <div className="mt-3 grid gap-2">
+          {PERIODS.map((p) => (
+            <div key={p} className="grid grid-cols-[7rem_1fr_2.5rem] items-center gap-3 text-sm">
+              <span>{PERIOD_LABEL[p]}</span>
+              <span className="h-3 rounded-full bg-surface-2">
+                <span className="block h-3 rounded-full bg-primary" style={{ width: `${(st.byPeriod[p] / periodMax) * 100}%` }} />
+              </span>
+              <span className="text-right tabular-nums">{st.byPeriod[p]}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function BillingStatsView({ admin, onRemove }: { admin: Admin; onRemove: (userId: string, label: string) => void }) {
+  const [filter, setFilter] = useState<"all" | "pro" | "basis">("all");
+  const [q, setQ] = useState("");
+  const [showStaff, setShowStaff] = useState(false);
+  const needle = q.trim().toLowerCase();
+  const rows = admin.accounts
+    .filter((a) => showStaff || !a.staff)
+    .filter((a) => filter === "all" || a.plan === filter)
+    .filter((a) => !needle || a.venueName.toLowerCase().includes(needle) || a.email.toLowerCase().includes(needle))
+    .sort((a, b) => (a.plan === b.plan ? 0 : a.plan === "pro" ? -1 : 1));
+  const tab = (key: typeof filter, label: string, n: number) => (
+    <button type="button" role="tab" aria-selected={filter === key} onClick={() => setFilter(key)}
+      className={`min-h-11 rounded-lg px-4 text-sm font-semibold ${filter === key ? "bg-primary text-primary-fg" : "text-muted hover:text-fg"}`}>
+      {label} <span className="tabular-nums">({n})</span>
+    </button>
+  );
+  return (
+    <section className="mt-5 rounded-card border border-line bg-surface p-5">
+      <h2 className="font-display text-3xl">Alle konti</h2>
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <div role="tablist" aria-label="Filtrér konti" className="inline-flex flex-wrap gap-1 rounded-xl border border-line p-1">
+          {tab("all", "Alle", admin.stats.customers + (showStaff ? admin.stats.staff : 0))}
+          {tab("pro", "Pro", admin.stats.pro)}
+          {tab("basis", "Gratis", admin.stats.free)}
+        </div>
+        <input className={`${inputClass} max-w-xs`} placeholder="Søg navn eller e-mail" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Søg i konti" />
+        <label className="flex min-h-11 items-center gap-2 text-sm">
+          <input type="checkbox" className="size-5" checked={showStaff} onChange={(e) => setShowStaff(e.target.checked)} />
+          Vis administratorer
+        </label>
+      </div>
+      {rows.length === 0 ? <p className="mt-3 text-sm text-muted">Ingen konti passer.</p> : (
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full min-w-[820px] text-left text-sm">
+            <thead className="text-muted">
+              <tr><th className="py-2 pr-3">Konto</th><th className="pr-3">Udgave</th><th className="pr-3">Hvor længe</th><th className="pr-3">Periode og pris</th><th className="pr-3">Fornyes / udløber</th><th className="pr-3">Type</th><th /></tr>
+            </thead>
+            <tbody>
+              {rows.map((a) => {
+                const label = a.venueName || a.email;
+                return (
+                  <tr key={a.userId} className="border-t border-line align-top">
+                    <td className="py-2 pr-3"><b>{label}</b><span className="block text-xs text-muted">{a.email}{a.staff ? " · administrator" : ""}</span></td>
+                    <td className="py-2 pr-3">
+                      {a.plan === "pro"
+                        ? <span className="rounded-full bg-primary px-2.5 py-0.5 text-xs font-bold text-primary-fg">PRO</span>
+                        : <span className="rounded-full border border-line px-2.5 py-0.5 text-xs">Gratis</span>}
+                      {a.plan === "pro" && a.statusLabel && a.status !== "active" ? <span className="block text-xs text-muted">{a.statusLabel}</span> : null}
+                      {a.cancelAtPeriodEnd ? <span className="block text-xs text-muted">Opsagt</span> : null}
+                    </td>
+                    <td className="py-2 pr-3">
+                      {a.plan === "pro"
+                        ? <>Pro i {duration(a.proSince)}<span className="block text-xs text-muted">siden {day(a.proSince)}</span></>
+                        : <>Gratis i {duration(a.createdAt)}<span className="block text-xs text-muted">oprettet {day(a.createdAt)}{a.endedAt ? ` · Pro stoppede ${day(a.endedAt)}` : ""}</span></>}
+                    </td>
+                    <td className="py-2 pr-3">{a.plan === "pro" ? <>{PERIOD_LABEL[a.period as Period] ?? "—"}{a.amountOre ? <span className="block text-xs text-muted">{kr(a.amountOre)}</span> : null}</> : "—"}</td>
+                    <td className="py-2 pr-3">{a.plan === "pro" ? day(a.currentPeriodEnd) : "—"}</td>
+                    <td className="py-2 pr-3">{a.plan === "pro" ? <>{SOURCE_LABEL[a.source] ?? a.source}{a.source === "stripe" && !a.livemode ? " (test)" : ""}</> : "—"}</td>
+                    <td className="py-2">{a.plan === "pro" && a.source !== "stripe" ? <button type="button" className="min-h-11 text-primary" onClick={() => onRemove(a.userId, label)}>Fjern Pro</button> : null}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
   );
 }
