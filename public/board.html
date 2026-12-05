@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="da" data-mode="dark" data-scheme="bandit" data-font="classic">
+<html lang="da" translate="no" class="notranslate" data-mode="dark" data-scheme="bandit" data-font="classic">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -2941,7 +2941,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-05-flere-sprog';
+const BOARD_BUILD='2026-12-05-sprog-fix';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;

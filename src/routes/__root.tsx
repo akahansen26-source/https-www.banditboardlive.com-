@@ -12,6 +12,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google", content: "notranslate" },
       { title: APP_NAME },
       { name: "description", content: "Live scoreboard til billard, dart og over 35 sportsgrene. Kør klubaftenen, turneringen og storskærmen fra én konto." },
       { name: "theme-color", content: "#12161F" },
@@ -34,7 +35,7 @@ export const Route = createRootRoute({
     const route = useRouterState({ select: (s) => s.location.pathname });
     useStartI18n(2000);
     return (
-    <html lang="da" suppressHydrationWarning>
+    <html lang="da" translate="no" className="notranslate" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
