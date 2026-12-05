@@ -4,7 +4,7 @@ import { SiteShell } from "@/components/site-shell";
 import { inputClass } from "@/components/auth-card";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { findBillingAccounts, getBillingAdmin, grantManualPro, saveBillingAdmin } from "@/lib/billing";
+import { connectRevolutWebhook, findBillingAccounts, getBillingAdmin, grantManualPro, saveBillingAdmin, syncBillingNow } from "@/lib/billing";
 import { PERIODS, PERIOD_LABEL, kr, type Period } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/betaling")({ component: BillingAdminPage });
@@ -34,15 +34,21 @@ const EVENT_LABEL: Record<string, string> = {
   demo_canceled: "Testabonnement opsagt",
   manual_granted: "Pro givet manuelt",
   manual_removed: "Pro fjernet",
-  "checkout.session.completed": "Betaling gennemført",
-  "customer.subscription.created": "Abonnement oprettet",
-  "customer.subscription.updated": "Abonnement ændret",
-  "customer.subscription.deleted": "Abonnement stoppet",
-  "invoice.paid": "Faktura betalt",
-  "invoice.payment_failed": "Betaling mislykkedes",
+  prepaid_paid: "Periode betalt",
+  subscription_canceled: "Abonnement opsagt",
+  ORDER_COMPLETED: "Betaling gennemført",
+  ORDER_AUTHORISED: "Betaling godkendt",
+  ORDER_CANCELLED: "Betaling annulleret",
+  ORDER_PAYMENT_DECLINED: "Betaling afvist",
+  ORDER_PAYMENT_FAILED: "Betaling mislykkedes",
 };
 
-const SOURCE_LABEL: Record<string, string> = { stripe: "Stripe", demo: "Test uden Stripe", manual: "Givet manuelt" };
+const SOURCE_LABEL: Record<string, string> = {
+  revolut: "Kort – automatisk",
+  prepaid: "Betalt for perioden",
+  demo: "Test uden Revolut",
+  manual: "Givet manuelt",
+};
 
 function BillingAdminPage() {
   const { user, isPending } = useCurrentUserState();
@@ -121,6 +127,21 @@ function BillingAdminPage() {
     }
   }
 
+  async function run(fn: () => Promise<Admin>, okText: string) {
+    setBusy(true);
+    setError("");
+    setNote("");
+    try {
+      const next = await fn();
+      setAdmin(next);
+      setNote(okText);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Det lykkedes ikke.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   const step = (ok: boolean, text: string, help?: string) => (
     <li className="flex gap-3">
       <span className={`mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${ok ? "bg-primary text-primary-fg" : "border border-line text-muted"}`}>{ok ? "✓" : "·"}</span>
@@ -135,7 +156,7 @@ function BillingAdminPage() {
         <h1 className="mt-1 font-display text-5xl">Betaling og abonnementer</h1>
         <div className="mt-3 flex flex-wrap gap-3 text-sm">
           <Link to="/priser" search={{ betaling: "" }} className="text-primary">Se prissiden</Link>
-          <Link to="/abonnement" search={{ betaling: "", session_id: "", demo: "" }} className="text-primary">Mit abonnement</Link>
+          <Link to="/abonnement" search={{ betaling: "", demo: "" }} className="text-primary">Mit abonnement</Link>
         </div>
         {error ? <p role="alert" className="mt-4 rounded-xl border border-red-400/50 bg-surface px-4 py-3 text-sm text-red-300">{error}</p> : null}
         {note ? <p role="status" className="mt-4 rounded-xl border border-primary/50 bg-surface px-4 py-3 text-sm">{note}</p> : null}
@@ -146,10 +167,21 @@ function BillingAdminPage() {
           <section className="rounded-card border border-line bg-surface p-5">
             <h2 className="font-display text-3xl">Status</h2>
             <ul className="mt-4 grid gap-3 text-sm">
-              {step(admin.stripe !== "none", admin.stripe === "none" ? "Stripe er ikke forbundet" : admin.stripe === "test" ? "Stripe: testnøgler" : "Stripe: rigtige nøgler", admin.stripe === "none" ? "Indtil da kan administratorer bruge en testbetaling uden kort." : admin.stripe === "test" ? "Der trækkes ingen rigtige penge." : "Kunderne betaler med rigtige penge, når betaling er slået til.")}
-              {step(admin.webhook, admin.webhook ? "Webhook er sat op" : "Webhook mangler", `Adresse til Stripe: ${admin.webhookUrl}`)}
+              {step(admin.provider !== "none", admin.provider === "none" ? "Revolut er ikke forbundet" : admin.provider === "sandbox" ? "Revolut: testmiljø (sandbox)" : "Revolut: rigtige betalinger", admin.provider === "none" ? "Læg REVOLUT_SECRET_KEY ind i Vercel. Indtil da kan administratorer bruge en testbetaling uden kort." : admin.provider === "sandbox" ? "Der trækkes ingen rigtige penge." : "Kunderne betaler med rigtige penge, når betaling er slået til.")}
+              {step(admin.webhook, admin.webhook ? "Webhook er forbundet" : "Webhook mangler", `Adresse: ${admin.webhookUrl}`)}
               {step(admin.mode === "on", admin.mode === "on" ? "Betaling er åben for alle" : "Betaling er skjult", admin.mode === "on" ? "Prissiden vises i menuen." : "Kun administratorer kan se prissiden og købe.")}
             </ul>
+            {admin.provider !== "none" ? (
+              <div className="mt-4 flex flex-wrap gap-2">
+                <button type="button" disabled={busy} onClick={() => run(connectRevolutWebhook, admin.webhook ? "Webhooken er forbundet igen." : "Webhooken er forbundet.")} className="min-h-11 rounded-xl border border-line px-4 text-sm font-semibold disabled:opacity-60">
+                  {admin.webhook ? "Forbind webhook igen" : "Forbind webhook hos Revolut"}
+                </button>
+                <button type="button" disabled={busy} onClick={() => run(syncBillingNow, "Betalingerne er tjekket hos Revolut.")} className="min-h-11 rounded-xl border border-line px-4 text-sm font-semibold disabled:opacity-60">
+                  Tjek betalinger nu
+                </button>
+              </div>
+            ) : null}
+            {admin.lastSyncAt ? <p className="mt-2 text-xs text-muted">Sidst tjekket hos Revolut: {when(admin.lastSyncAt)}</p> : null}
           </section>
 
           <section className="rounded-card border border-line bg-surface p-5">
@@ -164,8 +196,8 @@ function BillingAdminPage() {
                   <input type="checkbox" className="mt-0.5 size-5" checked={confirmOn} onChange={(e) => setConfirmOn(e.target.checked)} />
                   <span>
                     Jeg bekræfter, at betaling må åbnes for alle besøgende.
-                    {admin.stripe === "test" ? " Stripe står i testtilstand – ingen kan betale rigtige penge." : ""}
-                    {admin.stripe === "none" ? " Stripe er ikke forbundet, så almindelige brugere kan ikke købe endnu." : ""}
+                    {admin.provider === "sandbox" ? " Revolut står i testtilstand – ingen kan betale rigtige penge." : ""}
+                    {admin.provider === "none" ? " Revolut er ikke forbundet, så almindelige brugere kan ikke købe endnu." : ""}
                   </span>
                 </label>
               ) : null}
@@ -285,10 +317,10 @@ function StatTiles({ admin }: { admin: Admin }) {
         <Tile label="Gratis (Basis)" value={st.free} sub={st.staff ? `${st.staff} administratorer tælles ikke med` : undefined} />
         <Tile label="Månedlig omsætning" value={kr(st.mrrOre)} sub={st.mrrTestOre ? `Test: ${kr(st.mrrTestOre)} · ekskl. moms` : "Betalende kunder, omregnet pr. måned"} />
         <Tile label="Gennemsnitlig tid som Pro" value={st.avgProDays ? duration(new Date(Date.now() - st.avgProDays * 86400000).toISOString()) : "—"} />
-        <Tile label="Betaler via Stripe" value={st.paying} sub={`${st.manual} givet gratis · ${st.demo} test uden Stripe`} />
+        <Tile label="Betalende" value={st.paying} sub={`${st.autoRenew} fornyes automatisk · ${st.prepaid} betalt for perioden`} />
         <Tile label="Nye Pro (30 dage)" value={st.newPro30} sub={`${st.ended30} stoppet de sidste 30 dage`} />
         <Tile label="Opsagt, løber stadig" value={st.cancelling} sub={st.trialing ? `${st.trialing} i prøveperiode` : undefined} />
-        <Tile label="Betaling mangler" value={st.pastDue} sub="Stripe prøver kortet igen" />
+        <Tile label="Betaling mangler" value={st.pastDue} sub={`Revolut prøver kortet igen · ${st.manual} givet gratis`} />
       </div>
       <div className="mt-3 rounded-card border border-line bg-surface p-4">
         <p className="text-sm text-muted">Betalende fordelt på periode</p>
@@ -365,8 +397,8 @@ function BillingStatsView({ admin, onRemove }: { admin: Admin; onRemove: (userId
                     </td>
                     <td className="py-2 pr-3">{a.plan === "pro" ? <>{PERIOD_LABEL[a.period as Period] ?? "—"}{a.amountOre ? <span className="block text-xs text-muted">{kr(a.amountOre)}</span> : null}</> : "—"}</td>
                     <td className="py-2 pr-3">{a.plan === "pro" ? day(a.currentPeriodEnd) : "—"}</td>
-                    <td className="py-2 pr-3">{a.plan === "pro" ? <>{SOURCE_LABEL[a.source] ?? a.source}{a.source === "stripe" && !a.livemode ? " (test)" : ""}</> : "—"}</td>
-                    <td className="py-2">{a.plan === "pro" && a.source !== "stripe" ? <button type="button" className="min-h-11 text-primary" onClick={() => onRemove(a.userId, label)}>Fjern Pro</button> : null}</td>
+                    <td className="py-2 pr-3">{a.plan === "pro" ? <>{SOURCE_LABEL[a.source] ?? a.source}{(a.source === "revolut" || a.source === "prepaid") && !a.livemode ? " (test)" : ""}</> : "—"}</td>
+                    <td className="py-2">{a.plan === "pro" && (a.source === "manual" || a.source === "demo") ? <button type="button" className="min-h-11 text-primary" onClick={() => onRemove(a.userId, label)}>Fjern Pro</button> : null}</td>
                   </tr>
                 );
               })}

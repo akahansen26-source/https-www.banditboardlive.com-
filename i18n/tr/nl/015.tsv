@@ -1,0 +1,62 @@
+3585	Revolut is nog niet ingesteld. Je kunt de flow doorlopen met een testbetaling zonder kaart.
+3586	Testmodus (Revolut sandbox): betaal met een van de testkaarten van Revolut. Er wordt geen geld afgeschreven.
+3587	Revolut is nog niet ingesteld.
+3588	De betaling kon niet worden voltooid bij Revolut: {0}
+3589	Revolut gaf geen abonnementsplan terug.
+3590	Je hebt al een abonnement dat automatisch wordt verlengd.
+3591	Je hebt al Pro. Automatisch verlengen kan worden aangezet als de huidige periode afloopt.
+3592	Betalen staat uit. Met echte Revolut-sleutels kan er alleen betaald worden als betalen aan staat.
+3593	Revolut gaf geen betaalpagina terug.
+3594	Testbetaling zonder Revolut is alleen voor beheerders, voordat Revolut is ingesteld.
+3595	Je hebt geen actief abonnement.
+3596	Er is geen automatische verlenging om op te zeggen.
+3597	Voeg eerst REVOLUT_SECRET_KEY toe in Vercel.
+3598	De webhook heeft een https-adres nodig – koppel hem vanaf de echte site.
+3599	Het account betaalt al via Revolut.
+3600	Abonnement opzeggen? Je houdt Pro tot het einde van de periode.
+3601	Testbetaling zonder Revolut
+3602	Hier zou de klant worden doorgestuurd naar de betaalpagina van Revolut. Revolut is nog niet ingesteld, dus je kunt een testbetaling zonder kaart afronden. Er wordt geen geld afgeschreven.
+3603	De betaling wordt nog verwerkt. De rechten worden ontgrendeld zodra Revolut de betaling heeft bevestigd – meestal duurt dat maar even.
+3604	Kaart – wordt automatisch verlengd
+3605	Kaart – opgezegd, loopt tot het einde
+3606	Betaald voor de periode – wordt niet automatisch verlengd
+3607	De laatste betaling is niet gelukt. Revolut probeert de kaart opnieuw. Zorg voor voldoende saldo, of schrijf ons als je van kaart wilt wisselen.
+3608	Je periode verloopt binnenkort. Verleng hem zodat je de toegang niet verliest.
+3609	Periode verlengen
+3610	Abonnement opzeggen
+3611	Als je opzegt, houd je Pro tot het einde van de periode.
+3612	Periode betaald
+3613	Abonnement opgezegd
+3614	Betaling geautoriseerd
+3615	Betaling geannuleerd
+3616	Betaling geweigerd
+3617	Kaart – automatisch
+3618	Betaald voor de periode
+3619	Test zonder Revolut
+3620	Revolut is niet gekoppeld
+3621	Revolut: testomgeving (sandbox)
+3622	Revolut: echte betalingen
+3623	Voeg REVOLUT_SECRET_KEY toe in Vercel. Tot die tijd kunnen beheerders een testbetaling zonder kaart gebruiken.
+3624	Webhook is gekoppeld
+3625	Adres: {0}
+3626	De webhook is opnieuw gekoppeld.
+3627	De webhook is gekoppeld.
+3628	Webhook opnieuw koppelen
+3629	Webhook koppelen bij Revolut
+3630	De betalingen zijn gecontroleerd bij Revolut.
+3631	Betalingen nu controleren
+3632	Laatst gecontroleerd bij Revolut:
+3633	Revolut staat in testmodus – niemand kan met echt geld betalen.
+3634	Revolut is niet gekoppeld, dus gewone gebruikers kunnen nog niet kopen.
+3635	Betalend
+3636	{0} automatisch verlengd · {1} betaald voor de periode
+3637	Revolut probeert de kaart opnieuw · {0} gratis gegeven
+3638	Je hebt Pro tot
+3639	. Betaal je voor een nieuwe periode, dan komt die erbij.
+3640	Betalen met kaart
+3641	Visa of Mastercard · automatisch verlengd · altijd opzegbaar
+3642	Betaal voor de periode
+3643	Apple Pay, Google Pay of kaart · geen automatische verlenging
+3644	Totaal
+3645	incl. 25 % btw.
+3646	Veilig betalen via Revolut. De rechten worden ontgrendeld zodra de betaling is gelukt.

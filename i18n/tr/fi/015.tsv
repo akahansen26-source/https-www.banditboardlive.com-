@@ -1,0 +1,62 @@
+3585	Revolutia ei ole vielä otettu käyttöön. Voit kokeilla kulkua testimaksulla ilman korttia.
+3586	Testitila (Revolut sandbox): maksa jollakin Revolutin testikortilla. Rahaa ei veloiteta.
+3587	Revolutia ei ole vielä otettu käyttöön.
+3588	Maksua ei voitu suorittaa Revolutissa: {0}
+3589	Revolut ei palauttanut suunnitelmaa.
+3590	Sinulla on jo automaattisesti uusiutuva tilaus.
+3591	Sinulla on jo Pro. Automaattisen uusinnan voi ottaa käyttöön, kun nykyinen jakso päättyy.
+3592	Maksaminen on pois päältä. Oikeilla Revolut-avaimilla voi maksaa vain, kun maksaminen on päällä.
+3593	Revolut ei palauttanut maksusivua.
+3594	Testimaksu ilman Revolutia on vain ylläpitäjille, ennen kuin Revolut on otettu käyttöön.
+3595	Sinulla ei ole aktiivista tilausta.
+3596	Peruttavaa automaattista uusintaa ei ole.
+3597	Lisää ensin REVOLUT_SECRET_KEY Verceliin.
+3598	Webhook vaatii https-osoitteen – yhdistä se oikealta sivustolta.
+3599	Tili maksaa jo Revolutin kautta.
+3600	Irtisanotaanko tilaus? Pro säilyy jakson loppuun.
+3601	Testimaksu ilman Revolutia
+3602	Tässä asiakas ohjattaisiin Revolutin maksusivulle. Revolutia ei ole vielä otettu käyttöön, joten voit tehdä testimaksun ilman korttia. Rahaa ei veloiteta.
+3603	Maksua käsitellään vielä. Oikeudet avautuvat heti, kun Revolut on vahvistanut maksun – yleensä hetkessä.
+3604	Kortti – uusiutuu automaattisesti
+3605	Kortti – irtisanottu, voimassa loppuun
+3606	Maksettu jaksosta – ei uusiudu automaattisesti
+3607	Viimeisin maksu ei mennyt läpi. Revolut yrittää korttia uudelleen. Varmista kate tai kirjoita meille, jos haluat vaihtaa korttia.
+3608	Jaksosi päättyy pian. Jatka sitä, jotta et menetä käyttöoikeutta.
+3609	Jatka jaksoa
+3610	Irtisano tilaus
+3611	Jos irtisanot, Pro säilyy jakson loppuun.
+3612	Jakso maksettu
+3613	Tilaus irtisanottu
+3614	Maksu hyväksytty
+3615	Maksu peruttu
+3616	Maksu hylätty
+3617	Kortti – automaattinen
+3618	Maksettu jaksosta
+3619	Testi ilman Revolutia
+3620	Revolutia ei ole yhdistetty
+3621	Revolut: testiympäristö (sandbox)
+3622	Revolut: oikeat maksut
+3623	Lisää REVOLUT_SECRET_KEY Verceliin. Siihen asti ylläpitäjät voivat käyttää testimaksua ilman korttia.
+3624	Webhook on yhdistetty
+3625	Osoite: {0}
+3626	Webhook on yhdistetty uudelleen.
+3627	Webhook on yhdistetty.
+3628	Yhdistä webhook uudelleen
+3629	Yhdistä webhook Revolutiin
+3630	Maksut on tarkistettu Revolutista.
+3631	Tarkista maksut nyt
+3632	Viimeksi tarkistettu Revolutista:
+3633	Revolut on testitilassa – kukaan ei voi maksaa oikealla rahalla.
+3634	Revolutia ei ole yhdistetty, joten tavalliset käyttäjät eivät voi vielä ostaa.
+3635	Maksavat
+3636	{0} uusiutuu automaattisesti · {1} maksettu jaksosta
+3637	Revolut yrittää korttia uudelleen · {0} annettu ilmaiseksi
+3638	Sinulla on Pro
+3639	asti. Jos maksat uuden jakson, se lisätään perään.
+3640	Maksa kortilla
+3641	Visa tai Mastercard · uusiutuu automaattisesti · irtisano milloin tahansa
+3642	Maksa jakso
+3643	Apple Pay, Google Pay tai kortti · ei automaattista uusintaa
+3644	Yhteensä
+3645	sis. 25 % alv.
+3646	Turvallinen maksu Revolutin kautta. Oikeudet avautuvat heti, kun maksu on mennyt läpi.

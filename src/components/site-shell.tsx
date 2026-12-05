@@ -96,7 +96,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const extra: NavItem[] = knownUser
     ? [
         { to: "/konto", label: "Min konto" },
-        ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/abonnement", label: "Abonnement", search: { betaling: "", session_id: "", demo: "" } }] : []),
+        ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/abonnement", label: "Abonnement", search: { betaling: "", demo: "" } }] : []),
         ...(role && canRunLiveBoard(role) && approved ? [{ href: "/board.html#remote", label: "Remote" }] : []),
         ...(role && hasPermission(role, "MANAGE_SUPPORT") ? [{ to: "/support-center", label: "Support" }] : []),
         ...(role && hasPermission(role, "MANAGE_USERS") ? [{ to: "/admin", label: "Admin" }] : []),

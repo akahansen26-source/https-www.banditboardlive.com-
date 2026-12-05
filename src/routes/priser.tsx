@@ -63,12 +63,12 @@ function PricesPage() {
   const pm = chosen ? perMonth(info.prices, "pro", chosen) : null;
   const vatNote = info.vat ? "ekskl. moms" : "inkl. moms";
 
-  async function buy() {
+  async function buy(method: "card" | "prepaid") {
     if (!chosen) return;
     setBusy(true);
     setError("");
     try {
-      const res = await startCheckout({ data: { period: chosen } });
+      const res = await startCheckout({ data: { period: chosen, method } });
       window.location.assign(res.url);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Betalingen kunne ikke startes.");
@@ -149,14 +149,27 @@ function PricesPage() {
                 <Link to="/opret" className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Opret bruger</Link>
                 <Link to="/login" search={{ next: "/priser" }} className="inline-flex min-h-12 items-center rounded-xl border border-line px-4 font-semibold">Log ind</Link>
               </div>
-            ) : mine?.hasAccess ? (
-              <Link to="/abonnement" search={{ betaling: "", session_id: "", demo: "" }} className="mt-6 inline-flex min-h-12 items-center rounded-xl border border-primary px-5 font-semibold">Du har Pro – se dit abonnement</Link>
+            ) : mine?.autoRenew || (mine?.hasAccess && (mine.source === "manual")) ? (
+              <Link to="/abonnement" search={{ betaling: "", demo: "" }} className="mt-6 inline-flex min-h-12 items-center rounded-xl border border-primary px-5 font-semibold">Du har Pro – se dit abonnement</Link>
             ) : (
-              <button type="button" disabled={busy || !chosen} onClick={buy} className="mt-6 min-h-12 rounded-xl bg-primary px-5 font-display text-2xl text-primary-fg disabled:opacity-60">
-                {busy ? "Åbner betaling…" : "Køb Pro"}
-              </button>
+              <div className="mt-6 grid gap-3">
+                {mine?.hasAccess && mine.currentPeriodEnd ? (
+                  <p className="text-sm">Du har Pro til {new Date(mine.currentPeriodEnd).toLocaleDateString("da-DK", { day: "numeric", month: "long", year: "numeric" })}. Betaler du for en ny periode, lægges den oven i.</p>
+                ) : null}
+                {!mine?.hasAccess || mine.source === "demo" ? (
+                  <button type="button" disabled={busy || !chosen} onClick={() => buy("card")} className="min-h-12 rounded-xl bg-primary px-5 text-left text-primary-fg disabled:opacity-60">
+                    <span className="block font-display text-2xl">{busy ? "Åbner betaling…" : "Betal med kort"}</span>
+                    <span className="block text-xs opacity-90">Visa eller Mastercard · fornyes automatisk · opsig når som helst</span>
+                  </button>
+                ) : null}
+                <button type="button" disabled={busy || !chosen} onClick={() => buy("prepaid")} className="min-h-12 rounded-xl border border-line px-5 py-2 text-left disabled:opacity-60">
+                  <span className="block font-display text-2xl">{mine?.hasAccess && mine.source === "prepaid" ? "Forlæng perioden" : "Betal for perioden"}</span>
+                  <span className="block text-xs text-muted">Apple Pay, Google Pay eller kort · ingen automatisk fornyelse</span>
+                </button>
+              </div>
             )}
-            <p className="mt-3 text-xs text-muted">Sikker betaling via Stripe. Opsig når som helst – abonnementet løber til periodens udløb.</p>
+            {price && info.vat ? <p className="mt-3 text-xs text-muted">I alt {kr(Math.round(price.amountOre * 1.25))} inkl. 25 % moms.</p> : null}
+            <p className="mt-1 text-xs text-muted">Sikker betaling via Revolut. Rettighederne låses op, så snart betalingen er gået igennem.</p>
           </section>
         </div>
       </div>

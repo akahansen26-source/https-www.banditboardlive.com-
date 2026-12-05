@@ -34,6 +34,7 @@ import { Route as SportSportIdRouteImport } from './routes/sport.$sportId'
 import { Route as TavleIdRouteImport } from './routes/tavle.$id'
 import { Route as TurneringerIdRouteImport } from './routes/turneringer.$id'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiBillingSyncRouteImport } from './routes/api/billing/sync'
 import { Route as ApiBillingWebhookRouteImport } from './routes/api/billing/webhook'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
@@ -164,6 +165,11 @@ const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBillingSyncRoute = ApiBillingSyncRouteImport.update({
+  id: '/api/billing/sync',
+  path: '/api/billing/sync',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiBillingWebhookRoute = ApiBillingWebhookRouteImport.update({
   id: '/api/billing/webhook',
   path: '/api/billing/webhook',
@@ -211,6 +217,7 @@ export interface FileRoutesByFullPath {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -242,6 +249,7 @@ export interface FileRoutesByTo {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -274,6 +282,7 @@ export interface FileRoutesById {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -307,6 +316,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport/'
     | '/api/auth/$'
+    | '/api/billing/sync'
     | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
@@ -338,6 +348,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport'
     | '/api/auth/$'
+    | '/api/billing/sync'
     | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
@@ -369,6 +380,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport/'
     | '/api/auth/$'
+    | '/api/billing/sync'
     | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
@@ -401,6 +413,7 @@ export interface RootRouteChildren {
   TurneringerIdRoute: typeof TurneringerIdRoute
   SportIndexRoute: typeof SportIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiBillingSyncRoute: typeof ApiBillingSyncRoute
   ApiBillingWebhookRoute: typeof ApiBillingWebhookRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
@@ -584,6 +597,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/billing/sync': {
+      id: '/api/billing/sync'
+      path: '/api/billing/sync'
+      fullPath: '/api/billing/sync'
+      preLoaderRoute: typeof ApiBillingSyncRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/billing/webhook': {
       id: '/api/billing/webhook'
       path: '/api/billing/webhook'
@@ -641,6 +661,7 @@ const rootRouteChildren: RootRouteChildren = {
   TurneringerIdRoute: TurneringerIdRoute,
   SportIndexRoute: SportIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiBillingSyncRoute: ApiBillingSyncRoute,
   ApiBillingWebhookRoute: ApiBillingWebhookRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,

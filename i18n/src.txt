@@ -3582,3 +3582,65 @@ Gratis i
 oprettet
 · Pro stoppede {0}
 · Pro stoppede
+Revolut er ikke sat op endnu. Du kan klikke flowet igennem med en testbetaling uden kort.
+Testtilstand (Revolut sandbox): betal med et af Revoluts testkort. Der trækkes ingen penge.
+Revolut er ikke sat op endnu.
+Betalingen kunne ikke gennemføres hos Revolut: {0}
+Revolut returnerede ingen plan.
+Du har allerede et abonnement, der fornyes automatisk.
+Du har allerede Pro. Automatisk fornyelse kan slås til, når den nuværende periode udløber.
+Betaling er slået fra. Med rigtige Revolut-nøgler kan der kun betales, når betaling er slået til.
+Revolut returnerede ingen betalingsside.
+Testbetaling uden Revolut er kun for administratorer, før Revolut er sat op.
+Du har intet aktivt abonnement.
+Der er ingen automatisk fornyelse at opsige.
+Læg først REVOLUT_SECRET_KEY ind i Vercel.
+Webhooken kræver en https-adresse – forbind den fra den rigtige side.
+Kontoen betaler allerede via Revolut.
+Opsig abonnementet? Du beholder Pro til periodens udløb.
+Testbetaling uden Revolut
+Her ville kunden blive sendt videre til Revoluts betalingsside. Revolut er ikke sat op endnu, så du kan gennemføre en testbetaling uden kort. Der trækkes ingen penge.
+Betalingen behandles stadig. Rettighederne låses op, så snart Revolut har bekræftet betalingen – det tager normalt kun et øjeblik.
+Kort – fornyes automatisk
+Kort – opsagt, løber til udløb
+Betalt for perioden – fornyes ikke automatisk
+Den seneste betaling gik ikke igennem. Revolut prøver kortet igen. Sørg for, at der er dækning, eller skriv til os, hvis du vil skifte kort.
+Din periode udløber snart. Forlæng den, så du ikke mister adgangen.
+Forlæng perioden
+Opsig abonnement
+Opsiger du, beholder du Pro til periodens udløb.
+Periode betalt
+Abonnement opsagt
+Betaling godkendt
+Betaling annulleret
+Betaling afvist
+Kort – automatisk
+Betalt for perioden
+Test uden Revolut
+Revolut er ikke forbundet
+Revolut: testmiljø (sandbox)
+Revolut: rigtige betalinger
+Læg REVOLUT_SECRET_KEY ind i Vercel. Indtil da kan administratorer bruge en testbetaling uden kort.
+Webhook er forbundet
+Adresse: {0}
+Webhooken er forbundet igen.
+Webhooken er forbundet.
+Forbind webhook igen
+Forbind webhook hos Revolut
+Betalingerne er tjekket hos Revolut.
+Tjek betalinger nu
+Sidst tjekket hos Revolut:
+Revolut står i testtilstand – ingen kan betale rigtige penge.
+Revolut er ikke forbundet, så almindelige brugere kan ikke købe endnu.
+Betalende
+{0} fornyes automatisk · {1} betalt for perioden
+Revolut prøver kortet igen · {0} givet gratis
+Du har Pro til
+. Betaler du for en ny periode, lægges den oven i.
+Betal med kort
+Visa eller Mastercard · fornyes automatisk · opsig når som helst
+Betal for perioden
+Apple Pay, Google Pay eller kort · ingen automatisk fornyelse
+I alt
+inkl. 25 % moms.
+Sikker betaling via Revolut. Rettighederne låses op, så snart betalingen er gået igennem.

@@ -4,14 +4,13 @@ import { Check } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { activateDemo, confirmCheckout, getBillingPublic, getMySubscription, manageBilling } from "@/lib/billing";
+import { activateDemo, cancelSubscription, confirmCheckout, getBillingPublic, getMySubscription } from "@/lib/billing";
 import { PERIOD_LABEL, PLAN_FEATURES, isPeriod, kr, type BillingPublic, type MySubscription } from "@/lib/billing-shared";
 import { BillingNotice } from "@/components/billing-notice";
 
 export const Route = createFileRoute("/abonnement")({
   validateSearch: (search: Record<string, unknown>) => ({
     betaling: search.betaling === "ok" ? "ok" : "",
-    session_id: typeof search.session_id === "string" ? search.session_id.slice(0, 200) : "",
     demo: isPeriod(search.demo) ? search.demo : "",
   }),
   component: SubscriptionPage,
@@ -36,11 +35,22 @@ function SubscriptionPage() {
   useEffect(() => {
     if (!user) return;
     getBillingPublic().then(setInfo).catch(() => setInfo(null));
-    const load = search.betaling === "ok" && search.session_id
-      ? confirmCheckout({ data: { sessionId: search.session_id } }).then((s) => { setDone(s.hasAccess); return s; })
+    const load = search.betaling === "ok"
+      ? confirmCheckout().then((s) => { setDone(s.hasAccess); return s; })
       : getMySubscription();
     load.then(setSub).catch((err: Error) => setError(err.message));
-  }, [user, search.betaling, search.session_id]);
+  }, [user, search.betaling]);
+
+  // Kommer kunden tilbage, før Revolut har bekræftet betalingen, tjekker vi igen et par gange.
+  useEffect(() => {
+    if (!user || search.betaling !== "ok" || !sub?.pendingPayment) return;
+    let tries = 0;
+    const t = window.setInterval(() => {
+      tries += 1;
+      confirmCheckout().then((s) => { setSub(s); if (s.hasAccess) setDone(true); if (!s.pendingPayment || tries >= 6) window.clearInterval(t); }).catch(() => window.clearInterval(t));
+    }, 5000);
+    return () => window.clearInterval(t);
+  }, [user, search.betaling, sub?.pendingPayment]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (isPending) {
     return <SiteShell><div className="mx-auto max-w-4xl px-4 py-16"><div className="h-12 w-64 animate-pulse rounded-xl bg-surface-2" /></div></SiteShell>;
@@ -55,7 +65,7 @@ function SubscriptionPage() {
       const next = await activateDemo({ data: { period: search.demo } });
       setSub(next);
       setDone(true);
-      await navigate({ to: "/abonnement", search: { betaling: "", session_id: "", demo: "" }, replace: true });
+      await navigate({ to: "/abonnement", search: { betaling: "", demo: "" }, replace: true });
     } catch (err) {
       setError(err instanceof Error ? err.message : "Testbetalingen mislykkedes.");
     } finally {
@@ -63,13 +73,12 @@ function SubscriptionPage() {
     }
   }
 
-  async function manage() {
+  async function cancel() {
+    if (!window.confirm("Opsig abonnementet? Du beholder Pro til periodens udløb.")) return;
     setBusy(true);
     setError("");
     try {
-      const res = await manageBilling();
-      if (res.url) { window.location.assign(res.url); return; }
-      if (res.sub) setSub(res.sub);
+      setSub(await cancelSubscription());
     } catch (err) {
       setError(err instanceof Error ? err.message : "Det lykkedes ikke.");
     }
@@ -88,9 +97,9 @@ function SubscriptionPage() {
 
         {search.demo && demoPrice ? (
           <section className="mt-6 rounded-card border-2 border-primary bg-surface p-6">
-            <h2 className="font-display text-3xl">Testbetaling uden Stripe</h2>
+            <h2 className="font-display text-3xl">Testbetaling uden Revolut</h2>
             <p className="mt-2 text-sm text-muted">
-              Her ville kunden blive sendt videre til Stripes betalingsside. Stripe er ikke sat op endnu, så du kan gennemføre en testbetaling uden kort. Der trækkes ingen penge.
+              Her ville kunden blive sendt videre til Revoluts betalingsside. Revolut er ikke sat op endnu, så du kan gennemføre en testbetaling uden kort. Der trækkes ingen penge.
             </p>
             <p className="mt-4 font-display text-4xl">{kr(demoPrice.amountOre)} <span className="text-lg text-muted">· Pro · {PERIOD_LABEL[demoPrice.period]}</span></p>
             <div className="mt-5 flex flex-wrap gap-2">
@@ -108,9 +117,9 @@ function SubscriptionPage() {
             <p className="mt-2 text-sm text-muted">Pro er låst op med det samme: scoreboardet, turneringer og arrangementer er klar under din konto.</p>
             <Link to="/konto" className="mt-4 inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Gå til din konto</Link>
           </section>
-        ) : search.betaling === "ok" && sub && !sub.hasAccess ? (
-          <p className="mt-6 rounded-xl border border-line bg-surface px-4 py-3 text-sm">
-            Betalingen behandles stadig. Opdatér siden om lidt – rettighederne låses op, så snart Stripe har bekræftet betalingen.
+        ) : sub?.pendingPayment && !sub.hasAccess ? (
+          <p role="status" className="mt-6 rounded-xl border border-line bg-surface px-4 py-3 text-sm">
+            Betalingen behandles stadig. Rettighederne låses op, så snart Revolut har bekræftet betalingen – det tager normalt kun et øjeblik.
           </p>
         ) : null}
 
@@ -125,37 +134,50 @@ function SubscriptionPage() {
                 {sub.period ? <div><dt className="text-muted">Betaling</dt><dd>{PERIOD_LABEL[sub.period]}{sub.amountOre ? ` · ${kr(sub.amountOre)}` : ""}</dd></div> : null}
                 {sub.currentPeriodEnd ? (
                   <div>
-                    <dt className="text-muted">{sub.cancelAtPeriodEnd || sub.source !== "stripe" ? "Gælder til" : "Fornyes"}</dt>
+                    <dt className="text-muted">{sub.autoRenew ? "Fornyes" : "Gælder til"}</dt>
                     <dd>{date(sub.currentPeriodEnd)}</dd>
                   </div>
                 ) : null}
-                {sub.source === "demo" ? <div><dt className="text-muted">Type</dt><dd>Testbetaling uden Stripe</dd></div> : null}
-                {sub.source === "manual" ? <div><dt className="text-muted">Type</dt><dd>Givet af BanditBoard Live</dd></div> : null}
-                {sub.source === "stripe" && !sub.livemode ? <div><dt className="text-muted">Type</dt><dd>Stripe testtilstand</dd></div> : null}
+                <div>
+                  <dt className="text-muted">Type</dt>
+                  <dd>
+                    {sub.source === "revolut" ? (sub.autoRenew ? "Kort – fornyes automatisk" : "Kort – opsagt, løber til udløb") : null}
+                    {sub.source === "prepaid" ? "Betalt for perioden – fornyes ikke automatisk" : null}
+                    {sub.source === "demo" ? "Testbetaling uden Revolut" : null}
+                    {sub.source === "manual" ? "Givet af BanditBoard Live" : null}
+                    {(sub.source === "revolut" || sub.source === "prepaid") && !sub.livemode ? " (test)" : null}
+                  </dd>
+                </div>
               </dl>
             ) : (
               <p className="mt-2 text-sm text-muted">Du har ikke et betalt abonnement. Med Pro kan du selv køre scoreboardet og oprette turneringer og arrangementer.</p>
             )}
             {sub.status === "past_due" ? (
-              <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Den seneste betaling gik ikke igennem. Opdatér dit kort under Administrer betaling, så du ikke mister adgangen.</p>
+              <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Den seneste betaling gik ikke igennem. Revolut prøver kortet igen. Sørg for, at der er dækning, eller skriv til os, hvis du vil skifte kort.</p>
             ) : null}
             <ul className="mt-5 grid gap-2 text-sm">
               {PLAN_FEATURES.pro.map((f) => (
                 <li key={f} className={`flex gap-2 ${sub.hasAccess ? "" : "text-muted"}`}><Check className={`mt-0.5 size-4 shrink-0 ${sub.hasAccess ? "text-primary" : "opacity-40"}`} aria-hidden />{f}</li>
               ))}
             </ul>
+            {sub.hasAccess && sub.source === "prepaid" && sub.currentPeriodEnd && new Date(sub.currentPeriodEnd).getTime() - Date.now() < 14 * 86400000 ? (
+              <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Din periode udløber snart. Forlæng den, så du ikke mister adgangen.</p>
+            ) : null}
             <div className="mt-6 flex flex-wrap gap-2">
-              {sub.hasAccess && sub.canManage ? (
-                <button type="button" disabled={busy} onClick={manage} className="min-h-12 rounded-xl border border-line px-4 font-semibold disabled:opacity-60">
-                  {sub.source === "demo" ? "Opsig testabonnement" : "Administrer betaling"}
+              {sub.hasAccess && sub.source === "prepaid" ? (
+                <Link to="/priser" search={{ betaling: "" }} className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Forlæng perioden</Link>
+              ) : null}
+              {sub.canCancel ? (
+                <button type="button" disabled={busy} onClick={cancel} className="min-h-12 rounded-xl border border-line px-4 font-semibold disabled:opacity-60">
+                  {sub.source === "demo" ? "Opsig testabonnement" : "Opsig abonnement"}
                 </button>
               ) : null}
               {!sub.hasAccess ? (
                 <Link to="/priser" search={{ betaling: "" }} className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Se priser</Link>
               ) : null}
             </div>
-            {sub.source === "stripe" && sub.hasAccess ? (
-              <p className="mt-3 text-xs text-muted">Under Administrer betaling kan du skifte kort, hente kvitteringer og opsige.</p>
+            {sub.autoRenew ? (
+              <p className="mt-3 text-xs text-muted">Opsiger du, beholder du Pro til periodens udløb.</p>
             ) : null}
           </section>
         ) : !error ? (

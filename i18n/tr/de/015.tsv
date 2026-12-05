@@ -1,0 +1,62 @@
+3585	Revolut ist noch nicht eingerichtet. Du kannst den Ablauf mit einer Testzahlung ohne Karte durchklicken.
+3586	Testmodus (Revolut Sandbox): Bezahle mit einer der Testkarten von Revolut. Es wird kein Geld abgebucht.
+3587	Revolut ist noch nicht eingerichtet.
+3588	Die Zahlung konnte bei Revolut nicht durchgeführt werden: {0}
+3589	Revolut hat keinen Plan zurückgegeben.
+3590	Du hast bereits ein Abonnement, das sich automatisch verlängert.
+3591	Du hast bereits Pro. Die automatische Verlängerung kann aktiviert werden, wenn der aktuelle Zeitraum abläuft.
+3592	Die Zahlung ist ausgeschaltet. Mit echten Revolut-Schlüsseln kann nur bezahlt werden, wenn die Zahlung eingeschaltet ist.
+3593	Revolut hat keine Zahlungsseite zurückgegeben.
+3594	Testzahlung ohne Revolut ist nur für Administratoren, bevor Revolut eingerichtet ist.
+3595	Du hast kein aktives Abonnement.
+3596	Es gibt keine automatische Verlängerung zum Kündigen.
+3597	Lege zuerst REVOLUT_SECRET_KEY in Vercel an.
+3598	Der Webhook benötigt eine https-Adresse – verbinde ihn von der echten Seite aus.
+3599	Das Konto zahlt bereits über Revolut.
+3600	Abonnement kündigen? Du behältst Pro bis zum Ende des Zeitraums.
+3601	Testzahlung ohne Revolut
+3602	Hier würde der Kunde zur Zahlungsseite von Revolut weitergeleitet. Revolut ist noch nicht eingerichtet, daher kannst du eine Testzahlung ohne Karte abschließen. Es wird kein Geld abgebucht.
+3603	Die Zahlung wird noch bearbeitet. Die Rechte werden freigeschaltet, sobald Revolut die Zahlung bestätigt hat – das dauert meist nur einen Moment.
+3604	Karte – verlängert sich automatisch
+3605	Karte – gekündigt, läuft bis zum Ablauf
+3606	Für den Zeitraum bezahlt – verlängert sich nicht automatisch
+3607	Die letzte Zahlung ist nicht durchgegangen. Revolut versucht es erneut mit der Karte. Sorge für Deckung oder schreib uns, wenn du die Karte wechseln möchtest.
+3608	Dein Zeitraum läuft bald ab. Verlängere ihn, damit du den Zugang nicht verlierst.
+3609	Zeitraum verlängern
+3610	Abonnement kündigen
+3611	Wenn du kündigst, behältst du Pro bis zum Ende des Zeitraums.
+3612	Zeitraum bezahlt
+3613	Abonnement gekündigt
+3614	Zahlung autorisiert
+3615	Zahlung storniert
+3616	Zahlung abgelehnt
+3617	Karte – automatisch
+3618	Für den Zeitraum bezahlt
+3619	Test ohne Revolut
+3620	Revolut ist nicht verbunden
+3621	Revolut: Testumgebung (Sandbox)
+3622	Revolut: echte Zahlungen
+3623	Lege REVOLUT_SECRET_KEY in Vercel an. Bis dahin können Administratoren eine Testzahlung ohne Karte nutzen.
+3624	Webhook ist verbunden
+3625	Adresse: {0}
+3626	Der Webhook wurde neu verbunden.
+3627	Der Webhook ist verbunden.
+3628	Webhook neu verbinden
+3629	Webhook bei Revolut verbinden
+3630	Die Zahlungen wurden bei Revolut geprüft.
+3631	Zahlungen jetzt prüfen
+3632	Zuletzt bei Revolut geprüft:
+3633	Revolut ist im Testmodus – niemand kann mit echtem Geld bezahlen.
+3634	Revolut ist nicht verbunden, daher können normale Nutzer noch nicht kaufen.
+3635	Zahlende
+3636	{0} verlängern sich automatisch · {1} für den Zeitraum bezahlt
+3637	Revolut versucht die Karte erneut · {0} kostenlos vergeben
+3638	Du hast Pro bis
+3639	. Bezahlst du einen neuen Zeitraum, wird er hinzugefügt.
+3640	Mit Karte bezahlen
+3641	Visa oder Mastercard · verlängert sich automatisch · jederzeit kündbar
+3642	Zeitraum bezahlen
+3643	Apple Pay, Google Pay oder Karte · keine automatische Verlängerung
+3644	Insgesamt
+3645	inkl. 25 % MwSt.
+3646	Sichere Zahlung über Revolut. Die Rechte werden freigeschaltet, sobald die Zahlung durchgegangen ist.

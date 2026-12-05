@@ -1,0 +1,62 @@
+3585	Revolut is not set up yet. You can click through the flow with a test payment without a card.
+3586	Test mode (Revolut sandbox): pay with one of Revolut's test cards. No money is charged.
+3587	Revolut is not set up yet.
+3588	The payment could not be completed at Revolut: {0}
+3589	Revolut returned no plan.
+3590	You already have a subscription that renews automatically.
+3591	You already have Pro. Automatic renewal can be turned on when the current period ends.
+3592	Payment is turned off. With live Revolut keys, payments are only possible when payment is turned on.
+3593	Revolut returned no payment page.
+3594	Test payment without Revolut is only for administrators, before Revolut is set up.
+3595	You have no active subscription.
+3596	There is no automatic renewal to cancel.
+3597	First add REVOLUT_SECRET_KEY in Vercel.
+3598	The webhook requires an https address – connect it from the live site.
+3599	The account already pays via Revolut.
+3600	Cancel the subscription? You keep Pro until the end of the period.
+3601	Test payment without Revolut
+3602	Here the customer would be sent on to Revolut's payment page. Revolut is not set up yet, so you can complete a test payment without a card. No money is charged.
+3603	The payment is still being processed. The rights are unlocked as soon as Revolut has confirmed the payment – it usually only takes a moment.
+3604	Card – renews automatically
+3605	Card – cancelled, runs until expiry
+3606	Paid for the period – does not renew automatically
+3607	The latest payment did not go through. Revolut will try the card again. Make sure there are funds, or write to us if you want to change card.
+3608	Your period expires soon. Extend it so you do not lose access.
+3609	Extend the period
+3610	Cancel subscription
+3611	If you cancel, you keep Pro until the end of the period.
+3612	Period paid
+3613	Subscription cancelled
+3614	Payment authorised
+3615	Payment cancelled
+3616	Payment declined
+3617	Card – automatic
+3618	Paid for the period
+3619	Test without Revolut
+3620	Revolut is not connected
+3621	Revolut: test environment (sandbox)
+3622	Revolut: live payments
+3623	Add REVOLUT_SECRET_KEY in Vercel. Until then, administrators can use a test payment without a card.
+3624	Webhook is connected
+3625	Address: {0}
+3626	The webhook has been reconnected.
+3627	The webhook is connected.
+3628	Reconnect webhook
+3629	Connect webhook at Revolut
+3630	The payments have been checked at Revolut.
+3631	Check payments now
+3632	Last checked at Revolut:
+3633	Revolut is in test mode – nobody can pay real money.
+3634	Revolut is not connected, so ordinary users cannot buy yet.
+3635	Paying
+3636	{0} renew automatically · {1} paid for the period
+3637	Revolut retries the card · {0} given for free
+3638	You have Pro until
+3639	. If you pay for a new period, it is added on top.
+3640	Pay by card
+3641	Visa or Mastercard · renews automatically · cancel any time
+3642	Pay for the period
+3643	Apple Pay, Google Pay or card · no automatic renewal
+3644	Total
+3645	incl. 25 % VAT.
+3646	Secure payment via Revolut. The rights are unlocked as soon as the payment has gone through.

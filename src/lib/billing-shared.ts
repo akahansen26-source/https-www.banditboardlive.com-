@@ -50,7 +50,7 @@ export const PLAN_ROLE: Record<PaidPlan, UserRole> = { pro: "administrer_scorebo
 /** Kun disse roller løftes. Administratorer og særlige roller røres aldrig. */
 export const UPGRADEABLE_ROLES: readonly UserRole[] = ["gaest", "bruger", "scoreboard_admin"];
 
-/** Stripe-statusser, der giver adgang. past_due: Stripe prøver kortet igen i nogle dage. */
+/** Statusser, der giver adgang. past_due: Revolut prøver kortet igen i nogle dage. */
 export const ACCESS_STATUSES = ["active", "trialing", "past_due"] as const;
 
 export const STATUS_LABEL: Record<string, string> = {
@@ -65,6 +65,10 @@ export const STATUS_LABEL: Record<string, string> = {
 };
 
 export type BillingMode = "off" | "on";
+/** Revolut: none = ikke sat op, sandbox = test, live = rigtige penge. */
+export type ProviderKind = "none" | "sandbox" | "live";
+/** card = abonnement med automatisk fornyelse; prepaid = betal for perioden (Apple Pay, Google Pay eller kort). */
+export type PayMethod = "card" | "prepaid";
 
 export type PriceRow = { plan: PaidPlan; period: Period; amountOre: number; active: boolean };
 
@@ -76,8 +80,8 @@ export type BillingPublic = {
   previewOnly: boolean;
   /** Brugeren administrerer betaling. */
   admin: boolean;
-  /** Stripe er sat op (ellers testbetaling uden Stripe for administratorer). */
-  stripe: "none" | "test" | "live";
+  /** Revolut er sat op (ellers testbetaling uden Revolut for administratorer). */
+  provider: ProviderKind;
   vat: boolean;
   trialDays: number;
   prices: PriceRow[];
@@ -88,13 +92,18 @@ export type MySubscription = {
   period: Period | null;
   status: string;
   statusLabel: string;
-  source: "stripe" | "demo" | "manual" | "";
+  source: "revolut" | "prepaid" | "demo" | "manual" | "";
   livemode: boolean;
   amountOre: number;
   currentPeriodEnd: string;
   cancelAtPeriodEnd: boolean;
   hasAccess: boolean;
-  canManage: boolean;
+  /** Kan opsiges (automatisk fornyelse eller testabonnement). */
+  canCancel: boolean;
+  /** Fornyes automatisk med kort. */
+  autoRenew: boolean;
+  /** En betaling er startet, men endnu ikke bekræftet af Revolut. */
+  pendingPayment: boolean;
 };
 
 export function isPeriod(value: unknown): value is Period {
