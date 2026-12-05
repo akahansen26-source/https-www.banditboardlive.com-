@@ -1,0 +1,358 @@
+2181	Rack {0} an {1}{2}
+2182	Rack
+2183	Golden Break
+2184	Kugel beim Break
+2185	Gegner beging spielverlierendes Foul
+2186	Foul – {0}{1}{2}
+2187	Foul –
+2188	3 Fouls hintereinander
+2189	Rack {0} · zuerst bis {1}
+2190	· zuerst bis
+2191	Foul {0}
+2192	Foul
+2193	{0} Fouls hintereinander
+2194	Fouls hintereinander
+2201	Niemand hat die erforderliche Anzahl Racks erreicht.
+2202	Rack gewonnen
+2203	Art
+2204	Normal
+2205	Entscheidende Kugel beim Break
+2206	Gegner verlor durch Foul
+2207	Foulart
+2208	Hat den Break
+2209	Regulärer Stoß (Fouls in Folge zurücksetzen)
+2210	Rot
+2211	Gelb
+2212	Grün
+2213	Braun
+2214	Blau
+2215	Pink
+2216	Schwarz
+2217	Frame {0} an {1} ({2}{3})
+2219	Gleichstand – Schwarz wird neu aufgesetzt
+2220	Foul – {0} ({1} an {2})
+2221	Frame {0} · Best of {1}
+2222	· Best of
+2227	Höchstes Break {0}
+2228	Höchstes Break
+2229	Rote übrig: {0} · Punkte auf dem Tisch: {1}
+2230	Rote übrig:
+2231	· Punkte auf dem Tisch:
+2232	Nächste: Rot
+2233	Nächste: eine Farbe
+2234	Nächste: {0}
+2235	Nächste:
+2236	Snooker nötig
+2237	Wähle Kugel.
+2238	Es muss auf eine Rote gespielt werden.
+2239	Nach einer Roten muss eine Farbe gespielt werden.
+2240	Jetzt muss {0} eingelocht werden.
+2241	Jetzt muss
+2242	eingelocht werden.
+2243	Es sind keine Roten mehr übrig.
+2244	Ein Foul gibt {0}–7 Punkte.
+2245	Ein Foul gibt
+2246	–7 Punkte.
+2247	Niemand hat die erforderliche Anzahl Frames gewonnen.
+2248	Kugeln
+2249	Foul und Wechsel
+2250	Strafpunkte (4–7)
+2251	Eine Rote verschwand beim Foul
+2252	Keine Kugel – Spieler wechseln
+2253	Gibt Frame auf
+2254	Frame zusprechen
+2255	Wird genutzt, wenn der Frame außerhalb der normalen Reihenfolge entschieden wird
+2256	Runde {0}
+2257	jeder Gegner
+2258	{0}: {1} Antworten ({2}{3})
+2259	Antworten (
+2260	Korrektur {0}: {1}{2}{3}
+2261	Korrektur
+2262	Zuerst bis {0}
+2263	Zuerst bis
+2264	Läuft
+2265	{0} Ereignis(se) warten auf Freigabe
+2266	Ereignis(se) warten auf Freigabe
+2267	Geteilter erster Platz
+2268	Nach Punkten entschieden
+2269	Wähle Spieler oder Team.
+2270	Das Ereignis gibt es im Regelwerk nicht.
+2271	„{0}“ kann nur einmal erfasst werden.
+2272	“ kann nur einmal erfasst werden.
+2273	Gib eine ganze Zahl ein, z. B. -6 oder 5.
+2274	Die Zahl ist zu groß.
+2275	Es gibt kein wartendes Ereignis zum Freigeben.
+2276	an Gegn.
+2277	Richtige Antwort
+2278	Antworten
+2279	Bonuspunkte
+2280	Falsche Antwort
+2281	Nächste Runde
+2282	Runden
+2283	Stand korrigieren (±)
+2284	Zahl (z. B. -6 oder 5)
+2285	Freigeben: {0}
+2286	Freigeben:
+2287	Zur Freigabe
+2288	Ablehnen: {0}
+2289	Ablehnen:
+2290	Leg {0} an {1} ({2})
+2292	Satz {0} an {1}
+2293	Satz
+2294	BUST ({0})
+2296	{0}: Bust ({1})
+2297	: Bust (
+2298	niedrigster Rest nach
+2299	Satz {0} · Leg {1}
+2300	· Leg
+2302	Satz {0} · Legs {1}
+2303	· Legs
+2306	Schnitt {0}
+2307	Schnitt
+2308	Letzte {0}
+2309	Letzte
+2310	Wirft: {0}
+2311	Wirft:
+2314	kann nicht mit drei Pfeilen ausgecheckt werden
+2315	Satz {0}
+2316	{0} ist dran.
+2317	Dran ist
+2318	ist dran.
+2319	Ein Wurf mit drei Pfeilen ergibt 0–180.
+2320	kann nicht mit drei Pfeilen geworfen werden.
+2321	Die Anzahl Pfeile muss 1, 2 oder 3 sein.
+2322	kann nicht geworfen werden mit
+2323	kann nicht mit Double-out ausgecheckt werden.
+2324	Wurf erfassen
+2325	Punkte (0–180)
+2326	Anzahl Pfeile
+2327	Auf Double beendet (beim Checkout)
+2328	Beginnt im Leg
+2329	Leg {0} an {1}
+2330	{0} wird bei Cricket nicht verwendet.
+2331	wird bei Cricket nicht verwendet.
+2332	Ungültige Anzahl Markierungen.
+2333	Zu viele Markierungen auf {0}.
+2334	Zu viele Markierungen auf
+2335	Höchstens drei Pfeile pro Zug.
+2336	Zug erfassen
+2337	Bull (Markierungen)
+2338	{0} (Markierungen)
+2339	(Markierungen)
+2340	Lochspiel · Loch {0}
+2341	Lochspiel · Loch
+2343	{0} Schläge · {1}/{2} Löcher{3}
+2344	Schläge ·
+2345	· {0} Strafschläge
+2346	Gleichstand (All Square)
+2347	Meiste Stableford-Punkte
+2348	Wenigste Schläge
+2349	Loch muss 1–{0} sein.
+2350	Loch muss sein 1–
+2351	Schläge müssen 1–20 sein.
+2352	Strafschläge müssen 0–10 sein.
+2353	Loch {0} ist für {1} bereits erfasst. Annulliere zuerst die alte Erfassung.
+2354	Loch
+2355	ist bereits erfasst für
+2356	Loch erfassen
+2357	Scorekarte
+2358	Schläge (ohne Strafschläge)
+2359	Strafschläge
+2360	Zeitstrafe (Sek.)
+2361	Drive-through
+2362	Strafrunde
+2363	Startplatzstrafe
+2364	Hinzugefügte Rundenzeit (Sek.)
+2365	Strafpunkte (Rangliste)
+2366	Pole-Position: {0}
+2367	Pole-Position:
+2368	{0}: Runde {1} – {2}
+2369	: Runde
+2370	{0} im Ziel: {1}
+2371	im Ziel:
+2372	{0}: Endzeit {1}
+2373	: Endzeit
+2374	ausgeschieden (DNF)
+2375	nicht gestartet (DNS)
+2376	disqualifiziert (DSQ)
+2377	Status zurückgesetzt
+2378	Fehlstart – {0}{1}
+2379	Fehlstart –
+2380	· disqualifiziert
+2381	· Verwarnung
+2382	Strafe {0}: {1}{2} – {3}{4}
+2383	vorgeschlagen
+2384	Strafe {0}: {1} – {2}
+2385	Rennen
+2386	Rennzeit
+2387	+{0} Rd.
+2388	Beste Runde {0}
+2389	Beste Runde
+2390	Zeitstrafe +{0} s
+2391	Zeitstrafe +
+2392	Startplatzstrafe {0}
+2393	Schnellste Runde: {0} {1}
+2394	Schnellste Runde:
+2395	{0} Strafe(n) warten auf Freigabe
+2396	Strafe(n) warten auf Freigabe
+2397	Zeitnahme: manuelle Eingabe
+2398	Klassement
+2399	Gib eine gültige Rundenzeit ein.
+2400	{0} ist {1}.
+2401	{0} ist bereits alle {1} Runden gefahren.
+2402	ist bereits alle Runden gefahren
+2403	Gib eine gültige Endzeit ein.
+2404	Starte zuerst das Rennen – der Zieleinlauf nutzt die Rennuhr.
+2405	Wähle die Strafart.
+2406	Gib einen Strafwert größer als 0 ein.
+2407	Gib den Grund für die Strafe ein.
+2408	Die Strafe existiert nicht.
+2409	Ungültiger Status.
+2410	Rundenzeit
+2411	Zeiten
+2412	Zeit
+2413	Jetzt im Ziel (Rennuhr)
+2414	Endzeit eingeben
+2415	Endzeit
+2416	DNF / DNS / DSQ
+2417	Status
+2418	Ausgeschieden (DNF)
+2419	Nicht gestartet (DNS)
+2420	Disqualifiziert (DSQ)
+2421	Status zurücksetzen
+2422	Wert (Sek./Plätze/Punkte)
+2423	Fehlstart
+2424	Pole-Position
+2425	Strafentscheidungen
+2426	Abgegolten: {0}
+2427	Abgegolten:
+2428	Annullieren: {0}
+2429	Annullieren:
+2430	Ergebnis: {0}{1}
+2431	Ergebnis:
+2432	{0}+{1} · Zug {2}
+2433	· Zug
+2434	Weiß
+2435	{0} hat die Zeit überschritten (Fallblättchen). Erfasse das Ergebnis.
+2436	hat die Zeit überschritten (Fallblättchen). Erfasse das Ergebnis.
+2437	Remis
+2438	Sieg
+2439	Die Partie ist entschieden.
+2440	Wähle 1-0, 0-1 oder ½-½.
+2441	Die Schachuhr ist ausgeschaltet.
+2442	Es läuft nicht die Uhr dieses Spielers.
+2443	Weiß gewinnt (1-0)
+2444	Art (Matt, Aufgabe, Zeit …)
+2445	Remis (½-½)
+2446	Schwarz gewinnt (0-1)
+2447	Uhr drücken (Zug ausgeführt)
+2448	Schachuhr
+2449	Map {0}
+2451	Strafpunkte {0} – {1}{2}
+2452	Strafpunkte
+2453	{0} · Best of {1}
+2454	Runden {0}
+2455	Maps {0}
+2457	Wähle den Sieger der Map.
+2458	Die Serie ist entschieden.
+2459	Noch niemand hat {0} Maps gewonnen.
+2460	Noch niemand hat gewonnen
+2461	Maps.
+2462	Map/Runde gewonnen
+2463	Punkte (Sieger)
+2464	Punkte (Verlierer)
+2465	Auszeit – {0}
+2466	Auszeit –
+2467	Satz {0} an {1} ({2}-{3})
+2468	Spiel
+2469	Aufschlag: {0}
+2470	Aufschlag:
+2471	{0}Satzball für {1}
+2472	Satzball für
+2473	Entscheidungssatz –
+2474	{0}-{1} in Sätzen
+2475	in Sätzen
+2476	Wähle, wer den Ballwechsel gewonnen hat.
+2477	Das Spiel ist entschieden – es können keine weiteren Punkte vergeben werden.
+2478	Das Spiel ist pausiert.
+2479	Auszeiten sind ausgeschaltet.
+2480	{0} hat seine Auszeiten in diesem Satz verbraucht.
+2481	hat seine Auszeiten in diesem Satz verbraucht.
+2482	Das Spiel ist noch nicht entschieden. Nutze Abbrechen oder Walkover für eine Sonderentscheidung.
+2483	Aufschlag
+2484	Aufschlag
+2485	Auszeit
+2486	🟨 Gelbe Karte{0} – {1}{2}
+2487	🟨 Gelbe Karte
+2488	(Teamoffizieller)
+2489	2. gelbe Karte
+2490	Sin Bin
+2491	rote Karte
+2492	🟥 Rote Karte – {0}{1}
+2493	🟥 Rote Karte –
+2494	(das Team)
+2495	Rote Karte – das Team spielt mit einem weniger
+2496	Rote Karte (kann nach 20 min ersetzt werden)
+2497	⏱ {0}-Minuten-Strafe – {1}
+2498	-Minuten-Strafe –
+2499	{0}. Zeitstrafe
+2500	🟥 {0}. Zeitstrafe führt zur Disqualifikation – {1}
+2501	Doppelte kleine Strafe
+2502	Matchstrafe
+2503	(Team nicht in Unterzahl)
+2504	({0} min)
+2506	Persönliches Foul
+2507	Technisches Foul
+2508	Unsportliches Foul
+2509	Disqualifizierendes Foul
+2510	disqualifizierendes Foul
+2511	2 technische/unsportliche Fouls
+2512	🚫 {0} darf nicht weiterspielen ({1})
+2513	darf nicht weiterspielen (
+2514	Wechsel {0}: {1} raus, {2} rein
+2515	Wechsel
+2516	raus,
+2517	Nachspielzeit: +{0} min
+2518	Nachspielzeit: +
+2519	vergibt
+2520	Nachspielzeit +{0}
+2521	Nachspielzeit +
+2522	{0}: {1} – {2} ({3}:{4} übrig)
+2523	übrig)
+2524	Teamfouls {0}: {1}{2}
+2525	Teamfouls
+2526	– Freiwürfe (Bonus)
+2527	Nach {0}
+2528	Nach
+2529	Reguläre Spielzeit
+2530	Unentschieden – das Spiel muss entschieden werden. Starte {0}.
+2531	Unentschieden – das Spiel muss entschieden werden. Starte
+2532	Unentschieden – das Spiel wird entschieden durch {0}.
+2533	Unentschieden – das Spiel wird entschieden durch
+2534	Wähle Team.
+2535	Das Spiel läuft nicht.
+2536	{0} ist im Regelwerk ausgeschaltet.
+2537	ist im Regelwerk ausgeschaltet.
+2538	{0} ist aus dem Spiel ({1}) und kann nicht punkten.
+2539	ist aus dem Spiel (
+2540	) und kann nicht punkten.
+2541	verbüßt eine Zeitstrafe und kann nicht punkten.
+2542	Karten sind im Regelwerk ausgeschaltet.
+2543	ist bereits aus dem Spiel.
+2544	Wechsel sind ausgeschaltet.
+2545	Das Team hat alle {0} Wechsel verbraucht.
+2546	Das Team hat alle Wechsel verbraucht
+2547	{0} wurde des Feldes verwiesen und darf nicht zurückkommen.
+2548	wurde des Feldes verwiesen und darf nicht zurückkommen.
+2549	Das Team hat keine Auszeiten mehr.
+2550	{0} ist ausgeschaltet.
+2551	ist ausgeschaltet.
+2552	Spiele zuerst {0}.
+2553	zuerst.
+2554	Das Elfmeterschießen beginnt erst, wenn die Spielzeit vorbei ist.
+2555	Das Spiel ist nicht unentschieden.
+2556	Das Spiel kann nicht unentschieden enden. Spiele {0}.
+2557	Das Spiel kann nicht unentschieden enden. Spiele
+2558	Das Spiel kann nicht unentschieden enden. Entscheide es mit {0}.
+2559	Das Spiel kann nicht unentschieden enden. Entscheide es mit
+2560	Das Spiel kann laut Regelwerk nicht unentschieden enden.

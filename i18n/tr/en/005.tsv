@@ -1,0 +1,327 @@
+1421	Common practice in leagues and clubs, e.g. 3-1-0 points for win, draw and loss. Not an official game rule.
+1422	Your own
+1423	Skomager and custom sports have no shared rules. You decide events, bonus and minus points yourselves.
+1424	Placing
+1425	On equal points the tournament decides the order, e.g. points → head-to-head → goal difference.
+1426	Lending
+1427	Lend the board to a pub or club
+1428	Guest
+1429	New accounts start as guests and can see tournament, ranking and history.
+1430	Role
+1431	In admin you look them up and give them a role, e.g. user or scoreboard admin.
+1432	Own board
+1433	They log in with their own account and only use their own board.
+1434	Questions
+1435	Good to know
+1436	Are the rules official?
+1437	Each rule is labelled as official, common standard or a BanditBoard feature. The default values follow the named rule source, but federations and tournaments may have their own editions — always check the current edition, and adjust the rules before the match.
+1438	Can we use our own pub rules?
+1439	Yes. Skomager and "Custom sport" have no shared official rules — you create your own events, bonus and minus points. The examples like "pin" and "foul" are only suggestions that can be edited.
+1440	Do we need to install anything?
+1441	No. BanditBoard Live runs in the browser on phone, tablet, computer and TV. On the phone the page can be added to the home screen as an app.
+1442	Can the pub borrow the board?
+1443	Yes. An administrator creates the pub or club with email and contact person and gives a role. They log in and only use their own board.
+1444	Editing the website requires login with a real administrator account.
+1446	Awaiting approval
+1447	Approved
+1448	Rejected
+1449	Temporarily deactivated
+1450	Deactivated
+1451	User
+1452	Scoreboard admin
+1453	Manage scoreboard
+1454	Administrator manager
+1455	Manage settings
+1456	Rental
+1457	Public view only. No scoreboard.
+1458	Own board and own features. No administration.
+1459	Run the live scoreboard: points, players, timer, matches and remote.
+1460	Everything scoreboard admin can, plus tournaments, players and import.
+1461	Users, pubs, settings and scoreboard. Not other managers.
+1462	Full access, including other administrators and managers.
+1463	The result must be approved
+1464	The match is marked as provisional until a tournament director approves the result.
+1465	Enable automatic ranking
+1466	Enable live updates
+1467	The live page fetches new events automatically.
+1468	Display on big screen
+1469	Simple
+1470	Detailed TV view
+1471	Show event log on the board
+1472	Enable OBS overlay
+1473	Overlay style
+1474	Score bar at the top
+1475	Box in the corner
+1476	Full board (1920×1080)
+1477	Show clock/phase in overlay
+1478	Points for a win
+1479	Points for a draw
+1480	Points for a loss
+1481	Tiebreak on equal points
+1482	Points → goal difference → goals scored → head-to-head
+1483	Points → head-to-head → goal difference → goals scored
+1484	Points → wins → goal difference → scored
+1486	Points → wins → set ratio → points ratio → head-to-head
+1488	Points → head-to-head → set ratio
+1489	Points → leg/frame difference → won → head-to-head
+1491	Points → head-to-head → difference
+1493	Points → Buchholz → Sonneborn-Berger → wins
+1495	Points → Sonneborn-Berger → Buchholz → head-to-head
+1497	Points → head-to-head → wins
+1499	Points → wins → podium places → best result
+1501	Points → best single result
+1502	Enable match clock
+1503	Without a match clock, events are recorded without minutes, and time penalties cannot count down.
+1504	Number of {0}
+1505	Number of
+1506	Length per {0} (minutes)
+1507	Length per
+1508	(minutes)
+1509	Break length
+1510	The clock counts
+1511	Up (0 → end)
+1512	Down (time remaining)
+1513	Enable stoppage time
+1514	Enable extra time
+1515	Without extra time, drawn knockout matches must be decided another way.
+1516	Number of periods in extra time
+1517	Length per extra period
+1518	Enable penalty shoot-out
+1519	The match may end in a draw
+1520	If a draw is not allowed, extra time or a penalty shoot-out must be turned on.
+1521	The match can be ended early
+1522	The match has a referee/match official
+1523	Goal
+1524	Penalty goal
+1525	Own goal
+1526	own goal
+1527	Penalty awarded
+1528	Penalty missed
+1529	Penalty saved
+1530	Penalty retaken
+1531	Free kick
+1532	Indirect free kick
+1533	Corner kick
+1534	Goal kick
+1535	Throw-in
+1536	Extra time
+1537	Penalty shoot-out
+1539	2025/26 (check the latest edition)
+1540	The laws of the game follow IFAB. League points (3-1-0) and tiebreak are tournament rules, not IFAB rules.
+1541	Pin (example)
+1542	Example – change name and value to your own rules
+1543	Foul (example)
+1544	Example of minus points: the points are given to the opponents
+1545	Football
+1546	Ball games and team sports
+1547	goals
+1548	Goals, match clock, halves, stoppage time, cards, penalties and penalty shoot-out.
+1549	11-a-side · 2 × 45 min
+1550	7-a-side · 2 × 25 min
+1551	5-a-side · 2 × 20 min
+1552	Local tournament · 2 × 20 min
+1553	Knockout · extra time + penalties
+1554	Players per team on the pitch
+1555	Enable substitutions
+1556	IFAB allows up to five in many competitions – the tournament decides.
+1557	Enable yellow and red cards
+1558	A second yellow card means a sending-off
+1559	Cards for coach/team official
+1560	Enable penalties
+1561	Show free kicks, corners, throw-ins etc.
+1562	Not needed in a simple tournament.
+1564	Indoor football: 2 × 20 min effective time, flying substitutions, timeouts.
+1566	check the latest edition
+1567	Timeouts per team
+1568	Show free kicks, corners etc.
+1569	Handball
+1570	Goals, 2 × 30 min, timeouts, 2-minute suspensions, red cards and 7-metre throws.
+1572	The number of timeouts and extra time depend on the tournament's rules.
+1573	7-metre goal
+1574	7-metre throw awarded
+1575	7-metre throw missed
+1576	Enable substitutions (log)
+1577	Substitutions are free in handball – turn on to log them.
+1578	Team timeouts per team in the match
+1579	Enable warnings and red cards
+1580	Length of suspension
+1581	Number of suspensions that give disqualification
+1583	1, 2 and 3 points, 4 periods, overtime, player and team fouls, free throws and timeouts.
+1585	2024 (check the latest edition)
+1586	The NBA uses different period lengths and foul limits – set the rule set accordingly.
+1587	Free throw (1)
+1588	Free throw missed
+1589	Overtime
+1590	Points for a free throw
+1591	Points for a basket inside the 3-point line
+1592	Points for a 3-point shot
+1593	Timeouts per half (2nd half)
+1594	FIBA: 2 in the first half, 3 in the second, 1 per overtime.
+1595	Personal fouls before a player must leave the court
+1596	Team fouls per period before free throws (bonus)
+1597	Ice hockey
+1598	3 × 20 min, minor/major penalties and power play, overtime and shoot-out.
+1600	The 3-2-1-0 points system is a tournament rule (IIHF standard).
+1601	Penalty shot awarded
+1602	Shoot-out
+1603	Players on the ice (incl. goalkeeper)
+1604	Minor penalty
+1605	Major penalty
+1607	Special points after overtime/shoot-out
+1608	Points for a win after overtime/shoot-out
+1609	Points for a loss after overtime/shoot-out
+1611	Try, conversion, penalty kick and drop goal, sin bin, red cards and bonus points.
+1614	Bonus points (4 tries / loss by at most 7) are a tournament rule.
+1615	Try
+1617	Penalty kick
+1619	Penalty try
+1622	Players per team
+1623	Points for a try
+1624	Points for a conversion
+1625	Points for a penalty kick
+1626	Points for a drop goal
+1627	Points for a penalty try
+1628	Suspension on yellow card (sin bin)
+1629	Red card can be replaced after 20 min (trial law)
+1630	Used in some tournaments – check your rule set.
+1631	Show scrum and line-out
+1632	Bonus point for many tries
+1633	Number of tries for a bonus point
+1634	Bonus point for a narrow loss
+1636	sets
+1637	Rally point to 25, deciding set to 15, best of 5, timeouts and serve.
+1639	2025–2028 (check the latest edition)
+1640	Best of 5 sets
+1641	Best of 3 sets (local)
+1642	Points to win a set
+1643	A set is won by at least
+1644	Sets to win the match
+1645	The number of sets decides when the match is over.
+1646	Points in the deciding set
+1647	Timeouts per team per set
+1648	The serve goes to whoever won the rally
+1649	Show serve information
+1650	Points by set score (3-2 gives 2-1)
+1651	Points for a 3-2 win
+1652	Points for a 2-3 loss
+1653	Beach volleyball
+1654	2 vs 2, sets to 21, deciding set to 15, best of 3.
+1657	Racket sports
+1658	15-30-40, advantage or no-ad, games, sets, tiebreak and deciding set. Singles or doubles.
+1659	The deciding set varies: regular tiebreak, 10-point match tiebreak or advantage set – choose according to the tournament.
+1660	Best of 3 sets
+1661	Match tiebreak in the 3rd set
+1662	Discipline
+1663	Singles
+1664	Doubles
+1665	Games to win a set
+1666	No-ad (deciding point at 40-40)
+1667	Enable tiebreak
+1668	Tiebreak at
+1669	Points in tiebreak
+1670	Deciding set
+1671	Regular set with tiebreak
+1672	Match tiebreak
+1673	Advantage set (no tiebreak)
+1674	Points in match tiebreak
+1676	Doubles, tennis scoring, tiebreak and optional golden point.
+1678	Golden point at 40-40
+1679	Advantage set
+1681	Rally point to 21, win by 2, cap at 30, best of 3. Singles and doubles.
+1682	Mixed doubles
+1683	Point cap
+1684	Table tennis
+1685	Sets to 11, win by 2, change of serve every 2 points, best of 5 or 7.
+1686	Change of serve after number of points
+1687	Timeouts per team in the match
+1689	Point-a-rally to 11, win by 2, best of 5 games.
+1691	Points to win a game
+1692	A game is won by at least
+1693	Games to win the match
+1694	Darts (301 / 501)
+1695	Darts, billiards and pub games
+1696	Remaining points, bust, double-in/-out, checkout help, legs and sets.
+1699	The number of legs/sets and the finishing rule are decided by the tournament.
+1701	701 (teams)
+1703	Starting score
+1705	Finish (out)
+1706	Double-out (bull counts as a double)
+1707	Master-out (double or treble)
+1709	The finishing rule decides whether a checkout is valid.
+1710	Legs to win (set or match)
+1711	Play in sets
+1712	Sets to win the match
+1713	Alternating starter in each leg
+1714	At max rounds the lowest remainder wins.
+1715	Check turn order
+1716	Show checkout suggestions
+1717	Darts – Cricket
+1718	Close 15–20 and bull, score on open numbers. Standard or no-score.
+1719	Cricket (game variant)
+1720	local rules vary
+1721	Cricket is not a standardized tournament discipline – the rules are agreed locally.
+1723	Standard (with points)
+1724	No-score (closing only)
+1725	Legs to win
+1727	Racks, first to N, break rule, fouls and ball in hand.
+1729	Pub rules (blackball/English 8-ball) differ – set the rule set.
+1730	Racks to win (race to)
+1731	Decides when the match is over.
+1732	Who breaks
+1733	Alternating
+1734	The winner of the rack
+1735	The loser of the rack
+1736	Ball in hand after a foul
+1737	Three fouls in a row lose the rack
+1739	Racks, first to N, three fouls in a row, golden break.
+1741	Call shot, racks, first to N.
+1743	Points per ball, correct order, fouls 4–7, break and frames.
+1744	15 reds
+1745	6-reds snooker
+1746	10 reds
+1747	Number of reds
+1748	Frames to win
+1749	Minimum penalty points on a foul
+1750	Check the order of the balls
+1751	Black is re-spotted on equal points
+1753	Your own scoring rules: pins, balls, combinations, bonus and minus points.
+1754	Local rules
+1755	No official rule source
+1756	Skomager has no shared official rules. The events (e.g. pins and fouls) are created by you and are not mixed with pool.
+1757	Winner
+1758	Highest score
+1759	Lowest score
+1760	Allow negative score
+1761	On minus points the player also loses the points
+1762	Off: only the opponents get the points. On: the player is also deducted.
+1763	End automatically when the target is reached
+1764	Ranking points by placing
+1766	Mind sports and esports
+1767	Teams, rounds, points per answer, bonus and minus points, overall ranking.
+1769	Number of rounds
+1770	Points for a correct answer
+1771	Use time limit (clock)
+1772	End automatically after the last round
+1773	Custom sport
+1774	Custom
+1775	Build a rule set from scratch with your own points, penalties and time limits.
+1776	Your own rule set
+1777	On points to the opponent the player also loses the points
+1778	Use match clock
+1780	Bowling and golf
+1781	10 frames, strike and spare with bonus, 10th frame, series, handicap and team result.
+1784	Number of series
+1785	Enable handicap
+1786	Handicap per series is given per participant.
+1787	Show team results
+1789	Stroke play, Stableford and match play, par per hole, handicap with stroke index and penalty strokes.
+1790	2023 (check the latest edition)
+1791	Enter the course par and stroke index.
+1792	Stroke play
+1794	Match play
+1795	Format
+1796	Match play (2 players)
+1797	The format decides the whole result calculation.
+1798	Number of holes
+1799	Par per hole
+1800	Adjust to the course's scorecard.

@@ -1,0 +1,313 @@
+6	Ledigt
+7	Bord
+8	Ingen match
+9	+ Bord
+10	Varje bord har sin egen match, aktiv spelare, omgång och egen TV- och OBS-overlay. Använd länkarna i OBS som webbläsarkälla (1920×1080).
+11	Öppna "Alla bord" på TV
+12	Fullständig adress:
+13	osv. · Översikt över alla bord:
+14	+ Lägg till bord
+15	Reserverat:
+16	Bordet är ledigt
+17	Dart · leg
+18	Biljard –
+19	· omgång
+20	● tur
+21	Kunde inte spara. Lagringen är full – ta bort några foton.
+22	Den här enheten kan bara visa tavlan – använd en fjärrkod för att styra
+23	Okänd
+24	Kapten
+25	Saknas
+26	Media
+27	Till kontot
+28	Scorekeeper
+29	Offline
+30	Hämtar sporter…
+31	Sporterna kunde inte hämtas. Se dem under
+32	Inga spelare än
+33	Skapa spelare i registret, eller hämta sex demospelare och prova en match direkt.
+34	Hämta demospelare
+35	Öppna registret
+36	Välj spelare
+37	Tryck i den ordning de ska stöta
+38	Parspel – två spelare per sida
+39	Spelregler
+40	Biljard
+41	Skomager · Käglor · Poängtavla
+42	Dart
+43	501 · double-out
+44	Ordning
+45	Fler sporter
+46	Fotboll, tennis, kampsport, löpning och mer
+47	Biljard och dart körs här på tavlan. De andra sporterna har var sitt regelverk och poängberäkning i BanditBoards matchmotor – välj en sport för att skapa matchen med sporten vald. Era spel här på tavlan sparas.
+48	Eller välj lag
+49	Speltyp
+50	Kägelbiljard
+51	Poängtavla
+52	Inget
+53	Utslagning – lag/spelare låses vid målet, resten spelar vidare
+54	Riktning
+55	Avsluta endast med fällda käglor (DDBU-regel)
+56	Utslagning – spelare låses när de når gränsen, och resten spelar vidare tills en är kvar
+57	Räkna ned
+58	Räkna upp
+59	Fria poäng med knapparna från poängmotorn. Välj lag/spelare och tryck – poängen uppdateras direkt.
+60	Kägla 2 · rött 4 · lika många serier för båda
+61	Kägla 2 · kung ensam 6 · rött/blekt 4 · vit i hål 2 · alla käglor 16
+62	Flytta upp
+63	Flytta ned
+64	Välj minst två spelare till vänster.
+65	Senaste lagen igen:
+66	🔒 Nr
+67	Sist
+68	Lås upp
+69	Lås
+70	Vald
+71	Din tur
+72	DIN TUR
+73	Start:
+74	Fel:
+75	Inga stötar än
+76	🔒 Klar
+77	Matchen är slut
+78	· spelare
+79	⏸ PAUS
+80	Senaste poäng
+81	Stötens poäng
+82	· mål
+83	Bordet är reserverat av
+84	och därefter
+85	Fel
+86	Kägla
+87	Kung ensam
+88	Rött / blekt
+89	Vit i hål
+90	Alla käglor
+91	Rött
+92	Dölj stötknappar
+93	Stöt
+94	Dölj historik
+95	Nollställ
+96	Regler
+97	Poänghistorik är avstängd under Anpassa.
+98	Fasta tal
+99	Skriv tal
+100	Serie slut
+101	Nästa
+102	Inmatningsfält
+103	Siffror 1–9
+104	Radera siffra
+105	Plus
+106	Minus
+107	Enter
+108	Ångra stöt
+109	Felpoäng
+110	Röd i hål
+111	Fel 6 + poäng
+112	minuspoäng ·
+113	får poängen
+114	Lägg till serien
+115	Lägg talet till stöten
+116	Enter ↵
+119	2 + poäng
+120	6 + poäng
+121	Alla tangenter är dolda. Slå på dem igen nedan under Anpassa.
+122	Visning
+123	Välj vad som visas i varje modul
+124	⚙ Anpassa
+125	Dra runt panelerna
+126	Reservera
+127	Storbildsfönster
+128	Sändning (OBS)
+129	Tvinga synk
+130	Avsluta
+131	Klassisk
+132	Modern
+133	legs ·
+134	Ingång
+135	Sänk gränsen med 5
+136	Skriv ny gräns
+137	Gräns
+138	Höj gränsen med 5
+139	Ned från
+140	Upp till
+141	Utslagning ·
+142	Avsluta med käglor
+143	✎ Ändra tal
+144	↺ Nollställ tavla
+145	▶ Fortsätt
+146	⏸ Paus
+147	⏸ Matchen är pausad – poänginmatning är låst.
+148	Ny match, samma spelare
+149	Till inställningar
+150	Oavgjort – båda nådde målet
+151	kom sist
+152	Ge bordet till
+153	Knappar
+154	Tur
+155	Tangentbord
+156	Flytta paneler
+157	Håll en panel och dra den till toppen, vänster, höger eller botten.
+158	Klar
+159	Inga spelare matchar ”
+160	Skapa lag
+161	Registret är tomt
+162	Skapa klubbens spelare med namn, klubb, sponsor och foto – eller låt dem registrera sig själva genom att skanna QR-koden.
+163	Skapa spelare
+164	📥 Importera från fil
+165	QR för spelarna
+166	Sök namn, klubb eller sponsor
+167	📥 Importera spelare
+168	QR för anmälan
+169	Aktuell turnering
+170	Namn – visas på TV och i rankingen
+171	Anmälda (
+172	Anmäl manuellt
+173	🏆 Turneringsöversikt
+174	Matchprogram, bord 1–10, omgångar (åttondelsfinal till final), timer och live-ställning med fel, poäng, tabellpoäng och placering.
+175	Öppna turneringsöversikten
+176	Visa på storbild
+177	Inga än. Spelarna anmäler sig genom att skanna QR-koden, eller tryck på dem nedan.
+178	Alla spelare är anmälda.
+179	Utseende
+180	Färgtema
+181	Ljus/mörk
+182	Tavlans typsnitt
+183	Plats
+184	Livestream (OBS / Streamlabs)
+185	Titel i mitten
+186	Underrubrik
+187	Sponsorer – en per rad, högst sex
+188	Öppna overlay
+189	Öppna med grön bakgrund
+190	Öppna storbild
+191	Overlay-länk för webbläsarkälla:
+192	Storbildslänk:
+193	Visning per modul
+194	Slå på och av element i Klassisk, 2-spelare, Modern och TV. Finns också som ⚙ Anpassa på fliken Spel.
+195	Användare och åtkomst
+196	Vem sitter vid datorn – används i händelseloggen
+197	T.ex. Martin
+198	Admin-PIN – tom betyder inget lås
+199	Med en PIN kan en scorekeeper bara registrera poäng och fel. Spelare, lag, gränser, radering och inställningar kräver PIN.
+200	Nätverk och live
+201	QR för TV-visning
+202	Data
+203	Allt sparas lokalt i den här webbläsaren
+204	Radera all data
+210	Mörk
+211	Ljus
+212	Länkarna nedan fungerar bara på den här enheten. Andra enheter (TV, surfplattor, telefoner, OBS på en annan dator) måste använda adresserna från BanditBoard Live-servern – starta den med BanditBoard-Live.zip.
+213	Ansluten till BanditBoard Live-servern – alla enheter uppdateras live.
+214	Använd den första adressen på telefoner, surfplattor och TV. Fungerar den inte, prova de andra, eller öppna adressen +
+215	för att kontrollera anslutningen.
+216	Live-data (JSON) för OBS och andra system:
+217	Datorn är inte ansluten till ett nätverk – andra enheter kan inte ansluta.
+218	🌐 Onlineversion (statisk hosting, t.ex. Cloudflare Pages)
+219	Allt sparas i den här webbläsaren. TV och OBS-overlay fungerar i andra flikar/fönster i
+220	webbläsaren. Fjärrstyrning från telefon, OBS på en annan dator och mediemappen kräver den lokala BanditBoard Live-servern (se README). Tips: i OBS kan du använda
+221	Fönsterinspelning
+222	av ett webbläsarfönster med
+223	Körs lokalt i den här webbläsaren
+224	– anslutningen till servern har brutits
+225	och på servern
+226	Skriv sponsorerna ovan – sedan kan du ge var och en en logotyp.
+227	Visa namn bredvid logotypen i bandet
+228	Tips: lägg också en fil med exakt samma namn (t.ex.
+229	, så hittas den automatiskt.
+230	Ingen logotyp
+231	Uppladdad
+232	Från mediemappen
+233	Byt logotyp
+234	Ladda upp logotyp
+235	Inledande omgång
+236	Åttondelsfinal
+237	Nästa match
+238	(raderat lag)
+239	Inga lag än – skapa lag under Register → Lag, eller importera spelare med en lagkolumn.
+240	Redo
+241	Pågår
+242	Tiden är ute
+243	Fortsatte timer
+244	Startade timer
+245	Pausade timer
+246	Nollställde timer
+247	Justerade timer
+248	min →
+249	Förstår inte tiden – skriv t.ex. 10, 10:00, 1:30:00 eller 90 min
+250	Ställde timer
+251	Timern är ställd på
+252	Ställ timer
+253	Skriv t.ex.
+254	(minuter),
+255	90 min
+256	1 timme och 30 minuter
+257	Text under klockan
+258	T.ex. Nästa match, Paus, Matchstart
+259	1 timme
+260	1 h 30 min
+262	Nollställ går till
+263	Timer
+264	Timer – ställ in under Inställningar
+265	⏱ Timer
+266	söndag
+267	lördag
+268	🕐 Start
+269	⏱ Timer, datum, tid och plats
+270	En central timer: admin, fjärrkontroll, TV och OBS visar exakt samma tid. Datum, starttid och plats sparas med turneringen.
+271	T.ex. Hörnpuben, Göteborg
+272	Datum
+273	Datumformat
+274	Starttid
+275	Klockslag visar
+276	Text vid timern
+277	T.ex. Nästa match
+278	Visa på OBS och TV
+279	Timern som data till andra program:
+280	28 september 2026
+281	måndag 28 september
+282	Aktuellt klockslag
+283	Turneringens starttid
+284	Klockslag
+285	Turneringsnamn
+286	Inget valt – slå på minst en sak.
+291	Timern har gått ut
+292	En pågående match måste ha ett bord
+293	är upptaget av en annan match
+294	Flyttade match
+295	inget bord
+296	Välj ett bord till matchen först
+297	Matchen saknar minst två lag med spelare
+298	{0} är upptaget – avsluta matchen där, eller flytta matchen till ett annat bord
+299	är upptaget – avsluta matchen där, eller flytta matchen till ett annat bord
+300	Startade turneringsmatch
+301	Matchen har startat på {0}
+302	Matchen har startat på
+303	Matchen pågår inte
+304	Det måste finnas minst två lag utan match i omgången
+305	Skapade matchprogram
+306	{0}: {1} matcher
+307	står över
+308	matcher skapade i
+309	– {0} står över
+310	Inget bord än
+311	Live på
+312	Avslutad
+313	(inmatad)
+314	Planerad
+315	(välj 2–4
+316	– kan inte ändras medan matchen pågår
+317	Skapa lag först under Register → Lag.
+318	Välj 2–4 lag
+319	Skapade match
+320	Matchen är skapad
+321	Ändrade match
+322	Ändra resultat
+323	– för matcher som inte spelats på tavlan (t.ex. skrivna på papper).
+324	Automatiskt (högsta poäng)
+325	Skapa matchprogram
+326	lag har ännu ingen match i omgången. Matcherna fördelas på de lediga borden. Finns det fler matcher än bord, köar de vid borden.
+327	Lag per bord
+328	2 lag (1 mot 1)
+329	3 lag
+330	4 lag

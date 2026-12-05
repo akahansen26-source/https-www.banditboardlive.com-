@@ -1,0 +1,325 @@
+1061	Tog bort bord
+1062	TV – bord
+1063	Skanna med TV, surfplatta eller telefon för att visa live-tavlan för bordet. OBS: använd #overlay/
+1064	som webbläsarkälla.
+1065	Skriv koden
+1066	Ansluter …
+1067	Pausade matchen
+1068	Startade ny omgång
+1069	Omgång {0} – {1} börjar
+1070	🔄 Omgång
+1071	Gick tillbaka till föregående spelare
+1072	Skapade nya fjärrkoder
+1073	Aktiverade fjärrkontrollen
+1074	Stängde fjärrkontrollen
+1075	Nya koder – fjärrenheter måste logga in igen
+1076	🟢 Fjärrkontrollen är aktiv
+1077	🔒 Fjärrkontrollen är stängd
+1078	Fjärr –
+1079	Skanna för att styra tavlan som {0}. Koden är {1}.
+1080	Skanna för att styra tavlan som
+1081	Spara turnering
+1082	Hämta som fil
+1083	Spara på datorn
+1084	Sparad som
+1085	Sparade turnering
+1086	Sparade turnering som fil
+1087	Öppna turneringen? Den nuvarande turneringen ersätts – spara den först om den ska behållas.
+1088	Öppna turnering
+1089	Kunde inte öppna
+1090	Radera den sparade turneringen från datorn?
+1091	Raderade sparad turnering
+1092	Laget är låst
+1093	Satte aktiv spelare manuellt
+1094	{0} ({1}, spelare {2})
+1095	, spelare
+1096	har turen
+1097	Bytte till nästa spelare i laget
+1098	Gick vidare till nästa tur manuellt
+1099	Minst en inmatning måste vara påslagen
+1100	Ändrade dartinmatning
+1101	per pil {0}, total {1}, snabbknappar {2}, standard {3}
+1102	per pil
+1103	, total
+1104	, snabbknappar
+1105	, standard
+1106	Ändrade standard för dartinmatning
+1107	Skriv besökets poäng
+1108	Valde aktivt lag
+1109	Ogiltigt tal – skriv ett heltal, t.ex. 6 eller -6
+1110	Ändrade poängknappar
+1111	Skriv ett tal mellan -999 och 999 (inte 0)
+1112	Lade till poängknapp
+1113	är tillagd
+1114	Tog bort poängknapp
+1115	Återställde poängknappar
+1116	Standard ±2–16
+1117	Ändrade medieval
+1118	Rensade medieval
+1119	Radera {0} från mappen?
+1120	från mappen?
+1121	Radera fil
+1122	Raderade bild
+1123	Kunde inte radera
+1124	Kunde inte öppna mappen
+1125	Mappen är öppnad på datorn
+1126	T.ex. padel
+1127	Skapar en mapp med undermapparna logotyper, sponsorer, band och bakgrunder.
+1128	Skapa
+1129	Skapade sport i mediemappen
+1130	Kunde inte skapa mappen
+1131	Raderade lag
+1132	Högst 4 lag i en match
+1133	Låste adminåtkomst
+1134	Låst – scorekeeper-läge
+1135	Loggade in som administratör
+1136	Admin upplåst
+1137	Fel PIN
+1138	Spelarna skannar koden, hittar sig själva eller registrerar sig på BanditBoard Live och anmäler sig till turneringen.
+1139	Skanna med en smart-TV-webbläsare, surfplatta eller telefon för att öppna live-tavlan.
+1140	Anmälde spelare
+1141	Avanmälde spelare
+1142	Avsluta den pågående matchen först
+1143	Skriv PIN
+1144	Visade gammal match på storbilden
+1145	Stoppade repris på storbilden
+1146	Visas nu på storbilden
+1147	Storbilden visar åter den aktuella matchen
+1148	Exporterade historik till Excel
+1149	Raderade match från historiken
+1150	Radera alla matcher i historiken?
+1151	Radera alla matcher
+1152	Raderade alla matcher från historiken
+1153	Exporterade historik som CSV
+1154	Ändrade inställning
+1155	Radera alla spelare, lag, matcher och inställningar?
+1156	Raderade all data
+1157	Händelseloggen är bevarad
+1161	Bilden kunde inte läsas
+1162	Döpte om bord
+1163	Lade till sponsorlogotyp
+1164	Logotyp tillagd till
+1165	Kunde inte läsa bilden
+1166	Kunde inte läsa filen
+1167	Ändrade datum/tid/plats
+1168	Visning på OBS
+1169	Timertext
+1170	Bytte omgång
+1171	Bytte visat bord
+1172	Ändrade turneringsregler
+1173	Ändrade visning
+1174	Ändrade tangent
+1175	Kunde inte läsa filen:
+1176	Öppna "{0}"? Den nuvarande turneringen ersätts.
+1177	Öppna "
+1178	"? Den nuvarande turneringen ersätts.
+1179	Filen kunde inte läsas
+1180	Använd png, svg, webp eller jpg
+1181	Bytte systemlogotyp
+1182	Systemlogotypen är uppdaterad på alla skärmar
+1183	Kunde inte spara logotypen
+1185	Tavlan vilar – uppdateras igen vid nästa ändring
+1186	💤 Scoreboardet vilar (ingen aktivitet på 30 min). Klicka här eller var som helst för att fortsätta.
+1187	Ny version av scoreboardet – uppdaterar …
+1189	Din roll är gäst eller har inte åtkomst till tavlan.
+1190	Fjärrkontroll, TV och overlay kräver scoreboard-admin.
+1191	Öppnar scoreboard…
+1192	Spelarlänken är ogiltig. Hämta en ny under Konto eller via QR i scoreboardet.
+1193	OBS-länken är ogiltig. Hämta en ny under Konto.
+1194	Åtkomsten är stängd
+1195	En administratör måste godkänna kontot innan scoreboardet kan öppnas.
+1196	Kontakta BanditBoard om scoreboardet ska öppnas igen.
+1197	Oavslutad match återställd
+1198	Vänta…
+1200	sporter i katalogen.
+1201	Se alla sporter och regler
+1202	Sidan finns inte
+1203	Den kanske har flyttats eller inte publicerats än.
+1204	Till startsidan
+1210	Min tavla
+1211	Sport
+1212	Resultat
+1213	Live
+1214	Turnering
+1215	App
+1216	Mitt konto
+1217	Fjärr
+1218	Support
+1219	Admin
+1220	Redigera webbplatsen
+1221	Kontakt
+1222	Logga in
+1223	Loggar ut…
+1224	Logga ut
+1225	BanditBoard Live, startsida
+1227	Huvudmeny
+1228	Skapa konto
+1230	Meny
+1231	Stäng meny
+1232	Sidor
+1233	Ditt konto
+1234	Konto
+1235	Live-scoreboard för biljard, dart och turneringar. Samma tavla på telefon, TV och storbild.
+1236	Startsida
+1237	Sporter och regler
+1238	Min support
+1239	Följ oss
+1240	{0} läggs till under Admin
+1241	läggs till under Admin
+1242	Kontakt och sociala medier ställs in i adminpanelen.
+1243	● LIVE
+1244	Välj …
+1245	Namn eller nummer
+1246	t.ex. 1:23.456 eller 10.52
+1247	Fyll i "{0}".
+1248	Fyll i "
+1249	"{0}" måste vara ett heltal.
+1250	" måste vara ett heltal.
+1251	"{0}" måste vara ett tal.
+1252	" måste vara ett tal.
+1253	Skriv tiden som t.ex. 1:23.456 eller 10.52.
+1254	Hitta deltagare …
+1255	Registrera
+1256	Avbryt
+1257	Matchstart
+1258	Klockan pausad
+1259	Klockan fortsatt
+1260	Periodens slut
+1261	Ny period
+1262	Matchen avslutad
+1263	Walkover
+1264	Diskvalificering
+1265	Avbruten
+1266	Uppskjuten
+1267	Återöppnad
+1268	Klockan rättad
+1269	Inga händelser än.
+1271	Annullerat:
+1272	Annullera
+1287	Kontot väntar på godkännande.
+1288	Kontot har avvisats.
+1289	Kontot är tillfälligt inaktiverat.
+1290	Åtkomsten är stängd.
+1291	Användaren hittades inte.
+1292	Min klubb
+1293	Profilen kunde inte skapas.
+1294	Profilen kunde inte sparas.
+1295	Endast en administratör kan göra det.
+1296	Lösenordet måste vara 8–40 tecken: bokstäver, siffror och bindestreck.
+1297	Det finns redan en användare med den e-postadressen.
+1301	Skapade användare
+1302	Okänd roll.
+1303	Du kan inte ändra din egen roll här.
+1304	Endast en administratörsmanager kan ändra den rollen.
+1305	Det måste finnas minst en administratör.
+1306	Ändrade roll
+1307	Du är den enda administratören. Ge rollen till någon annan innan du raderar dig själv.
+1308	Kontot har inget lösenord.
+1309	Lösenordet stämmer inte.
+1312	Endast administratören kan ändra en administratör.
+1313	Du kan inte stänga din egen åtkomst.
+1314	Endast administratören kan stänga en administratör.
+1315	Okänd status.
+1316	Du kan inte ändra ditt eget godkännande.
+1317	Endast administratören kan ändra en administratörs status.
+1318	Ändrade kontostatus
+1319	Endast scoreboard-admin kan visa tavlan offentligt.
+1320	Spelare
+1321	Minuspoäng
+1322	Fel
+1323	Klubb
+1324	Finalbord
+1325	Livestream
+1326	Bord 1
+1327	Bord
+1328	Endast administratören kan byta en administratörs lösenord.
+1329	Användaren har inget lösenord. Skapa en ny användare med e-post.
+1330	Lösenordet kunde inte sparas.
+1331	Du kan inte radera ditt eget konto här.
+1332	Raderade användare
+1333	Endast den som hanterar inställningar kan göra det.
+1334	Ändrade inställningar
+1335	Sidfot och sociala medier
+1336	Du har inte behörighet att komma åt scoreboardet.
+1337	Scoreboardet är för stort för att sparas.
+1338	Ändrade poäng
+1339	Från {0}. Till {1}.
+1340	Från
+1341	Endast scoreboard-admin kan skapa en OBS-länk.
+1342	Klubbkväll
+1343	Länken är ogiltig.
+1344	Scoreboardet kunde inte läsas.
+1345	Skriv minst ditt förnamn.
+1346	Fel PIN.
+1347	Registrerade sig själv
+1348	Redigerade egen profil
+1349	Spelare registrerade sig via länk
+1350	Spelare uppdaterade sin profil via länk
+1351	Webbplats: sida sparad
+1352	Webbplats: sida raderad
+1353	Bilden får vara högst 2 MB.
+1354	Webbplats: bild uppladdad
+1355	{0} ({1} KB)
+1357	Webbplats: bild raderad
+1358	Du måste vara inloggad med ett riktigt konto.
+1359	Ditt konto är inte godkänt.
+1360	Du har inte behörighet att redigera webbplatsen.
+1362	Det finns redan en sida med den adressen.
+1363	Sidan finns inte längre.
+1364	Okänd sida.
+1365	Filen kunde inte läsas. Välj en bild.
+1366	Filen är tom.
+1367	Endast JPG, PNG, WEBP och GIF är tillåtna (SVG och andra filer avvisas).
+1368	Okänd bild.
+1369	Toppbanner
+1370	Textavsnitt
+1371	Bild
+1372	Punkter / kort
+1373	Steg (1-2-3)
+1374	Sporter (automatisk lista)
+1375	Regler / märken
+1376	Uppmaning med knapp
+1377	Frågor och svar
+1378	En sida kan ha högst {0} sektioner.
+1379	En sida kan ha högst
+1380	Sidan måste ha en titel.
+1381	Adressen får bara innehålla a-z, 0-9 och bindestreck och får inte vara en av appens egna adresser.
+1382	Live-scoreboard
+1383	Scoreboardet för klubben, puben och storbilden
+1384	BanditBoard Live håller koll på poäng, regler och turneringar i över 35 sporter — från biljard och dart till bollsporter och kampsport. Kör matchen från telefonen och visa den på TV, i OBS och live på nätet.
+1385	Så fungerar det
+1386	Från uppställning till storbild på några minuter
+1387	Skapa ett konto
+1388	Nya konton kan se live, resultat och turneringar. En administratör ger åtkomst till scoreboardet.
+1389	Välj sport och regler
+1390	Välj sport och variant, anpassa reglerna och starta en match eller turnering.
+1391	Visa det på skärmen
+1392	Kör tavlan från telefonen, visa den på TV eller i OBS och låt publiken följa med live.
+1393	Funktioner
+1394	Det här kan scoreboardet
+1395	Över 35 sporter
+1396	Från pool, snooker och dart till fotboll, tennis, kampsport och löpning. Varje sport har sitt eget regelverk och sin egen poängberäkning.
+1397	Flera bord och banor
+1398	Varje bord har sin egen match. Översikten visar lag, omgångar, poäng och placering.
+1399	TV och OBS-overlay
+1400	Storbildsvisning och overlay för OBS/Streamlabs: poängrad, hörnruta eller hel tavla i 1920×1080.
+1401	Klocka och fas
+1402	Klocka som räknar upp eller ned, datum, klockslag och plats — visas på TV och i overlayen.
+1403	Spelare och lag
+1404	Register med spelare, lag och kapten, import från Excel eller CSV, ranking och historik.
+1405	Turneringar och ranking
+1406	Liga, grupper och utslagsspel med automatisk ställning och valbar placering vid lika poäng.
+1407	Godkända resultat
+1408	Resultat kan markeras som preliminära tills en turneringsledare har godkänt dem.
+1409	Samma konto överallt
+1410	Logga in på telefonen och på TV:n. Tavlan sparas på kontot och följer med.
+1411	Allt sparas
+1412	Matchhistorik, poänghistorik och turneringar, så ni kan fortsätta där ni slutade.
+1413	Sporter
+1414	Sporter med egna regler
+1415	Reglerna i korthet
+1416	Reglerna följer sporten — och er
+1417	Varje sport har ett standardregelverk som tavlan räknar efter: poäng, set, legs, frames, tid eller placeringar. Före matchen kan reglerna anpassas och varianter väljas — t.ex. 11-, 7- eller 5-mannafotboll eller utslagsspel med förlängning och straffar.
+1418	Officiell
+1419	Värdet följer den angivna officiella regelkällan. Förbund uppdaterar reglerna — kontrollera alltid den senaste utgåvan.
+1420	Standard

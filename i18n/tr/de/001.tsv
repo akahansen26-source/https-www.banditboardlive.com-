@@ -1,0 +1,313 @@
+6	Frei
+7	Tische
+8	Kein Spiel
+9	+ Tisch
+10	Jeder Tisch hat sein eigenes Spiel, aktiven Spieler, Runde und sein eigenes TV- und OBS-Overlay. Nutze die Links in OBS als Browserquelle (1920×1080).
+11	„Alle Tische“ auf dem TV öffnen
+12	Vollständige Adresse:
+13	usw. · Übersicht über alle Tische:
+14	+ Tisch hinzufügen
+15	Reserviert:
+16	Der Tisch ist frei
+17	Darts · Leg
+18	Billard –
+19	· Runde
+20	● Zug
+21	Speichern fehlgeschlagen. Der Speicher ist voll – entferne einige Fotos.
+22	Dieses Gerät kann die Tafel nur anzeigen – nutze einen Remote-Code zum Steuern
+23	Unbekannt
+24	Kapitän
+25	Fehlt
+26	Medien
+27	Zum Konto
+28	Scorekeeper
+29	Offline
+30	Sportarten werden geladen…
+31	Die Sportarten konnten nicht geladen werden. Siehe unter
+32	Noch keine Spieler
+33	Lege Spieler in der Kartei an, oder lade sechs Demo-Spieler und probiere sofort ein Spiel.
+34	Demo-Spieler laden
+35	Kartei öffnen
+36	Spieler wählen
+37	Tippe sie in der Reihenfolge an, in der sie stoßen
+38	Doppel – zwei Spieler pro Seite
+39	Spielregeln
+40	Billard
+41	Skomager · Kegelbillard · Punktetafel
+42	Darts
+43	501 · Double-out
+44	Reihenfolge
+45	Weitere Sportarten
+46	Fußball, Tennis, Kampfsport, Laufen und mehr
+47	Billard und Darts laufen hier auf der Tafel. Die anderen Sportarten haben jeweils eigene Regeln und Punkteberechnung in BanditBoards Spiel-Engine – wähle eine Sportart, um das Spiel mit dieser Sportart anzulegen. Eure Spiele hier auf der Tafel werden gespeichert.
+48	Oder Teams wählen
+49	Spieltyp
+50	Kegelbillard
+51	Punktetafel
+52	Keins
+53	Ausscheiden – Teams/Spieler werden beim Ziel gesperrt, der Rest spielt weiter
+54	Richtung
+55	Nur mit umgeworfenen Kegeln beenden (DDBU-Regel)
+56	Ausscheiden – Spieler werden gesperrt, wenn sie die Grenze erreichen, der Rest spielt weiter, bis einer übrig ist
+57	Herunterzählen
+58	Hochzählen
+59	Freie Punkte mit den Tasten der Punkte-Engine. Team/Spieler wählen und tippen – der Stand wird sofort aktualisiert.
+60	Kegel 2 · Rot 4 · gleich viele Aufnahmen für beide
+61	Kegel 2 · König allein 6 · Rot/Blass 4 · Weiß im Loch 2 · alle Kegel 16
+62	Nach oben
+63	Nach unten
+64	Wähle links mindestens zwei Spieler.
+65	Letzte Teams erneut:
+66	🔒 Nr.
+67	Zuletzt
+68	Entsperren
+69	Sperren
+70	Gewählt
+71	Du bist dran
+72	DU BIST DRAN
+73	Start:
+74	Fouls:
+75	Noch keine Stöße
+76	🔒 Fertig
+77	Das Spiel ist vorbei
+78	· Spieler
+79	⏸ PAUSE
+80	Letzte Punkte
+81	Punkte des Stoßes
+82	· Ziel
+83	Der Tisch ist reserviert von
+84	und danach
+85	Fouls
+86	Kegel
+87	König allein
+88	Rot / Blass
+89	Weiß im Loch
+90	Alle Kegel
+91	Rot
+92	Stoßtasten ausblenden
+93	Stoß
+94	Verlauf ausblenden
+95	Zurücksetzen
+96	Regeln
+97	Der Punkteverlauf ist unter Anpassen ausgeschaltet.
+98	Feste Zahlen
+99	Zahl eingeben
+100	Aufnahme Ende
+101	Weiter
+102	Eingabefeld
+103	Zahlen 1–9
+104	Ziffer löschen
+105	Plus
+106	Minus
+107	Enter
+108	Stoß rückgängig
+109	Foulpunkte
+110	Rot im Loch
+111	Foul 6 + Punkte
+112	Minuspunkte ·
+113	bekommt die Punkte
+114	Zur Aufnahme addieren
+115	Zahl zum Stoß addieren
+116	Enter ↵
+119	2 + Punkte
+120	6 + Punkte
+121	Alle Tasten sind ausgeblendet. Schalte sie unten unter Anpassen wieder ein.
+122	Anzeige
+123	Wähle, was in jedem Modul angezeigt wird
+124	⚙ Anpassen
+125	Panels verschieben
+126	Reservieren
+127	Großbildfenster
+128	Übertragung (OBS)
+129	Sync erzwingen
+130	Beenden
+131	Klassisch
+132	Modern
+133	Legs ·
+134	Eingang
+135	Grenze um 5 senken
+136	Neue Grenze eingeben
+137	Grenze
+138	Grenze um 5 erhöhen
+139	Runter von
+140	Hoch bis
+141	Ausscheiden ·
+142	Mit Kegeln beenden
+143	✎ Zahl korrigieren
+144	↺ Tafel zurücksetzen
+145	▶ Fortsetzen
+146	⏸ Pause
+147	⏸ Das Spiel ist pausiert – die Punkteingabe ist gesperrt.
+148	Neues Spiel, gleiche Spieler
+149	Zur Einrichtung
+150	Unentschieden – beide haben das Ziel erreicht
+151	wurde Letzter
+152	Tisch übergeben an
+153	Tasten
+154	Zug
+155	Tastatur
+156	Panels verschieben
+157	Halte ein Panel und ziehe es nach oben, links, rechts oder unten.
+158	Fertig
+159	Keine Spieler passen zu „
+160	Team anlegen
+161	Die Kartei ist leer
+162	Lege die Spieler des Vereins mit Name, Verein, Sponsor und Foto an – oder lass sie sich selbst per QR-Code anmelden.
+163	Spieler anlegen
+164	📥 Aus Datei importieren
+165	QR für die Spieler
+166	Name, Verein oder Sponsor suchen
+167	📥 Spieler importieren
+168	QR zur Anmeldung
+169	Aktuelles Turnier
+170	Name – wird im TV und in der Rangliste angezeigt
+171	Angemeldet (
+172	Manuell anmelden
+173	🏆 Turnierübersicht
+174	Spielplan, Tische 1–10, Runden (Achtelfinale bis Finale), Timer und Live-Tabelle mit Fouls, Stand, Punkten und Platzierung.
+175	Turnierübersicht öffnen
+176	Auf Großbild zeigen
+177	Noch niemand. Die Spieler melden sich per QR-Code an, oder tippe sie unten an.
+178	Alle Spieler sind angemeldet.
+179	Aussehen
+180	Farbthema
+181	Hell/dunkel
+182	Tafel-Schrift
+183	Ort
+184	Livestream (OBS / Streamlabs)
+185	Titel in der Mitte
+186	Untertitel
+187	Sponsoren – einer pro Zeile, höchstens sechs
+188	Overlay öffnen
+189	Mit grünem Hintergrund öffnen
+190	Großbild öffnen
+191	Overlay-Link für die Browserquelle:
+192	Großbild-Link:
+193	Anzeige pro Modul
+194	Schalte Elemente in Klassisch, 2-Spieler, Modern und TV ein und aus. Auch als ⚙ Anpassen im Spiel-Tab verfügbar.
+195	Benutzer und Zugang
+196	Wer sitzt am Computer – wird im Aktionsprotokoll verwendet
+197	Z. B. Martin
+198	Admin-PIN – leer bedeutet keine Sperre
+199	Mit einer PIN kann ein Scorekeeper nur Punkte und Fouls erfassen. Spieler, Teams, Grenzen, Löschen und Einstellungen erfordern die PIN.
+200	Netzwerk und Live
+201	QR für TV-Ansicht
+202	Daten
+203	Alles wird lokal in diesem Browser gespeichert
+204	Alle Daten löschen
+210	Dunkel
+211	Hell
+212	Die Links unten funktionieren nur auf diesem Gerät. Andere Geräte (TV, Tablets, Handys, OBS auf einem anderen PC) müssen die Adressen vom BanditBoard Live-Server nutzen – starte ihn mit BanditBoard-Live.zip.
+213	Mit dem BanditBoard Live-Server verbunden – alle Geräte werden live aktualisiert.
+214	Nutze die erste Adresse auf Handys, Tablets und TV. Funktioniert sie nicht, probiere die anderen, oder öffne die Adresse +
+215	um die Verbindung zu prüfen.
+216	Live-Daten (JSON) für OBS und andere Systeme:
+217	Der Computer ist in keinem Netzwerk – andere Geräte können sich nicht verbinden.
+218	🌐 Online-Version (statisches Hosting, z. B. Cloudflare Pages)
+219	Alles wird in diesem Browser gespeichert. TV und OBS-Overlay funktionieren in anderen Tabs/Fenstern im
+220	Browser. Fernsteuerung vom Handy, OBS auf einem anderen Computer und der Medienordner erfordern den lokalen BanditBoard Live-Server (siehe README). Tipp: In OBS kannst du
+221	Fensteraufnahme
+222	eines Browserfensters mit
+223	Läuft lokal in diesem Browser
+224	– die Verbindung zum Server ist unterbrochen
+225	und auf dem Server
+226	Trage oben die Sponsoren ein – dann kannst du jedem ein Logo geben.
+227	Name neben dem Logo im Laufband anzeigen
+228	Tipp: Lege auch eine Datei mit genau demselben Namen ab (z. B.
+229	, dann wird sie automatisch gefunden.
+230	Kein Logo
+231	Hochgeladen
+232	Aus dem Medienordner
+233	Logo ändern
+234	Logo hochladen
+235	Vorrunde
+236	Achtelfinale
+237	Nächstes Spiel
+238	(gelöschtes Team)
+239	Noch keine Teams – lege Teams unter Kartei → Teams an, oder importiere Spieler mit einer Team-Spalte.
+240	Bereit
+241	Läuft
+242	Die Zeit ist abgelaufen
+243	Timer fortgesetzt
+244	Timer gestartet
+245	Timer pausiert
+246	Timer zurückgesetzt
+247	Timer angepasst
+248	min →
+249	Zeit nicht verstanden – gib z. B. 10, 10:00, 1:30:00 oder 90 min ein
+250	Timer gestellt
+251	Der Timer ist gestellt auf
+252	Timer stellen
+253	Gib z. B. ein
+254	(Minuten),
+255	90 min
+256	1 Stunde und 30 Minuten
+257	Text unter der Uhr
+258	Z. B. Nächstes Spiel, Pause, Anpfiff
+259	1 Stunde
+260	1 Std. 30 min
+262	Zurücksetzen auf
+263	Timer
+264	Timer – unter Einstellungen festlegen
+265	⏱ Timer
+266	Sonntag
+267	Samstag
+268	🕐 Start
+269	⏱ Timer, Datum, Zeit und Ort
+270	Ein zentraler Timer: Admin, Fernbedienung, TV und OBS zeigen exakt dieselbe Zeit. Datum, Startzeit und Ort werden mit dem Turnier gespeichert.
+271	Z. B. Eckkneipe, Hamburg
+272	Datum
+273	Datumsformat
+274	Startzeit
+275	Uhrzeit zeigt
+276	Text am Timer
+277	Z. B. Nächstes Spiel
+278	Auf OBS und TV zeigen
+279	Der Timer als Daten für andere Programme:
+280	28. September 2026
+281	Montag, 28. September
+282	Aktuelle Uhrzeit
+283	Startzeit des Turniers
+284	Uhrzeit
+285	Turniername
+286	Nichts gewählt – schalte mindestens eine Sache ein.
+291	Der Timer ist abgelaufen
+292	Ein laufendes Spiel braucht einen Tisch
+293	ist von einem anderen Spiel belegt
+294	Spiel verschoben
+295	kein Tisch
+296	Wähle zuerst einen Tisch für das Spiel
+297	Dem Spiel fehlen mindestens zwei Teams mit Spielern
+298	{0} ist belegt – beende dort das Spiel, oder verschiebe das Spiel an einen anderen Tisch
+299	ist belegt – beende dort das Spiel, oder verschiebe das Spiel an einen anderen Tisch
+300	Turnierspiel gestartet
+301	Das Spiel wurde an {0} gestartet
+302	Das Spiel wurde gestartet an
+303	Das Spiel läuft nicht
+304	Es müssen mindestens zwei Teams ohne Spiel in der Runde sein
+305	Spielplan erstellt
+306	{0}: {1} Spiele
+307	hat spielfrei
+308	Spiele erstellt in
+309	– {0} hat spielfrei
+310	Noch kein Tisch
+311	Live an
+312	Beendet
+313	(eingetragen)
+314	Geplant
+315	(2–4 wählen
+316	– kann nicht geändert werden, während das Spiel läuft
+317	Lege zuerst Teams unter Kartei → Teams an.
+318	2–4 Teams wählen
+319	Spiel angelegt
+320	Das Spiel wurde angelegt
+321	Spiel bearbeitet
+322	Ergebnis korrigieren
+323	– für Spiele, die nicht auf der Tafel gespielt wurden (z. B. auf Papier notiert).
+324	Automatisch (höchster Stand)
+325	Spielplan erstellen
+326	Teams haben noch kein Spiel in der Runde. Die Spiele werden auf die freien Tische verteilt. Gibt es mehr Spiele als Tische, stehen sie an den Tischen in der Warteschlange.
+327	Teams pro Tisch
+328	2 Teams (1 gegen 1)
+329	3 Teams
+330	4 Teams

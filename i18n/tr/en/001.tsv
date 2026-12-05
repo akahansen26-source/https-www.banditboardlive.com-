@@ -1,0 +1,313 @@
+6	Free
+7	Tables
+8	No match
+9	+ Table
+10	Each table has its own match, active player, round and its own TV and OBS overlay. Use the links in OBS as a browser source (1920×1080).
+11	Open "All tables" on TV
+12	Full address:
+13	etc. · Overview of all tables:
+14	+ Add table
+15	Reserved:
+16	The table is free
+17	Darts · leg
+18	Billiards –
+19	· round
+20	● turn
+21	Could not save. Storage is full – remove some photos.
+22	This device can only show the board – use a remote code to control it
+23	Unknown
+24	Captain
+25	Missing
+26	Media
+27	To your account
+28	Scorekeeper
+29	Offline
+30	Loading sports…
+31	Could not load the sports. See them under
+32	No players yet
+33	Create players in the register, or load six demo players and try a match right away.
+34	Load demo players
+35	Open register
+36	Choose players
+37	Tap them in the order they will shoot
+38	Doubles – two players per side
+39	Game rules
+40	Billiards
+41	Skomager · Pin billiards · Points board
+42	Darts
+43	501 · double-out
+44	Order
+45	More sports
+46	Football, tennis, combat sports, racing and more
+47	Billiards and darts are run here on the board. The other sports each have their own rules and scoring in BanditBoard's match engine – choose a sport to create the match with that sport selected. Your games here on the board are saved.
+48	Or choose teams
+49	Game type
+50	Pin billiards
+51	Points board
+52	None
+53	Elimination – teams/players are locked when they reach the target, the rest play on
+54	Direction
+55	Finish only with knocked-down pins (DDBU rule)
+56	Elimination – players are locked when they reach the limit, and the rest play on until one is left
+57	Count down
+58	Count up
+59	Free points with the buttons from the points engine. Choose team/player and tap – the score updates instantly.
+60	Pin 2 · red 4 · equal number of innings for both
+61	Pin 2 · king alone 6 · red/pale 4 · white in pocket 2 · all pins 16
+62	Move up
+63	Move down
+64	Choose at least two players on the left.
+65	Last teams again:
+66	🔒 No.
+67	Last
+68	Unlock
+69	Lock
+70	Selected
+71	Your turn
+72	YOUR TURN
+73	Start:
+74	Fouls:
+75	No shots yet
+76	🔒 Done
+77	The match is over
+78	· player
+79	⏸ PAUSED
+80	Latest points
+81	Points this shot
+82	· target
+83	The table is reserved by
+84	and then
+85	Fouls
+86	Pin
+87	King alone
+88	Red / pale
+89	White in pocket
+90	All pins
+91	Red
+92	Hide shot buttons
+93	Shot
+94	Hide history
+95	Reset
+96	Rules
+97	Points history is turned off under Customize.
+98	Fixed numbers
+99	Type number
+100	End of inning
+101	Next
+102	Input field
+103	Numbers 1–9
+104	Delete digit
+105	Plus
+106	Minus
+107	Enter
+108	Undo shot
+109	Foul points
+110	Red in pocket
+111	Foul 6 + points
+112	minus points ·
+113	gets the points
+114	Add to inning
+115	Add the number to the shot
+116	Enter ↵
+119	2 + points
+120	6 + points
+121	All keys are hidden. Turn them back on below under Customize.
+122	Display
+123	Choose what is shown in each module
+124	⚙ Customize
+125	Drag the panels around
+126	Reserve
+127	Big-screen window
+128	Broadcast (OBS)
+129	Force sync
+130	Finish
+131	Classic
+132	Modern
+133	legs ·
+134	Entry
+135	Lower the limit by 5
+136	Type new limit
+137	Limit
+138	Raise the limit by 5
+139	Down from
+140	Up to
+141	Elimination ·
+142	Finish with pins
+143	✎ Edit number
+144	↺ Reset board
+145	▶ Resume
+146	⏸ Pause
+147	⏸ The match is paused – score entry is locked.
+148	New match, same players
+149	To setup
+150	Draw – both reached the target
+151	finished last
+152	Give the table to
+153	Buttons
+154	Turn
+155	Keypad
+156	Move panels
+157	Hold a panel and drag it to the top, left, right or bottom.
+158	Done
+159	No players match “
+160	Create team
+161	The register is empty
+162	Create the club's players with name, club, sponsor and photo – or let them sign up themselves by scanning the QR code.
+163	Create player
+164	📥 Import from file
+165	QR for the players
+166	Search name, club or sponsor
+167	📥 Import players
+168	QR for sign-up
+169	Current tournament
+170	Name – shown on TV and in the ranking
+171	Signed up (
+172	Sign up manually
+173	🏆 Tournament overview
+174	Match schedule, tables 1–10, rounds (round of 16 to final), timer and live standings with fouls, score, points and placing.
+175	Open the tournament overview
+176	Show on big screen
+177	None yet. Players sign up by scanning the QR code, or tap them below.
+178	All players are signed up.
+179	Appearance
+180	Colour theme
+181	Light/dark
+182	Board font
+183	Venue
+184	Livestream (OBS / Streamlabs)
+185	Title in the middle
+186	Subtitle
+187	Sponsors – one per line, max six
+188	Open overlay
+189	Open with green background
+190	Open big screen
+191	Overlay link for browser source:
+192	Big-screen link:
+193	Display per module
+194	Turn elements on and off in Classic, 2-player, Modern and TV. Also available as ⚙ Customize on the Game tab.
+195	Users and access
+196	Who is at the computer – used in the action log
+197	E.g. Martin
+198	Admin PIN – empty means no lock
+199	With a PIN, a scorekeeper can only record points and fouls. Players, teams, limits, deleting and settings require the PIN.
+200	Network and live
+201	QR for TV view
+202	Data
+203	Everything is saved locally in this browser
+204	Delete all data
+210	Dark
+211	Light
+212	The links below only work on this device. Other devices (TV, tablets, phones, OBS on another PC) must use the addresses from the BanditBoard Live server – start it with BanditBoard-Live.zip.
+213	Connected to the BanditBoard Live server – all devices update live.
+214	Use the first address on phones, tablets and TV. If it doesn't work, try the others, or open the address +
+215	to check the connection.
+216	Live data (JSON) for OBS and other systems:
+217	The computer is not on a network – other devices cannot connect.
+218	🌐 Online version (static hosting, e.g. Cloudflare Pages)
+219	Everything is saved in this browser. TV and OBS overlay work in other tabs/windows in
+220	browser. Remote from a phone, OBS on another computer and the media folder require the local BanditBoard Live server (see README). Tip: in OBS you can use
+221	Window capture
+222	of a browser window with
+223	Running locally in this browser
+224	– the connection to the server is lost
+225	and on the server
+226	Enter the sponsors above – then you can give each of them a logo.
+227	Show name next to the logo in the ticker
+228	Tip: also put a file with exactly the same name (e.g.
+229	, then it is found automatically.
+230	No logo
+231	Uploaded
+232	From the media folder
+233	Change logo
+234	Upload logo
+235	Preliminary round
+236	Round of 16
+237	Next match
+238	(deleted team)
+239	No teams yet – create teams under Register → Teams, or import players with a team column.
+240	Ready
+241	Running
+242	Time is up
+243	Resumed timer
+244	Started timer
+245	Paused timer
+246	Reset timer
+247	Adjusted timer
+248	min →
+249	Can't read the time – type e.g. 10, 10:00, 1:30:00 or 90 min
+250	Set timer
+251	The timer is set to
+252	Set timer
+253	Type e.g.
+254	(minutes),
+255	90 min
+256	1 hour and 30 minutes
+257	Text under the clock
+258	E.g. Next match, Break, Kick-off
+259	1 hour
+260	1 h 30 min
+262	Reset goes to
+263	Timer
+264	Timer – set under Settings
+265	⏱ Timer
+266	Sunday
+267	Saturday
+268	🕐 Start
+269	⏱ Timer, date, time and venue
+270	One central timer: admin, remote, TV and OBS show exactly the same time. Date, start time and venue are saved with the tournament.
+271	E.g. The Corner Pub, Odense
+272	Date
+273	Date format
+274	Start time
+275	Clock shows
+276	Text by the timer
+277	E.g. Next match
+278	Show on OBS and TV
+279	The timer as data for other programs:
+280	28 September 2026
+281	Monday 28 September
+282	Current time
+283	Tournament start time
+284	Time of day
+285	Tournament name
+286	Nothing selected – turn on at least one thing.
+291	The timer has run out
+292	A match in progress must have a table
+293	is taken by another match
+294	Moved match
+295	no table
+296	Choose a table for the match first
+297	The match needs at least two teams with players
+298	{0} is taken – finish the match there, or move the match to another table
+299	is taken – finish the match there, or move the match to another table
+300	Started tournament match
+301	The match has started on {0}
+302	The match has started on
+303	The match is not in progress
+304	There must be at least two teams without a match in the round
+305	Created match schedule
+306	{0}: {1} matches
+307	has a bye
+308	matches created in
+309	– {0} has a bye
+310	No table yet
+311	Live on
+312	Finished
+313	(entered)
+314	Scheduled
+315	(choose 2–4
+316	– cannot be changed while the match is in progress
+317	Create teams first under Register → Teams.
+318	Choose 2–4 teams
+319	Created match
+320	The match has been created
+321	Edited match
+322	Edit result
+323	– for matches not played on the board (e.g. written on paper).
+324	Automatic (highest score)
+325	Make match schedule
+326	teams have no match in the round yet. The matches are spread over the free tables. If there are more matches than tables, they queue on the tables.
+327	Teams per table
+328	2 teams (1 vs 1)
+329	3 teams
+330	4 teams

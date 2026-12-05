@@ -1,0 +1,277 @@
+1061	Fjernet bord
+1063	Skann med TV, nettbrett eller telefon for å vise live-tavlen for bordet. OBS: bruk #overlay/
+1064	som nettleserkilde.
+1066	Kobler til …
+1067	Satte kampen på pause
+1068	Startet ny runde
+1069	Runde {0} – {1} starter
+1071	Gikk tilbake til forrige spiller
+1072	Laget nye fjernkoder
+1073	Aktiverte fjernkontrollen
+1074	Stengte fjernkontrollen
+1075	Nye koder – fjernenheter må logge inn igjen
+1076	🟢 Fjernkontrollen er aktiv
+1077	🔒 Fjernkontrollen er stengt
+1078	Fjern –
+1079	Skann for å styre tavlen som {0}. Koden er {1}.
+1080	Skann for å styre tavlen som
+1081	Lagre turnering
+1082	Last ned som fil
+1083	Lagre på datamaskinen
+1084	Lagret som
+1085	Lagret turnering
+1086	Lagret turnering som fil
+1087	Åpne turneringen? Den nåværende turneringen blir erstattet – lagre den først hvis den skal beholdes.
+1088	Åpne turnering
+1089	Kunne ikke åpne
+1090	Slette den lagrede turneringen fra datamaskinen?
+1091	Slettet lagret turnering
+1093	Satte aktiv spiller manuelt
+1096	har tur
+1097	Byttet til neste spiller på laget
+1098	Gikk videre til neste tur manuelt
+1099	Minst én registrering må være slått på
+1100	Endret dartregistrering
+1101	per pil {0}, total {1}, hurtigknapper {2}, standard {3}
+1102	per pil
+1104	, hurtigknapper
+1106	Endret standard for dartregistrering
+1107	Skriv rundens poengsum
+1108	Valgte aktivt lag
+1109	Ugyldig tall – skriv et heltall, f.eks. 6 eller -6
+1110	Endret poengknapper
+1111	Skriv et tall mellom -999 og 999 (ikke 0)
+1112	La til poengknapp
+1113	er lagt til
+1114	Fjernet poengknapp
+1115	Nullstilte poengknapper
+1117	Endret medievalg
+1118	Fjernet medievalg
+1119	Slette {0} fra mappen?
+1121	Slett fil
+1122	Slettet bilde
+1123	Kunne ikke slette
+1124	Kunne ikke åpne mappen
+1125	Mappen er åpnet på datamaskinen
+1126	F.eks. padel
+1127	Oppretter en mappe med undermappene logoer, sponsorer, bånd og bakgrunner.
+1128	Opprett
+1129	Opprettet idrett i mediemappen
+1130	Kunne ikke opprette mappen
+1131	Slettet lag
+1132	Høyst 4 lag i én kamp
+1133	Låste admintilgang
+1134	Låst – scorekeeper-modus
+1135	Logget inn som administrator
+1136	Admin låst opp
+1137	Feil PIN
+1138	Spillerne skanner koden, finner seg selv eller registrerer seg på BanditBoard Live, og melder seg på turneringen.
+1139	Skann med en smart-TV-nettleser, nettbrett eller telefon for å åpne live-tavlen.
+1140	Påmeldt spiller
+1141	Avmeldt spiller
+1142	Avslutt den pågående kampen først
+1144	Viste gammel kamp på storskjerm
+1145	Stoppet gjensyn på storskjerm
+1146	Vises nå på storskjermen
+1147	Storskjermen viser igjen den aktuelle kampen
+1148	Eksporterte historikk til Excel
+1149	Slettet kamp fra historikken
+1150	Slette alle kamper i historikken?
+1151	Slett alle kamper
+1152	Slettet alle kamper fra historikken
+1153	Eksporterte historikk som CSV
+1154	Endret innstilling
+1155	Slette alle spillere, lag, kamper og innstillinger?
+1156	Slettet alle data
+1157	Handlingsloggen er bevart
+1161	Bildet kunne ikke leses
+1162	Ga nytt navn til bord
+1163	La til sponsorlogo
+1164	Logo lagt til
+1165	Kunne ikke lese bildet
+1166	Kunne ikke lese filen
+1167	Endret dato/tid/sted
+1170	Byttet runde
+1171	Byttet vist bord
+1172	Endret turneringsregler
+1173	Endret visning
+1174	Endret tast
+1175	Kunne ikke lese filen:
+1176	Åpne «{0}»? Den nåværende turneringen blir erstattet.
+1177	Åpne «
+1178	»? Den nåværende turneringen blir erstattet.
+1179	Filen kunne ikke leses
+1180	Bruk png, svg, webp eller jpg
+1181	Byttet systemlogo
+1182	Systemlogoen er oppdatert på alle skjermer
+1183	Kunne ikke lagre logoen
+1185	Tavlen hviler – oppdateres igjen ved neste endring
+1186	💤 Scoreboardet hviler (ingen aktivitet på 30 min). Klikk her eller hvor som helst for å fortsette.
+1187	Ny versjon av scoreboardet – oppdaterer …
+1189	Rollen din er gjest eller har ikke tilgang til tavlen.
+1190	Fjernkontroll, TV og overlay krever scoreboard-admin.
+1191	Åpner scoreboard…
+1192	Spillerlenken er ugyldig. Hent en ny under Konto eller via QR i scoreboardet.
+1193	OBS-lenken er ugyldig. Hent en ny under Konto.
+1194	Tilgangen er stengt
+1195	En administrator må godkjenne kontoen før scoreboardet kan åpnes.
+1196	Kontakt BanditBoard hvis scoreboardet skal åpnes igjen.
+1197	Uavsluttet kamp gjenopprettet
+1200	idretter i katalogen.
+1201	Se alle idretter og regler
+1202	Siden finnes ikke
+1203	Den er kanskje flyttet eller ikke publisert ennå.
+1204	Til forsiden
+1211	Idrett
+1212	Resultater
+1216	Min konto
+1217	Fjernkontroll
+1220	Rediger nettsiden
+1222	Logg inn
+1223	Logger ut…
+1224	Logg ut
+1227	Hovedmeny
+1228	Opprett bruker
+1230	Meny
+1231	Lukk meny
+1235	Live scoreboard for biljard, dart og turneringer. Samme tavle på telefon, TV og storskjerm.
+1237	Idretter og regler
+1239	Følg med
+1240	{0} legges til under Admin
+1241	legges til under Admin
+1242	Kontakt og sosiale medier settes i adminpanelet.
+1244	Velg …
+1245	Navn eller nummer
+1246	f.eks. 1:23.456 eller 10.52
+1247	Fyll ut «{0}».
+1248	Fyll ut «
+1249	«{0}» må være et heltall.
+1250	» må være et heltall.
+1251	«{0}» må være et tall.
+1252	» må være et tall.
+1253	Skriv tiden som f.eks. 1:23.456 eller 10.52.
+1254	Finn deltaker …
+1255	Registrer
+1256	Avbryt
+1258	Klokken satt på pause
+1259	Klokken fortsatt
+1260	Periode slutt
+1262	Kampen avsluttet
+1264	Diskvalifikasjon
+1265	Avbrutt
+1266	Utsatt
+1267	Gjenåpnet
+1268	Klokken rettet
+1269	Ingen hendelser ennå.
+1271	Annullert:
+1272	Annuller
+1287	Kontoen venter på godkjenning.
+1288	Kontoen er avvist.
+1289	Kontoen er midlertidig deaktivert.
+1290	Tilgangen er stengt.
+1291	Brukeren ble ikke funnet.
+1293	Profilen kunne ikke opprettes.
+1294	Profilen kunne ikke lagres.
+1295	Bare en administrator kan gjøre det.
+1296	Passordet må være 8–40 tegn: bokstaver, tall og bindestrek.
+1297	Det finnes allerede en bruker med den e-posten.
+1301	Opprettet bruker
+1302	Ukjent rolle.
+1303	Du kan ikke endre din egen rolle her.
+1304	Bare en administrator-manager kan endre den rollen.
+1305	Det må være minst én administrator.
+1306	Endret rolle
+1307	Du er den eneste administratoren. Gi rollen til en annen før du sletter deg selv.
+1308	Kontoen har ikke passord.
+1309	Passordet stemmer ikke.
+1312	Bare administratoren kan rette en administrator.
+1313	Du kan ikke stenge din egen tilgang.
+1314	Bare administratoren kan stenge en administrator.
+1315	Ukjent status.
+1316	Du kan ikke endre din egen godkjenning.
+1317	Bare administratoren kan endre en administrators status.
+1318	Endret kontostatus
+1319	Bare scoreboard-admin kan vise tavlen offentlig.
+1321	Minuspoeng
+1322	Skjeve
+1323	Klubb
+1328	Bare administratoren kan bytte en administrators passord.
+1329	Brukeren har ikke passord. Opprett en ny bruker med e-post.
+1330	Passordet kunne ikke lagres.
+1331	Du kan ikke slette din egen konto her.
+1332	Slettet bruker
+1333	Bare den som administrerer innstillinger, kan gjøre det.
+1334	Endret innstillinger
+1335	Bunntekst og sosiale medier
+1336	Du har ikke rettigheter til å åpne scoreboardet.
+1337	Scoreboardet er for stort til å lagres.
+1338	Endret score
+1341	Bare scoreboard-admin kan lage en OBS-lenke.
+1342	Klubbkveld
+1343	Lenken er ugyldig.
+1344	Scoreboardet kunne ikke leses.
+1345	Skriv minst fornavnet ditt.
+1346	Feil PIN.
+1347	Registrerte seg selv
+1349	Spiller registrerte seg via lenke
+1350	Spiller oppdaterte profilen sin via lenke
+1351	Nettside: side lagret
+1352	Nettside: side slettet
+1353	Bildet kan maks være 2 MB.
+1354	Nettside: bilde lastet opp
+1357	Nettside: bilde slettet
+1358	Du må være logget inn med en ekte konto.
+1359	Kontoen din er ikke godkjent.
+1360	Du har ikke tilgang til å redigere nettsiden.
+1362	Det finnes allerede en side med den adressen.
+1363	Siden finnes ikke lenger.
+1364	Ukjent side.
+1365	Filen kunne ikke leses. Velg et bilde.
+1367	Bare JPG, PNG, WEBP og GIF er tillatt (SVG og andre filer avvises).
+1368	Ukjent bilde.
+1370	Tekstavsnitt
+1371	Bilde
+1374	Idretter (automatisk liste)
+1375	Regler / merker
+1376	Oppfordring med knapp
+1377	Spørsmål og svar
+1378	En side kan ha høyst {0} seksjoner.
+1379	En side kan ha høyst
+1380	Siden må ha en tittel.
+1381	Adressen kan bare inneholde a-z, 0-9 og bindestrek og kan ikke være en av appens egne adresser.
+1383	Scoreboardet for klubben, puben og storskjermen
+1384	BanditBoard Live holder styr på poeng, regler og turneringer i over 35 idretter — fra biljard og dart til ballspill og kampsport. Kjør kampen fra telefonen, og vis den på TV, i OBS og live på nettet.
+1385	Slik virker det
+1386	Fra oppsett til storskjerm på få minutter
+1387	Opprett en bruker
+1388	Nye kontoer kan se live, resultater og turneringer. En administrator gir tilgang til scoreboardet.
+1389	Velg idrett og regler
+1390	Velg idrett og variant, tilpass reglene, og start en kamp eller turnering.
+1391	Vis det på skjermen
+1392	Kjør tavlen fra telefonen, vis den på TV eller i OBS, og la publikum følge med live.
+1393	Funksjoner
+1394	Dette kan scoreboardet
+1395	Over 35 idretter
+1396	Fra pool, snooker og dart til fotball, tennis, kampsport og løp. Hver idrett har sitt eget regelsett og sin egen poengberegning.
+1397	Flere bord og baner
+1398	Hvert bord har sin egen kamp. Oversikten viser lag, runder, poeng og plassering.
+1399	TV og OBS-overlay
+1400	Storskjermvisning og overlay til OBS/Streamlabs: scorebar, hjørneboks eller full tavle i 1920×1080.
+1401	Klokke og fase
+1402	Klokke som teller opp eller ned, dato, klokkeslett og sted — vist på TV og i overlayen.
+1404	Register med spillere, lag og kaptein, import fra Excel eller CSV, rangering og historikk.
+1405	Turneringer og rangering
+1406	Liga, grupper og knockout med automatisk stilling og valgbar plassering ved poenglikhet.
+1407	Godkjente resultater
+1408	Resultater kan merkes som foreløpige til en turneringsleder har godkjent dem.
+1409	Samme konto overalt
+1410	Logg inn på telefonen og på TV-en. Tavlen lagres på kontoen og følger med.
+1411	Alt lagres
+1412	Kamphistorikk, poenghistorikk og turneringer, så dere kan fortsette der dere slapp.
+1413	Idretter
+1414	Idretter med egne regler
+1415	Regler i korte trekk
+1416	Reglene følger idretten — og dere
+1417	Hver idrett har et standard regelsett som tavlen regner etter: poeng, sett, legs, frames, tid eller plasseringer. Før kampen kan reglene tilpasses, og det kan velges varianter — f.eks. 11-, 7- eller 5-er-fotball eller knockout med ekstraomganger og straffer.
+1418	Offisiell
+1419	Verdien følger den nevnte offisielle regelkilden. Forbund oppdaterer reglene — kontroller alltid nyeste utgave.

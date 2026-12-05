@@ -1,0 +1,377 @@
+2561	Das Spiel hat {0} Perioden. Schalte „kann vorzeitig beendet werden“ ein, oder nutze „Spiel abbrechen“.
+2562	Das Spiel hat
+2563	Perioden. Schalte „kann vorzeitig beendet werden“ ein, oder nutze „Spiel abbrechen“.
+2564	Spieler (optional)
+2565	Gelbe Karte
+2566	An Trainer/Teamoffiziellen
+2567	Rote Karte
+2568	Verwarnung (gelb)
+2569	min Zeitstrafe
+2570	Zeitstrafe
+2571	Persönlich
+2572	Technisch
+2573	Unsportlich
+2574	Disqualifizierend
+2575	Raus
+2576	Rein
+2577	Nachspielzeit
+2578	Minuten
+2579	Elfmeterschießen
+2580	Erzielt
+2581	Satz {0} an {1} ({2}-{3}, Tiebreak {4}-{5})
+2582	, Tiebreak
+2583	Satz {0}{1}
+2584	· Tiebreak
+2585	Wähle, wer den Punkt gewonnen hat.
+2586	Das Spiel ist noch nicht entschieden.
+2587	Erster Aufschläger
+2588	Finale
+2589	Halbfinale
+2590	Viertelfinale
+2591	Runde mit {0} Spielen
+2592	Runde mit
+2593	Das Konto ist nicht aktiv.
+2594	Deine Rolle hat keine Berechtigung, um {0}.
+2595	Deine Rolle hat keine Berechtigung, um
+2596	Unbekannte Sportart.
+2598	Das Regelwerk existiert nicht, oder du hast keinen Zugang.
+2599	Sportregeln zu ändern
+2600	{0} – eigenes Regelwerk
+2601	– eigenes Regelwerk
+2602	Du kannst nur deine eigenen Regelwerke ändern.
+2603	Das Regelwerk gehört zu einer anderen Sportart.
+2604	Gespeicherte Regelwerke ({0})
+2605	Gespeicherte Regelwerke (
+2606	{0} · Version {1}{2}
+2607	· Version
+2608	· veröffentlicht
+2609	Du kannst nur deine eigenen Regelwerke archivieren.
+2610	Regelwerk archiviert
+2611	Standard{0} ({1})
+2612	Das Regelwerk hat keine gespeicherte Version.
+2613	Das Spiel existiert nicht.
+2614	Das Spiel ist nicht öffentlich.
+2615	Spiele anzulegen
+2616	{0} erfordert mindestens {1} Teilnehmer.
+2617	erfordert mindestens
+2618	wird zwischen zwei Teilnehmern/Teams gespielt.
+2619	Lochspiel erfordert genau zwei Spieler.
+2620	Spiel angelegt ({0})
+2621	Spiel angelegt (
+2622	Du hast keine Berechtigung, in diesem Spiel Ereignisse zu erfassen.
+2623	Das Spiel wartet darauf, dass die Teilnehmer in früheren Runden ermittelt werden.
+2624	Nur eine Turnierleitung/ein Schiedsrichter mit Berechtigung zur Ergebnisfreigabe kann diese Entscheidung treffen.
+2625	Entscheidung: {0}
+2626	Entscheidung:
+2627	Spielentscheidung ({0})
+2628	Spielentscheidung (
+2629	Spiel beendet
+2630	Ausstehend
+2631	Du hast keine Berechtigung, dieses Spiel zu bearbeiten.
+2632	Das Ereignis existiert nicht.
+2633	Das Ereignis ist bereits annulliert.
+2634	Gib an, warum das Ereignis annulliert wird.
+2635	Das Spiel ist beendet. Nur eine Turnierleitung kann das Ergebnis korrigieren.
+2636	Kann nicht annulliert werden: Ereignis #{0} baut darauf auf ({1}) Annulliere zuerst die späteren Ereignisse.
+2637	Kann nicht annulliert werden: Ereignis #
+2638	baut darauf auf (
+2639	) Annulliere zuerst die späteren Ereignisse.
+2640	Ereignis #{0} annulliert ({1})
+2641	Ereignis annulliert #
+2642	Stand korrigiert
+2643	Du hast keine Berechtigung, Ergebnisse freizugeben.
+2644	Nur beendete Spiele können freigegeben werden.
+2645	Ergebnis freigegeben
+2646	Nur der Besitzer kann den Ergebnisverlauf sehen.
+2647	Du hast keine Berechtigung, Spiele zu löschen.
+2648	Das Spiel gehört zu einem Turnier. Lösche stattdessen das Turnier.
+2649	Spiel gelöscht
+2650	Turniere anzulegen
+2651	{0} unterstützt dieses Turnierformat nicht.
+2652	unterstützt dieses Turnierformat nicht.
+2653	Ein Turnier erfordert mindestens zwei Teilnehmer.
+2654	{0} – Lauf 1
+2655	– Lauf 1
+2656	Lauf 1
+2657	Wettbewerb
+2658	Gruppe {0}
+2659	Gruppe
+2660	Turnier angelegt ({0})
+2661	Turnier angelegt (
+2662	{0} · {1} · {2} Teilnehmer · {3} Spiele · {4}
+2663	Teilnehmer ·
+2664	Spiele ·
+2665	Das Turnier existiert nicht.
+2666	Das Turnier ist nicht öffentlich.
+2667	Du kannst nur deine eigenen Turniere ändern.
+2668	Läufe werden nur in Feldwettbewerben genutzt.
+2669	{0} – Lauf {1}
+2670	– Lauf
+2671	Lauf {0}
+2672	Lauf
+2673	Turniere zu löschen
+2674	Du kannst nur deine eigenen Turniere löschen.
+2675	Turnier archiviert
+2676	Grundeinstellungen
+2677	Spielformat
+2678	Punktesystem
+2679	Regeln und Strafen
+2680	Zeit und Spielverlauf
+2681	Teilnehmer und Teams
+2682	Ergebnisberechnung
+2683	Turnierformat
+2684	Live-Scoreboard
+2685	OBS-Overlay
+2686	Erweiterte Einstellungen
+2687	Technische Hilfe
+2688	Benutzer/Konto
+2689	Ergebnis/Punkte
+2690	LIVE-Scoreboard
+2691	Mobile App
+2692	Vorschlag
+2693	Fehlerbericht
+2694	Zusammenarbeit
+2695	Sonstiges
+2696	Neu
+2697	In Bearbeitung
+2698	Wartet auf Benutzer
+2699	Gelöst
+2700	Geschlossen
+2704	Zu viele Anfragen. Versuche es in einer Stunde erneut.
+2705	Der Anhang muss ein Bild (JPG, PNG, WEBP) oder ein PDF unter 600 KB sein.
+2706	Die Nachricht konnte nicht gesendet werden.
+2707	Fülle Name, E-Mail, Betreff und eine Nachricht mit mindestens 8 Zeichen aus.
+2708	Wähle eine Kategorie.
+2710	Supportfall angelegt
+2712	Nur der Support kann alle Fälle sehen.
+2715	Nur der Support kann Mitarbeiter sehen.
+2716	Die Fallnummer existiert nicht.
+2717	Du kannst diesen Fall nicht sehen.
+2719	Schreibe eine Antwort.
+2720	Du kannst auf diesen Fall nicht antworten.
+2721	Nur der Support kann interne Notizen schreiben.
+2722	Nur der Support kann den Fall aktualisieren.
+2723	Der Mitarbeiter wurde nicht gefunden.
+2724	Supportfall zugewiesen
+2725	Melde dich an.
+2726	Nur wer das Scoreboard verwaltet, kann das Turnier bearbeiten.
+2727	Du darfst keine Turnierdaten löschen.
+2728	Gib deinen Namen ein.
+2729	Gib den Namen ein.
+2730	Gib an, wie das Spiel hieß.
+2731	Gib eine gültige E-Mail ein.
+2732	Gib den Namen der Kneipe oder des Vereins ein.
+2733	„{0}“ sieht nicht wie ein Link aus. Schreibe z. B. facebook.com/eureseite
+2734	“ sieht nicht wie ein Link aus. Schreibe z. B. facebook.com/eureseite
+2735	Der Benutzer fehlt.
+2736	Nur ein Administrator kann das Protokoll sehen.
+2737	Gib dein Passwort ein.
+2738	Benutzer oder Rolle fehlt.
+2739	Die E-Mail-Adresse sieht falsch aus.
+2740	Live-Scoreboard für Billard, Darts und über 35 Sportarten. Steuere Vereinsabend, Turnier und Großbild von einem Konto.
+2741	Admin konnte nicht geöffnet werden.
+2742	Nur Administrator
+2743	Nur ein Administrator kann diese Seite nutzen.
+2744	Zurück zum Konto
+2745	Der Benutzer konnte nicht angelegt werden.
+2746	Das Passwort wurde kopiert.
+2747	Markiere das Passwort und kopiere es selbst.
+2748	Kneipen und Vereine
+2749	Suche einen Benutzer und wähle die Rolle. Gäste können das Scoreboard nicht öffnen.
+2750	Du kannst das, wozu deine Rolle Zugang gibt.
+2751	Neuer Benutzer
+2752	Kneipe, Verein oder Ort
+2753	Eckkneipe
+2754	Ansprechpartner
+2755	E-Mail
+2757	Telefon
+2758	Adresse
+2759	PLZ
+2760	Ort
+2761	Notiz
+2762	Für Vereinsabend verliehen, wird Freitag abgeholt…
+2763	Passwort — lass das Feld leer, dann wird es automatisch erzeugt
+2765	Wird angelegt…
+2766	Benutzer und Passwort anlegen
+2767	kann sich anmelden mit
+2768	Passwort kopieren
+2769	Ausblenden
+2770	Benutzer
+2771	Suchen
+2772	Name oder E-Mail, z. B. bro
+2773	Noch keine Adresse
+2774	· GESPERRT
+2775	{0} ist jetzt {1}.
+2776	ist jetzt
+2777	Das bist du
+2778	ist freigegeben.
+2779	Freigeben
+2780	ist abgelehnt.
+2781	Ablehnen
+2782	Schließen
+2783	Bearbeiten
+2784	Neues Passwort für {0}: {1}
+2785	Neues Passwort für
+2786	Neues Passwort
+2787	Zugang sperren
+2788	Zugang öffnen
+2789	{0} löschen? Deren Tafel wird ebenfalls gelöscht.
+2790	Löschen
+2791	? Deren Tafel wird ebenfalls gelöscht.
+2792	Die Angaben wurden gespeichert.
+2793	Keine Benutzer passen zur Suche.
+2794	Protokoll
+2795	Noch keine Aktionen.
+2796	Die Fußzeile wurde aktualisiert.
+2797	Füge Links zu euren Seiten ein – https:// wird automatisch ergänzt. Die Symbole werden immer unten angezeigt — sie werden anklickbar, sobald ein Link eingetragen ist.
+2798	Telefon in der Fußzeile
+2799	E-Mail in der Fußzeile
+2800	Fußzeile speichern
+2801	Name
+2802	Wird gespeichert…
+2803	Änderungen speichern
+2804	DATABASE_URL fehlt auf der Live-Seite. In Vercel muss die Variable DATABASE_URL heißen, für Production gelten und mit postgresql:// beginnen. Speichern und beim neuesten Deployment Redeploy drücken.
+2805	Speichern fehlgeschlagen.
+2806	Der Spieler-Link ist ungültig.
+2807	Der OBS-Link ist ungültig.
+2808	Ungültiger Inhalt.
+2809	Nicht gefunden
+2810	Live und Turnier
+2811	Sieh Spiele, Turnierplan, Rangliste und Verlauf. Dasselbe wie auf der Website, gebündelt auf dem Handy.
+2812	Dasselbe Konto
+2813	Einmal anmelden. Tafel, Spieler und Einstellungen sind auf Handy, TV und Computer dabei.
+2814	Scoreboard und Fernbedienung
+2815	Hast du Zugang zur Tafel, kannst du das Spiel vom Handy aus steuern, während das Großbild das Ergebnis zeigt.
+2816	Spieler
+2817	Finde dich selbst, melde dich über den Link des Vereins an und sieh deine Platzierung. Ein Gast sieht das Öffentliche, kann aber die Tafel nicht steuern.
+2818	Schreibe BanditBoard Live direkt aus der App und verfolge die Antwort auf deinen Fall.
+2820	Die neueste Version wurde geladen. Schließe die App ganz und öffne sie erneut.
+2821	BanditBoard Live auf dem Handy
+2822	Die App ist BanditBoard Live auf dem Startbildschirm. Sie nutzt dasselbe Konto und dieselbe Tafel wie die Website. Google Play und der App Store kommen später. Bis dahin bekommst du die App hier.
+2823	Die App ist installiert
+2824	App herunterladen
+2825	Wird geladen…
+2826	App aktualisieren
+2827	Das kann die App
+2828	So bekommst du die App
+2829	Öffne banditboardlive.com in Safari.
+2830	Tippe auf die Teilen-Taste.
+2831	Wähle Zum Home-Bildschirm.
+2832	Tippe auf Hinzufügen. Das Symbol heißt BanditBoard.
+2833	Android
+2834	Öffne banditboardlive.com in Chrome.
+2835	Tippe hier auf App herunterladen, wenn die Taste angezeigt wird.
+2836	Sonst öffne das Menü und wähle App installieren oder Zum Startbildschirm hinzufügen.
+2837	App aktualisieren lädt die neueste Version von der Website. Sieht etwas noch alt aus, schließe die App ganz und öffne sie erneut über das Symbol.
+2838	Auf dem Handy kannst du
+2839	die App holen
+2840	und BanditBoard Live auf den Startbildschirm legen.
+2841	BanditBoard Live installieren
+2842	Scoreboard öffnen
+2843	Turnier ansehen
+2844	Live ansehen
+2845	Demo-Scoreboard mit einem fiktiven Spiel
+2846	Live · Demo
+2847	Heim
+2848	Gast
+2849	TV und OBS
+2850	im Netz
+2851	Illustration — Spiel und Ergebnis sind fiktiv.
+2852	Website bearbeiten · BanditBoard Live
+2853	Überschrift
+2854	Wird geladen…
+2855	Zugang wird geprüft…
+2856	Kein Zugang
+2857	Nur Administratoren mit Berechtigung für die Website-Inhalte können Seiten bearbeiten.
+2858	Etwas ist schiefgelaufen.
+2859	Die Seite wurde veröffentlicht.
+2860	Die Änderungen wurden gespeichert.
+2861	Die Seite „{0}“ löschen? Das kann nicht rückgängig gemacht werden.
+2862	Die Seite „
+2863	“ löschen? Das kann nicht rückgängig gemacht werden.
+2864	Die Seite wurde gelöscht.
+2865	Die Menüreihenfolge wurde gespeichert.
+2866	Verwaltung
+2867	Lege Seiten an, baue sie aus Abschnitten auf, lade Bilder hoch und wähle, was im Menü erscheint. Die Seite mit der Adresse
+2868	wird als zusätzliche Abschnitte auf der Startseite angezeigt.
+2869	Bilder (
+2870	Neue Seite
+2871	Die Startseite ist mit dem Standardinhalt geladen. Bearbeite ihn und drücke Veröffentlichen.
+2872	Startseite bearbeiten
+2873	Alle Seiten
+2874	Noch keine Seiten.
+2875	Veröffentlicht
+2876	Entwurf
+2877	Reihenfolge im Menü
+2878	(Entwurf)
+2879	{0} nach oben
+2880	Verschieben
+2881	{0} nach unten
+2882	Wähle eine Seite oder lege eine neue an.
+2883	Titel
+2884	Erscheint unter {0}. Nur a-z, 0-9 und Bindestriche.
+2885	Erscheint unter
+2886	Kurzbeschreibung (für Suchmaschinen)
+2887	Im Menü zeigen
+2888	Status:
+2889	Entwurf (nur hier sichtbar)
+2890	Abschnitt nach oben
+2891	Abschnitt nach unten
+2892	Abschnitt entfernen
+2893	Abschnittstyp
+2894	Abschnitt hinzufügen
+2895	Speichern
+2896	Änderungen
+2897	Zum Entwurf machen
+2898	Veröffentlichen
+2899	Seite ansehen
+2900	Seite löschen
+2901	Lade zuerst Bilder im Tab Bilder hoch.
+2902	Kein Bild
+2903	Kleine Überschrift
+2904	Text
+2905	Button-Text
+2906	Button-Link
+2907	Login-Buttons (Registrieren / Scoreboard öffnen) und das Scoreboard-Beispiel zeigen, wenn kein Bild gewählt ist
+2908	Überschrift (optional)
+2909	Alternativtext
+2910	Bildunterschrift (optional)
+2911	Punkt entfernen
+2912	Punkt hinzufügen
+2913	Die Liste der Sportarten wird automatisch aus dem Sportkatalog der App geladen.
+2914	Plakette, z. B. Offiziell
+2915	Erklärung
+2916	Frage entfernen
+2917	Frage hinzufügen
+2918	Einleitung (optional)
+2919	Wähle ein JPG-, PNG-, WEBP- oder GIF-Bild.
+2920	Die Datei konnte nicht gelesen werden.
+2921	Das Bild wurde hochgeladen.
+2922	Beschreibung des Bildes (Alternativtext)
+2923	Bild hochladen
+2924	JPG, PNG, WEBP oder GIF, höchstens 2 MB. Die Bilder werden in der Datenbank gespeichert und können in den Abschnitten gewählt werden.
+2925	Noch keine Bilder.
+2926	{0} löschen
+2927	„{0}“ löschen? Abschnitte, die das Bild nutzen, zeigen es nicht mehr.
+2928	„
+2929	“ löschen? Abschnitte, die das Bild nutzen, zeigen es nicht mehr.
+2930	Das Bild wurde gelöscht.
+2931	Spiel wird geladen …
+2933	Gib eine Begründung für die Korrektur ein.
+2934	← Das Turnier
+2935	← Kontrollzentrum
+2936	Freigegebenes Ergebnis
+2937	Vorläufiges Ergebnis
+2938	Privat
+2939	Live-Tafel ↗
+2940	OBS-Link kopieren
+2941	Du kannst das Spiel verfolgen, aber keine Ereignisse erfassen.
+2942	Das Ergebnis ist vorläufig. Gib es frei, wenn es geprüft ist – dann zählt es als endgültig in der Tabelle.
+2943	Ergebnis freigeben
+2944	Ergebnisverlauf zeigen
+2945	Das Spiel endgültig löschen?
+2946	Spiel löschen
+2947	Noch keine Änderungen.
+2948	Ereignis annullieren
+2949	Das Ereignis wird nicht gelöscht – es wird als annulliert markiert, und das Ergebnis wird neu berechnet. Die Korrektur wird mit deinem Namen protokolliert.
+2950	Begründung

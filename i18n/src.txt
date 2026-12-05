@@ -1,0 +1,3346 @@
+City Café
+Global Transport
+Dansk Sportsudstyr
+Pro-Kø
+Stream Services
+Ledigt
+Borde
+Ingen kamp
++ Bord
+Hvert bord har sin egen kamp, aktiv spiller, runde og sit eget TV og OBS-overlay. Brug linkene i OBS som browserkilde (1920×1080).
+Åbn "Alle borde" på TV
+Fuld adresse:
+osv. · Oversigt over alle borde:
++ Tilføj bord
+Reserveret:
+Bordet er ledigt
+Dart · leg
+Billard –
+· runde
+● tur
+Kunne ikke gemme. Lageret er fuldt – fjern nogle fotos.
+Denne enhed kan kun vise tavlen – brug en remote-kode for at styre
+Ukendt
+Kaptajn
+Mangler
+Medier
+Til kontoen
+Scorekeeper
+Offline
+Henter sportsgrene…
+Sportsgrenene kunne ikke hentes. Se dem under
+Ingen spillere endnu
+Opret spillere i kartoteket, eller hent seks demo-spillere og prøv en kamp med det samme.
+Hent demo-spillere
+Åbn kartotek
+Vælg spillere
+Tryk i den rækkefølge, de skal støde
+Makker-spil – to spillere pr. side
+Spilleregler
+Billard
+Skomager · Kegle · Pointtavle
+Dart
+501 · double-out
+Rækkefølge
+Flere sportsgrene
+Fodbold, tennis, kampsport, løb og mere
+Billard og dart køres her på tavlen. De andre sportsgrene har hver deres regelsæt og pointberegning i BanditBoards kampmotor – vælg en sport for at oprette kampen med sporten valgt. Jeres spil her på tavlen bliver gemt.
+Eller vælg hold
+Spiltype
+Kegle billard
+Pointtavle
+Intet
+Udspil – hold/spillere låses ved målet, resten spiller videre
+Retning
+Afslut kun med væltede kegler (DDBU-regel)
+Udspil – spillere låses, når de når grænsen, og resten spiller videre, til én er tilbage
+Tæl ned
+Tæl op
+Frie point med knapperne fra pointmotoren. Vælg hold/spiller og tryk – scoren opdateres med det samme.
+Kegle 2 · rødt 4 · lige mange serier til begge
+Kegle 2 · konge alene 6 · rødt/blegt 4 · hvid i hul 2 · alle kegler 16
+Flyt op
+Flyt ned
+Vælg mindst to spillere til venstre.
+Sidste hold igen:
+🔒 Nr.
+Sidst
+Lås op
+Lås
+Valgt
+Din tur
+DIN TUR
+Start:
+Skæve:
+Ingen stød endnu
+🔒 Færdig
+Kampen er slut
+· spiller
+⏸ PAUSE
+Seneste point
+Stødets point
+· mål
+Bordet er reserveret af
+og derefter
+Skæver
+Kegle
+Konge alene
+Rødt / blegt
+Hvid i hul
+Alle kegler
+Rødt
+Skjul stødknapper
+Stød
+Skjul historik
+Nulstil
+Regler
+Pointhistorik er slået fra under Tilpas.
+Faste tal
+Skriv tal
+Serie slut
+Næste
+Indtastningsfelt
+Tal 1–9
+Slet ciffer
+Plus
+Minus
+Enter
+Fortryd slag
+Fejl point
+Rød i hul
+Fejl 6 + point
+minuspoint ·
+får pointene
+Læg til serien
+Læg tallet til stødet
+Enter ↵
+1fr 2fr
+1fr 1.35fr
+2 + point
+6 + point
+Alle taster er skjult. Slå dem til igen herunder under Tilpas.
+Visning
+Vælg hvad der vises i hvert modul
+⚙ Tilpas
+Træk panelerne rundt
+Reserver
+Storskærm-vindue
+Broadcast (OBS)
+Tving sync
+Afslut
+Klassisk
+Moderne
+legs ·
+Indgang
+Sænk grænsen med 5
+Skriv ny grænse
+Grænse
+Hæv grænsen med 5
+Ned fra
+Op til
+Udspil ·
+Afslut med kegler
+✎ Ret tal
+↺ Nulstil tavle
+▶ Fortsæt
+⏸ Pause
+⏸ Kampen er sat på pause – pointindtastning er låst.
+Ny kamp, samme spillere
+Til opsætning
+Uafgjort – begge nåede målet
+blev sidst
+Giv bordet til
+Knapper
+Tur
+Tastatur
+Flyt paneler
+Hold et panel og træk det til toppen, venstre, højre eller bunden.
+Færdig
+Ingen spillere matcher “
+Opret hold
+Kartoteket er tomt
+Opret klubbens spillere med navn, klub, sponsor og foto – eller lad dem oprette sig selv ved at scanne QR-koden.
+Opret spiller
+📥 Importér fra fil
+QR til spillerne
+Søg navn, klub eller sponsor
+📥 Importér spillere
+QR til tilmelding
+Aktuel turnering
+Navn – vises på TV og i ranglisten
+Tilmeldte (
+Tilmeld manuelt
+🏆 Turneringsoversigt
+Kampprogram, borde 1–10, runder (ottendedels- til finale), timer og live stilling med skæve, score, point og placering.
+Åbn turneringsoversigten
+Vis på storskærm
+Ingen endnu. Spillerne tilmelder sig ved at scanne QR-koden, eller tryk på dem herunder.
+Alle spillere er tilmeldt.
+Udseende
+Farvetema
+Lys/mørk
+Tavle-font
+Sted
+Livestream (OBS / Streamlabs)
+Titel i midten
+Undertitel
+Sponsorer – én pr. linje, højst seks
+Åbn overlay
+Åbn med grøn baggrund
+Åbn storskærm
+Overlay-link til browserkilde:
+Storskærm-link:
+Visning pr. modul
+Slå elementer til og fra i Klassisk, 2-spiller, Moderne og TV. Findes også som ⚙ Tilpas på Spil-fanen.
+Brugere og adgang
+Hvem sidder ved computeren – bruges i handlingsloggen
+Fx Martin
+Admin-PIN – tom betyder ingen lås
+Med en PIN kan en scorekeeper kun registrere point og skæver. Spillere, hold, grænser, sletning og indstillinger kræver PIN.
+Netværk og live
+QR til TV-visning
+Data
+Alt gemmes lokalt i denne browser
+Slet alle data
+Arena Live
+Navy
+Ocean
+Ember
+Neon
+Mørk
+Lys
+Linkene herunder virker kun på denne enhed. Andre enheder (TV, tablets, telefoner, OBS på en anden pc) skal bruge adresserne fra BanditBoard Live-serveren – start den med BanditBoard-Live.zip.
+Forbundet til BanditBoard Live-serveren – alle enheder opdateres live.
+Brug den første adresse på telefoner, tablets og TV. Virker den ikke, så prøv de andre, eller åbn adressen +
+for at tjekke forbindelsen.
+Live data (JSON) til OBS og andre systemer:
+Computeren er ikke på et netværk – andre enheder kan ikke forbinde.
+🌐 Online-version (statisk hosting, fx Cloudflare Pages)
+Alt gemmes i denne browser. TV og OBS-overlay virker i andre faner/vinduer i
+browser. Remote fra telefon, OBS på en anden computer og mediemappen kræver den lokale BanditBoard Live-server (se README). Tip: i OBS kan du bruge
+Vinduesoptagelse
+af et browser-vindue med
+Kører lokalt i denne browser
+– forbindelsen til serveren er tabt
+og på serveren
+Skriv sponsorerne ovenfor – så kan du give hver af dem et logo.
+Vis navn ved siden af logo i båndet
+Tip: læg også en fil med præcis samme navn (fx
+, så bliver den fundet automatisk.
+Intet logo
+Uploadet
+Fra mediemappen
+Skift logo
+Upload logo
+Indledende runde
+Ottendedelsfinale
+Næste kamp
+(slettet hold)
+Ingen hold endnu – opret hold under Kartotek → Hold, eller importér spillere med en holdkolonne.
+Klar
+Kører
+Tiden er udløbet
+Fortsatte timer
+Startede timer
+Satte timer på pause
+Nulstillede timer
+Justerede timer
+min →
+Forstår ikke tiden – skriv fx 10, 10:00, 1:30:00 eller 90 min
+Satte timer
+Timeren er sat til
+Sæt timer
+Skriv fx
+(minutter),
+90 min
+1 time og 30 minutter
+Tekst under uret
+Fx Næste kamp, Pause, Kampstart
+1 time
+1 t 30 min
+btn sm
+Nulstil går til
+Timer
+Timer – indstil under Indstillinger
+⏱ Timer
+søndag
+lørdag
+🕐 Start
+⏱ Timer, dato, tid og sted
+Én central timer: admin, remote, TV og OBS viser præcis den samme tid. Dato, starttid og sted gemmes med turneringen.
+Fx Sanderum Pubben, Odense
+Dato
+Datoformat
+Starttid
+Klokkeslæt viser
+Tekst ved timeren
+Fx Næste kamp
+Vis på OBS og TV
+Timeren som data til andre programmer:
+28. september 2026
+mandag 28. september
+Aktuelt klokkeslæt
+Turneringens starttid
+Klokkeslæt
+Turneringsnavn
+Intet valgt – slå mindst én ting til.
+[data-now]
+[data-clock]
+[data-tmbox],.tmclock,.tmclockc,.ovclock,.rclock
+[data-tmst]
+Timeren er udløbet
+En kamp i gang skal have et bord
+er optaget af en anden kamp
+Flyttede kamp
+intet bord
+Vælg et bord til kampen først
+Kampen mangler mindst to hold med spillere
+{0} er optaget – afslut kampen der, eller flyt kampen til et andet bord
+er optaget – afslut kampen der, eller flyt kampen til et andet bord
+Startede turneringskamp
+Kampen er startet på {0}
+Kampen er startet på
+Kampen er ikke i gang
+Der skal være mindst to hold uden kamp i runden
+Lavede kampprogram
+{0}: {1} kampe
+står over
+kampe lavet i
+– {0} står over
+Intet bord endnu
+Live på
+Afsluttet
+(indtastet)
+Planlagt
+(vælg 2–4
+– kan ikke ændres mens kampen er i gang
+Opret hold først under Kartotek → Hold.
+Vælg 2–4 hold
+Oprettede kamp
+Kampen er oprettet
+Rettede kamp
+Ret resultat
+– til kampe, der ikke er spillet på tavlen (fx skrevet på papir).
+Automatisk (højeste score)
+Lav kampprogram
+hold har endnu ingen kamp i runden. Kampene fordeles på de ledige borde. Er der flere kampe end borde, kommer de i kø på bordene.
+Hold pr. bord
+2 hold (1 mod 1)
+3 hold
+4 hold
+Som holdlisten (alfabetisk)
+Tilfældig lodtrækning
+Efter placering (1 mod 2, 3 mod 4 …)
+Første bord
+Placering –
+Automatisk placering:
+Låst placering
+Intet bord
+Venter på bord
+Ingen kampe i runden endnu.
+Turneringsregler
+Antal borde
+Nederlag
+Placering efter
+Sortér hold
+Statistik
+Spil ved start
+Runder – én pr. linje
+beregnes automatisk – tryk på et holdnavn for at låse den manuelt.
+Point, derefter score
+Score, derefter point
+Efter navn
+Efter placering
+Hele turneringen
+Kun valgt runde
+Turneringsoversigt
+Åbn på storskærm
+OBS-link / QR
+Vist bord (aktiv kamp)
+Kampe i
+⚡ Lav kampprogram
++ Ny kamp
+Tryk
+, tryk i et tomt felt i oversigten, eller lad systemet lave kampprogrammet.
+Bord:
+Runde:
+Spillere pr. hold:
+Hold pr. bord:
+🏆 Turnering
+Ingen kampe i runden.
+Fælles
+Klassisk bånd
+Grøn filt (billard)
+Arena (stadion)
+Kobber (dart)
+Grøn filt (dart)
+Championship – stor skærm
+Neon Arena – stor skærm
+Bånd
+Kun logoer
+Rullende
+Galleri (filt)
+Baggrund top
+Baggrund midt
+Baggrund bund
+Kant / accent
+Lys accent (aktiv)
+Score top
+Score bund
+Navne
+Undertekst
+Bånd top
+Bånd bund
+Bånd tekst
+Kobber Classic
+Grøn filt
+Arena – blå stadion
+Bandit Neon
+Dart – rød/sort
+Minimal mørk
+Dart – Kobber
+Dart – Grøn filt
+Dart – Championship
+Dart – Neon Arena
+Indbygget
+Egen
+Standard (sponsorlisten)
+Sponsorgalleri (filt)
+Sponsor galleri
+Tak til vores sponsorer
+background:linear-gradient(160deg,{0},{1} 55%,{2})
+background:linear-gradient(160deg,
+box-shadow:0 0 0 .16em {0},0 0 1.6em .2em {1}
+box-shadow:0 0 0 .16em
+,0 0 1.6em .2em
+,0 0 .9em
+,0 0 1.6em
+background:linear-gradient(180deg,
+tpl-felt tpl-feltdart
+Rasmus Hansen
+Aarhus Dart Klub
+Katrine Sørensen
+Københavns Dart Club
+Aarhus Billard Klub
+Københavns Pool Club
+Mappe
+Uden navn
+🎨 Scoreboard-design & sponsorboard
+Vælg udseende og sponsorer for hver sportsgren. Når der spilles dart, bruges dart-valget automatisk – ellers billard.
+Vises nu på OBS/TV
+Scoreboard –
++ Nyt design
+Sponsorboard –
++ Nyt sponsorboard
+⤓ Eksportér alle egne
+Vis sponsorboard alene
+Flere designs: læg
+-filer i
+(sponsorboards i
+…/sponsorboards
+) – de dukker op her automatisk. Sponsorboard alene til OBS: adressen +
+Automatisk (efter spillet)
+Gem som fil
+✓ Valgt
+Fx Klubfarver
+Skabelon
+Gem design
+Rediger design
+Nyt design
+Skabelonerne "Grøn filt" og "Arena" har faste farver. Vælg "Klassisk bånd" for at bestemme farverne selv.
+Fx Dart-sponsorer
+Sponsorer – én pr. linje (logo findes automatisk ud fra navnet)
+Gem sponsorboard
+Rediger sponsorboard
+Nyt sponsorboard
+Tekst i båndet
+Filen er ikke gyldig JSON
+Fandt ingen designs eller sponsorboards i filen
+Importerede designs
+{0} design, {1} sponsorboards
+design,
+Importeret: {0} design · {1} sponsorboards
+Importeret:
+design ·
+url("{0}")
+url("
+Bogey – kan ikke lukkes
+Kaster
+Leg {0}{1}
+· først til {0}{1}
+Leg:
+Snit:
+Sæt:
+Næste kamp starter snart
+– din tur
+· låst nr.
+Låst · nr.
+Står for tur
+· Sæt
+er ledigt
+– reserveret af
+Dobbelttryk for fuld skærm
+Vælg spillere til mindst to sider
+Vælg mindst to spillere
+Højst 10 sider i én kamp
+Startede kamp
+kegle, mål
+, mål
+, udspil
+Intet at fortryde
+Fortrød sidste handling
+Sidste slag er fortrudt
+{0} er låst som nr. {1}{2}
+er låst som nr.
+– de næste spiller videre
+er låst op
+Grænsen kan kun ændres, når der tælles op
+Ændrede grænse fra
+Grænsen er nu
+Blev der væltet kegler i stødet?
+Skomar kan kun afsluttes med et stød, der vælter kegler. Uden kegler tæller stødet ikke, og turen går videre.
+Nej
+Ja, kegler væltet
+Ingen kegler
+Stødet tæller ikke – spillet skal afsluttes med kegler
+Registrerede
+Fejlstød uden skæve
+{0} −{1} skæve · +{2} til {3}
+skæve · +
+alle andre
+Fejl uden skæve
+Registrerede serie på
+{0} har nået målet – resten får deres sidste serie (nyt udlæg)
+har nået målet – resten får deres sidste serie (nyt udlæg)
+Dart 501 – kort fortalt
+Man skal ramme præcis 0, og sidste pil skal være en double eller bull.
+Bust
+– visiten annulleres, og det sidste noterede pointtal gælder – hvis man går under 0, lander på 1 eller rammer 0 uden double.
+Bogey-tal (169, 168, 166, 165, 163, 162, 159) kan ikke lukkes på 3 pile. Den mindst mulige leg er 9 pile – en nine-darter.
+Pointtavle – sådan virker den
+Vælg hold eller spiller øverst (eller tryk på kortet), og tryk på en pointknap. Scoren ændres med det samme på alle skærme.
+Blå knapper lægger til, røde trækker fra.
+✕ Fortryd seneste point
+tager den sidste registrering tilbage – den står stadig i historikken, så intet forsvinder.
+Er der sat et mål, låses holdet når det nås (udspil), ellers afsluttes kampen. Knapperne kan tilpasses under Indstillinger → Pointmotor.
+Kegle billard – kort fortalt
+Kegle tæller 2 point, rødt (rød rammer begge hvide) 4 point. Serien fortsætter, indtil der laves fejl eller distancen er nået – tryk
+Begge spillere får lige mange serier. Når den, der lagde ud, når målet, får modstanderen sin sidste serie med nyt udlæg. Når begge målet, er kampen uafgjort.
+Tre gange rødt i træk uden kegler er fejl – appen advarer, når du trykker Rødt for tredje gang.
+Skomar – kort fortalt
+Ét stød pr. tur. Kegle 2, konge alene 6, rødt/blegt 4, hvid i hul 2, alle kegler i ét gennemløb 16.
+Ved fejlstød går pointene til modstanderen som skæve.
+Fejl + point
+: rød vælter kegler efter hvid og bande, eller nakket ind.
+: 2 skæve + point.
+: alle andre fejl, fx rød i kegler før hvid, direkte i kegler, ingen bande, touche.
+Spillet kan kun afsluttes ved at vælte kegler, eller når modspilleren laver de nødvendige skæve. Der er ikke efterstød. I parskomar skiftes makkerne automatisk.
+Uddrag af DDBU's regler via billard.dk.
+Vinduet blev blokeret. Kopiér linket under Indstillinger.
+Gem spiller
+Rediger spiller
+Fornavn
+Efternavn
+Sponsor
+PIN (4 cifre, valgfri)
+Slet spiller
+Skriv mindst et fornavn
+PIN skal være 4 cifre
+Oprettede spiller
+Ændrede spiller
+Spiller oprettet
+Spiller gemt
+Rasmus
+Hansen
+Katrine
+Sørensen
+Mads
+Juul
+Cafe Hjørnet
+Henrik
+Olsen
+BK Vesterbro
+Lise
+Toft
+Smart BK
+Bo
+Kragh
+Tilføjede demo-spillere
+6 spillere
+Seks demo-spillere tilføjet
+Ingen kampe at eksportere
+Turnering / event
+Spillere / hold
+Reserver bordet
+Op til to reservationer. Den første får bordet, når kampen er slut – det vises også på storskærmen.
+Ingen reservationer
+Tastatur, Næste og skæve
+Stødknapper (kegle, konge, rødt, hul)
+Pointhistorik og bundknapper
+✎ Ret tal manuelt
+Linjerne i pointhistorikken
+Aktiv spiller-panel
+Seneste stød på kortene
+Vis
+Slår du pointknapperne fra, fylder tavlen hele skærmen – point kan stadig gives fra remote. Hvilke pointknapper der findes (fx +2 … +16), vælges under Indstillinger → Pointmotor.
+Taster på tastaturet
+Hver tast kan slås fra. Vil du kun have Fortryd slag og Næste, så fjern fluebenet ved resten.
+Tilpas visning
+Vælg hvad der skal vises i hvert modul. Ændringer gemmes med det samme.
+Slå alt til
+Skriv
+for at lægge til,
+for at trække fra – eller et tal uden fortegn (fx
+) for at sætte scoren direkte. Tryk Enter for at udføre.
+Udfør
+· 🔒 låst
+[data-edit]
+Forstår ikke tallet – skriv fx +5, 5- eller 40
+Rettede tal manuelt
+har nu
+Tallene er rettet
+Nulstillede tavlen
+Tavlen er nulstillet
+Minuspoint / skæve – hvem lavede dem?
+Skriv minuspoint, fx -6
+Manuelt minuspoint
+og tryk Enter: den valgte spiller får 6 skæve (egne point ændres ikke), og modstanderne får 6 point
+(trækkes fra deres rest)
+skæve
+(manuelt)
+fra skæve
+Manuelt minuspoint: {0} −{1}
+Manuelt minuspoint:
+Skæve: {0} lavede {1}
+point til
+{0}: {1} skæve · +{2} til {3}
+Skriv et minus-tal, fx -6
+Ugyldigt input – skriv et helt tal med minus foran, fx -6
+0 point registreres ikke
+Feltet er kun til minuspoint – skriv fx -
+Tallet er for stort
+Fortrudt
+Skæve fortrudt
+Fortrød skæve
+Tryk for logo
+Holdnavn
+Fx Team Sanderum
+Spillere på holdet
+Gem hold
+Rediger hold
+Opret spillere først.
+Slet hold
+Giv holdet et navn
+Et hold skal have 2–8 spillere
+Oprettede hold
+Ændrede hold
+Hold oprettet
+Hold gemt
+Ingen hold endnu. Opret fx Team Sanderum eller Team Ebeltoft og vælg spillere og kaptajn.
+sejre i
+· Kaptajn
+Slettet hold
+Uden klub
+Sejr %
+Skæve-saldo
+Sæson
+All-time
+Alle spil
+Skomar
+Klubber
+Turnering:
+Ingen afsluttede kampe i den periode endnu.
+Viser de nyeste 400 af
+Ingen handlinger fundet.
+Dato/tid
+Handling
+Objekt
+Operatør-adgang
+Kun visning
+Denne enhed kan styre point, spiller og tur. Spillere, hold og indstillinger ændres på hovedcomputeren eller med en admin-kode.
+Denne enhed kan kun vise tavlen. Brug en remote-kode for at styre.
+Admin-PIN
+Skriv admin-PIN for at ændre spillere, hold, grænser og indstillinger.
+Linket peger på BanditBoard Live. Spilleren behøver ikke være på klubbens eget netværk.
+Telefoner kan kun gemme ændringer hos klubben, når BanditBoard Live kører via serveren på klubbens netværk (se README).
+QR kunne ikke indlæses – brug linket herunder
+Ingen spillere fundet.
+Forbundet til BanditBoard Live. Det du gemmer, kommer med på klubbens tavle.
+Ændringer gemmes kun på denne telefon.
+Forbindelsen til klubbens BanditBoard Live er tabt.
+Ikke forbundet til klubbens BanditBoard Live.
+Find dig selv
+Opret mig som ny spiller
+Spilleren findes ikke
+Hej
+Skriv din PIN-kode for at redigere din profil.
+Tryk for at tage eller vælge billede
+Tilmeld mig
+Opret dig
+Min profil
+Ikke dig? Find dig selv
+Skriv mindst dit fornavn
+Gemt på BanditBoard Live
+Kunne ikke gemme
+Kunne ikke gemme på BanditBoard Live
+Spiller (QR)
+Gemt på denne telefon
+srvtime?
+Dart – 501
+Billard – Kegle
+Billard – Pointtavle
+Billard – Skomar
+Ingen kampe matcher filtrene.
+Handlinger
+Rettet
+Vis flere (
+Storskærmen viser kampen fra
+Stop visning
+Søg bruger, handling eller navn
+Søg i handlinger
+Eksportér handlingslog
+Alle handlinger gemmes permanent og slettes aldrig automatisk.
+Ingen turneringer endnu. Kampe får automatisk navnet fra Turneringer-fanen, og kan også rettes bagefter.
+Stilling – spillere
+Stilling – hold
+Historik & resultater
+Excel
+Søg spiller, hold eller turnering
+Alle turneringer
+Alle borde
+Alle
+Altid
+I dag
+I går
+Uge
+Måned
+Vælg datoer
+Nulstil filtre
+Nr.
+Spiller / hold
+Stød / serier
+· bedst af {0} legs{1} · resultat i {2}
+· resultat i
+· udspil
+· rettet af {0} {1}
+· rettet af
+Rediger kampresultat
+Point –
+Ændrede kampresultat
+Resultatet er rettet
+Gensyn ·
+Gemt:
+Vent et øjeblik og prøv igen
+Hentet:
+Filen kunne ikke gemmes her
+[Content_Types].xml
+Vandt
+Ja
+Kamp (dato)
+Pointændring
+Gammel score
+Ny score
+Tidspunkt
+Registreret af
+Fortrydelse
+Skæve (fejlstød)
+Pointhistorik
+Søgning:
+– historik & resultater
+Udskrevet
+Udskrift er ikke tilladt her
+Eksporterede historik som PDF
+Logoer
+Baggrunde
+Klublogo
+Sponsorbånd
+Bånd-baggrund
+Mediebiblioteket med logoer, sponsorer og bånd hentes fra BanditBoard. Hvis det ikke vises endnu, så genindlæs siden.
+Ingen valgt
+Systemlogo – BanditBoard Live
+Vises i toppen, på TV/storskærm, login og mobil. Ligger i mappen
+(eller .svg/.webp). Logoet vises præcis som filen er – uden beskæring eller farveændring.
+Åbn mappen på computeren
+Ny sportsgren
+Vælg klublogo, bånd og sponsorer fra biblioteket. Valget gemmes på jeres konto og følger med på TV og telefon. Egne sponsorlogoer kan også lægges ind under Indstillinger.
+Filerne ligger i mappen
+Udskift systemlogo
+Tekst fra Indstillinger
+Ryd valg
+Tom mappe – tilføj billeder eller læg dem i
+Ingen sportsgrene i mappen endnu.
+er ikke et billede
+Udskiftede billede
+Tilføjede billede
+Billedet er udskiftet
+Billeder tilføjet
+Visits
+i alt
+Ingen visits endnu.
+→ modst.
+Ingen point registreret endnu.
+er låst – pointene kan ikke ændres
+Ingen point at fortryde
+Fortrød point
+{0} på {1} ({2} → {3})
+på
+Fortrudt {0} – {1} har {2}
+Aktuel score
+Skriv point, fx 6 eller -6
+Skriv point – minus går til modstanderne
+Manuel
+· kun hele tal
+Fortryd seneste point
+Tilpas point
+🔒 Låst som nr.
+– point kan ikke ændres
+· mangler
+Positive point
+– pointene går til modstanderne
+trækker fra ·
+giver point
+Pointmotor – tilpas point
+Vælg hvilke knapper der vises i Pointtavlen (og som faste tal i Skomager). Tryk for at slå til/fra.
+Minusknapper
+Ny værdi, fx 18 eller -20
+Tilføj knap
+Nulstil til standard
+Miss
+Bull
+under 0
+rest 1
+ikke double
+T20 T20 Bull
+T20 T19 Bull
+T20 T17 Bull
+(dart 501, bedst af {0} legs{1})
+(dart 501, bedst af
+, bedst af
+Registrerede visit
+{0}{1} · rest {2}
+· rest
+Bust –
+står stadig på
+NINE-DARTER!
+9-darter!
+🎯 NINE-DARTER!
+vinder kampen
+🎯 NINE-DARTER! {0} vinder leggen
+vinder leggen
+{0} vinder leg {1} på {2} pile
+vinder leg
+Højst 180 på én visit
+kan ikke kastes med 3 pile
+{0} kan ikke lukkes med 3 pile – tjek tallet
+kan ikke lukkes med 3 pile – tjek tallet
+Checkout på
+Sidste pil skal være i en double eller bull. Hvor mange pile blev brugt?
+Nej – bust
+Dart – indtastning
+Slå de måder til, I vil bruge ved tavlen. Er begge indtastninger slået til, kan man skifte under kampen.
+Pr. pil
+Single/Double/Triple + tal for hver pil – giver checkout-hjælp pil for pil
+Skriv summen af de 3 pile, fx 140
+Hurtigknapper
+T20, T19, D20, Bull … og 180, 140, 100 …
+Bogey –
+kan ikke lukkes på 3 pile
+Ingen checkout med
+Sidste
+Pile
+Starter denne leg
+● start
+Denne visit:
+· sæt
+Bull 50
+Pil
+Triple
+Afslut visit
+Ingen point
+Indtastning
+Denne visit
+501 · først til
+Rest
+4fr .7fr .7fr 1.6fr 1fr 1fr 2.2fr
+4fr .8fr 1.6fr 1fr 1fr 2.2fr
+Bogey
+Kommer senere
+Cricket
+Bedst af 3
+Bedst af 5
+Ingen
+Aktiv nu
+Aktivt hold
+Aktiv spiller
+▶ Start tur
+⏮ Forrige
+⏩ Næste tur
+· spiller {0} af {1}
+(låst)
+Afslut eller slet pilene i den igangværende visit først
+Operatør
+Genoptog kampen
+▶ Kampen fortsætter
+Kampen er allerede i gang
+Startede ny kamp fra remote
+Samme spillere
+Sæt den første kamp op på hovedcomputeren
+Remote control
+Forbinder til BanditBoard Live …
+Remote kræver, at telefonen er på samme netværk som hovedcomputeren, og at siden er åbnet via serverens adresse.
+Fx OP-4827
+Remote-kode
+Forbind
+Uden kode kan du stadig følge med:
+åbn TV-visning
+Remote control er lukket på hovedcomputeren.
+Koden virker ikke (længere). Spørg administratoren om en ny kode.
+Skriv den kode, der vises på hovedcomputeren under Indstillinger → Remote control.
+Ingen aktiv kamp
+Start en ny kamp med sidste opsætning, eller sæt en kamp op på hovedcomputeren.
+Sæt den første kamp op på hovedcomputeren.
+▶ Start kamp
+· kampen er slut
+🟢 Aktiv spiller
+⏭ Næste spiller
+Kampkontrol
+▶ Ny kamp
+🔄 Ny runde
+🏁 Afslut kamp
+Remote control kræver BanditBoard Live-serveren. Start den med
+Start BanditBoard Live
+, så kan telefoner og tablets styre tavlen.
+Åbn
+på telefon/tablet og skriv koden – eller scan QR-koden. Hovedcomputeren er altid admin. Enheder uden kode kan kun se.
+Lav nye koder
+Nye koder logger alle remote-enheder ud.
+Tilsluttede enheder (
+Aktiv
+🔒 Luk remote control
+🟢 Aktivér remote control
+Kan ændre alt
+Point, spiller og tur
+Kan kun se
+· siden
+Hovedcomputer
+Ikke en gyldig xlsx-fil
+Browseren kan ikke læse xlsx – gem filen som CSV
+xl/sharedStrings.xml
+Relationship
+Id
+Target
+Filen har intet regneark
+first name
+last name
+fulde navn
+fuldt navn
+Filen er tom
+Forkerte kolonner: fandt ingen navne-kolonne. Fundne kolonner: {0}. Forventet fx: Nr, Fornavn, Efternavn, Hold.
+Forkerte kolonner: fandt ingen navne-kolonne. Fundne kolonner:
+(ingen)
+Ingen Hold-kolonne – spillerne importeres uden hold.
+Manglende navn
+Ugyldigt nummer
+Manglende hold
+Spillernummer
+Spiller-ID
+{0} får {1} spiller{2} – et hold skal have 2–8
+får
+– et hold skal have 2–8
+{0} tomme rækker springes over.
+tomme rækker springes over.
+Gamle .xls-filer understøttes ikke – gem som .xlsx eller CSV
+JSON skal være en liste af spillere
+Importér spillere
+Vælg en fil med deltagerlisten:
+Excel (.xlsx)
+Nr, Fornavn, Efternavn, Hold
+(valgfrit: Klub, Sponsor, ID, PIN).
+📂 Vælg fil
+Hent Excel-skabelon
+Hent CSV-skabelon
+Importerer
+Vælg anden fil
+· {0} nye, {1} opdateres (samme ID)
+nye,
+række
+har fejl – ret filen og vælg den igen. Intet bliver importeret, før alle fejl er rettet.
+(linje
+↻ Opdateres
+Importerede spillere
+{0} spillere, {1} hold fra {2}
+spillere,
+hold fra
+spillere importeret
+nye)
+Nr
+Martin
+Hold 1
+Søren
+Jensen
+Nielsen
+Hold 2
+Dennis
+Andersen
+i gang
+Filen er ikke en BanditBoard-turnering
+Åbnede turnering
+{0} (gemt {1})
+(gemt
+Turneringen "
+" er åbnet
+Turneringsprofil
+Gem hele turneringen – spillere, hold, ID'er, point, runder, bord, aktiv spiller/hold og kampstatus – og fortsæt senere.
+💾 Gem turnering
+📂 Åbn fra fil
+Gemte på computeren
+spillere ·
+hold · kamp:
+Ingen gemte turneringer endnu.
+⏸ Kampen er sat på pause – tryk ▶ Fortsæt
+Panelerne står som udgangspunkt
+Skjulte modul
+Skjult. Slå det til igen under Tilpas.
+3 gange rødt i træk uden kegler er fejl – tryk Serie slut
+Sæt grænse
+Spillere på eller over grænsen
+låses med det samme
+har vundet
+Skriv et tal efter minus, fx −6
+Skriv et tal først
+Skriv et navn
+Storskærm og overlay er opdateret
+Afslut kampen nu? Flest point vinder.
+Afslut og find vinder
+Afslut kampen uden vinder?
+Afslut kamp
+Afbrød kamp
+har nu bordet
+Slet {0}?
+Slettede spiller
+Spiller slettet
+Valgte scoreboard-design
+Valgte sponsorboard
+(kopi)
+Slet designet "{0}"?
+Slet designet "
+Slettede design
+Giv designet et navn
+Rettede design
+Oprettede design
+Designet er gemt
+Slet sponsorboardet "{0}"?
+Slet sponsorboardet "
+Slettede sponsorboard
+Giv sponsorboardet et navn
+Rettede sponsorboard
+Oprettede sponsorboard
+sponsorer)
+Sponsorboardet er gemt
+Der er ingen egne designs eller sponsorboards endnu
+Højst 4 hold pr. kamp
+Afslut kampen på bordet før den slettes
+Slet kampen {0}?
+Slet kampen
+[data-mrs]
+[data-mrk]
+Skriv mindst én score
+Indtastede resultat
+Resultatet er gemt
+Fjernede resultat
+Låste placering
+Brug linket som browserkilde i Streamlabs OBS (1920×1080), eller scan QR-koden med TV/tablet. Oversigten opdateres live.
+Fjernede sponsorlogo
+Nulstil hele tavlen? Alle point, skæve og runder sættes tilbage til start (
+Nulstil tavle
+Tilføjede bord
+er oprettet
+Afslut kampen på bordet først
+Fjern {0}?
+Fjern bord
+Fjernede bord
+TV – bord
+Scan med TV, tablet eller telefon for at vise live-tavlen for bordet. OBS: brug #overlay/
+som browserkilde.
+Skriv koden
+Forbinder …
+Satte kampen på pause
+Startede ny runde
+Runde {0} – {1} starter
+🔄 Runde
+Gik tilbage til forrige spiller
+Lavede nye remote-koder
+Aktiverede remote control
+Lukkede remote control
+Nye koder – remote-enheder skal logge ind igen
+🟢 Remote control er aktiv
+🔒 Remote control er lukket
+Remote –
+Scan for at styre tavlen som {0}. Koden er {1}.
+Scan for at styre tavlen som
+Gem turnering
+Hent som fil
+Gem på computeren
+Gemt som
+Gemte turnering
+Gemte turnering som fil
+Åbn turneringen? Den nuværende turnering bliver erstattet – gem den først, hvis den skal bevares.
+Åbn turnering
+Kunne ikke åbne
+Slet den gemte turnering fra computeren?
+Slettede gemt turnering
+Holdet er låst
+Satte aktiv spiller manuelt
+{0} ({1}, spiller {2})
+, spiller
+har tur
+Skiftede til næste spiller på holdet
+Gik videre til næste tur manuelt
+Mindst én indtastning skal være slået til
+Ændrede dart-indtastning
+pr. pil {0}, total {1}, hurtigknapper {2}, standard {3}
+pr. pil
+, total
+, hurtigknapper
+, standard
+Ændrede standard for dart-indtastning
+Skriv visit-scoren
+Valgte aktivt hold
+Ugyldigt tal – skriv et helt tal, fx 6 eller -6
+Ændrede pointknapper
+Skriv et tal mellem -999 og 999 (ikke 0)
+Tilføjede pointknap
+er tilføjet
+Fjernede pointknap
+Nulstillede pointknapper
+Standard ±2–16
+Ændrede medievalg
+Ryddede medievalg
+Slet {0} fra mappen?
+fra mappen?
+Slet fil
+Slettede billede
+Kunne ikke slette
+Kunne ikke åbne mappen
+Mappen er åbnet på computeren
+Fx padel
+Opretter en mappe med undermapperne logoer, sponsorer, bånd og baggrunde.
+Opret
+Oprettede sportsgren i mediemappen
+Kunne ikke oprette mappen
+Slettede hold
+Højst 4 hold i én kamp
+Låste admin-adgang
+Låst – scorekeeper-tilstand
+Loggede ind som administrator
+Admin låst op
+Forkert PIN
+Spillerne scanner koden, finder sig selv eller opretter sig på BanditBoard Live, og tilmelder sig turneringen.
+Scan med en smart-TV-browser, tablet eller telefon for at åbne live-tavlen.
+Tilmeldte spiller
+Afmeldte spiller
+Afslut den igangværende kamp først
+Skriv PIN
+Viste gammel kamp på storskærm
+Stoppede gensyn på storskærm
+Vises nu på storskærmen
+Storskærmen viser igen den aktuelle kamp
+Eksporterede historik til Excel
+Slettede kamp fra historikken
+Slet alle kampe i historikken?
+Slet alle kampe
+Slettede alle kampe fra historikken
+Eksporterede historik som CSV
+Ændrede indstilling
+Slet alle spillere, hold, kampe og indstillinger?
+Slettede alle data
+Handlingsloggen er bevaret
+ArrowDown
+ArrowUp
+[data-act]
+Billedet kunne ikke læses
+Omdøbte bord
+Tilføjede sponsorlogo
+Logo tilføjet til
+Kunne ikke læse billedet
+Kunne ikke læse filen
+Ændrede dato/tid/sted
+Visning på OBS
+Timer-tekst
+Skiftede runde
+Skiftede vist bord
+Ændrede turneringsregler
+Ændrede visning
+Ændrede tast
+Kunne ikke læse filen:
+Åbn "{0}"? Den nuværende turnering bliver erstattet.
+Åbn "
+"? Den nuværende turnering bliver erstattet.
+Filen kunne ikke læses
+Brug png, svg, webp eller jpg
+Udskiftede systemlogo
+Systemlogoet er opdateret på alle skærme
+Kunne ikke gemme logoet
+Backspace
+Tavlen hviler – opdateres igen ved næste ændring
+💤 Scoreboardet hviler (ingen aktivitet i 30 min). Klik her eller hvor som helst for at fortsætte.
+Ny version af scoreboardet – opdaterer …
+ACCESS DENIED
+Din rolle er gæst eller har ikke adgang til tavlen.
+Remote, TV og overlay kræver scoreboard-admin.
+Åbner scoreboard…
+Spiller-linket er ugyldigt. Hent et nyt under Konto eller via QR i scoreboardet.
+OBS-linket er ugyldigt. Hent et nyt under Konto.
+Adgangen er lukket
+En administrator skal godkende kontoen, før scoreboardet kan åbnes.
+Kontakt BanditBoard, hvis scoreboardet skal åbnes igen.
+Uafsluttet kamp gendannet
+Vent…
+lg:grid-cols-[1.1fr_0.9fr]
+sportsgrene i kataloget.
+Se alle sportsgrene og regler
+Siden findes ikke
+Den er måske flyttet eller ikke udgivet endnu.
+Til forsiden
+Escape
+Facebook
+Instagram
+YouTube
+Scoreboard
+Min tavle
+Sport
+Resultater
+Live
+Turnering
+App
+Min konto
+Remote
+Support
+Admin
+Rediger hjemmeside
+Kontakt
+Log ind
+Logger ud…
+Log ud
+BanditBoard Live, forside
+BanditBoard Live
+Hovedmenu
+Opret bruger
+-translate-y-1.5 -rotate-45
+Menu
+Luk menu
+Sider
+Din konto
+Konto
+Live scoreboard til billard, dart og turneringer. Samme tavle på telefon, TV og storskærm.
+Forside
+Sportsgrene og regler
+Min support
+Følg med
+{0} tilføjes under Admin
+tilføjes under Admin
+Kontakt og sociale medier sættes i admin-panelet.
+● LIVE
+Vælg …
+Navn eller nummer
+fx 1:23.456 eller 10.52
+Udfyld "{0}".
+Udfyld "
+"{0}" skal være et helt tal.
+" skal være et helt tal.
+"{0}" skal være et tal.
+" skal være et tal.
+Skriv tiden som fx 1:23.456 eller 10.52.
+Find deltager …
+Registrér
+Annuller
+Kampstart
+Ur pauset
+Ur fortsat
+Periode slut
+Ny periode
+Kampen afsluttet
+Walkover
+Diskvalifikation
+Afbrudt
+Udsat
+Genåbnet
+Ur rettet
+Ingen hændelser endnu.
+da-DK
+Annulleret:
+Annullér
+Bearer {0}
+Bearer
+{0}/call-tool
+login required
+HTTP {0}
+Connecting to your data…
+GoogleDrive
+Gmail
+GoogleCalendar
+Outlook
+OutlookCalendar
+MicrosoftTeams
+Mcp
+Unauthorized
+Kontoen afventer godkendelse.
+Kontoen er afvist.
+Kontoen er midlertidigt deaktiveret.
+Adgangen er lukket.
+Brugeren blev ikke fundet.
+Min klub
+Profilen kunne ikke oprettes.
+Profilen kunne ikke gemmes.
+Kun en administrator kan gøre det.
+Adgangskoden skal være 8–40 tegn: bogstaver, tal og bindestreg.
+Der findes allerede en bruger med den e-mail.
+, 'credential',
+, now(), now())
+, 'bruger',
+Oprettede bruger
+Ukendt rolle.
+Du kan ikke ændre din egen rolle her.
+Kun en administrator-manager kan ændre den rolle.
+Der skal være mindst én administrator.
+Ændrede rolle
+Du er den eneste administrator. Giv rollen til en anden, før du sletter dig selv.
+Kontoen har ingen adgangskode.
+Adgangskoden passer ikke.
+{0} order by p.created_at desc
+order by p.created_at desc
+Kun administratoren kan rette en administrator.
+Du kan ikke lukke din egen adgang.
+Kun administratoren kan lukke en administrator.
+Ukendt status.
+Du kan ikke ændre din egen godkendelse.
+Kun administratoren kan ændre en administrators status.
+Ændrede kontostatus
+Kun scoreboard-admin kan vise tavlen offentligt.
+Spiller
+Minuspoint
+Skæve
+Klub
+Finale bord
+Livestream
+Bord 1
+Bord
+Kun administratoren kan skifte en administrators kode.
+Brugeren har ikke en adgangskode. Opret en ny bruger med e-mail.
+Koden kunne ikke gemmes.
+Du kan ikke slette din egen konto her.
+Slettede bruger
+Kun den, der administrerer indstillinger, kan gøre det.
+Ændrede indstillinger
+Bund og sociale medier
+Du har ikke rettigheder til at tilgå scoreboardet.
+Scoreboardet er for stort til at gemme.
+Ændrede score
+Fra {0}. Til {1}.
+Fra
+Kun scoreboard-admin kan lave et OBS-link.
+Klubaften
+Linket er ugyldigt.
+Scoreboardet kunne ikke læses.
+Skriv mindst dit fornavn.
+Forkert PIN.
+Oprettede sig selv
+Redigerede egen profil
+Spiller oprettede sig via link
+Spiller opdaterede sin profil via link
+Hjemmeside: side gemt
+Hjemmeside: side slettet
+Billedet må højst fylde 2 MB.
+Hjemmeside: billede uploadet
+{0} ({1} KB)
+KB)
+Hjemmeside: billede slettet
+Du skal være logget ind med en rigtig konto.
+Din konto er ikke godkendt.
+Du har ikke adgang til at redigere hjemmesiden.
+from cms_pages order by nav_order, title
+Der findes allerede en side med den adresse.
+Siden findes ikke længere.
+Ukendt side.
+Filen kunne ikke læses. Vælg et billede.
+Filen er tom.
+Kun JPG, PNG, WEBP og GIF er tilladt (SVG og andre filer afvises).
+Ukendt billede.
+Topbanner
+Tekstafsnit
+Billede
+Punkter / kort
+Trin (1-2-3)
+Sportsgrene (automatisk liste)
+Regler / mærkater
+Opfordring med knap
+Spørgsmål og svar
+En side kan højst have {0} sektioner.
+En side kan højst have
+Siden skal have en titel.
+Adressen må kun indeholde a-z, 0-9 og bindestreg og må ikke være en af appens egne adresser.
+Live scoreboard
+Scoreboardet til klubben, pubben og storskærmen
+BanditBoard Live holder styr på point, regler og turneringer i over 35 sportsgrene — fra billard og dart til boldspil og kampsport. Kør kampen fra telefonen, og vis den på TV, i OBS og live på nettet.
+Sådan virker det
+Fra opstilling til storskærm på få minutter
+Opret en bruger
+Nye konti kan se live, resultater og turneringer. En administrator giver adgang til scoreboardet.
+Vælg sport og regler
+Vælg sportsgren og variant, tilpas reglerne, og start en kamp eller turnering.
+Vis det på skærmen
+Kør tavlen fra telefonen, vis den på TV eller i OBS, og lad publikum følge med live.
+Funktioner
+Det kan scoreboardet
+Over 35 sportsgrene
+Fra pool, snooker og dart til fodbold, tennis, kampsport og løb. Hver sport har sit eget regelsæt og sin egen pointberegning.
+Flere borde og baner
+Hvert bord har sin egen kamp. Oversigten viser hold, runder, point og placering.
+TV og OBS-overlay
+Storskærmsvisning og overlay til OBS/Streamlabs: scorebar, hjørneboks eller fuld tavle i 1920×1080.
+Ur og fase
+Ur der tæller op eller ned, dato, klokkeslæt og sted — vist på TV og i overlayet.
+Spillere og hold
+Kartotek med spillere, hold og kaptajn, import fra Excel eller CSV, rangliste og historik.
+Turneringer og rangliste
+Liga, grupper og knockout med automatisk stilling og valgbar placering ved pointlighed.
+Godkendte resultater
+Resultater kan markeres som foreløbige, til en turneringsleder har godkendt dem.
+Samme konto overalt
+Log ind på telefonen og på TV'et. Tavlen gemmes på kontoen og følger med.
+Alt gemmes
+Kamphistorik, pointhistorik og turneringer, så I kan fortsætte, hvor I slap.
+Sportsgrene
+Sportsgrene med egne regler
+Regler i korte træk
+Reglerne følger sporten — og jer
+Hver sportsgren har et standardregelsæt, som tavlen regner efter: point, sæt, legs, frames, tid eller placeringer. Før kampen kan reglerne tilpasses, og der kan vælges varianter — fx 11-, 7- eller 5-mands fodbold eller knockout med forlænget spilletid og straffe.
+Officiel
+Værdien følger den nævnte officielle regelkilde. Forbund opdaterer reglerne — kontrollér altid nyeste udgave.
+Standard
+Almindelig praksis i ligaer og klubber, fx 3-1-0 point for sejr, uafgjort og nederlag. Ikke en officiel spilleregel.
+Jeres egne
+Skomager og egne sportsgrene har ingen fælles regler. I bestemmer selv hændelser, bonus- og minuspoint.
+Placering
+Ved pointlighed vælger turneringen rækkefølgen, fx point → indbyrdes opgør → målscore.
+Udlån
+Lån tavlen ud til pub eller klub
+Gæst
+Nye konti starter som gæst og kan se turnering, rangliste og historik.
+Rolle
+I admin søger du dem frem og giver dem en rolle, fx bruger eller scoreboard-admin.
+Egen tavle
+De logger ind med deres egen konto og bruger kun deres egen tavle.
+Spørgsmål
+Godt at vide
+Er reglerne officielle?
+Hver regel er mærket som officiel, almindelig standard eller BanditBoard-funktion. Standardværdierne følger den nævnte regelkilde, men forbund og turneringer kan have egne udgaver — kontrollér altid den gældende udgave, og tilpas reglerne før kampen.
+Kan vi bruge vores egne pubregler?
+Ja. Skomager og "Egen sportsgren" har ingen fælles officielle regler — I opretter selv hændelser, bonus- og minuspoint. Eksemplerne som "kegle" og "skæv" er kun forslag, der kan rettes.
+Skal vi installere noget?
+Nej. BanditBoard Live kører i browseren på telefon, tablet, computer og TV. På telefonen kan siden lægges på hjemmeskærmen som en app.
+Kan pubben låne tavlen?
+Ja. En administrator opretter pubben eller klubben med e-mail og kontaktperson og giver en rolle. De logger ind og bruger kun deres egen tavle.
+Redigering af hjemmesiden kræver login med en rigtig administratorkonto.
+Something went wrong
+Afventer godkendelse
+Godkendt
+Afvist
+Midlertidigt deaktiveret
+Deaktiveret
+Bruger
+Scoreboard-admin
+Administrer scoreboard
+Administrator-manager
+Administrer indstillinger
+Udlejning
+Kun offentlig visning. Ingen scoreboard.
+Egen tavle og egne funktioner. Ingen administration.
+Køre live scoreboard: point, spillere, timer, kampe og remote.
+Alt scoreboard-admin kan, plus turneringer, spillere og import.
+Brugere, pubber, indstillinger og scoreboard. Ikke andre managere.
+Fuld adgang, også andre administratorer og managere.
+Resultatet skal godkendes
+Kampen markeres som foreløbig, til en turneringsleder godkender resultatet.
+Aktiver automatisk rangliste
+Aktiver liveopdatering
+Live-siden henter nye hændelser automatisk.
+Visning på storskærm
+Enkel
+Detaljeret tv-visning
+Vis hændelseslog på tavlen
+Aktiver OBS-overlay
+Overlay-stil
+Scorebar i toppen
+Boks i hjørnet
+Fuld tavle (1920×1080)
+Vis ur/fase i overlay
+Point for sejr
+Point for uafgjort
+Point for nederlag
+Placering ved pointlighed
+Point → målscore → scorede mål → indbyrdes
+Point → indbyrdes opgør → målscore → scorede mål
+Point → antal sejre → målscore → scorede
+points,wins,ratio,pratio,h2h
+Point → sejre → sætkvotient → pointkvotient → indbyrdes
+points,h2h,ratio
+Point → indbyrdes → sætkvotient
+Point → leg-/framedifference → vundne → indbyrdes
+points,h2h,diff
+Point → indbyrdes → difference
+points,buchholz,sb,wins
+Point → Buchholz → Sonneborn-Berger → sejre
+points,sb,buchholz,h2h
+Point → Sonneborn-Berger → Buchholz → indbyrdes
+points,h2h,wins
+Point → indbyrdes → sejre
+points,wins,podiums,best
+Point → sejre → podieplaceringer → bedste resultat
+points,best
+Point → bedste enkeltresultat
+Aktiver kampur
+Uden kampur registreres hændelser uden minuttal, og tidsstraffe kan ikke tælles ned.
+Antal {0}
+Antal
+Længde pr. {0} (minutter)
+Længde pr.
+(minutter)
+Pauselængde
+Uret tæller
+Op (0 → slut)
+Ned (resttid)
+Aktiver tillægsminutter
+Aktiver ekstra spilletid
+Uden ekstra spilletid skal uafgjorte knockoutkampe afgøres på anden vis.
+Antal perioder i ekstra spilletid
+Længde pr. ekstra periode
+Aktiver straffekonkurrence
+Kampen må ende uafgjort
+Hvis uafgjort ikke er tilladt, skal ekstra spilletid eller straffekonkurrence være slået til.
+Kampen kan afsluttes før tid
+Kampen har dommer/kampansvarlig
+Mål
+Straffesparksmål
+Selvmål
+selvmål
+Straffespark tildelt
+Straffespark brændt
+Straffespark reddet
+Straffespark gentages
+Frispark
+Indirekte frispark
+Hjørnespark
+Målspark
+Indkast
+Forlænget spilletid
+Straffesparkskonkurrence
+Laws of the Game
+2025/26 (kontrollér nyeste udgave)
+Spillets regler følger IFAB. Ligapoint (3-1-0) og tie-break er turneringsregler, ikke IFAB-regler.
+Kegle (eksempel)
+Eksempel – ret navn og værdi til jeres egne regler
+Skæv (eksempel)
+Eksempel på minuspoint: pointene gives til modstanderne
+Fodbold
+Boldspil og holdsport
+mål
+Mål, kampur, halvlege, tillægstid, kort, straffespark og straffesparkskonkurrence.
+11-mands · 2 × 45 min
+7-mands · 2 × 25 min
+5-mands · 2 × 20 min
+Lokal turnering · 2 × 20 min
+Knockout · forlænget + straffe
+Spillere pr. hold på banen
+Aktiver udskiftninger
+IFAB tillader op til fem i mange konkurrencer – turneringen bestemmer.
+Aktiver gule og røde kort
+Andet gule kort giver udvisning
+Kort til træner/holdofficial
+Aktiver straffespark
+Vis frispark, hjørnespark, indkast m.m.
+Ikke nødvendigt i en simpel turnering.
+Futsal
+Indendørs fodbold: 2 × 20 min effektiv tid, flyvende udskiftninger, timeouts.
+Futsal Laws of the Game
+kontrollér nyeste udgave
+Timeouts pr. hold
+Vis frispark, hjørnespark m.m.
+Håndbold
+Mål, 2 × 30 min, timeouts, 2 minutters udvisninger, røde kort og 7-meterkast.
+Rules of the Game (Indoor Handball)
+Antal timeouts og forlænget spilletid afhænger af turneringens regler.
+7-meter-mål
+7-meterkast tildelt
+7-meterkast brændt
+Aktiver udskiftninger (log)
+Udskiftninger er fri i håndbold – slå til for at logge dem.
+Team-timeouts pr. hold i kampen
+Aktiver advarsler og røde kort
+Længde af udvisning
+Antal udvisninger der giver diskvalifikation
+Basketball
+1-, 2- og 3-point, 4 perioder, overtid, spiller- og holdfejl, frikast og timeouts.
+Official Basketball Rules
+2024 (kontrollér nyeste udgave)
+NBA bruger andre periodelængder og fejlgrænser – indstil regelsættet derefter.
+Frikast (1)
+Frikast brændt
+Overtid
+Point for frikast
+Point for kurv inden for 3-pointlinjen
+Point for 3-pointskud
+Timeouts pr. halvleg (2. halvleg)
+FIBA: 2 i første halvleg, 3 i anden, 1 pr. overtid.
+Personlige fejl før en spiller må forlade banen
+Holdfejl pr. periode før frikast (bonus)
+Ishockey
+3 × 20 min, små/store straffe og powerplay, overtid og straffeslagskonkurrence.
+Official Rule Book
+Pointsystemet 3-2-1-0 er turneringsregel (IIHF-standard).
+Straffeslag tildelt
+Straffeslagskonkurrence
+Spillere på isen (inkl. målmand)
+Lille straf
+Stor straf
+Misconduct
+Særlige point efter overtid/straffeslag
+Point for sejr efter overtid/straffe
+Point for nederlag efter overtid/straffe
+Rugby (union)
+Forsøg, conversion, straffespark og drop goal, sin bin, røde kort og bonuspoint.
+World Rugby
+Laws of the Game – Rugby Union
+Bonuspoint (4 forsøg / tab med højst 7) er turneringsregel.
+Forsøg (try)
+Conversion
+Straffespark
+Drop goal
+Straffeforsøg
+Scrum
+Line-out
+Spillere pr. hold
+Point for forsøg
+Point for conversion
+Point for straffespark
+Point for drop goal
+Point for straffeforsøg
+Udvisning ved gult kort (sin bin)
+Rødt kort kan erstattes efter 20 min (forsøgsregel)
+Bruges i nogle turneringer – kontrollér jeres regelsæt.
+Vis scrum og line-out
+Bonuspoint for mange forsøg
+Antal forsøg for bonuspoint
+Bonuspoint for snævert nederlag
+Volleyball
+sæt
+Rally point til 25, afgørende sæt til 15, bedst af 5, timeouts og serv.
+Official Volleyball Rules
+2025–2028 (kontrollér nyeste udgave)
+Bedst af 5 sæt
+Bedst af 3 sæt (lokal)
+Point for at vinde et sæt
+Sæt vindes med mindst
+Sæt for at vinde kampen
+Antal sæt bestemmer, hvornår kampen er slut.
+Point i afgørende sæt
+Timeouts pr. hold pr. sæt
+Serven følger den, der vandt bolden
+Vis serveoplysninger
+Point efter sætcifre (3-2 giver 2-1)
+Point for sejr 3-2
+Point for nederlag 2-3
+Beachvolley
+2 mod 2, sæt til 21, afgørende sæt til 15, bedst af 3.
+Official Beach Volleyball Rules
+Tennis
+Ketchersport
+15-30-40, fordel eller no-ad, games, sæt, tiebreak og afgørende sæt. Single eller double.
+Afgørende sæt varierer: almindelig tiebreak, 10-point match-tiebreak eller fordelssæt – vælg efter turneringen.
+Bedst af 3 sæt
+Match-tiebreak i 3. sæt
+Disciplin
+Single
+Double
+Games for at vinde et sæt
+No-ad (afgørende point ved 40-40)
+Aktiver tiebreak
+Tiebreak ved
+Point i tiebreak
+Afgørende sæt
+Almindeligt sæt med tiebreak
+Match-tiebreak
+Fordelssæt (ingen tiebreak)
+Point i match-tiebreak
+Padel
+Double, tennis-tælling, tiebreak og valgfrit golden point.
+Reglamento de juego de pádel
+Golden point ved 40-40
+Fordelssæt
+Badminton
+Rally point til 21, vind med 2, loft på 30, bedst af 3. Single og double.
+Mixed double
+Pointloft
+Bordtennis
+Sæt til 11, vind med 2, serveskifte hver 2. bold, bedst af 5 eller 7.
+Serveskifte efter antal point
+Timeouts pr. hold i kampen
+Squash
+Point-a-rally til 11, vind med 2, bedst af 5 games.
+World Squash
+Point for at vinde et game
+Game vindes med mindst
+Games for at vinde kampen
+Dart (301 / 501)
+Dart, billard og pubspil
+Resterende point, bust, double-in/-out, checkout-hjælp, legs og sets.
+WDF / PDC
+Playing Rules
+Antal legs/sets og afslutningsregel bestemmes af turneringen.
+501 double-out
+701 (hold)
+501 straight-out (pub)
+Startscore
+Start (in)
+Afslutning (out)
+Double-out (bull tæller som double)
+Master-out (double eller triple)
+Straight-out
+Afslutningsreglen afgør, om et checkout er gyldigt.
+Legs for at vinde (sæt eller kamp)
+Spil i sets
+Sets for at vinde kampen
+Skiftende starter i hvert leg
+Ved maks. runder vinder laveste rest.
+Kontrollér turorden
+Vis checkout-forslag
+Dart – Cricket
+Luk 15–20 og bull, score på åbne numre. Standard eller no-score.
+Cricket (spillevariant)
+lokale regler varierer
+Cricket er ikke en standardiseret turneringsdisciplin – reglerne aftales lokalt.
+Variant
+Standard (med point)
+No-score (kun lukke)
+Legs for at vinde
+Pool – 8-ball
+Racks, først til N, break-regel, fejl og ball in hand.
+World Standardized Rules
+Pubregler (blackball/engelsk 8-ball) afviger – indstil regelsættet.
+Racks for at vinde (race to)
+Bestemmer, hvornår kampen er slut.
+Hvem breaker
+Skiftevis
+Vinderen af racket
+Taberen af racket
+Ball in hand efter fejl
+Tre fejl i træk taber racket
+Pool – 9-ball
+Racks, først til N, tre fejl i træk, golden break.
+Pool – 10-ball
+Call shot, racks, først til N.
+Snooker
+Point pr. kugle, korrekt rækkefølge, fejl 4–7, break og frames.
+15 røde
+6-røde snooker
+10 røde
+Antal røde
+Frames for at vinde
+Mindste strafpoint ved fejl
+Kontrollér rækkefølgen af kugler
+Sort genplaceres ved lige point
+Skomager
+Jeres egne pointregler: kegler, kugler, kombinationer, bonus- og minuspoint.
+Lokale regler
+Ingen officiel regelkilde
+Skomager har ingen fælles officielle regler. Hændelserne (fx kegler og skæve) oprettes af jer og bliver ikke blandet med pool.
+Vinder
+Højeste score
+Laveste score
+Tillad negativ score
+Ved minuspoint mister udøveren også pointene
+Fra: kun modstanderne får pointene. Til: udøveren trækkes desuden.
+Afslut automatisk, når målet er nået
+Rangpoint efter placering
+Quiz
+Tænkesport og e-sport
+Hold, runder, point pr. svar, bonus og minuspoint, samlet rangliste.
+Type
+Antal runder
+Point for rigtigt svar
+Brug tidsgrænse (ur)
+Afslut automatisk efter sidste runde
+Egen sportsgren
+Brugerdefineret
+Byg et regelsæt fra bunden med egne point, straffe og tidsgrænser.
+Jeres eget regelsæt
+Ved point til modstander mister udøveren også pointene
+Brug kampur
+Bowling
+Bowling og golf
+10 frames, strike og spare med bonus, 10. frame, serier, handicap og holdresultat.
+World Bowling (IBF)
+Playing Rules – Tenpin
+Antal serier
+Aktiver handicap
+Handicap pr. serie angives pr. deltager.
+Vis holdresultater
+Golf
+Slagspil, Stableford og hulspil, par pr. hul, handicap med slagindeks og strafslag.
+2023 (kontrollér nyeste udgave)
+Indtast banens par og slagindeks.
+Slagspil
+Stableford
+Hulspil
+Spilform
+Hulspil (2 spillere)
+Spilformen bestemmer hele resultatberegningen.
+Antal huller
+Par pr. hul
+Ret til banens scorekort.
+Handicaptillæg
+Slagindeks pr. hul
+Ret til banens slagindeks.
+Motorsport og racing
+Motorsport og udholdenhed
+Omgangstider, placeringer, strafsekunder, drive-through, stop-and-go, DSQ og pointtabel.
+FIA / FIM
+International Sporting Code og disciplinens reglement
+Pointtabellen er et redigerbart eksempel – ikke et universelt officielt pointsystem.
+Circuit racing
+Karting
+Rally (tid pr. etape)
+Rallycross
+Speedway
+Motocross
+Simracing
+Rally
+Anden
+Maksimal løbstid
+Tidsvisning
+Tusindedele
+Hundrededele
+Tiendedele
+Straffe skal godkendes af dommer/administrator
+Ikke-afsonet drive-through/stop-and-go giver (sek.)
+Ens tid giver delt placering
+Afslut automatisk når alle er i mål/udgået
+Point efter placering (eksempel)
+Eksempel – ret til jeres serie.
+Point for hurtigste omgang
+Point for pole position
+Cykling
+Landevej, bane, MTB, BMX, cykelcross og tidskørsel: tider, omgange, straf og DSQ.
+UCI Cycling Regulations
+Landevej
+Bane
+Mountainbike
+Cykelcross
+Tidskørsel
+Straffe skal godkendes
+Point efter placering
+Atletik – løb
+Atletik og svømning
+Sprint, mellem- og langdistance, stafet, hæk og marathon: baner, sluttider, tyvstart, DSQ.
+World Athletics
+Sprint (100–400 m)
+Mellemdistance
+Langdistance/marathon
+Stafet
+Hækkeløb
+Sprint
+Langdistance
+Marathon
+Tyvstart giver diskvalifikation
+Fra: første tyvstart giver advarsel, anden giver DSQ.
+Banefordeling
+Atletik – spring og kast
+Længde, trespring, kugle, diskos, spyd, hammer – højde og stang – og mangekamp.
+Mangekamp: point indtastes fra World Athletics' officielle pointtabeller.
+Længde-/kastøvelse
+Højdespring / stangspring
+Mangekamp
+Øvelsestype
+Længde/kast (bedste forsøg)
+Højde/stang (overligger)
+Mangekamp (point)
+Øvelsestypen bestemmer resultatberegningen.
+Antal forsøg
+Måleenhed
+Meter
+Svømning
+Distancer, svømmearter, stafet, heat, finaler, baner, tider og diskvalifikation.
+World Aquatics
+Swimming Rules
+Svømmeart
+Fri
+Ryg
+Bryst
+Butterfly
+Medley
+Distance (m)
+Diskvalifikationer skal godkendes
+Afslut automatisk når alle er i mål
+Skak
+Hvid/sort, 1-0, ½-½, 0-1, tidskontrol med valgfrit skakur, Buchholz og Sonneborn-Berger.
+Klassisk 90+30
+Hurtigskak 15+10
+Lynskak 3+2
+Betænkningstid
+Tillæg pr. træk
+Brug skakur i BanditBoard
+E-sport
+Spil, hold, bedst af N maps/runder, strafpoint, diskvalifikation og turneringstræ.
+Turneringsarrangøren
+Spillets/turneringens regelsæt
+E-sportens regler varierer fra spil til spil – indstil dem pr. turnering.
+Spil
+Bedst af (maps/runder)
+Scoring
+Dommere pr. runde (10-point must)
+Rundelængde
+Pause mellem runder
+Antal dommere
+10-point must (rundens vinder får 10)
+Maks. point pr. runde
+Mindste point pr. runde
+Registrér knockdowns
+TKO / dommerstop
+Teknisk afgørelse
+Kampen stoppet (ingen afgørelse)
+Dommerafgørelse (manuel)
+Tekniske point
+Kamptid pr. runde
+Kampsport
+kontrollér nyeste udgave og vælg regelsæt (amatør/professionel)
+Boksning
+Runder, dommerkort (10-point must), knockdowns, advarsler, pointfradrag, KO/TKO og afgørelse.
+IBA / professionelle forbund
+Disciplinens regelsæt
+Amatør og professionel boksning har forskellige rundetal og regler.
+Opgivet i hjørnet (RTD)
+Amatør 3 × 3 min
+Professionel 12 × 3 min
+3 eller 5 runder à 5 min, dommerkort, KO, TKO, submission og afgørelse.
+Submission
+3 × 5 min
+5 × 5 min (titelkamp)
+Kickboxing
+Runder, dommerkort, knockdowns, advarsler og afgørelser.
+Rules (ring sports)
+Judo
+Waza-ari
+Ippon
+Shido
+Waza-ari awasete ippon
+Hansoku-make
+Afgørelse
+Kampen stoppet
+Shido der giver hansoku-make
+Straf giver point til modstander
+Ved lige point
+Golden score
+Færrest straffe
+Uafgjort
+Karate (kumite)
+Yuko, waza-ari, ippon, pointforskel og advarsler.
+Kumite Competition Rules
+Yuko
+Advarsel (kategori)
+Pointforskel
+Hansoku (diskvalifikation)
+Dommerafgørelse (hantei)
+Point for yuko
+Point for waza-ari
+Point for ippon
+Uafgjort / dommerafgørelse
+Fortsæt til første point
+Taekwondo
+Point for slag og spark (krop/hoved, drejespark), gam-jeom og pointforskel.
+World Taekwondo
+Competition Rules
+World Taekwondo bruger aktuelt bedst-af-3-runder. Vælg 1 runde pr. kamp eller afgør manuelt.
+Slag
+Spark krop
+Spark hoved
+Drejespark krop
+Drejespark hoved
+Gam-jeom
+Dommerstop (RSC)
+Point for slag
+Point for spark mod krop
+Point for spark mod hoved
+Point for drejespark mod krop
+Point for drejespark mod hoved
+Gam-jeom giver point til modstander
+Point pr. gam-jeom
+Golden point
+Brydning
+1-, 2-, 4- og 5-pointshandlinger, passivitet, teknisk overlegenhed og fald.
+International Wrestling Rules
+Fri stil og græsk-romersk har forskellig grænse for teknisk overlegenhed.
+1 point
+2 point
+4 point
+5 point
+Fald (pin)
+Passivitet/advarsel
+Fald
+Teknisk overlegenhed
+Point/kriterier
+Fri stil
+Græsk-romersk
+Teknisk overlegenhed ved pointforskel
+Advarsel giver point til modstander
+Point pr. advarsel
+Kriterier (sidste point, største handling)
+Kampforløb
+Genåbn kampen
+Kun ved fejl – handlingen logges
+Start kampen
+Start {0}. {1}
+Start
+Pause uret
+Fortsæt uret
+Slut {0}. {1}
+Slut
+Afslut kampen
+Særlige afgørelser
+Årsag
+Afbryd kampen
+Udsæt kampen
+Kampen er ikke afsluttet.
+Kampen er afsluttet. Genåbn den først, hvis der er en fejl.
+Start kampen først.
+Kampen er allerede startet.
+Uret kører allerede.
+Uret står allerede stille.
+Afslut den aktuelle periode først.
+Der er ingen periode i gang.
+Vælg vinderen.
+Vælg hvem der diskvalificeres.
+Afbrudt kamp
+Udsat kamp
+Ikke startet
+Pause
+{0} · pause
+· pause
+{0} skal være ja/nej.
+skal være ja/nej.
+{0}: vælg en af mulighederne.
+: vælg en af mulighederne.
+{0} skal være tekst (højst 200 tegn).
+skal være tekst (højst 200 tegn).
+{0} må kun indeholde tal.
+må kun indeholde tal.
+{0} har for mange rækker.
+har for mange rækker.
+{0} skal være et tal.
+skal være et tal.
+{0} skal være et helt tal.
+skal være et helt tal.
+{0} skal være mindst {1}.
+skal være mindst
+{0} må højst være {1}.
+må højst være
+Uafgjort er ikke tilladt, men hverken ekstra spilletid eller straffekonkurrence er slået til – en uafgjort kamp kan ikke afgøres.
+Tillægsminutter kræver kampur.
+Hulspil kræver præcis to spillere pr. kamp.
+hul(ler).
+Der er ingen hændelser endnu. Tilføj jeres pointregler, før regelsættet bruges.
+En hændelse mangler navn.
+Hændelsen "{0}" findes to gange.
+Hændelsen "
+" findes to gange.
+"{0}": pointværdien skal være 0–10000.
+": pointværdien skal være 0–10000.
+Pointtabellen giver flere point til en lavere placering end til en højere.
+Ukendt sportsgren: {0}
+Ukendt sportsgren:
+Ukendt deltager.
+Overlægger: {0} {1}
+Overlægger:
+{0}: forsøg {1} – {2}
+: forsøg
+ugyldigt (X)
+Højde {0} {1}
+Højde
+Højst {0} forsøg
+Højst
+forsøg
+Bedste resultat
+Vælg deltager.
+Mangekamp registreres pr. disciplin.
+Sæt overliggerhøjden først.
+{0} er ude efter tre fejlforsøg i træk.
+er ude efter tre fejlforsøg i træk.
+{0} har allerede klaret {1}.
+har allerede klaret
+{0} har brugt alle {1} forsøg.
+har brugt alle
+forsøg.
+Skriv resultatet i {0} (fx 6.45).
+Skriv resultatet i
+(fx 6.45).
+Skriv højden.
+Overliggeren må kun hæves.
+Point skal være et helt tal (0–2000) fra den officielle pointtabel.
+Gyldigt forsøg
+Forsøg
+Resultat ({0})
+Resultat (
+Ugyldigt forsøg (X)
+Sæt overliggerhøjde
+Overligger
+Højde (m)
+Klaret (O)
+Fejlforsøg (X)
+Registrér disciplin
+Discipliner
+Resultat
+Point (fra officiel tabel)
+1 serie
+Scratch {0}
+Scratch
+Serie {0}/{1}
+Serie
+Hold {0}: {1}
+Hold
+Samlet kegletal
+Vælg spiller.
+har spillet alle serier.
+Spare kræver, at der er væltet kegler i første kast.
+Antal væltede kegler skal være 0–10.
+Der står kun {0} kegler.
+Der står kun
+Kast
+Væltede kegler (0–10)
+Strike (X)
+Spare (/)
+Rendesten (0)
+Runde {0}, dommer {1}: {2} {3} – {4} {5}
+Runde
+, dommer
+Knockdown – {0} i gulvet
+Knockdown –
+i gulvet
+Advarsel – {0}{1}
+Advarsel –
+Pointfradrag {0} – {1}
+Pointfradrag
+Straf
+{0} taber på straffe ({1})
+taber på straffe (
+Kampen stoppet: {0}{1}
+Kampen stoppet:
+– vinder {0}
+– vinder
+Uafgjort (enstemmigt)
+Uafgjort (split)
+Enstemmig dommerafgørelse
+Flertalsafgørelse
+Split-afgørelse
+Før kampen
+Golden score / ekstra
+Runde {0} af {1}
+KD {0}
+Adv. {0}
+Adv.
+Sejr på pointforskel
+Diskvalifikation (straffe)
+Sejr på point
+Sejr på færrest straffe
+Kampen er afgjort.
+Runde skal være 1–{0}.
+Runde skal være 1–
+Dommer skal være 1–{0}.
+Dommer skal være 1–
+Point pr. runde skal være {0}–{1}.
+Point pr. runde skal være
+10-point must: vinderen af runden skal have {0}.
+10-point must: vinderen af runden skal have
+Dommer {0} har allerede scoret runde {1}. Annullér den først.
+Dommer
+har allerede scoret runde
+Vælg udøver.
+Mangler dommer {0}s point for runde {1}.
+Mangler dommer
+s point for runde
+Uafgjort – fortsæt i golden score til en udøver scorer.
+Vælg afgørelse.
+Dommerpoint for runde
+Dommerkort
+Dommer nr.
+Point {0}
+Point
+Knockdown (i gulvet)
+Hændelser
+Advarsel
+Straffe
+Afgør kampen
+Rack {0} til {1}{2}
+Rack
+golden break
+kugle på break
+modstander lavede tabsgivende fejl
+Fejl – {0}{1}{2}
+Fejl –
+3 fejl i træk
+Rack {0} · først til {1}
+· først til
+Fejl {0}
+Fejl
+{0} fejl i træk
+fejl i træk
+Break & run: {0}
+Break & run:
+Break: {0}
+Break:
+Racks {0}
+Racks
+Ingen har nået det antal racks, der kræves.
+Vandt rack
+Måde
+Almindelig
+Afgørende kugle på break
+Modstander tabte på fejl
+Fejltype
+Har break
+Lovligt stød (nulstil fejl i træk)
+Rød
+Gul
+Grøn
+Brun
+Blå
+Pink
+Sort
+Frame {0} til {1} ({2}{3})
+Frame
+Lige – sort genplaceres
+Fejl – {0} ({1} til {2})
+Frame {0} · bedst af {1}
+· bedst af
+Frames {0}
+Frames
+Break {0}
+Break
+Højeste break {0}
+Højeste break
+Røde tilbage: {0} · point tilbage på bordet: {1}
+Røde tilbage:
+· point tilbage på bordet:
+Næste: rød
+Næste: en farve
+Næste: {0}
+Næste:
+Snookers kræves
+Vælg kugle.
+Der skal spilles på en rød.
+Efter en rød skal der spilles på en farve.
+Nu skal {0} i hul.
+Nu skal
+i hul.
+Der er ingen røde tilbage.
+En fejl giver {0}–7 point.
+En fejl giver
+–7 point.
+Ingen har vundet det antal frames, der kræves.
+Kugler
+Fejl og skift
+Strafpoint (4–7)
+En rød forsvandt i fejlen
+Ingen kugle – skift spiller
+Opgiver frame
+Tildel frame
+Bruges hvis framen afgøres uden for normal rækkefølge
+Runde {0}
+hver modstander
+{0}: {1} svar ({2}{3})
+svar (
+Korrektion {0}: {1}{2}{3}
+Korrektion
+Først til {0}
+Først til
+I gang
+{0} hændelse(r) venter på godkendelse
+hændelse(r) venter på godkendelse
+Delt førsteplads
+Afgjort på point
+Vælg spiller eller hold.
+Hændelsen findes ikke i regelsættet.
+"{0}" kan kun registreres én gang.
+" kan kun registreres én gang.
+Skriv et helt tal, fx -6 eller 5.
+Tallet er for stort.
+Der er ingen ventende hændelse at godkende.
+til modst.
+Rigtigt svar
+Svar
+Bonuspoint
+Forkert svar
+Næste runde
+Runder
+Ret score (±)
+Tal (fx -6 eller 5)
+Godkend: {0}
+Godkend:
+Til godkendelse
+Afvis: {0}
+Afvis:
+Leg {0} til {1} ({2})
+Leg
+Sæt {0} til {1}
+Sæt
+BUST ({0})
+BUST (
+{0}: bust ({1})
+: bust (
+laveste rest efter
+Sæt {0} · leg {1}
+· leg
+Leg {0}
+Sæt {0} · legs {1}
+· legs
+Legs {0}
+Legs
+Snit {0}
+Snit
+Seneste {0}
+Seneste
+Kaster: {0}
+Kaster:
+Checkout {0}: {1}
+Checkout
+kan ikke lukkes med tre pile
+Sæt {0}
+Det er {0}s tur.
+Det er
+s tur.
+Et kast med tre pile giver 0–180.
+kan ikke kastes med tre pile.
+Antal pile skal være 1, 2 eller 3.
+kan ikke kastes med
+kan ikke lukkes med double-out.
+Registrér kast
+Score (0–180)
+Antal pile
+Lukket på double (ved checkout)
+Starter i leg
+Leg {0} til {1}
+{0} bruges ikke i Cricket.
+bruges ikke i Cricket.
+Ugyldigt antal markeringer.
+For mange markeringer på {0}.
+For mange markeringer på
+Højst tre pile pr. tur.
+Registrér tur
+Bull (markeringer)
+{0} (markeringer)
+(markeringer)
+Hulspil · hul {0}
+Hulspil · hul
+{0} UP
+{0} slag · {1}/{2} huller{3}
+slag ·
+· {0} strafslag
+Delt (all square)
+Flest Stableford-point
+Færrest slag
+Hul skal være 1–{0}.
+Hul skal være 1–
+Slag skal være 1–20.
+Strafslag skal være 0–10.
+Hul {0} er allerede registreret for {1}. Annullér den gamle registrering først.
+Hul
+er allerede registreret for
+Registrér hul
+Scorekort
+Slag (uden strafslag)
+Strafslag
+Tidsstraf (sek.)
+Drive-through
+Strafomgang
+Placeringstab
+Tilføjet omgangstid (sek.)
+Strafpoint (rangliste)
+Pole position: {0}
+Pole position:
+{0}: omgang {1} – {2}
+: omgang
+{0} i mål: {1}
+i mål:
+{0}: sluttid {1}
+: sluttid
+udgået (DNF)
+ikke startet (DNS)
+diskvalificeret (DSQ)
+status nulstillet
+Tyvstart – {0}{1}
+Tyvstart –
+· diskvalificeret
+· advarsel
+Straf {0}: {1}{2} – {3}{4}
+foreslået
+Straf {0}: {1} – {2}
+Løb
+Løbstid
++{0} omg.
+Bedste omgang {0}
+Bedste omgang
+Tidsstraf +{0} s
+Tidsstraf +
+Placeringstab {0}
+Hurtigste omgang: {0} {1}
+Hurtigste omgang:
+{0} straf(fe) venter på godkendelse
+straf(fe) venter på godkendelse
+Tidtagning: manuel indtastning
+Klassifikation
+Skriv en gyldig omgangstid.
+{0} er {1}.
+{0} har allerede kørt alle {1} omgange.
+har allerede kørt alle
+Skriv en gyldig sluttid.
+Start løbet først – målgang bruger løbsuret.
+Vælg straftype.
+Skriv en strafværdi større end 0.
+Skriv årsagen til straffen.
+Straffen findes ikke.
+Ugyldig status.
+Omgangstid
+Tider
+Tid
+I mål nu (løbsuret)
+Indtast sluttid
+Sluttid
+DNF / DNS / DSQ
+Status
+Udgået (DNF)
+Ikke startet (DNS)
+Diskvalificeret (DSQ)
+Nulstil status
+Værdi (sek./placeringer/point)
+Tyvstart
+Pole position
+Strafafgørelser
+Afsonet: {0}
+Afsonet:
+Annullér: {0}
+Annullér:
+Resultat: {0}{1}
+Resultat:
+{0}+{1} · træk {2}
+· træk
+Hvid
+{0} har overskredet tiden (flag). Registrér resultatet.
+har overskredet tiden (flag). Registrér resultatet.
+Remis
+Sejr
+Partiet er afgjort.
+Vælg 1-0, 0-1 eller ½-½.
+Skakuret er slået fra.
+Det er ikke den spillers ur, der kører.
+Hvid vinder (1-0)
+Måde (mat, opgivet, tid …)
+Remis (½-½)
+Sort vinder (0-1)
+Tryk uret (træk udført)
+Skakur
+Map {0}
+Map
+Strafpoint {0} – {1}{2}
+Strafpoint
+{0} · bedst af {1}
+Runder {0}
+Maps {0}
+Maps
+Vælg vinderen af mappet.
+Serien er afgjort.
+Ingen har vundet {0} maps endnu.
+Ingen har vundet
+maps endnu.
+Vandt map/runde
+Score (vinder)
+Score (taber)
+Timeout – {0}
+Timeout –
+Sæt {0} til {1} ({2}-{3})
+Kamp
+Server: {0}
+Server:
+{0}sætbold til {1}
+sætbold til
+Afgørende sæt –
+{0}-{1} i sæt
+i sæt
+Vælg hvem der vandt bolden.
+Kampen er afgjort – der kan ikke gives flere point.
+Kampen er sat på pause.
+Timeouts er slået fra.
+{0} har brugt sine timeouts i dette sæt.
+har brugt sine timeouts i dette sæt.
+Kampen er ikke afgjort endnu. Brug Afbryd eller Walkover ved en særlig afgørelse.
+Server
+Serv
+Timeout
+🟨 Gult kort{0} – {1}{2}
+🟨 Gult kort
+(holdofficial)
+2. gule kort
+Sin bin
+rødt kort
+🟥 Rødt kort – {0}{1}
+🟥 Rødt kort –
+(holdet)
+Rødt kort – holdet spiller med én mindre
+Rødt kort (kan erstattes efter 20 min)
+⏱ {0} minutters udvisning – {1}
+minutters udvisning –
+{0}. udvisning
+🟥 {0}. udvisning giver diskvalifikation – {1}
+Dobbelt lille straf
+Matchstraf
+(holdet ikke i undertal)
+({0} min)
+min)
+Personlig fejl
+Teknisk fejl
+Usportslig fejl
+Diskvalificerende fejl
+diskvalificerende fejl
+2 tekniske/usportslige fejl
+🚫 {0} må ikke spille videre ({1})
+må ikke spille videre (
+Udskiftning {0}: {1} ud, {2} ind
+Udskiftning
+ud,
+Tillægstid: +{0} min
+Tillægstid: +
+brænder
+Tillægstid +{0}
+Tillægstid +
+{0}: {1} – {2} ({3}:{4} tilbage)
+tilbage)
+Holdfejl {0}: {1}{2}
+Holdfejl
+– straffekast (bonus)
+Efter {0}
+Efter
+Ordinær tid
+Uafgjort – kampen skal afgøres. Start {0}.
+Uafgjort – kampen skal afgøres. Start
+Uafgjort – kampen afgøres ved {0}.
+Uafgjort – kampen afgøres ved
+Vælg hold.
+Kampen er ikke i gang.
+{0} er slået fra i regelsættet.
+er slået fra i regelsættet.
+{0} er ude af kampen ({1}) og kan ikke score.
+er ude af kampen (
+) og kan ikke score.
+afsoner en tidsstraf og kan ikke score.
+Kort er slået fra i regelsættet.
+er allerede ude af kampen.
+Udskiftninger er slået fra.
+Holdet har brugt alle {0} udskiftninger.
+Holdet har brugt alle
+{0} er udvist og må ikke komme ind igen.
+er udvist og må ikke komme ind igen.
+Holdet har ikke flere timeouts.
+{0} er slået fra.
+er slået fra.
+Spil {0} først.
+først.
+Straffekonkurrencen starter først, når spilletiden er slut.
+Kampen er ikke uafgjort.
+Kampen kan ikke ende uafgjort. Spil {0}.
+Kampen kan ikke ende uafgjort. Spil
+Kampen kan ikke ende uafgjort. Afgør den med {0}.
+Kampen kan ikke ende uafgjort. Afgør den med
+Kampen kan ikke ende uafgjort efter regelsættet.
+Kampen har {0} perioder. Slå "kan afsluttes før tid" til, eller brug "Afbryd kampen".
+Kampen har
+perioder. Slå "kan afsluttes før tid" til, eller brug "Afbryd kampen".
+Spiller (valgfri)
+Gult kort
+Til træner/holdofficial
+Rødt kort
+Advarsel (gult)
+min udvisning
+Udvisning
+Personlig
+Teknisk
+Usportslig
+Diskvalificerende
+Ud
+Ind
+Tillægstid
+Minutter
+Straffekonkurrence
+Scoret
+Sæt {0} til {1} ({2}-{3}, tiebreak {4}-{5})
+, tiebreak
+Sæt {0}{1}
+· tiebreak
+Vælg hvem der vandt pointet.
+Kampen er ikke afgjort endnu.
+Første server
+Finale
+Semifinale
+Kvartfinale
+Runde med {0} kampe
+Runde med
+Kontoen er ikke aktiv.
+Din rolle har ikke rettighed til at {0}.
+Din rolle har ikke rettighed til at
+Ukendt sportsgren.
+order by updated_at desc limit 300
+Regelsættet findes ikke, eller du har ikke adgang.
+ændre sportsregler
+{0} – eget regelsæt
+– eget regelsæt
+Du kan kun ændre dine egne regelsæt.
+Regelsættet tilhører en anden sportsgren.
+Gemte regelsæt ({0})
+Gemte regelsæt (
+{0} · version {1}{2}
+· version
+· offentliggjort
+Du kan kun arkivere dine egne regelsæt.
+Arkiverede regelsæt
+Standard{0} ({1})
+Regelsættet har ingen gemt version.
+Kampen findes ikke.
+Kampen er ikke offentlig.
+oprette kampe
+{0} kræver mindst {1} deltagere.
+kræver mindst
+spilles mellem to deltagere/hold.
+Hulspil kræver præcis to spillere.
+Oprettede kamp ({0})
+Oprettede kamp (
+Du har ikke rettighed til at registrere hændelser i denne kamp.
+Kampen afventer, at deltagerne er fundet i tidligere runder.
+Kun en turneringsleder/dommer med rettighed til at godkende resultater kan træffe denne afgørelse.
+Afgørelse: {0}
+Afgørelse:
+Kampafgørelse ({0})
+Kampafgørelse (
+Kamp afsluttet
+Afventer
+Du har ikke rettighed til at rette i denne kamp.
+Hændelsen findes ikke.
+Hændelsen er allerede annulleret.
+Skriv hvorfor hændelsen annulleres.
+Kampen er afsluttet. Kun en turneringsleder kan rette resultatet.
+Kan ikke annulleres: hændelse #{0} bygger på den ({1}) Annullér de senere hændelser først.
+Kan ikke annulleres: hændelse #
+bygger på den (
+) Annullér de senere hændelser først.
+Annullerede hændelse #{0} ({1})
+Annullerede hændelse #
+Rettede score
+Du har ikke rettighed til at godkende resultater.
+Kun afsluttede kampe kan godkendes.
+Godkendte resultat
+Kun ejeren kan se resultathistorikken.
+Du har ikke rettighed til at slette kampe.
+Kampen hører til en turnering. Slet turneringen i stedet.
+Slettede kamp
+oprette turneringer
+{0} understøtter ikke dette turneringsformat.
+understøtter ikke dette turneringsformat.
+En turnering kræver mindst to deltagere.
+{0} – afdeling 1
+– afdeling 1
+Afdeling 1
+Konkurrence
+Pulje {0}
+Pulje
+Oprettede turnering ({0})
+Oprettede turnering (
+{0} · {1} · {2} deltagere · {3} kampe · {4}
+deltagere ·
+kampe ·
+Turneringen findes ikke.
+Turneringen er ikke offentlig.
+Du kan kun ændre dine egne turneringer.
+Afdelinger bruges kun i feltkonkurrencer.
+{0} – afdeling {1}
+– afdeling
+Afdeling {0}
+Afdeling
+slette turneringer
+Du kan kun slette dine egne turneringer.
+Arkiverede turnering
+Grundindstillinger
+Kampformat
+Pointsystem
+Regler og straffe
+Tid og kampforløb
+Deltagere og hold
+Resultatberegning
+Turneringsformat
+Live-scoreboard
+OBS-overlay
+Avancerede indstillinger
+Teknisk hjælp
+Bruger/konto
+Resultat/point
+LIVE-scoreboard
+Mobilapp
+Forslag
+Fejlrapport
+Samarbejde
+Andet
+Ny
+Under behandling
+Afventer bruger
+Løst
+Lukket
+create sequence if not exists support_ticket_seq start 1048
+BB-{0}
+BB-
+For mange henvendelser. Prøv igen om en time.
+Vedhæftningen skal være et billede (JPG, PNG, WEBP) eller en PDF under 600 KB.
+Beskeden kunne ikke sendes.
+Udfyld navn, e-mail, emne og en besked på mindst 8 tegn.
+Vælg en kategori.
+select nextval('support_ticket_seq')::int as n
+Oprettede supportsag
+order by updated_at desc limit 50
+Kun support kan se alle sager.
+) and (
+) order by updated_at desc limit 80
+Kun support kan se medarbejdere.
+Sagsnummeret findes ikke.
+Du kan ikke se den sag.
+order by created_at
+Skriv et svar.
+Du kan ikke svare på den sag.
+Kun support kan skrive interne noter.
+Kun support kan opdatere sagen.
+Medarbejderen blev ikke fundet.
+Tildelte supportsag
+Log ind.
+Kun den, der administrerer scoreboardet, kan rette turneringen.
+Du må ikke slette turneringsdata.
+Skriv dit navn.
+Skriv navnet.
+Skriv hvad kampen hed.
+Skriv en gyldig e-mail.
+Skriv navnet på pubben eller klubben.
+"{0}" ligner ikke et link. Skriv fx facebook.com/jeresside
+" ligner ikke et link. Skriv fx facebook.com/jeresside
+Brugeren mangler.
+Kun en administrator kan se loggen.
+Skriv din adgangskode.
+Brugeren eller rollen mangler.
+Mailadressen ser forkert ud.
+Live scoreboard til billard, dart og over 35 sportsgrene. Kør klubaftenen, turneringen og storskærmen fra én konto.
+Admin kunne ikke åbnes.
+Kun administrator
+Kun en administrator kan bruge den her side.
+Tilbage til kontoen
+Brugeren kunne ikke oprettes.
+Koden er kopieret.
+Markér koden og kopiér den selv.
+Pubber og klubber
+Søg en bruger frem og vælg rollen. Gæster kan ikke åbne scoreboardet.
+Du kan det, din rolle giver adgang til.
+Ny bruger
+Pub, klub eller sted
+Sanderum Pubben
+Kontaktperson
+E-mail
+kontakt@sanderumpubben.dk
+Telefon
+Adresse
+Postnr.
+By
+Note
+Udlånt til klubaften, hentes fredag…
+Adgangskode — lad feltet stå tomt, så laves den selv
+SAND-4821
+Opretter…
+Opret bruger og kode
+kan logge ind med
+Kopiér kode
+Skjul
+Brugere
+Søg
+Navn eller e-mail, f.eks. bror
+Ingen adresse endnu
+· LUKKET
+{0} er nu {1}.
+er nu
+Det er dig
+er godkendt.
+Godkend
+er afvist.
+Afvis
+Luk
+Ret
+Ny kode til {0}: {1}
+Ny kode til
+Ny kode
+Luk adgang
+Åbn adgang
+Slet {0}? Deres tavle slettes også.
+Slet
+? Deres tavle slettes også.
+Oplysningerne er gemt.
+Ingen brugere matcher søgningen.
+Log
+Ingen handlinger endnu.
+Bunden af siden er opdateret.
+Indsæt links til jeres sider – https:// tilføjes automatisk. Ikonerne vises altid nederst — de bliver klikbare, når der står et link.
+Telefon i bunden
+Mail i bunden
+Gem bunden
+Navn
+Gemmer…
+Gem ændringer
+DATABASE_URL mangler på den live side. I Vercel skal variablen hedde DATABASE_URL, gælde for Production og starte med postgresql://. Gem, og tryk Redeploy på den nyeste udgivelse.
+Kunne ikke gemme.
+Spiller-linket er ugyldigt.
+OBS-linket er ugyldigt.
+Ugyldigt indhold.
+Ikke fundet
+Live og turnering
+Se kampe, turneringsplan, rangliste og historik. Det samme som på hjemmesiden, samlet på telefonen.
+Samme konto
+Log ind én gang. Tavlen, spillerne og indstillingerne følger med på telefon, TV og computer.
+Scoreboard og remote
+Har du adgang til tavlen, kan du køre kampen og styre den fra telefonen, mens storskærmen viser resultatet.
+Spillere
+Find dig selv, opret dig via klubbens link, og se din plads. En gæst kan se det offentlige, men ikke styre tavlen.
+Skriv til BanditBoard Live inde fra appen, og følg svaret på din sag.
+(display-mode: standalone)
+Den nyeste udgave er hentet. Luk appen helt, og åbn den igen.
+BanditBoard Live på telefonen
+Appen er BanditBoard Live, lagt på hjemmeskærmen. Den bruger den samme konto og den samme tavle som hjemmesiden. Google Play og App Store kommer senere. Indtil da henter du appen her.
+Appen er installeret
+Download app
+Henter…
+Opdater app
+Det appen kan
+Sådan henter du appen
+Åbn banditboardlive.com i Safari.
+Tryk på del-knappen.
+Vælg Føj til hjemmeskærm.
+Tryk Tilføj. Ikonet hedder BanditBoard.
+Android
+Åbn banditboardlive.com i Chrome.
+Tryk Download app her, hvis knappen vises.
+Ellers åbn menuen og vælg Installer app eller Føj til startskærm.
+Opdater app henter den nyeste udgave fra hjemmesiden. Ser noget stadig gammelt ud, så luk appen helt og åbn den fra ikonet igen.
+På telefonen kan du
+hente appen
+og lægge BanditBoard Live på hjemmeskærmen.
+Installer BanditBoard Live
+Åbn scoreboard
+Se turnering
+Se live
+Demo-scoreboard med en fiktiv kamp
+Live · Demo
+Hjemme
+Ude
+TV og OBS
+på nettet
+Illustration — kamp og resultat er fiktive.
+Rediger hjemmeside · BanditBoard Live
+Overskrift
+Indlæser…
+Tjekker adgang…
+Ingen adgang
+Kun administratorer med rettigheden til hjemmesidens indhold kan redigere sider.
+Noget gik galt.
+Siden er udgivet.
+Ændringerne er gemt.
+Slet siden "{0}"? Det kan ikke fortrydes.
+Slet siden "
+"? Det kan ikke fortrydes.
+Siden er slettet.
+Menuens rækkefølge er gemt.
+Administration
+Opret sider, byg dem op af sektioner, upload billeder, og vælg hvad der vises i menuen. Siden med adressen
+vises som ekstra sektioner på forsiden.
+Billeder (
+Ny side
+Forsiden er indlæst med standardindholdet. Ret det, og tryk Udgiv.
+Rediger forsiden
+Alle sider
+Ingen sider endnu.
+Udgivet
+Kladde
+Rækkefølge i menuen
+(kladde)
+Flyt {0} op
+Flyt
+Flyt {0} ned
+Vælg en side, eller opret en ny.
+Titel
+Vises på {0}. Kun a-z, 0-9 og bindestreg.
+Vises på
+Kort beskrivelse (til søgemaskiner)
+Vis i menuen
+Status:
+Kladde (kun synlig her)
+Flyt sektion op
+Flyt sektion ned
+Fjern sektion
+Sektionstype
+Tilføj sektion
+Gem
+ændringer
+Gør til kladde
+Udgiv
+Se siden
+Slet side
+Upload først billeder under fanen Billeder.
+Intet billede
+Lille overskrift
+Tekst
+Knaptekst
+Knaplink
+Vis login-knapper (Opret bruger / Åbn scoreboard) og scoreboard-eksemplet, når der ikke er valgt billede
+Overskrift (valgfri)
+Alternativ tekst
+Billedtekst (valgfri)
+Fjern punkt
+Tilføj punkt
+Listen over sportsgrene hentes automatisk fra appens sportskatalog.
+Mærkat, fx Officiel
+Forklaring
+Fjern spørgsmål
+Tilføj spørgsmål
+Indledning (valgfri)
+Vælg et JPG-, PNG-, WEBP- eller GIF-billede.
+Filen kunne ikke læses.
+Billedet er uploadet.
+Beskrivelse af billedet (alternativ tekst)
+Upload billede
+JPG, PNG, WEBP eller GIF, højst 2 MB. Billederne gemmes i databasen og kan vælges i sektionerne.
+Ingen billeder endnu.
+Slet {0}
+Slet "{0}"? Sektioner der bruger billedet, viser det ikke længere.
+Slet "
+"? Sektioner der bruger billedet, viser det ikke længere.
+Billedet er slettet.
+Henter kamp …
+{0}/tavle/{1}{2}
+Skriv en begrundelse for rettelsen.
+← Turneringen
+← Kontrolpanel
+Godkendt resultat
+Foreløbigt resultat
+Privat
+Live-tavle ↗
+Kopiér OBS-link
+Du kan følge kampen, men ikke registrere hændelser.
+Resultatet er foreløbigt. Godkend det, når det er kontrolleret – så tæller det som endeligt i stillingen.
+Godkend resultat
+Vis resultathistorik
+Slet kampen permanent?
+Slet kamp
+Ingen ændringer endnu.
+Annullér hændelse
+Hændelsen slettes ikke – den markeres som annulleret, og resultatet genberegnes. Rettelsen logges med dit navn.
+Begrundelse
+Fx forkert spiller registreret
+Annullér hændelsen
+Fortryd
+Liga / alle mod alle
+Puljer
+Knockout / cup
+Individuel konkurrence (alle i samme felt)
+FC Hjem: Anders, Bo, Carl Boldklubben Ude
+Mette (hcp 12) Jonas (hcp 18)
+Spiller 1 Spiller 2 Spiller 3
+{0} spilles mellem præcis to {1}.
+spilles mellem præcis to
+Skriv mindst {0} deltagere – én pr. linje.
+Skriv mindst
+deltagere – én pr. linje.
+Højst {0} deltagere.
+Log ind først
+Du skal være logget ind for at oprette kampe og turneringer.
+Ny turnering
+Ny kamp
+Enkelt kamp
+Sportsgren
+Regelsæt
+Standard –
+Eget
+Reglerne låses, når
+Se eller tilpas reglerne
+Turneringens navn
+Titel (valgfri)
+Fx Semifinale
+Deltagere
+– én pr. linje
+Skriv evt. spillere efter kolon: "Holdnavn: spiller1, spiller2" – så kan mål og kort registreres på spillere.
+Handicap kan skrives som "Navn (hcp 12)".
+Format
+Dobbelt-turnering (ude og hjemme)
+Antal puljer
+Serie: der oprettes afdeling 1 nu – flere afdelinger tilføjes fra turneringssiden, og point lægges sammen i stillingen.
+Offentlig – vis på Resultater og live-tavlen uden login
+Opretter …
+Opret turnering
+Opret kamp
+Filen må højst være 600 KB.
+SUPPORT
+Kontakt BanditBoard Live
+Har du spørgsmål, problemer eller forslag? Send os en besked, så vender vi tilbage hurtigst muligt.
+Tak for din besked. Din henvendelse er modtaget.
+Din sag:
+Gem nummeret. Svaret ligger på sagen. E-mail og push sendes, når de er koblet på.
+Åbn sagen
+Kategori
+Emne
+Turnering (valgfri)
+Kamp eller bord (valgfri)
+Besked
+Vedhæft fil (valgfri)
+Sender…
+Send besked
+Spil, point, skæve og aktiv spiller.
+Kartotek
+Spillere, hold og import.
+Turneringer
+Gem, åbn og kør turneringen.
+Oversigt
+Hold, borde og kampprogram.
+Storskærm til bord 1.
+Overlay i 1920×1080.
+Turneringsskærm
+Oversigten til storskærm.
+Sponsorer
+Sponsorboardet alene.
+Historik
+Kampe, point og eksport.
+Indstillinger
+Design, timer, borde og remote.
+Koder til telefonen på aftenen.
+Spillernes side
+QR, så spillerne kan se sig selv.
+Kontoen kunne ikke hentes.
+LOGGET IND
+Offentlig live
+Slå det til, hvis gæster uden login må se kampene på Live-siden. E-mail, koder og admin-oplysninger vises ikke.
+Tavlen vises på Live-siden.
+Tavlen er skjult for gæster.
+Skjul tavlen
+Vis tavlen offentligt
+Sæt den her adresse i OBS under Browser. Bredde 1920, højde 1080. OBS er ikke logget ind, derfor virker det almindelige overlay-link ikke der.
+Linket er kopieret.
+Kopiér
+Spiller-link
+Send linket eller vis QR-koden fra scoreboardet. Spilleren opretter sig på BanditBoard Live uden at være på klubbens netværk og uden at logge ind.
+Spiller-linket er kopieret.
+Adgangen er lukket. Kontakt administratoren.
+Admin — brugere og roller
+Turneringsplan
+Tilmeld dig
+Opret dig som spiller.
+Rangliste
+Point og sejre.
+Tidligere kampe.
+Sted og kontakt
+Jeres adgangskode:
+Gem oplysninger
+Slet kontoen helt? Tavle, tilmelding og login forsvinder.
+Kontoen kunne ikke slettes.
+Slet konto
+Kontoen fjernes fra brugere, tavle og turnering. Det kan ikke fortrydes.
+Adgangskode
+Sletter…
+Slet min konto
+Spiller nu
+Point-historik
+Seneste slag
+Ingen slag endnu
+bg-white/[0.03]
+text-[#ff8d8d]
+text-[#7dffa8]
+Historikken kommer frem, når det første stød er registreret.
+OFFENTLIG
+Her kan alle se, hvem der spiller. Navn, foto, klub og score opdateres af sig selv.
+Forbindelsen er mistet. Tallene kan være forældede.
+Sidst opdateret: {0}.
+Sidst opdateret:
+Opdateret
+Ingen offentlig tavle endnu
+Når en scoreboard-admin slår “Vis tavlen offentligt” til under Konto, kommer kampene herind.
+Login virker ikke endnu. Databasen er ikke koblet på den live side.
+Mail eller adgangskode passer ikke.
+Ingen konto endnu?
+Den e-mail er allerede oprettet. Log ind i stedet.
+Siden afviste oprettelsen. Åbn banditboardlive.com og prøv igen.
+Kontoen kan ikke gemmes endnu. Databasen er ikke koblet på den live side.
+Kontoen kunne ikke oprettes. Prøv igen om et øjeblik.
+Skriv navnet på klubben, pubben eller stedet.
+Adgangskoden skal være mindst 8 tegn.
+Adgangskoderne er ikke ens.
+Kontoen kunne ikke oprettes. Tjek forbindelsen og prøv igen.
+Har du allerede en konto?
+Klub, pub eller sted
+Valgfrit
+dig@mail.dk
+Gentag adgangskode
+Vis adgangskode
+Adgangskoden er lang nok.
+Mindst 8 tegn.
+Koderne er ikke ens.
+Koderne matcher.
+Resultater – BanditBoard Live
+Live-resultater, kampe og turneringsstillinger fra BanditBoard Live.
+Endeligt
+Foreløbigt
+OFFENTLIGE RESULTATER
+Filtrér sportsgren
+Alle sportsgrene
+Henter …
+Der er ingen offentlige kampe endnu.
+Live nu
+Seneste kampe
+{0} · BanditBoard Live
+· BanditBoard Live
+Siden findes ikke · BanditBoard Live
+Officiel regel
+Turneringstilpasning
+BanditBoard-funktion
+Hjemmehold
+Udehold
+Hold 3
+Hold 4
+Testspiller 1
+Testspiller 2
+Testspiller 3
+Testspiller 4
+Testspiller 5
+Testspiller 6
+Ukendt sportsgren
+Tilbage
+Hændelser og point
+Test af regler
+Gem og versioner
+{0} – turneringsregler
+– turneringsregler
+Nyt regelsæt – en kopi af standarden. Ret det til, og gem.
+Gemt som version {0}{1}.{2}
+Gemt som version
+og offentliggjort
+Bemærk: {0}
+Bemærk:
+← Alle sportsgrene
+Start kamp
+Start turnering
+Regelkilde:
+· udgave:
+Mærker:
+A · Standardregelsæt
+– kan ikke ændres
+Turneringsregelsæt
++ Turneringsregelsæt (B)
++ Brugerdefineret regelsæt (C)
+Din rolle kan se og teste reglerne. Ændringer kræver rollen Administrer scoreboard.
+Log ind for at gemme egne regelsæt.
+Du ser standardregelsættet. Lav et turneringsregelsæt for at tilpasse reglerne til jeres turnering – standarden for alle andre ændres ikke.
+Sektioner
+indstilling(er) er skjult, fordi den regel de hører til er slået fra.
+Regelsættet kan ikke bruges endnu:
+Regelsættet er gyldigt.
+Niveau
+B · Turneringsregelsæt (kopi af standard)
+C · Brugerdefineret regelsæt
+Note til versionen (hvad er ændret?)
+Hver gemning laver en ny, låst version. Turneringer og kampe bruger den version, der gjaldt da de blev oprettet – senere ændringer ændrer ikke spillede kampe.
+Gem ny version
+Gem og offentliggør
+Arkivér
+Kopiér til eget turneringsregelsæt
+Versionshistorik
+Version {0} er hentet ind i editoren. Gem for at gøre den til en ny version.
+Version
+er hentet ind i editoren. Gem for at gøre den til en ny version.
+Hent ind
+Slå "
+" fra?
+Slå fra alligevel
+Behold
+grid gap-2 rounded-xl border bg-surface p-3 sm:grid-cols-[1fr_16rem] sm:items-center {0}
+grid gap-2 rounded-xl border bg-surface p-3 sm:grid-cols-[1fr_16rem] sm:items-center
+Nødvendig for resultatet
+Skal være et tal
+Aktiveret
+fx 25, 18, 15, 12
+Opret jeres egne hændelser – fx væltet kegle, bestemt kugle i hul, kombinationer, bonus- og minuspoint. Der er ingen faste regler: kun det I opretter her bruges.
+Pointværdi
+Beskrivelse
+Effekt
+Lægger point til udøveren
+Trækker point fra udøveren
+Giver pointene til modstanderne
+Må registreres flere gange
+Kræver godkendelse
+Vis på scoreboardet
+Fjern
+Ny hændelse
++ Tilføj hændelse
+Test
+Testtilstand: alt her kører kun i din browser. Der gemmes intet, og rigtige turneringer og resultater påvirkes ikke.
+Testdeltagere (én pr. linje)
++ Deltager
+Nulstil test
+Forhåndsvisning af scoreboardet
+Rangliste (beregnet fra testkampen)
+Score
+SPORTSGRENE OG REGLER
+Kontrolpanel
+Vælg sportsgren, tilpas reglerne, test dem og start en kamp eller turnering. Hver sport har sit eget regelsæt og sin egen beregning.
+Du kan se regelsættene og prøve dem i testtilstand.
+for at oprette kampe og turneringer.
+Mine kampe og turneringer
+· turnering ·
+Foreløbig
+Vælg sportsgren
+Søg sport …
+Søg sportsgren
+Du har ikke adgang til Support Center.
+ADMINISTRATION
+Support Center
+Nye
+Løste
+Alle statusser
+Alle kategorier
+Søg navn, e-mail eller sag
+Tildel
+Ikke tildelt
+Fjern tildeling
+Ingen sager matcher.
+Svaret kunne ikke sendes.
+MIN SUPPORT
+Mine sager
+Ny besked
+Du har ingen sager endnu.
+Log ind for at se dine sager, eller åbn linket fra kvitteringen.
+Vælg en sag, eller send en ny besked.
+· Tildelt {0}
+· Tildelt
+· Intern note
+Intern note. Brugeren kan ikke se den.
+Skriv et svar
+Intern note
+Gem note
+Send svar
+BANDITBOARD LIVE ·
+Endeligt resultat
+Turneringen kunne ikke hentes.
+Du kunne ikke tilmeldes.
+GÆST
+Tilmeld dig som spiller, og se turneringsplan, rangliste og historik.
+Planen er ikke lagt endnu.
+Plan
+Gem plan
+Tilmeld dig som spiller
+Opret dig som gæst
+log ind
+for at tilmelde dig.
+Du er tilmeldt.
+Afmeld mig
+Hold, niveau eller bord
+Tilmeld
+Ingen er tilmeldt endnu.
+point ·
+Ingen rangliste endnu.
+Sejre
+Tilføj
+Ingen kampe i historikken endnu.
+Gem i historik
+Ikke spillet
+Buchholz
+Podier
+Hurtigste omg.
+Kegler
+Bonus
+Liga
+Knockout
+Individuel
+Henter turnering …
++ Ny afdeling
+Arkivér turneringen? Den forsvinder fra oversigterne.
+Stilling
+Indeholder foreløbige resultater
+Kampprogram
+Kampe
+{0} møder vinderen fra forrige runde
+møder vinderen fra forrige runde
+Afventer vindere fra forrige runde
+(tom = dagens dato)
+. Logoer til sponsorerne uploades under Livestream nedenfor.
+. Siden henter selv nye point.
+0 = ingen grænse
+{0} filer
+{0} t
+{0} t {1}
+{0} min
+2-spiller
+= billardpoint i kampene.
+= skæve holdets spillere har lavet.
+= turneringspoint for sejr/uafgjort/nederlag.
+{0} i 2-spiller
+{0} i Klassisk
+{0} i Moderne
+{0} i TV
+Alt gemmes lokalt i denne browser. Handlingsloggen slettes aldrig automatisk – heller ikke af knappen herunder
+{0} · Indbygget
+{0} · Mappe
+Bord {0}
+Brug den mail og adgangskode, du har fået — eller din egen konto.
+{0} · {1} sponsorer
+Eksempel – lokale sponsorer
+Går til modstanderne
+Handlinger ({0})
+Hold ({0})
+Spillere ({0})
+Tilmeldte ({0})
+Ingen kampe i runden endnu. Tryk
+Kampe i {0}
+Klubfarver – bordeaux
+Kontoen starter som gæst og afventer godkendelse. Indtil da kan du se den offentlige live-side.
+Maks. udskiftninger (0 = ubegrænset)
+Navn på {0}
+Nulstil går til {0}
+Ny tid
+Ny tid: 10 · 1:30:00 · 90 min
+Scoreboard – {0}
+Sponsorboard – {0}
+Sprog
+Sæson {0}
+Total for visit
+Trækkes fra egen score (kun pointtavle)
+Waza-ari, ippon, shido (3 = hansoku-make), golden score.
+deltagere
+eller
+kampen
+oprettes.
+samme
+som
+sportsgrene
+varierer
+⏱ Næste kamp ·
+📥 Importér design/sponsorboard (.json)
+{0} registreringer
+{0} · runde {1}
+Mellemrum = Næste · Esc = Fortryd
+Skæve {0}
+Skæve fra {0}
+{0} · Registreret af {1}
+Skæve −{0}
+Start timer
+point
+Fejl
+Fortryd med ✕ / Fortryd.

@@ -1,0 +1,360 @@
+1801	Handicap-Zuschlag
+1802	Vorgabeverteilung pro Loch
+1803	An die Vorgabeverteilung des Platzes anpassen.
+1804	Motorsport und Rennen
+1805	Motorsport und Ausdauer
+1806	Rundenzeiten, Platzierungen, Zeitstrafen, Drive-through, Stop-and-Go, DSQ und Punktetabelle.
+1808	International Sporting Code und das Reglement der Disziplin
+1809	Die Punktetabelle ist ein bearbeitbares Beispiel – kein universelles offizielles Punktesystem.
+1810	Rundstreckenrennen
+1811	Kart
+1812	Rallye (Zeit pro Etappe)
+1813	Rallycross
+1814	Speedway
+1815	Motocross
+1816	Simracing
+1817	Rallye
+1818	Andere
+1819	Maximale Renndauer
+1820	Zeitanzeige
+1821	Tausendstel
+1822	Hundertstel
+1823	Zehntel
+1824	Strafen müssen vom Schiedsrichter/Administrator freigegeben werden
+1825	Nicht absolvierte Drive-through/Stop-and-Go ergibt (Sek.)
+1826	Gleiche Zeit ergibt geteilte Platzierung
+1827	Automatisch beenden, wenn alle im Ziel/ausgeschieden sind
+1828	Punkte nach Platzierung (Beispiel)
+1829	Beispiel – an eure Serie anpassen.
+1830	Punkte für schnellste Runde
+1831	Punkte für Pole-Position
+1832	Radsport
+1833	Straße, Bahn, MTB, BMX, Cyclocross und Zeitfahren: Zeiten, Runden, Strafen und DSQ.
+1835	Straße
+1836	Bahn
+1837	Mountainbike
+1838	Cyclocross
+1839	Zeitfahren
+1840	Strafen müssen freigegeben werden
+1841	Punkte nach Platzierung
+1842	Leichtathletik – Laufen
+1843	Leichtathletik und Schwimmen
+1844	Sprint, Mittel- und Langstrecke, Staffel, Hürden und Marathon: Bahnen, Endzeiten, Fehlstart, DSQ.
+1846	Sprint (100–400 m)
+1847	Mittelstrecke
+1848	Langstrecke/Marathon
+1849	Staffel
+1850	Hürdenlauf
+1852	Langstrecke
+1853	Marathon
+1854	Fehlstart führt zur Disqualifikation
+1855	Aus: Der erste Fehlstart gibt eine Verwarnung, der zweite DSQ.
+1856	Bahnverteilung
+1857	Leichtathletik – Sprung und Wurf
+1858	Weit, Dreisprung, Kugel, Diskus, Speer, Hammer – Hoch und Stab – und Mehrkampf.
+1859	Mehrkampf: Punkte werden aus den offiziellen Punktetabellen von World Athletics eingetragen.
+1860	Weiten-/Wurfdisziplin
+1861	Hochsprung / Stabhochsprung
+1862	Mehrkampf
+1863	Disziplintyp
+1864	Weite/Wurf (bester Versuch)
+1865	Höhe/Stab (Latte)
+1866	Mehrkampf (Punkte)
+1867	Der Disziplintyp bestimmt die Ergebnisberechnung.
+1868	Anzahl Versuche
+1869	Maßeinheit
+1870	Meter
+1871	Schwimmen
+1872	Strecken, Schwimmarten, Staffel, Vorläufe, Finals, Bahnen, Zeiten und Disqualifikation.
+1875	Schwimmart
+1876	Freistil
+1877	Rücken
+1878	Brust
+1879	Schmetterling
+1880	Lagen
+1881	Strecke (m)
+1882	Disqualifikationen müssen freigegeben werden
+1883	Automatisch beenden, wenn alle im Ziel sind
+1884	Schach
+1885	Weiß/Schwarz, 1-0, ½-½, 0-1, Bedenkzeit mit optionaler Schachuhr, Buchholz und Sonneborn-Berger.
+1886	Klassisch 90+30
+1887	Schnellschach 15+10
+1888	Blitz 3+2
+1889	Bedenkzeit
+1890	Zuschlag pro Zug
+1891	Schachuhr in BanditBoard nutzen
+1892	E-Sport
+1893	Spiele, Teams, Best of N Maps/Runden, Strafpunkte, Disqualifikation und Turnierbaum.
+1894	Der Turnierveranstalter
+1895	Das Regelwerk des Spiels/Turniers
+1896	E-Sport-Regeln variieren von Spiel zu Spiel – stelle sie pro Turnier ein.
+1897	Spiel
+1898	Best of (Maps/Runden)
+1899	Wertung
+1900	Punktrichter pro Runde (10-Point-Must)
+1901	Rundenlänge
+1902	Pause zwischen den Runden
+1903	Anzahl Punktrichter
+1904	10-Point-Must (der Rundensieger bekommt 10)
+1905	Max. Punkte pro Runde
+1906	Mindestpunkte pro Runde
+1907	Niederschläge erfassen
+1908	TKO / Abbruch durch Ringrichter
+1909	Technische Entscheidung
+1910	Kampf abgebrochen (keine Entscheidung)
+1911	Punktrichterentscheidung (manuell)
+1912	Technische Punkte
+1913	Kampfzeit pro Runde
+1914	Kampfsport
+1915	neueste Ausgabe prüfen und Regelwerk wählen (Amateur/Profi)
+1916	Boxen
+1917	Runden, Punktzettel (10-Point-Must), Niederschläge, Verwarnungen, Punktabzüge, KO/TKO und Entscheidung.
+1918	IBA / Profiverbände
+1919	Regelwerk der Disziplin
+1920	Amateur- und Profiboxen haben unterschiedliche Rundenzahlen und Regeln.
+1921	Aufgabe in der Ecke (RTD)
+1922	Amateur 3 × 3 min
+1923	Profi 12 × 3 min
+1924	3 oder 5 Runden à 5 min, Punktzettel, KO, TKO, Submission und Entscheidung.
+1926	3 × 5 min
+1927	5 × 5 min (Titelkampf)
+1928	Kickboxen
+1929	Runden, Punktzettel, Niederschläge, Verwarnungen und Entscheidungen.
+1931	Judo
+1937	Entscheidung
+1938	Kampf abgebrochen
+1939	Shido, das zu Hansoku-make führt
+1940	Strafe gibt dem Gegner Punkte
+1941	Bei Punktgleichheit
+1942	Golden Score
+1943	Wenigste Strafen
+1944	Unentschieden
+1945	Karate (Kumite)
+1946	Yuko, Waza-ari, Ippon, Punktabstand und Verwarnungen.
+1949	Verwarnung (Kategorie)
+1950	Punktabstand
+1951	Hansoku (Disqualifikation)
+1952	Kampfrichterentscheid (Hantei)
+1953	Punkte für Yuko
+1954	Punkte für Waza-ari
+1955	Punkte für Ippon
+1956	Unentschieden / Kampfrichterentscheid
+1957	Bis zum ersten Punkt weiter
+1958	Taekwondo
+1959	Punkte für Fausttechnik und Tritte (Körper/Kopf, Drehtritt), Gam-jeom und Punktabstand.
+1962	World Taekwondo nutzt derzeit Best-of-3-Runden. Wähle 1 Runde pro Kampf oder entscheide manuell.
+1963	Fauststoß
+1964	Tritt Körper
+1965	Tritt Kopf
+1966	Drehtritt Körper
+1967	Drehtritt Kopf
+1969	Abbruch durch Kampfrichter (RSC)
+1970	Punkte für Fauststoß
+1971	Punkte für Tritt zum Körper
+1972	Punkte für Tritt zum Kopf
+1973	Punkte für Drehtritt zum Körper
+1974	Punkte für Drehtritt zum Kopf
+1975	Gam-jeom gibt dem Gegner Punkte
+1976	Punkte pro Gam-jeom
+1977	Golden Point
+1978	Ringen
+1979	1-, 2-, 4- und 5-Punkte-Aktionen, Passivität, technische Überlegenheit und Schultersieg.
+1981	Freistil und griechisch-römisch haben unterschiedliche Grenzen für technische Überlegenheit.
+1982	1 Punkt
+1983	2 Punkte
+1984	4 Punkte
+1985	5 Punkte
+1986	Schultersieg (Pin)
+1987	Passivität/Verwarnung
+1988	Schultersieg
+1989	Technische Überlegenheit
+1990	Punkte/Kriterien
+1991	Freistil
+1992	Griechisch-römisch
+1993	Technische Überlegenheit bei Punktabstand
+1994	Verwarnung gibt dem Gegner Punkte
+1995	Punkte pro Verwarnung
+1996	Kriterien (letzter Punkt, größte Aktion)
+1997	Spielverlauf
+1998	Spiel wieder öffnen
+1999	Nur bei Fehlern – die Aktion wird protokolliert
+2000	Spiel starten
+2001	Start {0}. {1}
+2002	Start
+2003	Uhr anhalten
+2004	Uhr fortsetzen
+2005	Ende {0}. {1}
+2006	Ende
+2007	Spiel beenden
+2008	Sonderentscheidungen
+2009	Grund
+2010	Spiel abbrechen
+2011	Spiel verschieben
+2012	Das Spiel ist nicht beendet.
+2013	Das Spiel ist beendet. Öffne es zuerst wieder, wenn es einen Fehler gibt.
+2014	Starte zuerst das Spiel.
+2015	Das Spiel hat bereits begonnen.
+2016	Die Uhr läuft bereits.
+2017	Die Uhr steht bereits.
+2018	Beende zuerst die aktuelle Periode.
+2019	Es läuft keine Periode.
+2020	Wähle den Sieger.
+2021	Wähle, wer disqualifiziert wird.
+2022	Abgebrochenes Spiel
+2023	Verschobenes Spiel
+2024	Nicht gestartet
+2025	Pause
+2026	{0} · Pause
+2027	· Pause
+2028	{0} muss ja/nein sein.
+2029	muss ja/nein sein.
+2030	{0}: Wähle eine der Möglichkeiten.
+2031	: Wähle eine der Möglichkeiten.
+2032	{0} muss Text sein (höchstens 200 Zeichen).
+2033	muss Text sein (höchstens 200 Zeichen).
+2034	{0} darf nur Zahlen enthalten.
+2035	darf nur Zahlen enthalten.
+2036	{0} hat zu viele Zeilen.
+2037	hat zu viele Zeilen.
+2038	{0} muss eine Zahl sein.
+2039	muss eine Zahl sein.
+2040	{0} muss eine ganze Zahl sein.
+2041	muss eine ganze Zahl sein.
+2042	{0} muss mindestens {1} sein.
+2043	muss mindestens sein
+2044	{0} darf höchstens {1} sein.
+2045	darf höchstens sein
+2046	Ein Unentschieden ist nicht erlaubt, aber weder Verlängerung noch Elfmeterschießen sind eingeschaltet – ein unentschiedenes Spiel kann nicht entschieden werden.
+2047	Nachspielzeit erfordert eine Spieluhr.
+2048	Lochspiel erfordert genau zwei Spieler pro Spiel.
+2049	Loch/Löcher.
+2050	Es gibt noch keine Ereignisse. Füge eure Punkteregeln hinzu, bevor das Regelwerk genutzt wird.
+2051	Einem Ereignis fehlt der Name.
+2052	Das Ereignis „{0}“ gibt es zweimal.
+2053	Das Ereignis „
+2054	“ gibt es zweimal.
+2055	„{0}“: Der Punktwert muss 0–10000 sein.
+2056	“: Der Punktwert muss 0–10000 sein.
+2057	Die Punktetabelle gibt einer niedrigeren Platzierung mehr Punkte als einer höheren.
+2058	Unbekannte Sportart: {0}
+2059	Unbekannte Sportart:
+2060	Unbekannter Teilnehmer.
+2061	Latte: {0} {1}
+2062	Latte:
+2063	{0}: Versuch {1} – {2}
+2064	: Versuch
+2065	ungültig (X)
+2066	Höhe {0} {1}
+2067	Höhe
+2068	Höchstens {0} Versuche
+2069	Höchstens
+2070	Versuche
+2071	Bestes Ergebnis
+2072	Wähle Teilnehmer.
+2073	Mehrkampf wird pro Disziplin erfasst.
+2074	Lege zuerst die Lattenhöhe fest.
+2075	{0} ist nach drei Fehlversuchen in Folge raus.
+2076	ist nach drei Fehlversuchen in Folge raus.
+2077	{0} hat {1} bereits übersprungen.
+2078	hat bereits übersprungen
+2079	{0} hat alle {1} Versuche verbraucht.
+2080	hat alle verbraucht
+2081	Versuche.
+2082	Gib das Ergebnis in {0} ein (z. B. 6.45).
+2083	Gib das Ergebnis ein in
+2084	(z. B. 6.45).
+2085	Gib die Höhe ein.
+2086	Die Latte darf nur erhöht werden.
+2087	Punkte müssen eine ganze Zahl (0–2000) aus der offiziellen Punktetabelle sein.
+2088	Gültiger Versuch
+2089	Versuch
+2090	Ergebnis ({0})
+2091	Ergebnis (
+2092	Ungültiger Versuch (X)
+2093	Lattenhöhe festlegen
+2094	Latte
+2095	Höhe (m)
+2096	Übersprungen (O)
+2097	Fehlversuch (X)
+2098	Disziplin erfassen
+2099	Disziplinen
+2100	Ergebnis
+2101	Punkte (aus offizieller Tabelle)
+2102	1 Serie
+2103	Scratch {0}
+2105	Serie {0}/{1}
+2106	Serie
+2107	Team {0}: {1}
+2108	Team
+2109	Gesamte Kegelzahl
+2110	Wähle Spieler.
+2111	hat alle Serien gespielt.
+2112	Ein Spare setzt voraus, dass im ersten Wurf Pins umgeworfen wurden.
+2113	Die Anzahl umgeworfener Pins muss 0–10 sein.
+2114	Es stehen nur {0} Pins.
+2115	Es stehen nur
+2116	Wurf
+2117	Umgeworfene Pins (0–10)
+2118	Strike (X)
+2119	Spare (/)
+2120	Rinne (0)
+2121	Runde {0}, Punktrichter {1}: {2} {3} – {4} {5}
+2122	Runde
+2123	, Punktrichter
+2124	Niederschlag – {0} am Boden
+2125	Niederschlag –
+2126	am Boden
+2127	Verwarnung – {0}{1}
+2128	Verwarnung –
+2129	Punktabzug {0} – {1}
+2130	Punktabzug
+2131	Strafe
+2132	{0} verliert durch Strafen ({1})
+2133	verliert durch Strafen (
+2134	Kampf abgebrochen: {0}{1}
+2135	Kampf abgebrochen:
+2136	– Sieger {0}
+2137	– Sieger
+2138	Unentschieden (einstimmig)
+2139	Unentschieden (geteilt)
+2140	Einstimmige Punktrichterentscheidung
+2141	Mehrheitsentscheidung
+2142	Geteilte Entscheidung
+2143	Vor dem Kampf
+2144	Golden Score / Extra
+2145	Runde {0} von {1}
+2146	KD {0}
+2147	Verw. {0}
+2148	Verw.
+2149	Sieg durch Punktabstand
+2150	Disqualifikation (Strafen)
+2151	Sieg nach Punkten
+2152	Sieg durch wenigste Strafen
+2153	Der Kampf ist entschieden.
+2154	Runde muss 1–{0} sein.
+2155	Runde muss sein 1–
+2156	Punktrichter muss 1–{0} sein.
+2157	Punktrichter muss sein 1–
+2158	Punkte pro Runde müssen {0}–{1} sein.
+2159	Punkte pro Runde müssen sein
+2160	10-Point-Must: Der Rundensieger muss {0} haben.
+2161	10-Point-Must: Der Rundensieger muss haben
+2162	Punktrichter {0} hat Runde {1} bereits gewertet. Annulliere sie zuerst.
+2163	Punktrichter
+2164	hat bereits gewertet Runde
+2165	Wähle Athleten.
+2166	Es fehlen die Punkte von Punktrichter {0} für Runde {1}.
+2167	Es fehlen die Punkte von Punktrichter
+2168	für Runde
+2169	Unentschieden – weiter im Golden Score, bis ein Athlet punktet.
+2170	Wähle Entscheidung.
+2171	Punktrichterwertung für Runde
+2172	Punktzettel
+2173	Punktrichter Nr.
+2174	Punkte {0}
+2175	Punkte
+2176	Niederschlag (am Boden)
+2177	Ereignisse
+2178	Verwarnung
+2179	Strafen
+2180	Kampf entscheiden

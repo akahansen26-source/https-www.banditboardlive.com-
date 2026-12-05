@@ -1,0 +1,341 @@
+1801	Handicap allowance
+1802	Stroke index per hole
+1803	Adjust to the course's stroke index.
+1804	Motorsport and racing
+1805	Motorsport and endurance
+1806	Lap times, placings, time penalties, drive-through, stop-and-go, DSQ and points table.
+1808	International Sporting Code and the discipline's regulations
+1809	The points table is an editable example – not a universal official points system.
+1810	Circuit racing
+1812	Rally (time per stage)
+1815	Motocross
+1816	Sim racing
+1818	Other
+1819	Maximum race time
+1820	Time display
+1821	Thousandths
+1822	Hundredths
+1823	Tenths
+1824	Penalties must be approved by the referee/administrator
+1825	An unserved drive-through/stop-and-go gives (sec.)
+1826	Equal time gives a shared placing
+1827	End automatically when everyone has finished/retired
+1828	Points by placing (example)
+1829	Example – adjust to your series.
+1830	Points for fastest lap
+1831	Points for pole position
+1832	Cycling
+1833	Road, track, MTB, BMX, cyclo-cross and time trial: times, laps, penalties and DSQ.
+1835	Road
+1836	Track
+1837	Mountain bike
+1838	Cyclo-cross
+1839	Time trial
+1840	Penalties must be approved
+1841	Points by placing
+1842	Athletics – running
+1843	Athletics and swimming
+1844	Sprint, middle and long distance, relay, hurdles and marathon: lanes, finishing times, false start, DSQ.
+1846	Sprint (100–400 m)
+1847	Middle distance
+1848	Long distance/marathon
+1849	Relay
+1850	Hurdles
+1852	Long distance
+1854	A false start means disqualification
+1855	Off: the first false start gives a warning, the second gives DSQ.
+1856	Lane allocation
+1857	Athletics – jumps and throws
+1858	Long jump, triple jump, shot put, discus, javelin, hammer – high jump and pole vault – and combined events.
+1859	Combined events: points are entered from World Athletics' official scoring tables.
+1860	Distance/throwing event
+1861	High jump / pole vault
+1862	Combined events
+1863	Event type
+1864	Distance/throw (best attempt)
+1865	Height/pole (bar)
+1866	Combined events (points)
+1867	The event type decides the result calculation.
+1868	Number of attempts
+1869	Unit of measurement
+1870	Metres
+1871	Swimming
+1872	Distances, strokes, relay, heats, finals, lanes, times and disqualification.
+1875	Stroke
+1876	Freestyle
+1877	Backstroke
+1878	Breaststroke
+1881	Distance (m)
+1882	Disqualifications must be approved
+1883	End automatically when everyone has finished
+1884	Chess
+1885	White/black, 1-0, ½-½, 0-1, time control with optional chess clock, Buchholz and Sonneborn-Berger.
+1886	Classical 90+30
+1887	Rapid 15+10
+1888	Blitz 3+2
+1889	Thinking time
+1890	Increment per move
+1891	Use chess clock in BanditBoard
+1892	Esports
+1893	Games, teams, best of N maps/rounds, penalty points, disqualification and bracket.
+1894	The tournament organiser
+1895	The game's/tournament's rule set
+1896	Esports rules vary from game to game – set them per tournament.
+1897	Game
+1898	Best of (maps/rounds)
+1900	Judges per round (10-point must)
+1901	Round length
+1902	Break between rounds
+1903	Number of judges
+1904	10-point must (the round winner gets 10)
+1905	Max points per round
+1906	Minimum points per round
+1907	Record knockdowns
+1908	TKO / referee stoppage
+1909	Technical decision
+1910	Match stopped (no decision)
+1911	Judges' decision (manual)
+1912	Technical points
+1913	Match time per round
+1914	Combat sports
+1915	check the latest edition and choose the rule set (amateur/professional)
+1916	Boxing
+1917	Rounds, scorecards (10-point must), knockdowns, warnings, point deductions, KO/TKO and decision.
+1918	IBA / professional federations
+1919	The discipline's rule set
+1920	Amateur and professional boxing have different numbers of rounds and rules.
+1921	Retired in the corner (RTD)
+1922	Amateur 3 × 3 min
+1923	Professional 12 × 3 min
+1924	3 or 5 rounds of 5 min, scorecards, KO, TKO, submission and decision.
+1927	5 × 5 min (title fight)
+1929	Rounds, scorecards, knockdowns, warnings and decisions.
+1937	Decision
+1938	Match stopped
+1939	Shido that gives hansoku-make
+1940	A penalty gives points to the opponent
+1941	On equal points
+1943	Fewest penalties
+1944	Draw
+1946	Yuko, waza-ari, ippon, point gap and warnings.
+1949	Warning (category)
+1950	Point gap
+1951	Hansoku (disqualification)
+1952	Judges' decision (hantei)
+1953	Points for yuko
+1954	Points for waza-ari
+1955	Points for ippon
+1956	Draw / judges' decision
+1957	Continue to the first point
+1959	Points for punches and kicks (body/head, spinning kick), gam-jeom and point gap.
+1962	World Taekwondo currently uses best-of-3 rounds. Choose 1 round per match or decide manually.
+1963	Punch
+1964	Body kick
+1965	Head kick
+1966	Spinning body kick
+1967	Spinning head kick
+1969	Referee stops contest (RSC)
+1970	Points for a punch
+1971	Points for a body kick
+1972	Points for a head kick
+1973	Points for a spinning body kick
+1974	Points for a spinning head kick
+1975	Gam-jeom gives points to the opponent
+1976	Points per gam-jeom
+1978	Wrestling
+1979	1, 2, 4 and 5-point moves, passivity, technical superiority and fall.
+1981	Freestyle and Greco-Roman have different limits for technical superiority.
+1982	1 point
+1983	2 points
+1984	4 points
+1985	5 points
+1986	Fall (pin)
+1987	Passivity/caution
+1988	Fall
+1989	Technical superiority
+1990	Points/criteria
+1991	Freestyle
+1992	Greco-Roman
+1993	Technical superiority by point gap
+1994	A caution gives points to the opponent
+1995	Points per caution
+1996	Criteria (last point, biggest move)
+1997	Match flow
+1998	Reopen the match
+1999	Only in case of errors – the action is logged
+2000	Start the match
+2001	Start {0}. {1}
+2002	Start
+2003	Pause the clock
+2004	Resume the clock
+2005	End {0}. {1}
+2006	End
+2007	End the match
+2008	Special decisions
+2009	Reason
+2010	Abandon the match
+2011	Postpone the match
+2012	The match is not finished.
+2013	The match is finished. Reopen it first if there is an error.
+2014	Start the match first.
+2015	The match has already started.
+2016	The clock is already running.
+2017	The clock is already stopped.
+2018	End the current period first.
+2019	There is no period in progress.
+2020	Choose the winner.
+2021	Choose who is disqualified.
+2022	Abandoned match
+2023	Postponed match
+2024	Not started
+2025	Break
+2026	{0} · break
+2027	· break
+2028	{0} must be yes/no.
+2029	must be yes/no.
+2030	{0}: choose one of the options.
+2031	: choose one of the options.
+2032	{0} must be text (max 200 characters).
+2033	must be text (max 200 characters).
+2034	{0} may only contain numbers.
+2035	may only contain numbers.
+2036	{0} has too many rows.
+2037	has too many rows.
+2038	{0} must be a number.
+2039	must be a number.
+2040	{0} must be a whole number.
+2041	must be a whole number.
+2042	{0} must be at least {1}.
+2043	must be at least
+2044	{0} may be at most {1}.
+2045	may be at most
+2046	A draw is not allowed, but neither extra time nor a penalty shoot-out is turned on – a drawn match cannot be decided.
+2047	Stoppage time requires a match clock.
+2048	Match play requires exactly two players per match.
+2049	hole(s).
+2050	There are no events yet. Add your scoring rules before the rule set is used.
+2051	An event is missing a name.
+2052	The event "{0}" exists twice.
+2053	The event "
+2054	" exists twice.
+2055	"{0}": the points value must be 0–10000.
+2056	": the points value must be 0–10000.
+2057	The points table gives more points to a lower placing than to a higher one.
+2058	Unknown sport: {0}
+2059	Unknown sport:
+2060	Unknown participant.
+2061	Bar: {0} {1}
+2062	Bar:
+2063	{0}: attempt {1} – {2}
+2064	: attempt
+2065	invalid (X)
+2066	Height {0} {1}
+2067	Height
+2068	At most {0} attempts
+2069	At most
+2070	attempts
+2071	Best result
+2072	Choose participant.
+2073	Combined events are recorded per discipline.
+2074	Set the bar height first.
+2075	{0} is out after three failed attempts in a row.
+2076	is out after three failed attempts in a row.
+2077	{0} has already cleared {1}.
+2078	has already cleared
+2079	{0} has used all {1} attempts.
+2080	has used all
+2081	attempts.
+2082	Enter the result in {0} (e.g. 6.45).
+2083	Enter the result in
+2084	(e.g. 6.45).
+2085	Enter the height.
+2086	The bar can only be raised.
+2087	Points must be a whole number (0–2000) from the official scoring table.
+2088	Valid attempt
+2089	Attempt
+2090	Result ({0})
+2091	Result (
+2092	Invalid attempt (X)
+2093	Set bar height
+2094	Bar
+2095	Height (m)
+2096	Cleared (O)
+2097	Failed attempt (X)
+2098	Record discipline
+2099	Disciplines
+2100	Result
+2101	Points (from official table)
+2102	1 series
+2105	Series {0}/{1}
+2106	Series
+2107	Team {0}: {1}
+2108	Team
+2109	Total pinfall
+2110	Choose player.
+2111	has played all series.
+2112	A spare requires pins to have been knocked down on the first ball.
+2113	The number of pins knocked down must be 0–10.
+2114	Only {0} pins are standing.
+2115	Only
+2116	Ball
+2117	Pins knocked down (0–10)
+2120	Gutter (0)
+2121	Round {0}, judge {1}: {2} {3} – {4} {5}
+2122	Round
+2123	, judge
+2124	Knockdown – {0} down
+2125	Knockdown –
+2126	down
+2127	Warning – {0}{1}
+2128	Warning –
+2129	Point deduction {0} – {1}
+2130	Point deduction
+2131	Penalty
+2132	{0} loses on penalties ({1})
+2133	loses on penalties (
+2134	Match stopped: {0}{1}
+2135	Match stopped:
+2136	– winner {0}
+2137	– winner
+2138	Draw (unanimous)
+2139	Draw (split)
+2140	Unanimous decision
+2141	Majority decision
+2142	Split decision
+2143	Before the match
+2144	Golden score / extra
+2145	Round {0} of {1}
+2147	Warn. {0}
+2148	Warn.
+2149	Win on point gap
+2150	Disqualification (penalties)
+2151	Win on points
+2152	Win on fewest penalties
+2153	The match is decided.
+2154	Round must be 1–{0}.
+2155	Round must be 1–
+2156	Judge must be 1–{0}.
+2157	Judge must be 1–
+2158	Points per round must be {0}–{1}.
+2159	Points per round must be
+2160	10-point must: the round winner must have {0}.
+2161	10-point must: the round winner must have
+2162	Judge {0} has already scored round {1}. Cancel it first.
+2163	Judge
+2164	has already scored round
+2165	Choose athlete.
+2166	Missing judge {0}'s points for round {1}.
+2167	Missing judge
+2168	's points for round
+2169	Draw – continue in golden score until an athlete scores.
+2170	Choose decision.
+2171	Judges' points for round
+2172	Scorecard
+2173	Judge no.
+2174	Points {0}
+2175	Points
+2176	Knockdown (down)
+2177	Events
+2178	Warning
+2179	Penalties
+2180	Decide the match

@@ -1,0 +1,367 @@
+2951	E.g. wrong player recorded
+2952	Cancel the event
+2953	Undo
+2954	League / round robin
+2955	Groups
+2956	Knockout / cup
+2957	Individual competition (everyone in the same field)
+2960	Player 1 Player 2 Player 3
+2961	{0} is played between exactly two {1}.
+2962	is played between exactly two
+2963	Enter at least {0} participants – one per line.
+2964	Enter at least
+2965	participants – one per line.
+2966	At most {0} participants.
+2967	Log in first
+2968	You must be logged in to create matches and tournaments.
+2969	New tournament
+2970	New match
+2971	Single match
+2972	Sport
+2973	Rule set
+2974	Standard –
+2975	Custom
+2976	The rules are locked when
+2977	View or adjust the rules
+2978	Tournament name
+2979	Title (optional)
+2980	E.g. Semi-final
+2981	Participants
+2982	– one per line
+2983	Optionally write players after a colon: "Team name: player1, player2" – then goals and cards can be recorded on players.
+2984	Handicap can be written as "Name (hcp 12)".
+2985	Format
+2986	Double round robin (home and away)
+2987	Number of groups
+2988	Series: round 1 is created now – more rounds are added from the tournament page, and points are added up in the standings.
+2989	Public – show on Results and the live board without login
+2990	Creating …
+2991	Create tournament
+2992	Create match
+2993	The file may be at most 600 KB.
+2995	Contact BanditBoard Live
+2996	Do you have questions, problems or suggestions? Send us a message and we will get back to you as soon as possible.
+2997	Thank you for your message. Your enquiry has been received.
+2998	Your case:
+2999	Keep the number. The reply is on the case. Email and push are sent once they are connected.
+3000	Open the case
+3001	Category
+3002	Subject
+3003	Tournament (optional)
+3004	Match or table (optional)
+3005	Message
+3006	Attach file (optional)
+3007	Sending…
+3008	Send message
+3009	Game, points, fouls and active player.
+3010	Register
+3011	Players, teams and import.
+3012	Tournaments
+3013	Save, open and run the tournament.
+3014	Overview
+3015	Teams, tables and match schedule.
+3016	Big screen for table 1.
+3017	Overlay in 1920×1080.
+3018	Tournament screen
+3019	The overview for the big screen.
+3020	Sponsors
+3021	The sponsor board alone.
+3022	History
+3023	Matches, points and export.
+3024	Settings
+3025	Design, timer, tables and remote.
+3026	Codes for the phone on the night.
+3027	The players' page
+3028	QR so the players can see themselves.
+3029	The account could not be loaded.
+3030	LOGGED IN
+3031	Public live
+3032	Turn it on if guests without login may see the matches on the Live page. Email, passwords and admin details are not shown.
+3033	The board is shown on the Live page.
+3034	The board is hidden from guests.
+3035	Hide the board
+3036	Show the board publicly
+3037	Put this address in OBS under Browser. Width 1920, height 1080. OBS is not logged in, so the normal overlay link does not work there.
+3038	The link has been copied.
+3039	Copy
+3040	Player link
+3041	Send the link or show the QR code from the scoreboard. The player signs up on BanditBoard Live without being on the club's network and without logging in.
+3042	The player link has been copied.
+3043	Access is closed. Contact the administrator.
+3044	Admin — users and roles
+3045	Tournament schedule
+3046	Sign up
+3047	Sign up as a player.
+3048	Ranking
+3049	Points and wins.
+3050	Previous matches.
+3051	Venue and contact
+3052	Your password:
+3053	Save details
+3054	Delete the account completely? Board, registration and login will disappear.
+3055	The account could not be deleted.
+3056	Delete account
+3057	The account is removed from users, board and tournament. This cannot be undone.
+3058	Password
+3059	Deleting…
+3060	Delete my account
+3061	Playing now
+3062	Points history
+3063	Latest shots
+3064	No shots yet
+3068	The history appears when the first shot has been recorded.
+3069	PUBLIC
+3070	Here everyone can see who is playing. Name, photo, club and score update by themselves.
+3071	The connection is lost. The numbers may be out of date.
+3072	Last updated: {0}.
+3073	Last updated:
+3074	Updated
+3075	No public board yet
+3076	When a scoreboard admin turns on “Show the board publicly” under Account, the matches show up here.
+3077	Login does not work yet. The database is not connected to the live site.
+3078	Email or password is incorrect.
+3079	No account yet?
+3080	That email is already registered. Log in instead.
+3081	The site rejected the sign-up. Open banditboardlive.com and try again.
+3082	The account cannot be saved yet. The database is not connected to the live site.
+3083	The account could not be created. Try again in a moment.
+3084	Enter the name of the club, pub or venue.
+3085	The password must be at least 8 characters.
+3086	The passwords do not match.
+3087	The account could not be created. Check the connection and try again.
+3088	Already have an account?
+3089	Club, pub or venue
+3090	Optional
+3091	you@mail.com
+3092	Repeat password
+3093	Show password
+3094	The password is long enough.
+3095	At least 8 characters.
+3096	The passwords do not match.
+3097	The passwords match.
+3098	Results – BanditBoard Live
+3099	Live results, matches and tournament standings from BanditBoard Live.
+3100	Final
+3101	Provisional
+3102	PUBLIC RESULTS
+3103	Filter sport
+3104	All sports
+3105	Loading …
+3106	There are no public matches yet.
+3107	Live now
+3108	Latest matches
+3111	The page does not exist · BanditBoard Live
+3112	Official rule
+3113	Tournament adjustment
+3114	BanditBoard feature
+3115	Home team
+3116	Away team
+3117	Team 3
+3118	Team 4
+3119	Test player 1
+3120	Test player 2
+3121	Test player 3
+3122	Test player 4
+3123	Test player 5
+3124	Test player 6
+3125	Unknown sport
+3126	Back
+3127	Events and points
+3128	Rule test
+3129	Save and versions
+3130	{0} – tournament rules
+3131	– tournament rules
+3132	New rule set – a copy of the standard. Adjust it and save.
+3133	Saved as version {0}{1}.{2}
+3134	Saved as version
+3135	and published
+3136	Note: {0}
+3137	Note:
+3138	← All sports
+3139	Start match
+3140	Start tournament
+3141	Rule source:
+3142	· edition:
+3143	Badges:
+3144	A · Standard rule set
+3145	– cannot be changed
+3146	Tournament rule set
+3147	+ Tournament rule set (B)
+3148	+ Custom rule set (C)
+3149	Your role can view and test the rules. Changes require the Manage scoreboard role.
+3150	Log in to save your own rule sets.
+3151	You are viewing the standard rule set. Make a tournament rule set to adjust the rules for your tournament – the standard for everyone else is not changed.
+3152	Sections
+3153	setting(s) are hidden because the rule they belong to is turned off.
+3154	The rule set cannot be used yet:
+3155	The rule set is valid.
+3156	Level
+3157	B · Tournament rule set (copy of standard)
+3158	C · Custom rule set
+3159	Note for the version (what has changed?)
+3160	Each save makes a new, locked version. Tournaments and matches use the version that applied when they were created – later changes do not change played matches.
+3161	Save new version
+3162	Save and publish
+3163	Archive
+3164	Copy to own tournament rule set
+3165	Version history
+3166	Version {0} has been loaded into the editor. Save to make it a new version.
+3167	Version
+3168	has been loaded into the editor. Save to make it a new version.
+3169	Load
+3170	Turn off "
+3171	"?
+3172	Turn off anyway
+3173	Keep
+3176	Required for the result
+3177	Must be a number
+3178	Enabled
+3179	e.g. 25, 18, 15, 12
+3180	Create your own events – e.g. pin knocked down, a specific ball potted, combinations, bonus and minus points. There are no fixed rules: only what you create here is used.
+3181	Points value
+3182	Description
+3183	Effect
+3184	Adds points to the player
+3185	Subtracts points from the player
+3186	Gives the points to the opponents
+3187	May be recorded several times
+3188	Requires approval
+3189	Show on the scoreboard
+3190	Remove
+3191	New event
+3192	+ Add event
+3193	Test
+3194	Test mode: everything here runs only in your browser. Nothing is saved, and real tournaments and results are not affected.
+3195	Test participants (one per line)
+3196	+ Participant
+3197	Reset test
+3198	Scoreboard preview
+3199	Ranking (calculated from the test match)
+3200	Score
+3201	SPORTS AND RULES
+3202	Control panel
+3203	Choose sport, adjust the rules, test them and start a match or tournament. Each sport has its own rule set and its own calculation.
+3204	You can see the rule sets and try them in test mode.
+3205	to create matches and tournaments.
+3206	My matches and tournaments
+3207	· tournament ·
+3208	Provisional
+3209	Choose sport
+3210	Search sport …
+3211	Search sport
+3212	You do not have access to the Support Center.
+3213	ADMINISTRATION
+3215	New
+3216	Solved
+3217	All statuses
+3218	All categories
+3219	Search name, email or case
+3220	Assign
+3221	Not assigned
+3222	Remove assignment
+3223	No cases match.
+3224	The reply could not be sent.
+3225	MY SUPPORT
+3226	My cases
+3227	New message
+3228	You have no cases yet.
+3229	Log in to see your cases, or open the link from the receipt.
+3230	Choose a case, or send a new message.
+3231	· Assigned {0}
+3232	· Assigned
+3233	· Internal note
+3234	Internal note. The user cannot see it.
+3235	Write a reply
+3236	Internal note
+3237	Save note
+3238	Send reply
+3240	Final result
+3241	The tournament could not be loaded.
+3242	You could not be signed up.
+3243	GUEST
+3244	Sign up as a player, and see the tournament schedule, ranking and history.
+3245	The schedule has not been set yet.
+3246	Schedule
+3247	Save schedule
+3248	Sign up as a player
+3249	Sign up as a guest
+3250	log in
+3251	to sign up.
+3252	You are signed up.
+3253	Unregister me
+3254	Team, level or table
+3255	Sign up
+3256	Nobody has signed up yet.
+3257	points ·
+3258	No ranking yet.
+3259	Wins
+3260	Add
+3261	No matches in the history yet.
+3262	Save in history
+3263	Not played
+3265	Podiums
+3266	Fastest lap
+3267	Pins
+3269	League
+3271	Individual
+3272	Loading tournament …
+3273	+ New round
+3274	Archive the tournament? It will disappear from the overviews.
+3275	Standings
+3276	Contains provisional results
+3277	Match schedule
+3278	Matches
+3279	{0} meets the winner from the previous round
+3280	meets the winner from the previous round
+3281	Waiting for winners from the previous round
+3282	(empty = today's date)
+3283	. Logos for the sponsors are uploaded under Livestream below.
+3284	. The page fetches new points by itself.
+3285	0 = no limit
+3286	{0} files
+3287	{0} h
+3288	{0} h {1}
+3290	2-player
+3291	= billiard points in the matches.
+3292	= fouls the team's players have made.
+3293	= tournament points for win/draw/loss.
+3294	{0} in 2-player
+3295	{0} in Classic
+3296	{0} in Modern
+3297	{0} in TV
+3298	Everything is saved locally in this browser. The action log is never deleted automatically – not even by the button below
+3299	{0} · Built-in
+3300	{0} · Folder
+3301	Table {0}
+3302	Use the email and password you have been given — or your own account.
+3303	{0} · {1} sponsors
+3304	Example – local sponsors
+3305	Goes to the opponents
+3306	Actions ({0})
+3307	Teams ({0})
+3308	Players ({0})
+3309	Signed up ({0})
+3310	No matches in the round yet. Tap
+3311	Matches in {0}
+3312	Club colours – burgundy
+3313	The account starts as a guest and awaits approval. Until then you can see the public live page.
+3314	Max substitutions (0 = unlimited)
+3315	Name of {0}
+3316	Reset goes to {0}
+3317	New time
+3318	New time: 10 · 1:30:00 · 90 min
+3319	Scoreboard – {0}
+3320	Sponsor board – {0}
+3321	Language
+3322	Season {0}
+3324	Subtracted from own score (points board only)
+3326	participants
+3327	or
+3328	the match
+3329	is created.
+3330	same
+3331	as
+3332	sports
+3333	vary
+3334	⏱ Next match ·
+3335	📥 Import design/sponsor board (.json)

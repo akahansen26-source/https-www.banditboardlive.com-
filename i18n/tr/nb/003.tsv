@@ -1,0 +1,245 @@
+701	Eksporter handlingslogg
+702	Alle handlinger lagres permanent og slettes aldri automatisk.
+703	Ingen turneringer ennå. Kamper får automatisk navnet fra Turneringer-fanen, og kan også rettes etterpå.
+704	Stilling – spillere
+705	Stilling – lag
+706	Historikk og resultater
+708	Søk spiller, lag eller turnering
+710	Alle bord
+712	Alltid
+713	I dag
+714	I går
+716	Måned
+717	Velg datoer
+718	Nullstill filtre
+721	Støt / serier
+722	· best av {0} legs{1} · resultat i {2}
+725	· rettet av {0} {1}
+727	Rediger kampresultat
+728	Poeng –
+729	Endret kampresultat
+731	Gjensyn ·
+732	Lagret:
+733	Vent et øyeblikk og prøv igjen
+735	Filen kunne ikke lagres her
+737	Vant
+739	Kamp (dato)
+740	Poengendring
+743	Tidspunkt
+744	Registrert av
+745	Angring
+746	Skjeve (feilstøt)
+747	Poenghistorikk
+748	Søk:
+749	– historikk og resultater
+750	Skrevet ut
+751	Utskrift er ikke tillatt her
+752	Eksporterte historikk som PDF
+754	Bakgrunner
+756	Sponsorbånd
+757	Båndbakgrunn
+758	Mediebiblioteket med logoer, sponsorer og bånd hentes fra BanditBoard. Hvis det ikke vises ennå, last inn siden på nytt.
+759	Ingen valgt
+761	Vises øverst, på TV/storskjerm, innlogging og mobil. Ligger i mappen
+762	(eller .svg/.webp). Logoen vises nøyaktig slik filen er – uten beskjæring eller fargeendring.
+763	Åpne mappen på datamaskinen
+764	Ny idrett
+765	Velg klubblogo, bånd og sponsorer fra biblioteket. Valget lagres på kontoen deres og følger med på TV og telefon. Egne sponsorlogoer kan også legges inn under Innstillinger.
+767	Bytt systemlogo
+768	Tekst fra Innstillinger
+769	Fjern valg
+770	Tom mappe – legg til bilder eller legg dem i
+771	Ingen idretter i mappen ennå.
+772	er ikke et bilde
+773	Byttet bilde
+774	La til bilde
+775	Bildet er byttet
+776	Bilder lagt til
+777	Runder
+779	Ingen runder ennå.
+780	→ motst.
+781	Ingen poeng registrert ennå.
+782	er låst – poengene kan ikke endres
+783	Ingen poeng å angre
+784	Angret poeng
+787	Angret {0} – {1} har {2}
+789	Skriv poeng, f.eks. 6 eller -6
+790	Skriv poeng – minus går til motstanderne
+792	· kun hele tall
+793	Angre siste poeng
+794	Tilpass poeng
+796	– poeng kan ikke endres
+798	Positive poeng
+799	– poengene går til motstanderne
+800	trekker fra ·
+801	gir poeng
+802	Poengmotor – tilpass poeng
+803	Velg hvilke knapper som vises i Poengtavlen (og som faste tall i Skomager). Trykk for å slå på/av.
+805	Ny verdi, f.eks. 18 eller -20
+806	Legg til knapp
+807	Tilbakestill til standard
+812	ikke dobbel
+819	Registrerte runde
+823	står fortsatt på
+827	vinner kampen
+830	{0} vinner leg {1} på {2} piler
+832	Høyst 180 på én runde
+833	kan ikke kastes med 3 piler
+834	{0} kan ikke lukkes med 3 piler – sjekk tallet
+835	kan ikke lukkes med 3 piler – sjekk tallet
+837	Siste pil må være i en dobbel eller bull. Hvor mange piler ble brukt?
+838	Nei – bust
+839	Dart – registrering
+840	Slå på de måtene dere vil bruke ved tavlen. Er begge registreringene slått på, kan man bytte under kampen.
+841	Per pil
+842	Single/Double/Triple + tall for hver pil – gir checkout-hjelp pil for pil
+843	Skriv summen av de 3 pilene, f.eks. 140
+844	Hurtigknapper
+847	kan ikke lukkes på 3 piler
+850	Piler
+851	Starter dette leget
+853	Denne runden:
+854	· sett
+858	Avslutt runde
+859	Ingen poeng
+860	Registrering
+861	Denne runden
+862	501 · først til
+867	Kommer senere
+871	Ingen
+872	Aktiv nå
+875	▶ Start tur
+876	⏮ Forrige
+877	⏩ Neste tur
+880	Avslutt eller slett pilene i den pågående runden først
+882	Gjenopptok kampen
+883	▶ Kampen fortsetter
+884	Kampen er allerede i gang
+885	Startet ny kamp fra fjernkontroll
+887	Sett opp den første kampen på hoveddatamaskinen
+888	Fjernkontroll
+889	Kobler til BanditBoard Live …
+890	Fjernkontroll krever at telefonen er på samme nettverk som hoveddatamaskinen, og at siden er åpnet via serverens adresse.
+891	F.eks. OP-4827
+892	Fjernkode
+893	Koble til
+894	Uten kode kan du fortsatt følge med:
+895	åpne TV-visning
+896	Fjernkontrollen er stengt på hoveddatamaskinen.
+897	Koden virker ikke (lenger). Spør administratoren om en ny kode.
+898	Skriv koden som vises på hoveddatamaskinen under Innstillinger → Fjernkontroll.
+900	Start en ny kamp med siste oppsett, eller sett opp en kamp på hoveddatamaskinen.
+901	Sett opp den første kampen på hoveddatamaskinen.
+903	· kampen er slutt
+905	⏭ Neste spiller
+909	🏁 Avslutt kamp
+910	Fjernkontroll krever BanditBoard Live-serveren. Start den med
+912	, så kan telefoner og nettbrett styre tavlen.
+913	Åpne
+914	på telefon/nettbrett og skriv koden – eller skann QR-koden. Hoveddatamaskinen er alltid admin. Enheter uten kode kan bare se.
+915	Lag nye koder
+916	Nye koder logger ut alle fjernenheter.
+917	Tilkoblede enheter (
+919	🔒 Steng fjernkontrollen
+920	🟢 Aktiver fjernkontrollen
+921	Kan endre alt
+922	Poeng, spiller og tur
+923	Kan bare se
+924	· siden
+925	Hoveddatamaskin
+926	Ikke en gyldig xlsx-fil
+927	Nettleseren kan ikke lese xlsx – lagre filen som CSV
+932	Filen har ikke noe regneark
+935	fullt navn
+937	Filen er tom
+938	Feil kolonner: fant ingen navnekolonne. Funne kolonner: {0}. Forventet f.eks.: Nr, Fornavn, Etternavn, Lag.
+939	Feil kolonner: fant ingen navnekolonne. Funne kolonner:
+941	Ingen lagkolonne – spillerne importeres uten lag.
+942	Manglende navn
+943	Ugyldig nummer
+944	Manglende lag
+947	{0} får {1} spiller{2} – et lag må ha 2–8
+949	– et lag må ha 2–8
+950	{0} tomme rader hoppes over.
+951	tomme rader hoppes over.
+952	Gamle .xls-filer støttes ikke – lagre som .xlsx eller CSV
+953	JSON må være en liste med spillere
+954	Importer spillere
+955	Velg en fil med deltakerlisten:
+957	Nr, Fornavn, Etternavn, Lag
+958	(valgfritt: Klubb, Sponsor, ID, PIN).
+959	📂 Velg fil
+960	Last ned Excel-mal
+961	Last ned CSV-mal
+963	Velg en annen fil
+964	· {0} nye, {1} oppdateres (samme ID)
+966	rad
+967	har feil – rett filen og velg den igjen. Ingenting importeres før alle feil er rettet.
+969	↻ Oppdateres
+971	{0} spillere, {1} lag fra {2}
+973	lag fra
+985	pågår
+987	Åpnet turnering
+988	{0} (lagret {1})
+989	(lagret
+991	» er åpnet
+990	Turneringen «
+993	Lagre hele turneringen – spillere, lag, ID-er, poeng, runder, bord, aktiv spiller/lag og kampstatus – og fortsett senere.
+994	💾 Lagre turnering
+995	📂 Åpne fra fil
+996	Lagret på datamaskinen
+998	lag · kamp:
+999	Ingen lagrede turneringer ennå.
+1000	⏸ Kampen er satt på pause – trykk ▶ Fortsett
+1001	Panelene står i utgangsposisjon
+1002	Skjult modul
+1003	Skjult. Slå den på igjen under Tilpass.
+1004	3 ganger rødt på rad uten kjegler er feil – trykk Serie slutt
+1005	Sett grense
+1006	Spillere på eller over grensen
+1007	låses med en gang
+1008	har vunnet
+1009	Skriv et tall etter minus, f.eks. −6
+1010	Skriv et tall først
+1011	Skriv et navn
+1012	Storskjerm og overlay er oppdatert
+1013	Avslutte kampen nå? Flest poeng vinner.
+1014	Avslutt og finn vinner
+1015	Avslutte kampen uten vinner?
+1016	Avslutt kamp
+1017	Avbrøt kamp
+1018	har nå bordet
+1019	Slette {0}?
+1022	Valgte scoreboard-design
+1023	Valgte sponsortavle
+1024	(kopi)
+1025	Slette designet «{0}»?
+1026	Slette designet «
+1028	Gi designet et navn
+1029	Rettet design
+1030	Opprettet design
+1031	Designet er lagret
+1032	Slette sponsortavlen «{0}»?
+1033	Slette sponsortavlen «
+1034	Slettet sponsortavle
+1035	Gi sponsortavlen et navn
+1036	Rettet sponsortavle
+1037	Opprettet sponsortavle
+1039	Sponsortavlen er lagret
+1040	Det er ingen egne design eller sponsortavler ennå
+1041	Høyst 4 lag per kamp
+1042	Avslutt kampen på bordet før den slettes
+1043	Slette kampen {0}?
+1044	Slett kampen
+1047	Skriv minst én score
+1048	Registrerte resultat
+1049	Resultatet er lagret
+1050	Fjernet resultat
+1051	Låste plassering
+1052	Bruk lenken som nettleserkilde i Streamlabs OBS (1920×1080), eller skann QR-koden med TV/nettbrett. Oversikten oppdateres live.
+1053	Fjernet sponsorlogo
+1054	Nullstille hele tavlen? Alle poeng, skjeve og runder settes tilbake til start (
+1055	Nullstill tavle
+1056	La til bord
+1058	Avslutt kampen på bordet først
+1059	Fjerne {0}?
