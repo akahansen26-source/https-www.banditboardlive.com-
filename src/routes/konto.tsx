@@ -19,6 +19,7 @@ import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getMe, getOverlayKey, saveMyProfile, deleteMyAccount, setMyPublicLive, type PublicProfile } from "@/lib/venues";
 import { ACCOUNT_STATUS_LABEL, ROLE_LABEL, canOpenAdmin, canOpenBoard, canRunLiveBoard, hasPermission } from "@/lib/roles";
 import { signOut } from "@/lib/auth/client";
+import { getBillingPublic } from "@/lib/billing";
 
 export const Route = createFileRoute("/konto")({ component: AccountPage });
 
@@ -47,6 +48,12 @@ function AccountPage() {
   const [deleting, setDeleting] = useState(false);
   const [obsKey, setObsKey] = useState("");
   const [copied, setCopied] = useState("");
+  const [billingVisible, setBillingVisible] = useState(false);
+
+  useEffect(() => {
+    if (!user) return;
+    getBillingPublic().then((b) => setBillingVisible(b.visible)).catch(() => undefined);
+  }, [user]);
 
   useEffect(() => {
     if (!user) return;
@@ -107,7 +114,14 @@ function AccountPage() {
         {profile && profile.accountStatus !== "approved" ? (
           <p className="mt-4 rounded-xl border border-primary/40 bg-surface px-4 py-3 text-sm">
             {ACCOUNT_STATUS_LABEL[profile.accountStatus]}. En administrator skal godkende kontoen, før scoreboardet kan åbnes. Du kan stadig se den offentlige live-side.
+            {billingVisible ? <> Eller <Link to="/priser" search={{ betaling: "" }} className="text-primary underline">køb Pro</Link> – så låses scoreboardet op med det samme.</> : null}
           </p>
+        ) : null}
+        {profile && billingVisible ? (
+          <Link to="/abonnement" search={{ betaling: "", session_id: "", demo: "" }} className="mt-4 flex min-h-12 items-center justify-between gap-3 rounded-card border border-line bg-surface px-4 py-3 hover:border-primary">
+            <span><b>Abonnement: {profile.plan ? "Pro" : "Basis"}</b><span className="block text-sm text-muted">{profile.plan ? "Se betaling, kvitteringer og fornyelse." : "Lås scoreboard, turneringer og arrangementer op med Pro."}</span></span>
+            <span className="text-primary">→</span>
+          </Link>
         ) : null}
         {profile && canRunLiveBoard(profile.role) && profile.accountStatus === "approved" ? (
           <div className="mt-4 rounded-card border border-line bg-surface p-4">

@@ -10,6 +10,7 @@ import { canOpenBoard, canRunLiveBoard, hasPermission, type UserRole } from "@/l
 import { getNavPages } from "@/lib/cms/api";
 import type { NavPage } from "@/lib/cms/schema";
 import { LanguagePicker, useStartI18n } from "@/components/language-picker";
+import { getBillingPublic } from "@/lib/billing";
 
 const emptySettings: PublicSettings = {
   facebook: "",
@@ -20,7 +21,7 @@ const emptySettings: PublicSettings = {
 };
 
 /** Huskes mellem sideskift, så menuen ikke blinker, mens rolle og indstillinger hentes igen. */
-const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; status: string } = { nav: null, settings: null, userId: null, role: null, status: "approved" };
+const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; status: string; billingOn: boolean | null } = { nav: null, settings: null, userId: null, role: null, status: "approved", billingOn: null };
 
 type NavItem = { to?: string; href?: string; label: string; search?: Record<string, string> };
 
@@ -41,6 +42,15 @@ export function SiteShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     getNavPages()
       .then((x) => { cache.nav = x; setNavPages(x); })
+      .catch(() => undefined);
+  }, []);
+
+  // Betaling: prissiden vises kun i menuen, når den er åbnet for alle (administratorer ser den altid).
+  const [billingOn, setBillingOn] = useState<boolean>(cache.billingOn ?? false);
+  useEffect(() => {
+    if (cache.billingOn !== null) return;
+    getBillingPublic()
+      .then((x) => { cache.billingOn = x.mode === "on"; setBillingOn(x.mode === "on"); })
       .catch(() => undefined);
   }, []);
 
@@ -82,13 +92,15 @@ export function SiteShell({ children }: { children: ReactNode }) {
 
   const approved = accountStatus === "approved";
   const board = knownUser && role && canOpenBoard(role) && approved ? { href: "/board.html", label: canRunLiveBoard(role) ? "Scoreboard" : "Min tavle" } : null;
-  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
+  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
   const extra: NavItem[] = knownUser
     ? [
         { to: "/konto", label: "Min konto" },
+        ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/abonnement", label: "Abonnement", search: { betaling: "", session_id: "", demo: "" } }] : []),
         ...(role && canRunLiveBoard(role) && approved ? [{ href: "/board.html#remote", label: "Remote" }] : []),
         ...(role && hasPermission(role, "MANAGE_SUPPORT") ? [{ to: "/support-center", label: "Support" }] : []),
         ...(role && hasPermission(role, "MANAGE_USERS") ? [{ to: "/admin", label: "Admin" }] : []),
+        ...(role && hasPermission(role, "MANAGE_SETTINGS") ? [{ to: "/betaling", label: "Betaling" }] : []),
         ...(role && hasPermission(role, "MANAGE_CONTENT") && approved ? [{ to: "/indhold", label: "Rediger hjemmeside" }] : []),
       ]
     : [{ to: "/kontakt", label: "Kontakt" }, { to: "/login", label: "Log ind", search: { next: "/konto" } }];

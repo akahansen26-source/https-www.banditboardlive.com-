@@ -3372,3 +3372,178 @@ Swimming Rules
 UCI Cycling Regulations
 Unified Rules of Mixed Martial Arts
 World Standardized Rules
+Betaling er slået fra, så andre kan ikke se eller åbne siden.
+Stripe er ikke sat op endnu. Du kan klikke flowet igennem med en testbetaling uden kort.
+Testtilstand: betal med kortnummer 4242 4242 4242 4242, en dato i fremtiden og en vilkårlig kode. Der trækkes ingen penge.
+Priser
+Abonnement
+Betaling
+block h-0.5 w-5 bg-current transition {0}
+Månedlig
+Kvartalsvis
+Halvårlig
+Årlig
+pr. måned
+pr. kvartal
+pr. halvår
+pr. år
+Basis
+Offentlig live-side og resultater
+Konto til pubben eller klubben
+Kør scoreboardet selv – point, spillere, timer og remote
+Opret turneringer og arrangementer
+Ranking, historik og eksport
+TV, storskærm og OBS-overlay
+Sponsorboard med egne logoer
+Import af spillere og hold
+Prøveperiode
+Betaling mangler
+Opsagt
+Ubetalt
+Ikke gennemført
+Udløbet
+Sat på pause
+Stripe er ikke sat op endnu.
+Betalingen kunne ikke startes hos Stripe: {0}
+Betalingen kunne ikke startes hos Stripe:
+Betaling er ikke åbnet endnu.
+Kontoen kan ikke købe abonnement. Kontakt os.
+Den betalingsperiode findes ikke.
+Du har allerede et aktivt abonnement. Vil du skifte periode, så skriv til os.
+Betaling er ikke sat op endnu.
+Betaling er slået fra. Med rigtige Stripe-nøgler kan der kun betales, når betaling er slået til.
+Moms
+Dansk moms 25 %
+Betalingen hører til en anden konto.
+Testbetaling uden Stripe er kun for administratorer, før Stripe er sat op.
+Du har intet abonnement.
+Abonnementet styres af en administrator.
+Kun administratorer kan se betaling.
+Slog betaling til
+Slog betaling fra
+Gemte betalingsindstillinger
+(skjult)
+Kontoen betaler allerede via Stripe.
+{0} mdr. af {1}
+mdr. af
+Vælg en betalingsperiode.
+Priserne skal være mellem 3 og 100.000 kr.
+Testbetalingen mislykkedes.
+Det lykkedes ikke.
+ABONNEMENT
+Dit abonnement
+Testbetaling uden Stripe
+Her ville kunden blive sendt videre til Stripes betalingsside. Stripe er ikke sat op endnu, så du kan gennemføre en testbetaling uden kort. Der trækkes ingen penge.
+· Pro ·
+Gennemfører…
+Gennemfør testbetaling
+Tak! Betalingen er gået igennem
+Pro er låst op med det samme: scoreboardet, turneringer og arrangementer er klar under din konto.
+Gå til din konto
+Betalingen behandles stadig. Opdatér siden om lidt – rettighederne låses op, så snart Stripe har bekræftet betalingen.
+Gælder til
+Fornyes
+Givet af BanditBoard Live
+Stripe testtilstand
+Du har ikke et betalt abonnement. Med Pro kan du selv køre scoreboardet og oprette turneringer og arrangementer.
+Den seneste betaling gik ikke igennem. Opdatér dit kort under Administrer betaling, så du ikke mister adgangen.
+Opsig testabonnement
+Administrer betaling
+Se priser
+Under Administrer betaling kan du skifte kort, hente kvitteringer og opsige.
+· PRO (betalt)
+{0} er godkendt.
+{0} er afvist.
+Betaling startet
+Kom tilbage fra betaling
+Testbetaling gennemført
+Testabonnement opsagt
+Pro givet manuelt
+Pro fjernet
+Betaling gennemført
+Abonnement oprettet
+Abonnement ændret
+Abonnement stoppet
+Faktura betalt
+Betaling mislykkedes
+Test uden Stripe
+Givet manuelt
+Bekræft, at betaling må åbnes for alle.
+Gemt.
+{0} har fået Pro i {1} måneder.
+har fået Pro i
+måneder.
+Pro er fjernet fra {0}.
+Pro er fjernet fra
+Betaling og abonnementer
+Se prissiden
+Mit abonnement
+Stripe er ikke forbundet
+Stripe: testnøgler
+Stripe: rigtige nøgler
+Indtil da kan administratorer bruge en testbetaling uden kort.
+Der trækkes ingen rigtige penge.
+Kunderne betaler med rigtige penge, når betaling er slået til.
+Webhook er sat op
+Webhook mangler
+Adresse til Stripe: {0}
+Adresse til Stripe:
+Betaling er åben for alle
+Betaling er skjult
+Prissiden vises i menuen.
+Kun administratorer kan se prissiden og købe.
+Åbn betaling for alle (vis priser i menuen)
+Jeg bekræfter, at betaling må åbnes for alle besøgende.
+Stripe står i testtilstand – ingen kan betale rigtige penge.
+Stripe er ikke forbundet, så almindelige brugere kan ikke købe endnu.
+Læg 25 % moms oven i priserne
+I kroner
+ekskl. moms
+inkl. moms
+. Nye priser gælder for nye køb – eksisterende abonnementer beholder deres pris.
+Pris {0}
+Pris
+Kan købes
+Giv Pro gratis
+Fx til en samarbejdspartner eller en klub, der betaler på faktura. Rettighederne låses op med det samme.
+Søg navn eller e-mail
+Antal måneder
+Giv Pro
+Abonnenter (
+aktive)
+Ingen abonnementer endnu.
+Periode
+Udløb/fornyelse
+· opsagt
+· ingen adgang
+(test)
+Fjern Pro
+Seneste hændelser
+. En administrator skal godkende kontoen, før scoreboardet kan åbnes. Du kan stadig se den offentlige live-side.
+Eller
+køb Pro
+– så låses scoreboardet op med det samme.
+Abonnement:
+Se betaling, kvitteringer og fornyelse.
+Lås scoreboard, turneringer og arrangementer op med Pro.
+Betalingen kunne ikke startes.
+Vælg abonnement
+Ét abonnement pr. pub eller klub. Betal månedligt, kvartalsvis, halvårligt eller årligt – jo længere periode, jo billigere pr. måned. Rettighederne låses op, så snart betalingen er gået igennem.
+Betalingen blev afbrudt. Der er ikke trukket noget.
+Betalingsperiode
+Gratis
+Til at følge med og komme i gang.
+Opret gratis bruger
+Spar
+· svarer til {0} pr. måned
+· svarer til
+dages gratis prøveperiode
+Du har Pro – se dit abonnement
+Åbner betaling…
+Køb Pro
+Sikker betaling via Stripe. Opsig når som helst – abonnementet løber til periodens udløb.
+Kun synlig for administratorer.
+Priser for Pro
+Gratis prøveperiode (dage, 0 = ingen)
+PRISER
+mdr.

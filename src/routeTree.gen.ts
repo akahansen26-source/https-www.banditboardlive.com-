@@ -10,14 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AbonnementRouteImport } from './routes/abonnement'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AppRouteImport } from './routes/app'
+import { Route as BetalingRouteImport } from './routes/betaling'
 import { Route as IndholdRouteImport } from './routes/indhold'
 import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as KontoRouteImport } from './routes/konto'
 import { Route as LiveRouteImport } from './routes/live'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as OpretRouteImport } from './routes/opret'
+import { Route as PriserRouteImport } from './routes/priser'
 import { Route as ResultaterRouteImport } from './routes/resultater'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as SupportCenterRouteImport } from './routes/support-center'
@@ -31,6 +34,7 @@ import { Route as SportSportIdRouteImport } from './routes/sport.$sportId'
 import { Route as TavleIdRouteImport } from './routes/tavle.$id'
 import { Route as TurneringerIdRouteImport } from './routes/turneringer.$id'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiBillingWebhookRouteImport } from './routes/api/billing/webhook'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
@@ -38,6 +42,11 @@ import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AbonnementRoute = AbonnementRouteImport.update({
+  id: '/abonnement',
+  path: '/abonnement',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminRoute = AdminRouteImport.update({
@@ -48,6 +57,11 @@ const AdminRoute = AdminRouteImport.update({
 const AppRoute = AppRouteImport.update({
   id: '/app',
   path: '/app',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BetalingRoute = BetalingRouteImport.update({
+  id: '/betaling',
+  path: '/betaling',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndholdRoute = IndholdRouteImport.update({
@@ -78,6 +92,11 @@ const LoginRoute = LoginRouteImport.update({
 const OpretRoute = OpretRouteImport.update({
   id: '/opret',
   path: '/opret',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PriserRoute = PriserRouteImport.update({
+  id: '/priser',
+  path: '/priser',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ResultaterRoute = ResultaterRouteImport.update({
@@ -145,6 +164,11 @@ const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBillingWebhookRoute = ApiBillingWebhookRouteImport.update({
+  id: '/api/billing/webhook',
+  path: '/api/billing/webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiBoardSessionRoute = ApiBoardSessionRouteImport.update({
   id: '/api/board/session',
   path: '/api/board/session',
@@ -163,14 +187,17 @@ const ApiMediaIdRoute = ApiMediaIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
   '/app': typeof AppRoute
+  '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
   '/kontakt': typeof KontaktRoute
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
   '/opret': typeof OpretRoute
+  '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
@@ -184,20 +211,24 @@ export interface FileRoutesByFullPath {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
   '/app': typeof AppRoute
+  '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
   '/kontakt': typeof KontaktRoute
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
   '/opret': typeof OpretRoute
+  '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
@@ -211,6 +242,7 @@ export interface FileRoutesByTo {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
@@ -218,14 +250,17 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
   '/app': typeof AppRoute
+  '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
   '/kontakt': typeof KontaktRoute
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
   '/opret': typeof OpretRoute
+  '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
@@ -239,6 +274,7 @@ export interface FileRoutesById {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
@@ -247,14 +283,17 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/abonnement'
     | '/admin'
     | '/app'
+    | '/betaling'
     | '/indhold'
     | '/kontakt'
     | '/konto'
     | '/live'
     | '/login'
     | '/opret'
+    | '/priser'
     | '/resultater'
     | '/support'
     | '/support-center'
@@ -268,20 +307,24 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport/'
     | '/api/auth/$'
+    | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/abonnement'
     | '/admin'
     | '/app'
+    | '/betaling'
     | '/indhold'
     | '/kontakt'
     | '/konto'
     | '/live'
     | '/login'
     | '/opret'
+    | '/priser'
     | '/resultater'
     | '/support'
     | '/support-center'
@@ -295,20 +338,24 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport'
     | '/api/auth/$'
+    | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
   id:
     | '__root__'
     | '/'
+    | '/abonnement'
     | '/admin'
     | '/app'
+    | '/betaling'
     | '/indhold'
     | '/kontakt'
     | '/konto'
     | '/live'
     | '/login'
     | '/opret'
+    | '/priser'
     | '/resultater'
     | '/support'
     | '/support-center'
@@ -322,6 +369,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/sport/'
     | '/api/auth/$'
+    | '/api/billing/webhook'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
@@ -329,14 +377,17 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AbonnementRoute: typeof AbonnementRoute
   AdminRoute: typeof AdminRoute
   AppRoute: typeof AppRoute
+  BetalingRoute: typeof BetalingRoute
   IndholdRoute: typeof IndholdRoute
   KontaktRoute: typeof KontaktRoute
   KontoRoute: typeof KontoRoute
   LiveRoute: typeof LiveRoute
   LoginRoute: typeof LoginRoute
   OpretRoute: typeof OpretRoute
+  PriserRoute: typeof PriserRoute
   ResultaterRoute: typeof ResultaterRoute
   SupportRoute: typeof SupportRoute
   SupportCenterRoute: typeof SupportCenterRoute
@@ -350,6 +401,7 @@ export interface RootRouteChildren {
   TurneringerIdRoute: typeof TurneringerIdRoute
   SportIndexRoute: typeof SportIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiBillingWebhookRoute: typeof ApiBillingWebhookRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
   ApiMediaIdRoute: typeof ApiMediaIdRoute
@@ -364,6 +416,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/abonnement': {
+      id: '/abonnement'
+      path: '/abonnement'
+      fullPath: '/abonnement'
+      preLoaderRoute: typeof AbonnementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin': {
       id: '/admin'
       path: '/admin'
@@ -376,6 +435,13 @@ declare module '@tanstack/react-router' {
       path: '/app'
       fullPath: '/app'
       preLoaderRoute: typeof AppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/betaling': {
+      id: '/betaling'
+      path: '/betaling'
+      fullPath: '/betaling'
+      preLoaderRoute: typeof BetalingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/indhold': {
@@ -418,6 +484,13 @@ declare module '@tanstack/react-router' {
       path: '/opret'
       fullPath: '/opret'
       preLoaderRoute: typeof OpretRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/priser': {
+      id: '/priser'
+      path: '/priser'
+      fullPath: '/priser'
+      preLoaderRoute: typeof PriserRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/resultater': {
@@ -511,6 +584,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/billing/webhook': {
+      id: '/api/billing/webhook'
+      path: '/api/billing/webhook'
+      fullPath: '/api/billing/webhook'
+      preLoaderRoute: typeof ApiBillingWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/board/session': {
       id: '/api/board/session'
       path: '/api/board/session'
@@ -537,14 +617,17 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AbonnementRoute: AbonnementRoute,
   AdminRoute: AdminRoute,
   AppRoute: AppRoute,
+  BetalingRoute: BetalingRoute,
   IndholdRoute: IndholdRoute,
   KontaktRoute: KontaktRoute,
   KontoRoute: KontoRoute,
   LiveRoute: LiveRoute,
   LoginRoute: LoginRoute,
   OpretRoute: OpretRoute,
+  PriserRoute: PriserRoute,
   ResultaterRoute: ResultaterRoute,
   SupportRoute: SupportRoute,
   SupportCenterRoute: SupportCenterRoute,
@@ -558,6 +641,7 @@ const rootRouteChildren: RootRouteChildren = {
   TurneringerIdRoute: TurneringerIdRoute,
   SportIndexRoute: SportIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiBillingWebhookRoute: ApiBillingWebhookRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,
   ApiMediaIdRoute: ApiMediaIdRoute,

@@ -16,6 +16,7 @@ import {
 import { writeAudit } from "@/lib/audit.server";
 import { externalizeImages } from "@/lib/blob.server";
 import { cacheGet, cacheSet } from "@/lib/cache.server";
+import { PLAN_ROLE, UPGRADEABLE_ROLES } from "@/lib/billing-shared";
 
 export type { UserRole };
 
@@ -36,6 +37,10 @@ export type Profile = {
   accountStatus: AccountStatus;
   publicLive: boolean;
   createdAt: string;
+  /** Rollen, som en administrator har givet (uden abonnement). */
+  baseRole: UserRole;
+  /** Aktivt betalt abonnement, fx "pro". Tom = intet. */
+  plan: string;
 };
 
 export type SiteSettings = {
@@ -63,6 +68,7 @@ type ProfileRow = {
   account_status: string | null;
   public_live: boolean | null;
   created_at: string | Date;
+  sub_plan?: string | null;
 };
 
 function asText(value: string | Date | null | undefined): string {
@@ -71,12 +77,30 @@ function asText(value: string | Date | null | undefined): string {
   return String(value);
 }
 
-function mapProfile(row: ProfileRow): Profile {
+/**
+ * Et aktivt abonnement løfter rollen automatisk (og godkender en ventende konto).
+ * Rollen gemmes ikke, så den falder tilbage af sig selv, når abonnementet stopper.
+ */
+function effectiveAccess(baseRole: UserRole, status: AccountStatus, plan: string) {
+  const planRole = plan ? PLAN_ROLE[plan as keyof typeof PLAN_ROLE] : undefined;
+  if (!planRole) return { role: baseRole, status };
   return {
+    role: UPGRADEABLE_ROLES.includes(baseRole) ? planRole : baseRole,
+    status: status === "pending" ? ("approved" as AccountStatus) : status,
+  };
+}
+
+function mapProfile(row: ProfileRow): Profile {
+  const baseRole = normalizeRole(row.role);
+  const plan = row.sub_plan ?? "";
+  const access = effectiveAccess(baseRole, normalizeAccountStatus(row.account_status), plan);
+  return {
+    baseRole,
+    plan,
     userId: row.user_id,
     email: row.email ?? "",
     accountName: row.account_name ?? "",
-    role: normalizeRole(row.role),
+    role: access.role,
     venueName: row.venue_name,
     contactName: row.contact_name,
     phone: row.phone,
@@ -86,7 +110,7 @@ function mapProfile(row: ProfileRow): Profile {
     notes: row.notes,
     accessCode: row.access_code,
     active: Boolean(row.active),
-    accountStatus: normalizeAccountStatus(row.account_status),
+    accountStatus: access.status,
     publicLive: Boolean(row.public_live),
     createdAt: asText(row.created_at),
   };
@@ -103,12 +127,20 @@ function accountClosedMessage(profile: Profile): string {
   return "Adgangen er lukket.";
 }
 
+/** Aktivt abonnement (samme regel som hasAccess i billing.server). */
+const ACTIVE_SUB_JOIN = `
+  left join subscriptions s on s.user_id = p.user_id
+    and s.status in ('active', 'trialing', 'past_due')
+    and (s.current_period_end is null or s.current_period_end > now() - interval '3 days')
+`;
+
 const PROFILE_SELECT = `
   select p.user_id, u.email, u.name as account_name, p.role, p.venue_name, p.contact_name,
          p.phone, p.address, p.postal_code, p.city, p.notes, p.access_code, p.active,
-         p.account_status, p.public_live, p.created_at::text as created_at
+         p.account_status, p.public_live, p.created_at::text as created_at, s.plan as sub_plan
   from profiles p
   join "user" u on u.id = p.user_id
+  ${ACTIVE_SUB_JOIN}
 `;
 
 export async function readProfile(userId: string): Promise<Profile | null> {
@@ -507,7 +539,8 @@ async function listPublicMatchesFromDb(): Promise<PublicMatch[]> {
     `select p.user_id, p.venue_name, b.updated_at::text as updated_at
      from profiles p
      left join board_state b on b.user_id = p.user_id
-     where p.public_live = true and p.active = true and p.account_status = 'approved'`,
+     ${ACTIVE_SUB_JOIN}
+     where p.public_live = true and p.active = true and (p.account_status = 'approved' or (p.account_status = 'pending' and s.plan is not null))`,
   );
   const stale = heads.filter((h) => publicCache.get(h.user_id)?.key !== `${h.updated_at}|${h.venue_name}`).map((h) => h.user_id);
   if (stale.length) {
@@ -873,19 +906,22 @@ async function boardByOverlayKey(key: string, since?: string | null) {
     account_status: string | null;
     role: string;
     venue_name: string;
+    sub_plan: string | null;
     state: string | null;
     updated_at: string | null;
   }>(
-    `select p.user_id, p.active, p.account_status, p.role, p.venue_name,
+    `select p.user_id, p.active, p.account_status, p.role, p.venue_name, s.plan as sub_plan,
             case when $2::text is not null and b.updated_at::text = $2::text then null else b.state end as state,
             b.updated_at::text as updated_at
      from profiles p
      left join board_state b on b.user_id = p.user_id
+     ${ACTIVE_SUB_JOIN}
      where p.overlay_key = $1`,
     [key, since || null],
   );
   const row = rows[0];
-  if (!row || !row.active || normalizeAccountStatus(row.account_status) !== "approved" || !canRunLiveBoard(normalizeRole(row.role))) throw new Error("Linket er ugyldigt.");
+  const access = row ? effectiveAccess(normalizeRole(row.role), normalizeAccountStatus(row.account_status), row.sub_plan ?? "") : null;
+  if (!row || !access || !row.active || access.status !== "approved" || !canRunLiveBoard(access.role)) throw new Error("Linket er ugyldigt.");
   await Promise.all([cacheSet(`obsuser:${key}`, row.user_id, 600), rememberBoardRev(row.user_id, row.updated_at)]);
   return {
     userId: row.user_id,
