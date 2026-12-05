@@ -1,0 +1,313 @@
+6	Vrij
+7	Tafels
+8	Geen wedstrijd
+9	+ Tafel
+10	Elke tafel heeft zijn eigen wedstrijd, actieve speler, ronde en een eigen tv- en OBS-overlay. Gebruik de links in OBS als browserbron (1920×1080).
+11	Open "Alle tafels" op de tv
+12	Volledig adres:
+13	enz. · Overzicht van alle tafels:
+14	+ Tafel toevoegen
+15	Gereserveerd:
+16	De tafel is vrij
+17	Darts · leg
+18	Biljart –
+19	· ronde
+20	● beurt
+21	Opslaan mislukt. De opslag is vol – verwijder een paar foto's.
+22	Dit apparaat kan het bord alleen tonen – gebruik een remote-code om te bedienen
+23	Onbekend
+24	Aanvoerder
+25	Ontbreekt
+26	Media
+27	Naar je account
+28	Scorekeeper
+29	Offline
+30	Sporten laden…
+31	De sporten konden niet worden geladen. Bekijk ze onder
+32	Nog geen spelers
+33	Maak spelers aan in het register, of laad zes demospelers en probeer meteen een wedstrijd.
+34	Demospelers laden
+35	Register openen
+36	Spelers kiezen
+37	Tik ze aan in de volgorde waarin ze stoten
+38	Koppelspel – twee spelers per kant
+39	Spelregels
+40	Biljart
+41	Skomager · Kegelbiljart · Puntenbord
+42	Darts
+43	501 · double-out
+44	Volgorde
+45	Meer sporten
+46	Voetbal, tennis, vechtsport, hardlopen en meer
+47	Biljart en darts worden hier op het bord gespeeld. De andere sporten hebben elk hun eigen regels en puntentelling in de wedstrijdmotor van BanditBoard – kies een sport om de wedstrijd met die sport aan te maken. Jullie spellen hier op het bord worden opgeslagen.
+48	Of kies teams
+49	Speltype
+50	Kegelbiljart
+51	Puntenbord
+52	Geen
+53	Uitspelen – teams/spelers worden vergrendeld bij het doel, de rest speelt door
+54	Richting
+55	Alleen eindigen met omgegooide kegels (DDBU-regel)
+56	Uitspelen – spelers worden vergrendeld bij het bereiken van de grens, de rest speelt door tot er één over is
+57	Aftellen
+58	Optellen
+59	Vrije punten met de knoppen van de puntenmotor. Kies team/speler en tik – de score wordt direct bijgewerkt.
+60	Kegel 2 · rood 4 · evenveel beurten voor beiden
+61	Kegel 2 · koning alleen 6 · rood/bleek 4 · wit in de zak 2 · alle kegels 16
+62	Omhoog
+63	Omlaag
+64	Kies links minstens twee spelers.
+65	Laatste teams opnieuw:
+66	🔒 Nr.
+67	Laatst
+68	Ontgrendelen
+69	Vergrendelen
+70	Gekozen
+71	Jouw beurt
+72	JOUW BEURT
+73	Start:
+74	Fouten:
+75	Nog geen stoten
+76	🔒 Klaar
+77	De wedstrijd is voorbij
+78	· speler
+79	⏸ PAUZE
+80	Laatste punten
+81	Punten van de stoot
+82	· doel
+83	De tafel is gereserveerd door
+84	en daarna
+85	Fouten
+86	Kegel
+87	Koning alleen
+88	Rood / bleek
+89	Wit in de zak
+90	Alle kegels
+91	Rood
+92	Stootknoppen verbergen
+93	Stoot
+94	Geschiedenis verbergen
+95	Resetten
+96	Regels
+97	Puntengeschiedenis staat uit onder Aanpassen.
+98	Vaste getallen
+99	Getal typen
+100	Beurt voorbij
+101	Volgende
+102	Invoerveld
+103	Cijfers 1–9
+104	Cijfer wissen
+105	Plus
+106	Min
+107	Enter
+108	Stoot ongedaan maken
+109	Foutpunten
+110	Rood in de zak
+111	Fout 6 + punten
+112	minpunten ·
+113	krijgt de punten
+114	Bij de beurt optellen
+115	Getal bij de stoot optellen
+116	Enter ↵
+119	2 + punten
+120	6 + punten
+121	Alle toetsen zijn verborgen. Zet ze hieronder weer aan onder Aanpassen.
+122	Weergave
+123	Kies wat in elke module wordt getoond
+124	⚙ Aanpassen
+125	Panelen verslepen
+126	Reserveren
+127	Groot-schermvenster
+128	Uitzending (OBS)
+129	Sync forceren
+130	Afsluiten
+131	Klassiek
+132	Modern
+133	legs ·
+134	Ingang
+135	Grens met 5 verlagen
+136	Nieuwe grens typen
+137	Grens
+138	Grens met 5 verhogen
+139	Af vanaf
+140	Op tot
+141	Uitspelen ·
+142	Eindigen met kegels
+143	✎ Getal corrigeren
+144	↺ Bord resetten
+145	▶ Doorgaan
+146	⏸ Pauze
+147	⏸ De wedstrijd is gepauzeerd – puntinvoer is vergrendeld.
+148	Nieuwe wedstrijd, zelfde spelers
+149	Naar instellen
+150	Gelijkspel – beiden haalden het doel
+151	werd laatste
+152	Geef de tafel aan
+153	Knoppen
+154	Beurt
+155	Toetsenbord
+156	Panelen verplaatsen
+157	Houd een paneel vast en sleep het naar boven, links, rechts of onder.
+158	Klaar
+159	Geen spelers gevonden voor "
+160	Team maken
+161	Het register is leeg
+162	Maak de spelers van de club aan met naam, club, sponsor en foto – of laat ze zichzelf aanmelden door de QR-code te scannen.
+163	Speler maken
+164	📥 Importeren uit bestand
+165	QR voor de spelers
+166	Zoek naam, club of sponsor
+167	📥 Spelers importeren
+168	QR voor aanmelding
+169	Huidig toernooi
+170	Naam – getoond op tv en in de ranglijst
+171	Aangemeld (
+172	Handmatig aanmelden
+173	🏆 Toernooioverzicht
+174	Wedstrijdschema, tafels 1–10, rondes (achtste finale tot finale), timer en live stand met fouten, score, punten en plaats.
+175	Toernooioverzicht openen
+176	Op groot scherm tonen
+177	Nog niemand. Spelers melden zich aan door de QR-code te scannen, of tik ze hieronder aan.
+178	Alle spelers zijn aangemeld.
+179	Uiterlijk
+180	Kleurthema
+181	Licht/donker
+182	Bordlettertype
+183	Locatie
+184	Livestream (OBS / Streamlabs)
+185	Titel in het midden
+186	Ondertitel
+187	Sponsors – één per regel, maximaal zes
+188	Overlay openen
+189	Openen met groene achtergrond
+190	Groot scherm openen
+191	Overlay-link voor browserbron:
+192	Groot-schermlink:
+193	Weergave per module
+194	Zet elementen aan en uit in Klassiek, 2-spelers, Modern en TV. Ook beschikbaar als ⚙ Aanpassen op het tabblad Spel.
+195	Gebruikers en toegang
+196	Wie zit er achter de computer – gebruikt in het actielogboek
+197	Bijv. Martin
+198	Admin-PIN – leeg betekent geen vergrendeling
+199	Met een PIN kan een scorekeeper alleen punten en fouten registreren. Spelers, teams, grenzen, verwijderen en instellingen vereisen de PIN.
+200	Netwerk en live
+201	QR voor tv-weergave
+202	Gegevens
+203	Alles wordt lokaal in deze browser opgeslagen
+204	Alle gegevens verwijderen
+210	Donker
+211	Licht
+212	De links hieronder werken alleen op dit apparaat. Andere apparaten (tv, tablets, telefoons, OBS op een andere pc) moeten de adressen van de BanditBoard Live-server gebruiken – start die met BanditBoard-Live.zip.
+213	Verbonden met de BanditBoard Live-server – alle apparaten worden live bijgewerkt.
+214	Gebruik het eerste adres op telefoons, tablets en tv. Werkt het niet, probeer dan de andere, of open het adres +
+215	om de verbinding te controleren.
+216	Livegegevens (JSON) voor OBS en andere systemen:
+217	De computer zit niet op een netwerk – andere apparaten kunnen geen verbinding maken.
+218	🌐 Onlineversie (statische hosting, bijv. Cloudflare Pages)
+219	Alles wordt in deze browser opgeslagen. Tv en OBS-overlay werken in andere tabbladen/vensters in
+220	de browser. Bediening vanaf de telefoon, OBS op een andere computer en de mediamap vereisen de lokale BanditBoard Live-server (zie README). Tip: in OBS kun je gebruiken
+221	Vensteropname
+222	van een browservenster met
+223	Draait lokaal in deze browser
+224	– de verbinding met de server is verbroken
+225	en op de server
+226	Vul hierboven de sponsors in – dan kun je ze elk een logo geven.
+227	Naam naast het logo in de balk tonen
+228	Tip: zet ook een bestand met precies dezelfde naam (bijv.
+229	, dan wordt het automatisch gevonden.
+230	Geen logo
+231	Geüpload
+232	Uit de mediamap
+233	Logo wijzigen
+234	Logo uploaden
+235	Voorronde
+236	Achtste finale
+237	Volgende wedstrijd
+238	(verwijderd team)
+239	Nog geen teams – maak teams aan onder Register → Teams, of importeer spelers met een teamkolom.
+240	Klaar
+241	Loopt
+242	De tijd is om
+243	Timer hervat
+244	Timer gestart
+245	Timer gepauzeerd
+246	Timer gereset
+247	Timer aangepast
+248	min →
+249	Tijd niet begrepen – typ bijv. 10, 10:00, 1:30:00 of 90 min
+250	Timer ingesteld
+251	De timer staat op
+252	Timer instellen
+253	Typ bijv.
+254	(minuten),
+255	90 min
+256	1 uur en 30 minuten
+257	Tekst onder de klok
+258	Bijv. Volgende wedstrijd, Pauze, Aftrap
+259	1 uur
+260	1 u 30 min
+262	Resetten gaat naar
+263	Timer
+264	Timer – instellen onder Instellingen
+265	⏱ Timer
+266	zondag
+267	zaterdag
+268	🕐 Start
+269	⏱ Timer, datum, tijd en locatie
+270	Eén centrale timer: admin, remote, tv en OBS tonen precies dezelfde tijd. Datum, starttijd en locatie worden met het toernooi opgeslagen.
+271	Bijv. Café De Hoek, Utrecht
+272	Datum
+273	Datumnotatie
+274	Starttijd
+275	Klok toont
+276	Tekst bij de timer
+277	Bijv. Volgende wedstrijd
+278	Tonen op OBS en tv
+279	De timer als gegevens voor andere programma's:
+280	28 september 2026
+281	maandag 28 september
+282	Huidige tijd
+283	Starttijd van het toernooi
+284	Kloktijd
+285	Toernooinaam
+286	Niets gekozen – zet minstens één ding aan.
+291	De timer is afgelopen
+292	Een lopende wedstrijd moet een tafel hebben
+293	is bezet door een andere wedstrijd
+294	Wedstrijd verplaatst
+295	geen tafel
+296	Kies eerst een tafel voor de wedstrijd
+297	De wedstrijd mist minstens twee teams met spelers
+298	{0} is bezet – rond de wedstrijd daar af, of verplaats de wedstrijd naar een andere tafel
+299	is bezet – rond de wedstrijd daar af, of verplaats de wedstrijd naar een andere tafel
+300	Toernooiwedstrijd gestart
+301	De wedstrijd is gestart op {0}
+302	De wedstrijd is gestart op
+303	De wedstrijd is niet bezig
+304	Er moeten minstens twee teams zonder wedstrijd in de ronde zijn
+305	Wedstrijdschema gemaakt
+306	{0}: {1} wedstrijden
+307	is vrij
+308	wedstrijden gemaakt in
+309	– {0} is vrij
+310	Nog geen tafel
+311	Live op
+312	Afgelopen
+313	(ingevoerd)
+314	Gepland
+315	(kies 2–4
+316	– kan niet worden gewijzigd zolang de wedstrijd loopt
+317	Maak eerst teams aan onder Register → Teams.
+318	Kies 2–4 teams
+319	Wedstrijd aangemaakt
+320	De wedstrijd is aangemaakt
+321	Wedstrijd gewijzigd
+322	Uitslag corrigeren
+323	– voor wedstrijden die niet op het bord zijn gespeeld (bijv. op papier genoteerd).
+324	Automatisch (hoogste score)
+325	Wedstrijdschema maken
+326	teams hebben nog geen wedstrijd in de ronde. De wedstrijden worden over de vrije tafels verdeeld. Zijn er meer wedstrijden dan tafels, dan staan ze in de wachtrij bij de tafels.
+327	Teams per tafel
+328	2 teams (1 tegen 1)
+329	3 teams
+330	4 teams

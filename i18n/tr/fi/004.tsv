@@ -1,0 +1,325 @@
+1061	Poisti pöydän
+1062	TV – pöytä
+1063	Skannaa TV:llä, tabletilla tai puhelimella näyttääksesi pöydän live-taulun. OBS: käytä #overlay/
+1064	selainlähteenä.
+1065	Kirjoita koodi
+1066	Yhdistetään …
+1067	Tauotti ottelun
+1068	Aloitti uuden kierroksen
+1069	Kierros {0} – {1} alkaa
+1070	🔄 Kierros
+1071	Palasi edelliseen pelaajaan
+1072	Loi uudet etäkoodit
+1073	Otti etäohjauksen käyttöön
+1074	Sulki etäohjauksen
+1075	Uudet koodit – etälaitteiden on kirjauduttava uudelleen
+1076	🟢 Etäohjaus on käytössä
+1077	🔒 Etäohjaus on suljettu
+1078	Etä –
+1079	Skannaa ohjataksesi taulua roolissa {0}. Koodi on {1}.
+1080	Skannaa ohjataksesi taulua roolissa
+1081	Tallenna turnaus
+1082	Lataa tiedostona
+1083	Tallenna tietokoneelle
+1084	Tallennettu nimellä
+1085	Tallensi turnauksen
+1086	Tallensi turnauksen tiedostona
+1087	Avataanko turnaus? Nykyinen turnaus korvataan – tallenna se ensin, jos haluat säilyttää sen.
+1088	Avaa turnaus
+1089	Avaaminen epäonnistui
+1090	Poistetaanko tallennettu turnaus tietokoneelta?
+1091	Poisti tallennetun turnauksen
+1092	Joukkue on lukittu
+1093	Asetti aktiivisen pelaajan käsin
+1094	{0} ({1}, pelaaja {2})
+1095	, pelaaja
+1096	on vuorossa
+1097	Vaihtoi joukkueen seuraavaan pelaajaan
+1098	Siirtyi seuraavaan vuoroon käsin
+1099	Vähintään yhden syöttötavan on oltava päällä
+1100	Muutti darts-syöttöä
+1101	tikka kerrallaan {0}, yhteensä {1}, pikapainikkeet {2}, oletus {3}
+1102	tikka kerrallaan
+1103	, yhteensä
+1104	, pikapainikkeet
+1105	, oletus
+1106	Muutti darts-syötön oletusta
+1107	Kirjoita vuoron pisteet
+1108	Valitsi aktiivisen joukkueen
+1109	Virheellinen luku – kirjoita kokonaisluku, esim. 6 tai -6
+1110	Muutti pistepainikkeita
+1111	Kirjoita luku väliltä -999 ja 999 (ei 0)
+1112	Lisäsi pistepainikkeen
+1113	on lisätty
+1114	Poisti pistepainikkeen
+1115	Nollasi pistepainikkeet
+1116	Oletus ±2–16
+1117	Muutti median valintaa
+1118	Tyhjensi median valinnan
+1119	Poistetaanko {0} kansiosta?
+1120	kansiosta?
+1121	Poista tiedosto
+1122	Poisti kuvan
+1123	Poisto epäonnistui
+1124	Kansiota ei voitu avata
+1125	Kansio on avattu tietokoneella
+1126	Esim. padel
+1127	Luo kansion, jossa on alikansiot logoille, sponsoreille, nauhoille ja taustoille.
+1128	Luo
+1129	Loi lajin mediakansioon
+1130	Kansiota ei voitu luoda
+1131	Poisti joukkueen
+1132	Enintään 4 joukkuetta yhdessä ottelussa
+1133	Lukitsi admin-pääsyn
+1134	Lukittu – pisteenlaskijatila
+1135	Kirjautui ylläpitäjänä
+1136	Admin avattu
+1137	Väärä PIN
+1138	Pelaajat skannaavat koodin, löytävät itsensä tai rekisteröityvät BanditBoard Liveen ja ilmoittautuvat turnaukseen.
+1139	Skannaa älytelevision selaimella, tabletilla tai puhelimella avataksesi live-taulun.
+1140	Ilmoitti pelaajan
+1141	Perui pelaajan ilmoittautumisen
+1142	Päätä käynnissä oleva ottelu ensin
+1143	Kirjoita PIN
+1144	Näytti vanhan ottelun isolla näytöllä
+1145	Lopetti uusinnan isolla näytöllä
+1146	Näytetään nyt isolla näytöllä
+1147	Iso näyttö näyttää taas nykyisen ottelun
+1148	Vei historian Exceliin
+1149	Poisti ottelun historiasta
+1150	Poistetaanko kaikki historian ottelut?
+1151	Poista kaikki ottelut
+1152	Poisti kaikki ottelut historiasta
+1153	Vei historian CSV:nä
+1154	Muutti asetusta
+1155	Poistetaanko kaikki pelaajat, joukkueet, ottelut ja asetukset?
+1156	Poisti kaikki tiedot
+1157	Tapahtumaloki säilytetään
+1161	Kuvaa ei voitu lukea
+1162	Nimesi pöydän uudelleen
+1163	Lisäsi sponsorilogon
+1164	Logo lisätty:
+1165	Kuvaa ei voitu lukea
+1166	Tiedostoa ei voitu lukea
+1167	Muutti päivää/aikaa/paikkaa
+1168	Näkymä OBS:ssä
+1169	Ajastimen teksti
+1170	Vaihtoi kierrosta
+1171	Vaihtoi näytettyä pöytää
+1172	Muutti turnauksen sääntöjä
+1173	Muutti näkymää
+1174	Muutti näppäintä
+1175	Tiedostoa ei voitu lukea:
+1176	Avataanko ”{0}”? Nykyinen turnaus korvataan.
+1177	Avataanko ”
+1178	”? Nykyinen turnaus korvataan.
+1179	Tiedostoa ei voitu lukea
+1180	Käytä png-, svg-, webp- tai jpg-muotoa
+1181	Vaihtoi järjestelmälogon
+1182	Järjestelmälogo on päivitetty kaikille näytöille
+1183	Logoa ei voitu tallentaa
+1185	Taulu lepää – päivittyy taas seuraavasta muutoksesta
+1186	💤 Scoreboard lepää (ei toimintaa 30 minuuttiin). Napsauta tästä tai mistä tahansa jatkaaksesi.
+1187	Scoreboardin uusi versio – päivitetään …
+1189	Roolisi on vieras tai sillä ei ole pääsyä tauluun.
+1190	Etäohjaus, TV ja overlay vaativat scoreboard-adminin.
+1191	Avataan scoreboardia…
+1192	Pelaajalinkki on virheellinen. Hae uusi kohdasta Tili tai scoreboardin QR-koodilla.
+1193	OBS-linkki on virheellinen. Hae uusi kohdasta Tili.
+1194	Pääsy on suljettu
+1195	Ylläpitäjän on hyväksyttävä tili ennen kuin scoreboardin voi avata.
+1196	Ota yhteyttä BanditBoardiin, jos scoreboard pitää avata uudelleen.
+1197	Keskeneräinen ottelu palautettu
+1198	Odota…
+1200	lajia luettelossa.
+1201	Katso kaikki lajit ja säännöt
+1202	Sivua ei ole olemassa
+1203	Se on ehkä siirretty tai sitä ei ole vielä julkaistu.
+1204	Etusivulle
+1210	Oma tauluni
+1211	Urheilu
+1212	Tulokset
+1213	Live
+1214	Turnaus
+1215	Sovellus
+1216	Oma tili
+1217	Etäohjaus
+1218	Tuki
+1219	Ylläpito
+1220	Muokkaa sivustoa
+1221	Yhteystiedot
+1222	Kirjaudu
+1223	Kirjaudutaan ulos…
+1224	Kirjaudu ulos
+1225	BanditBoard Live, etusivu
+1227	Päävalikko
+1228	Luo tili
+1230	Valikko
+1231	Sulje valikko
+1232	Sivut
+1233	Tilisi
+1234	Tili
+1235	Live-scoreboard biljardiin, dartsiin ja turnauksiin. Sama taulu puhelimessa, TV:ssä ja isolla näytöllä.
+1236	Etusivu
+1237	Lajit ja säännöt
+1238	Oma tuki
+1239	Seuraa meitä
+1240	{0} lisätään kohdassa Ylläpito
+1241	lisätään kohdassa Ylläpito
+1242	Yhteystiedot ja sosiaalinen media asetetaan ylläpitopaneelissa.
+1243	● LIVE
+1244	Valitse …
+1245	Nimi tai numero
+1246	esim. 1:23.456 tai 10.52
+1247	Täytä ”{0}”.
+1248	Täytä ”
+1249	”{0}” on oltava kokonaisluku.
+1250	” on oltava kokonaisluku.
+1251	”{0}” on oltava luku.
+1252	” on oltava luku.
+1253	Kirjoita aika esim. muodossa 1:23.456 tai 10.52.
+1254	Etsi osallistuja …
+1255	Kirjaa
+1256	Peruuta
+1257	Ottelun alku
+1258	Kello pysäytetty
+1259	Kello jatkuu
+1260	Jakso päättyi
+1261	Uusi jakso
+1262	Ottelu päättyi
+1263	Luovutusvoitto
+1264	Hylkäys
+1265	Keskeytetty
+1266	Siirretty
+1267	Avattu uudelleen
+1268	Kello korjattu
+1269	Ei vielä tapahtumia.
+1271	Mitätöity:
+1272	Mitätöi
+1287	Tili odottaa hyväksyntää.
+1288	Tili on hylätty.
+1289	Tili on tilapäisesti poistettu käytöstä.
+1290	Pääsy on suljettu.
+1291	Käyttäjää ei löytynyt.
+1292	Oma seurani
+1293	Profiilia ei voitu luoda.
+1294	Profiilia ei voitu tallentaa.
+1295	Vain ylläpitäjä voi tehdä sen.
+1296	Salasanan on oltava 8–40 merkkiä: kirjaimia, numeroita ja yhdysmerkki.
+1297	Tällä sähköpostilla on jo käyttäjä.
+1301	Loi käyttäjän
+1302	Tuntematon rooli.
+1303	Et voi muuttaa omaa rooliasi tässä.
+1304	Vain ylläpitäjäpäällikkö voi muuttaa tämän roolin.
+1305	Ylläpitäjiä on oltava vähintään yksi.
+1306	Muutti roolia
+1307	Olet ainoa ylläpitäjä. Anna rooli jollekulle toiselle ennen kuin poistat itsesi.
+1308	Tilillä ei ole salasanaa.
+1309	Salasana ei täsmää.
+1312	Vain ylläpitäjä voi muokata ylläpitäjää.
+1313	Et voi sulkea omaa pääsyäsi.
+1314	Vain ylläpitäjä voi sulkea ylläpitäjän.
+1315	Tuntematon tila.
+1316	Et voi muuttaa omaa hyväksyntääsi.
+1317	Vain ylläpitäjä voi muuttaa ylläpitäjän tilaa.
+1318	Muutti tilin tilaa
+1319	Vain scoreboard-admin voi näyttää taulun julkisesti.
+1320	Pelaaja
+1321	Miinuspisteet
+1322	Virheet
+1323	Seura
+1324	Finaalipöytä
+1325	Livestream
+1326	Pöytä 1
+1327	Pöytä
+1328	Vain ylläpitäjä voi vaihtaa ylläpitäjän salasanan.
+1329	Käyttäjällä ei ole salasanaa. Luo uusi käyttäjä sähköpostilla.
+1330	Salasanaa ei voitu tallentaa.
+1331	Et voi poistaa omaa tiliäsi tässä.
+1332	Poisti käyttäjän
+1333	Vain asetuksia hallinnoiva voi tehdä sen.
+1334	Muutti asetuksia
+1335	Alatunniste ja sosiaalinen media
+1336	Sinulla ei ole oikeutta käyttää scoreboardia.
+1337	Scoreboard on liian suuri tallennettavaksi.
+1338	Muutti tilannetta
+1339	Ennen {0}. Nyt {1}.
+1340	Ennen
+1341	Vain scoreboard-admin voi luoda OBS-linkin.
+1342	Seurailta
+1343	Linkki on virheellinen.
+1344	Scoreboardia ei voitu lukea.
+1345	Kirjoita vähintään etunimesi.
+1346	Väärä PIN.
+1347	Rekisteröityi itse
+1348	Muokkasi omaa profiilia
+1349	Pelaaja rekisteröityi linkin kautta
+1350	Pelaaja päivitti profiilinsa linkin kautta
+1351	Sivusto: sivu tallennettu
+1352	Sivusto: sivu poistettu
+1353	Kuva saa olla enintään 2 Mt.
+1354	Sivusto: kuva ladattu
+1355	{0} ({1} kt)
+1357	Sivusto: kuva poistettu
+1358	Sinun on oltava kirjautuneena oikealla tilillä.
+1359	Tiliäsi ei ole hyväksytty.
+1360	Sinulla ei ole oikeutta muokata sivustoa.
+1362	Tällä osoitteella on jo sivu.
+1363	Sivua ei ole enää olemassa.
+1364	Tuntematon sivu.
+1365	Tiedostoa ei voitu lukea. Valitse kuva.
+1366	Tiedosto on tyhjä.
+1367	Vain JPG, PNG, WEBP ja GIF ovat sallittuja (SVG ja muut tiedostot hylätään).
+1368	Tuntematon kuva.
+1369	Yläbanneri
+1370	Tekstiosio
+1371	Kuva
+1372	Kohdat / kortit
+1373	Vaiheet (1-2-3)
+1374	Lajit (automaattinen lista)
+1375	Säännöt / merkit
+1376	Kehotus painikkeella
+1377	Kysymykset ja vastaukset
+1378	Sivulla voi olla enintään {0} osiota.
+1379	Sivulla voi olla enintään
+1380	Sivulla on oltava otsikko.
+1381	Osoite saa sisältää vain a-z, 0-9 ja yhdysmerkkejä, eikä se saa olla mikään sovelluksen omista osoitteista.
+1382	Live-scoreboard
+1383	Scoreboard seuralle, pubille ja isolle näytölle
+1384	BanditBoard Live pitää kirjaa pisteistä, säännöistä ja turnauksista yli 35 lajissa — biljardista ja dartsista pallopeleihin ja kamppailulajeihin. Ohjaa ottelua puhelimesta ja näytä se TV:ssä, OBS:ssä ja suorana verkossa.
+1385	Näin se toimii
+1386	Kokoonpanosta isolle näytölle muutamassa minuutissa
+1387	Luo käyttäjä
+1388	Uudet tilit näkevät liven, tulokset ja turnaukset. Ylläpitäjä antaa pääsyn scoreboardiin.
+1389	Valitse laji ja säännöt
+1390	Valitse laji ja muunnelma, mukauta sääntöjä ja aloita ottelu tai turnaus.
+1391	Näytä se näytöllä
+1392	Ohjaa taulua puhelimesta, näytä se TV:ssä tai OBS:ssä ja anna yleisön seurata suorana.
+1393	Ominaisuudet
+1394	Tätä scoreboard osaa
+1395	Yli 35 lajia
+1396	Poolista, snookerista ja dartsista jalkapalloon, tennikseen, kamppailulajeihin ja juoksuun. Jokaisella lajilla on omat sääntönsä ja oma pistelaskunsa.
+1397	Useita pöytiä ja kenttiä
+1398	Jokaisella pöydällä on oma ottelunsa. Yleiskuva näyttää joukkueet, kierrokset, pisteet ja sijoitukset.
+1399	TV ja OBS-overlay
+1400	Isonäyttönäkymä ja overlay OBS:lle/Streamlabsille: pistepalkki, kulmalaatikko tai koko taulu 1920×1080-koossa.
+1401	Kello ja vaihe
+1402	Kello, joka laskee ylös tai alas, päivämäärä, kellonaika ja paikka — TV:ssä ja overlayssä.
+1403	Pelaajat ja joukkueet
+1404	Rekisteri pelaajista, joukkueista ja kapteeneista, tuonti Excelistä tai CSV:stä, ranking ja historia.
+1405	Turnaukset ja ranking
+1406	Liiga, lohkot ja pudotuspelit automaattisella sarjataulukolla ja valittavalla sijoituksella tasapisteissä.
+1407	Hyväksytyt tulokset
+1408	Tulokset voidaan merkitä alustaviksi, kunnes turnauksen johtaja on hyväksynyt ne.
+1409	Sama tili kaikkialla
+1410	Kirjaudu puhelimella ja TV:ssä. Taulu tallennetaan tilille ja kulkee mukana.
+1411	Kaikki tallennetaan
+1412	Otteluhistoria, pistehistoria ja turnaukset, jotta voitte jatkaa siitä, mihin jäitte.
+1413	Lajit
+1414	Lajit omilla säännöillään
+1415	Säännöt lyhyesti
+1416	Säännöt seuraavat lajia — ja teitä
+1417	Jokaisella lajilla on vakiosäännöt, joiden mukaan taulu laskee: pisteet, erät, legit, framet, aika tai sijoitukset. Ennen ottelua sääntöjä voi mukauttaa ja valita muunnelmia — esim. 11, 7 tai 5 pelaajan jalkapallo tai pudotuspeli jatkoajalla ja rangaistuspotkuilla.
+1418	Virallinen
+1419	Arvo noudattaa mainittua virallista sääntölähdettä. Liitot päivittävät sääntöjä — tarkista aina uusin painos.
+1420	Vakio

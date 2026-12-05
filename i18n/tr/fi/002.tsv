@@ -1,0 +1,334 @@
+331	Kuten joukkuelista (aakkosjärjestys)
+332	Satunnainen arvonta
+333	Sijoituksen mukaan (1 vs 2, 3 vs 4 …)
+334	Ensimmäinen pöytä
+335	Sijoitus –
+336	Automaattinen sijoitus:
+337	Lukittu sijoitus
+338	Ei pöytää
+339	Odottaa pöytää
+340	Kierroksella ei vielä otteluita.
+341	Turnauksen säännöt
+342	Pöytien määrä
+343	Tappiot
+344	Sijoitus perustuu
+345	Järjestä joukkueet
+346	Tilastot
+347	Peli alussa
+348	Kierrokset – yksi per rivi
+349	lasketaan automaattisesti – napauta joukkueen nimeä lukitaksesi sen käsin.
+350	Pisteet, sitten tilanne
+351	Tilanne, sitten pisteet
+352	Nimen mukaan
+353	Sijoituksen mukaan
+354	Koko turnaus
+355	Vain valittu kierros
+356	Turnauksen yleiskuva
+357	Avaa isolla näytöllä
+358	OBS-linkki / QR
+359	Näytetty pöytä (aktiivinen ottelu)
+360	Ottelut:
+361	⚡ Luo otteluohjelma
+362	+ Uusi ottelu
+363	Napauta
+364	, napauta tyhjää kohtaa yleiskuvassa tai anna järjestelmän luoda otteluohjelma.
+365	Pöytä:
+366	Kierros:
+367	Pelaajia per joukkue:
+368	Joukkueita per pöytä:
+369	🏆 Turnaus
+370	Kierroksella ei otteluita.
+371	Yhteinen
+372	Klassinen nauha
+373	Vihreä verka (biljardi)
+374	Areena (stadion)
+375	Kupari (darts)
+376	Vihreä verka (darts)
+377	Championship – iso näyttö
+378	Neon Arena – iso näyttö
+379	Nauha
+380	Vain logot
+381	Rullaava
+382	Galleria (verka)
+383	Tausta ylhäällä
+384	Tausta keskellä
+385	Tausta alhaalla
+386	Reuna / korostus
+387	Vaalea korostus (aktiivinen)
+388	Tilanne ylhäällä
+389	Tilanne alhaalla
+390	Nimet
+391	Alateksti
+392	Nauha ylhäällä
+393	Nauha alhaalla
+394	Nauhan teksti
+395	Kupari Classic
+396	Vihreä verka
+397	Areena – sininen stadion
+399	Darts – punainen/musta
+400	Minimaalinen tumma
+401	Darts – Kupari
+402	Darts – Vihreä verka
+403	Darts – Championship
+404	Darts – Neon Arena
+405	Sisäänrakennettu
+406	Oma
+407	Vakio (sponsorilista)
+408	Sponsorigalleria (verka)
+409	Sponsorigalleria
+410	Kiitos sponsoreillemme
+426	Kansio
+427	Nimetön
+428	🎨 Scoreboard-ulkoasu & sponsoritaulu
+429	Valitse ulkoasu ja sponsorit kullekin lajille. Kun pelataan dartsia, käytetään automaattisesti dartsin valintaa – muuten biljardin.
+430	Näytetään nyt OBS:ssä/TV:ssä
+431	Scoreboard –
+432	+ Uusi ulkoasu
+433	Sponsoritaulu –
+434	+ Uusi sponsoritaulu
+435	⤓ Vie kaikki omat
+436	Näytä sponsoritaulu yksinään
+437	Lisää ulkoasuja: laita
+438	-tiedostot kansioon
+439	(sponsoritaulut kansioon
+441	) – ne ilmestyvät tänne automaattisesti. Sponsoritaulu yksinään OBS:lle: osoite +
+442	Automaattinen (pelin mukaan)
+443	Tallenna tiedostona
+444	✓ Valittu
+445	Esim. Seuran värit
+446	Pohja
+447	Tallenna ulkoasu
+448	Muokkaa ulkoasua
+449	Uusi ulkoasu
+450	Pohjilla ”Vihreä verka” ja ”Areena” on kiinteät värit. Valitse ”Klassinen nauha” valitaksesi värit itse.
+451	Esim. Darts-sponsorit
+452	Sponsorit – yksi per rivi (logo löytyy automaattisesti nimen perusteella)
+453	Tallenna sponsoritaulu
+454	Muokkaa sponsoritaulua
+455	Uusi sponsoritaulu
+456	Nauhan teksti
+457	Tiedosto ei ole kelvollista JSONia
+458	Tiedostosta ei löytynyt ulkoasuja tai sponsoritauluja
+459	Toi ulkoasuja
+460	{0} ulkoasua, {1} sponsoritaulua
+461	ulkoasua,
+462	Tuotu: {0} ulkoasua · {1} sponsoritaulua
+463	Tuotu:
+464	ulkoasua ·
+467	Bogey – ei voi sulkea
+468	Heittää
+469	Leg {0}{1}
+470	· ensin {0}{1}
+471	Leg:
+472	Keskiarvo:
+473	Erä:
+474	Seuraava ottelu alkaa pian
+475	– sinun vuorosi
+476	· lukittu nro
+477	Lukittu · nro
+478	Seuraavana vuorossa
+479	· Erä
+480	on vapaa
+481	– varannut
+482	Kaksoisnapauta koko näyttöön
+483	Valitse pelaajat vähintään kahdelle puolelle
+484	Valitse vähintään kaksi pelaajaa
+485	Enintään 10 puolta yhdessä ottelussa
+486	Aloitti ottelun
+487	keila, tavoite
+488	, tavoite
+489	, pudotus
+490	Ei mitään kumottavaa
+491	Kumosi viimeisen toiminnon
+492	Viimeinen lyönti on kumottu
+493	{0} on lukittu sijalle {1}{2}
+494	on lukittu sijalle
+495	– muut jatkavat
+496	lukitus avattu
+497	Rajaa voi muuttaa vain ylöspäin laskettaessa
+498	Muutti rajaa arvosta
+499	Raja on nyt
+500	Kaatuiko lyönnissä keiloja?
+501	Skomarin voi lopettaa vain lyönnillä, joka kaataa keiloja. Ilman keiloja lyönti ei lasketa, ja vuoro siirtyy.
+502	Ei
+503	Kyllä, keiloja kaatui
+504	Ei keiloja
+505	Lyönti ei lasketa – peli on lopetettava keiloilla
+506	Kirjasi
+507	Virhelyönti ilman virhepisteitä
+508	{0} −{1} virhettä · +{2} pelaajalle {3}
+509	virhettä · +
+510	kaikki muut
+511	Virhe ilman rangaistusta
+512	Kirjasi sarjan:
+513	{0} on saavuttanut tavoitteen – muut saavat viimeisen sarjansa (uusi aloitus)
+514	on saavuttanut tavoitteen – muut saavat viimeisen sarjansa (uusi aloitus)
+515	Darts 501 – lyhyesti
+516	On osuttava tasan nollaan, ja viimeisen tikan on oltava tupla tai bull.
+517	Bust
+518	– vuoro mitätöidään, ja viimeksi kirjattu pistemäärä pätee – jos menee alle 0:n, jää 1:een tai osuu 0:aan ilman tuplaa.
+519	Bogey-luvut (169, 168, 166, 165, 163, 162, 159) eivät sulkeudu kolmella tikalla. Lyhin mahdollinen leg on 9 tikkaa – nine-darter.
+520	Pistetaulu – näin se toimii
+521	Valitse joukkue tai pelaaja ylhäältä (tai napauta korttia) ja napauta pistepainiketta. Tilanne muuttuu heti kaikilla näytöillä.
+522	Siniset painikkeet lisäävät, punaiset vähentävät.
+523	✕ Kumoa viimeisimmät pisteet
+524	peruu viimeisen kirjauksen – se jää historiaan, joten mitään ei katoa.
+525	Jos tavoite on asetettu, joukkue lukitaan sen saavuttaessa (pudotus), muuten ottelu päättyy. Painikkeita voi mukauttaa kohdassa Asetukset → Pistemoottori.
+526	Keilabiljardi – lyhyesti
+527	Keila on 2 pistettä, punainen (punainen osuu molempiin valkoisiin) 4 pistettä. Sarja jatkuu, kunnes tulee virhe tai matka on saavutettu – napauta
+528	Molemmat pelaajat saavat yhtä monta sarjaa. Kun aloittaja saavuttaa tavoitteen, vastustaja saa viimeisen sarjansa uudella aloituksella. Jos molemmat saavuttavat tavoitteen, ottelu on tasapeli.
+529	Kolme punaista peräkkäin ilman keiloja on virhe – sovellus varoittaa, kun napautat Punainen kolmannen kerran.
+530	Skomar – lyhyesti
+531	Yksi lyönti per vuoro. Keila 2, kuningas yksin 6, punainen/vaalea 4, valkoinen pussiin 2, kaikki keilat yhdellä kertaa 16.
+532	Virhelyönnistä pisteet menevät vastustajalle virheinä.
+533	Virhe + pisteet
+534	: punainen kaataa keiloja valkoisen ja vallin jälkeen, tai työnnetty sisään.
+535	: 2 virhettä + pisteet.
+536	: kaikki muut virheet, esim. punainen keiloihin ennen valkoista, suoraan keiloihin, ei vallia, kosketus.
+537	Pelin voi lopettaa vain kaatamalla keiloja tai kun vastustaja tekee tarvittavat virheet. Jälkilyöntiä ei ole. Pariskomarissa parit vaihtuvat automaattisesti.
+538	Ote DDBU:n säännöistä billard.dk:n kautta.
+539	Ikkuna estettiin. Kopioi linkki kohdasta Asetukset.
+540	Tallenna pelaaja
+541	Muokkaa pelaajaa
+542	Etunimi
+543	Sukunimi
+544	Sponsori
+545	PIN (4 numeroa, valinnainen)
+546	Poista pelaaja
+547	Kirjoita vähintään etunimi
+548	PIN-koodissa on oltava 4 numeroa
+549	Loi pelaajan
+550	Muutti pelaajaa
+551	Pelaaja luotu
+552	Pelaaja tallennettu
+568	Lisäsi demopelaajat
+569	6 pelaajaa
+570	Kuusi demopelaajaa lisätty
+571	Ei vietäviä otteluita
+572	Turnaus / tapahtuma
+573	Pelaajat / joukkueet
+574	Varaa pöytä
+575	Enintään kaksi varausta. Ensimmäinen saa pöydän, kun ottelu päättyy – se näytetään myös isolla näytöllä.
+576	Ei varauksia
+577	Näppäimistö, Seuraava ja virheet
+578	Lyöntipainikkeet (keila, kuningas, punainen, pussi)
+579	Pistehistoria ja alapainikkeet
+580	✎ Korjaa luku käsin
+581	Pistehistorian rivit
+582	Aktiivisen pelaajan paneeli
+583	Viimeisin lyönti korteilla
+584	Näytä
+585	Jos poistat pistepainikkeet, taulu täyttää koko näytön – pisteitä voi silti antaa etäohjaimesta. Käytettävissä olevat pistepainikkeet (esim. +2 … +16) valitaan kohdassa Asetukset → Pistemoottori.
+586	Näppäimistön näppäimet
+587	Jokaisen näppäimen voi poistaa. Jos haluat vain Kumoa lyönti ja Seuraava, poista muiden valinnat.
+588	Mukauta näkymää
+589	Valitse, mitä kussakin moduulissa näytetään. Muutokset tallentuvat heti.
+590	Ota kaikki käyttöön
+591	Kirjoita
+592	lisätäksesi,
+593	vähentääksesi – tai luku ilman etumerkkiä (esim.
+594	) asettaaksesi tilanteen suoraan. Paina Enter suorittaaksesi.
+595	Suorita
+596	· 🔒 lukittu
+598	Lukua ei ymmärretty – kirjoita esim. +5, 5- tai 40
+599	Korjasi luvun käsin
+600	on nyt
+601	Luvut on korjattu
+602	Nollasi taulun
+603	Taulu on nollattu
+604	Miinuspisteet / virheet – kuka teki ne?
+605	Kirjoita miinuspisteet, esim. -6
+606	Manuaaliset miinuspisteet
+607	ja paina Enter: valittu pelaaja saa 6 virhettä (omat pisteet eivät muutu), ja vastustajat saavat 6 pistettä
+608	(vähennetään heidän jäljellä olevistaan)
+609	virheet
+610	(käsin)
+611	virheistä
+612	Manuaaliset miinuspisteet: {0} −{1}
+613	Manuaaliset miinuspisteet:
+614	Virheet: {0} teki {1}
+615	pistettä pelaajalle
+616	{0}: {1} virhettä · +{2} pelaajalle {3}
+617	Kirjoita miinusluku, esim. -6
+618	Virheellinen syöte – kirjoita kokonaisluku miinusmerkillä, esim. -6
+619	0 pistettä ei kirjata
+620	Kenttä on vain miinuspisteille – kirjoita esim. -
+621	Luku on liian suuri
+622	Kumottu
+623	Virheet kumottu
+624	Kumoa virheet
+625	Napauta logoa varten
+626	Joukkueen nimi
+627	Esim. Team Sanderum
+628	Joukkueen pelaajat
+629	Tallenna joukkue
+630	Muokkaa joukkuetta
+631	Luo ensin pelaajat.
+632	Poista joukkue
+633	Anna joukkueelle nimi
+634	Joukkueessa on oltava 2–8 pelaajaa
+635	Loi joukkueen
+636	Muutti joukkuetta
+637	Joukkue luotu
+638	Joukkue tallennettu
+639	Ei vielä joukkueita. Luo esim. Team Sanderum tai Team Ebeltoft ja valitse pelaajat ja kapteeni.
+640	voittoa
+641	· Kapteeni
+642	Poistettu joukkue
+643	Ei seuraa
+644	Voitto-%
+645	Virhesaldo
+646	Kausi
+647	Kaikkien aikojen
+648	Kaikki pelit
+649	Skomar
+650	Seurat
+651	Turnaus:
+652	Ei vielä päättyneitä otteluita tältä ajalta.
+653	Näytetään uusimmat 400 /
+654	Toimintoja ei löytynyt.
+655	Päivä/aika
+656	Toiminto
+657	Kohde
+658	Operaattorin pääsy
+659	Vain katselu
+660	Tämä laite voi ohjata pisteitä, pelaajaa ja vuoroa. Pelaajia, joukkueita ja asetuksia muutetaan päätietokoneella tai admin-koodilla.
+661	Tämä laite voi vain näyttää taulun. Käytä etäkoodia ohjataksesi.
+662	Admin-PIN
+663	Kirjoita admin-PIN muuttaaksesi pelaajia, joukkueita, rajoja ja asetuksia.
+664	Linkki osoittaa BanditBoard Liveen. Pelaajan ei tarvitse olla seuran omassa verkossa.
+665	Puhelimet voivat tallentaa muutoksia seuralle vain, kun BanditBoard Live toimii seuran verkon palvelimen kautta (katso README).
+666	QR-koodia ei voitu ladata – käytä alla olevaa linkkiä
+667	Pelaajia ei löytynyt.
+668	Yhdistetty BanditBoard Liveen. Tallentamasi päätyy seuran taululle.
+669	Muutokset tallennetaan vain tähän puhelimeen.
+670	Yhteys seuran BanditBoard Liveen on katkennut.
+671	Ei yhteyttä seuran BanditBoard Liveen.
+672	Etsi itsesi
+673	Luo minut uutena pelaajana
+674	Pelaajaa ei ole olemassa
+675	Hei
+676	Kirjoita PIN-koodisi muokataksesi profiiliasi.
+677	Napauta ottaaksesi tai valitaksesi kuvan
+678	Ilmoita minut
+679	Rekisteröidy
+680	Oma profiili
+681	Etkö ole sinä? Etsi itsesi
+682	Kirjoita vähintään etunimesi
+683	Tallennettu BanditBoard Liveen
+684	Tallennus epäonnistui
+685	Tallennus BanditBoard Liveen epäonnistui
+686	Pelaaja (QR)
+687	Tallennettu tähän puhelimeen
+689	Darts – 501
+690	Biljardi – Keilabiljardi
+691	Biljardi – Pistetaulu
+692	Biljardi – Skomar
+693	Mikään ottelu ei vastaa suodattimia.
+694	Toiminnot
+695	Korjattu
+696	Näytä lisää (
+697	Iso näyttö näyttää ottelun ajalta
+698	Lopeta näyttäminen
+699	Hae käyttäjää, toimintoa tai nimeä
+700	Hae toiminnoista

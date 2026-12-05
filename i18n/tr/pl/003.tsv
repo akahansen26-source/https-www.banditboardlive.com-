@@ -1,0 +1,329 @@
+701	Eksportuj dziennik zdarzeń
+702	Wszystkie czynności są zapisywane na stałe i nigdy nie są usuwane automatycznie.
+703	Brak turniejów. Mecze automatycznie dostają nazwę z karty Turnieje i można ją później zmienić.
+704	Tabela – gracze
+705	Tabela – drużyny
+706	Historia i wyniki
+708	Szukaj gracza, drużyny lub turnieju
+709	Wszystkie turnieje
+710	Wszystkie stoły
+711	Wszystkie
+712	Zawsze
+713	Dziś
+714	Wczoraj
+715	Tydzień
+716	Miesiąc
+717	Wybierz daty
+718	Resetuj filtry
+719	Nr
+720	Gracz / drużyna
+721	Uderzenia / serie
+722	· do {0} wygranych legów{1} · wynik w {2}
+723	· wynik w
+724	· eliminacja
+725	· poprawione przez {0} {1}
+726	· poprawione przez
+727	Edytuj wynik meczu
+728	Punkty –
+729	Zmieniono wynik meczu
+730	Wynik został poprawiony
+731	Powtórka ·
+732	Zapisano:
+733	Poczekaj chwilę i spróbuj ponownie
+734	Pobrano:
+735	Nie udało się zapisać pliku tutaj
+737	Wygrał
+738	Tak
+739	Mecz (data)
+740	Zmiana punktów
+741	Stary wynik
+742	Nowy wynik
+743	Czas
+744	Zarejestrował
+745	Cofnięcie
+746	Faule (błędne uderzenia)
+747	Historia punktów
+748	Szukaj:
+749	– historia i wyniki
+750	Wydrukowano
+751	Drukowanie nie jest tu dozwolone
+752	Wyeksportowano historię jako PDF
+753	Loga
+754	Tła
+755	Logo klubu
+756	Pasek sponsorów
+757	Tło paska
+758	Biblioteka mediów z logami, sponsorami i paskami jest pobierana z BanditBoard. Jeśli jeszcze się nie wyświetla, odśwież stronę.
+759	Nic nie wybrano
+760	Logo systemu – BanditBoard Live
+761	Wyświetlane u góry, na TV/dużym ekranie, przy logowaniu i na telefonie. Znajduje się w folderze
+762	(lub .svg/.webp). Logo jest pokazywane dokładnie tak jak plik – bez przycinania i zmiany kolorów.
+763	Otwórz folder na komputerze
+764	Nowa dyscyplina
+765	Wybierz logo klubu, pasek i sponsorów z biblioteki. Wybór jest zapisywany na waszym koncie i działa też na TV i telefonie. Własne loga sponsorów można też dodać w Ustawieniach.
+766	Pliki znajdują się w folderze
+767	Zmień logo systemu
+768	Tekst z Ustawień
+769	Wyczyść wybór
+770	Pusty folder – dodaj obrazy lub umieść je w
+771	Brak dyscyplin w folderze.
+772	nie jest obrazem
+773	Zamieniono obraz
+774	Dodano obraz
+775	Obraz został zamieniony
+776	Dodano obrazy
+777	Kolejki
+778	łącznie
+779	Brak kolejek.
+780	→ przeciwn.
+781	Nie zarejestrowano jeszcze punktów.
+782	jest zablokowany – punktów nie można zmienić
+783	Brak punktów do cofnięcia
+784	Cofnięto punkty
+785	{0} dla {1} ({2} → {3})
+786	dla
+787	Cofnięto {0} – {1} ma {2}
+788	Aktualny wynik
+789	Wpisz punkty, np. 6 lub -6
+790	Wpisz punkty – minus trafia do przeciwników
+791	Ręcznie
+792	· tylko liczby całkowite
+793	Cofnij ostatnie punkty
+794	Dostosuj punkty
+795	🔒 Zablokowany jako nr
+796	– punktów nie można zmienić
+797	· pozostało
+798	Punkty dodatnie
+799	– punkty trafiają do przeciwników
+800	odejmuje ·
+801	daje punkty
+802	Silnik punktów – dostosuj punkty
+803	Wybierz, które przyciski są widoczne w Tablicy punktów (i jako stałe liczby w Skomagerze). Stuknij, aby włączyć/wyłączyć.
+804	Przyciski ujemne
+805	Nowa wartość, np. 18 lub -20
+806	Dodaj przycisk
+807	Przywróć domyślne
+810	poniżej 0
+811	reszta 1
+812	nie podwójne
+816	(dart 501, do {0} wygranych legów{1})
+817	(dart 501, do
+818	, do
+819	Zarejestrowano kolejkę
+820	{0}{1} · reszta {2}
+821	· reszta
+822	Bust –
+823	nadal ma
+827	wygrywa mecz
+828	🎯 NINE-DARTER! {0} wygrywa lega
+829	wygrywa lega
+830	{0} wygrywa lega {1} w {2} lotkach
+831	wygrywa lega
+832	Maksymalnie 180 w jednej kolejce
+833	nie da się rzucić 3 lotkami
+834	{0} nie da się zamknąć 3 lotkami – sprawdź liczbę
+835	nie da się zamknąć 3 lotkami – sprawdź liczbę
+836	Checkout na
+837	Ostatnia lotka musi trafić w podwójne pole lub bull. Ile lotek użyto?
+838	Nie – bust
+839	Dart – wprowadzanie
+840	Włącz sposoby, których chcecie używać przy tablicy. Jeśli oba są włączone, można je zmieniać w trakcie meczu.
+841	Na lotkę
+842	Single/Double/Triple + liczba dla każdej lotki – podpowiada checkout lotka po lotce
+843	Wpisz sumę 3 lotek, np. 140
+844	Szybkie przyciski
+845	T20, T19, D20, Bull … i 180, 140, 100 …
+846	Bogey –
+847	nie da się zamknąć 3 lotkami
+848	Brak checkoutu z
+849	Ostatnie
+850	Lotki
+851	Zaczyna tego lega
+852	● start
+853	Ta kolejka:
+854	· set
+856	Lotka
+858	Zakończ kolejkę
+859	Brak punktów
+860	Wprowadzanie
+861	Ta kolejka
+862	501 · pierwszy do
+863	Reszta
+867	Wkrótce
+869	Do 2 wygranych
+870	Do 3 wygranych
+871	Brak
+872	Teraz aktywny
+873	Aktywna drużyna
+874	Aktywny gracz
+875	▶ Rozpocznij kolejkę
+876	⏮ Poprzedni
+877	⏩ Następna kolejka
+878	· gracz {0} z {1}
+879	(zablokowany)
+880	Najpierw zakończ lub usuń lotki bieżącej kolejki
+881	Operator
+882	Wznowiono mecz
+883	▶ Mecz trwa dalej
+884	Mecz już trwa
+885	Rozpoczęto nowy mecz z pilota
+886	Ci sami gracze
+887	Ustaw pierwszy mecz na komputerze głównym
+888	Pilot
+889	Łączenie z BanditBoard Live …
+890	Pilot wymaga, aby telefon był w tej samej sieci co komputer główny i aby strona była otwarta przez adres serwera.
+891	Np. OP-4827
+892	Kod pilota
+893	Połącz
+894	Bez kodu możesz nadal oglądać:
+895	otwórz widok TV
+896	Pilot jest zamknięty na komputerze głównym.
+897	Kod nie działa (już). Poproś administratora o nowy kod.
+898	Wpisz kod widoczny na komputerze głównym w Ustawienia → Pilot.
+899	Brak aktywnego meczu
+900	Rozpocznij nowy mecz z ostatnimi ustawieniami lub ustaw mecz na komputerze głównym.
+901	Ustaw pierwszy mecz na komputerze głównym.
+902	▶ Rozpocznij mecz
+903	· mecz się zakończył
+904	🟢 Aktywny gracz
+905	⏭ Następny gracz
+906	Sterowanie meczem
+907	▶ Nowy mecz
+908	🔄 Nowa runda
+909	🏁 Zakończ mecz
+910	Pilot wymaga serwera BanditBoard Live. Uruchom go plikiem
+911	Uruchom BanditBoard Live
+912	, a telefony i tablety będą mogły sterować tablicą.
+913	Otwórz
+914	na telefonie/tablecie i wpisz kod – albo zeskanuj kod QR. Komputer główny jest zawsze administratorem. Urządzenia bez kodu mogą tylko oglądać.
+915	Utwórz nowe kody
+916	Nowe kody wylogowują wszystkie urządzenia zdalne.
+917	Połączone urządzenia (
+918	Aktywny
+919	🔒 Zamknij pilota
+920	🟢 Włącz pilota
+921	Może zmieniać wszystko
+922	Punkty, gracz i kolejka
+923	Może tylko oglądać
+924	· od
+925	Komputer główny
+926	Nieprawidłowy plik xlsx
+927	Przeglądarka nie może odczytać xlsx – zapisz plik jako CSV
+932	Plik nie ma arkusza
+935	pełne imię i nazwisko
+936	pełne imię i nazwisko
+937	Plik jest pusty
+938	Złe kolumny: nie znaleziono kolumny z nazwiskiem. Znalezione kolumny: {0}. Oczekiwano np.: Nr, Imię, Nazwisko, Drużyna.
+939	Złe kolumny: nie znaleziono kolumny z nazwiskiem. Znalezione kolumny:
+940	(brak)
+941	Brak kolumny Drużyna – gracze zostaną zaimportowani bez drużyny.
+942	Brak nazwiska
+943	Nieprawidłowy numer
+944	Brak drużyny
+945	Numer gracza
+946	ID gracza
+947	{0} dostaje {1} graczy{2} – drużyna musi mieć 2–8
+948	dostaje
+949	– drużyna musi mieć 2–8
+950	{0} pustych wierszy zostanie pominiętych.
+951	pustych wierszy zostanie pominiętych.
+952	Stare pliki .xls nie są obsługiwane – zapisz jako .xlsx lub CSV
+953	JSON musi być listą graczy
+954	Importuj graczy
+955	Wybierz plik z listą uczestników:
+957	Nr, Imię, Nazwisko, Drużyna
+958	(opcjonalnie: Klub, Sponsor, ID, PIN).
+959	📂 Wybierz plik
+960	Pobierz szablon Excel
+961	Pobierz szablon CSV
+962	Importowanie
+963	Wybierz inny plik
+964	· {0} nowych, {1} zostanie zaktualizowanych (to samo ID)
+965	nowych,
+966	wiersz
+967	zawiera błędy – popraw plik i wybierz go ponownie. Nic nie zostanie zaimportowane, dopóki wszystkie błędy nie zostaną poprawione.
+968	(wiersz
+969	↻ Zostanie zaktualizowany
+970	Zaimportowano graczy
+971	{0} graczy, {1} drużyn z {2}
+972	graczy,
+973	drużyn z
+974	graczy zaimportowano
+975	nowych)
+976	Nr
+978	Drużyna 1
+982	Drużyna 2
+985	w toku
+986	Plik nie jest turniejem BanditBoard
+987	Otwarto turniej
+988	{0} (zapisano {1})
+989	(zapisano
+990	Turniej „
+991	” został otwarty
+992	Profil turnieju
+993	Zapisz cały turniej – graczy, drużyny, ID, punkty, rundy, stół, aktywnego gracza/drużynę i status meczu – i kontynuuj później.
+994	💾 Zapisz turniej
+995	📂 Otwórz z pliku
+996	Zapisane na komputerze
+997	graczy ·
+998	drużyn · mecz:
+999	Brak zapisanych turniejów.
+1000	⏸ Mecz jest wstrzymany – stuknij ▶ Wznów
+1001	Panele są w pozycji domyślnej
+1002	Ukryty moduł
+1003	Ukryty. Włącz go ponownie w Dostosuj.
+1004	3 czerwone z rzędu bez kręgli to faul – stuknij Koniec serii
+1005	Ustaw limit
+1006	Gracze na limicie lub powyżej
+1007	są blokowani od razu
+1008	wygrał
+1009	Wpisz liczbę po minusie, np. −6
+1010	Najpierw wpisz liczbę
+1011	Wpisz nazwę
+1012	Duży ekran i nakładka zostały zaktualizowane
+1013	Zakończyć mecz teraz? Wygrywa najwięcej punktów.
+1014	Zakończ i wyłoń zwycięzcę
+1015	Zakończyć mecz bez zwycięzcy?
+1016	Zakończ mecz
+1017	Przerwano mecz
+1018	ma teraz stół
+1019	Usunąć {0}?
+1020	Usunięto gracza
+1021	Gracz usunięty
+1022	Wybrano wygląd tablicy
+1023	Wybrano tablicę sponsorów
+1024	(kopia)
+1025	Usunąć wygląd „{0}”?
+1026	Usunąć wygląd „
+1027	Usunięto wygląd
+1028	Nadaj wyglądowi nazwę
+1029	Edytowano wygląd
+1030	Utworzono wygląd
+1031	Wygląd został zapisany
+1032	Usunąć tablicę sponsorów „{0}”?
+1033	Usunąć tablicę sponsorów „
+1034	Usunięto tablicę sponsorów
+1035	Nadaj tablicy sponsorów nazwę
+1036	Edytowano tablicę sponsorów
+1037	Utworzono tablicę sponsorów
+1038	sponsorów)
+1039	Tablica sponsorów została zapisana
+1040	Nie ma jeszcze własnych wyglądów ani tablic sponsorów
+1041	Maksymalnie 4 drużyny na mecz
+1042	Zakończ mecz na stole przed jego usunięciem
+1043	Usunąć mecz {0}?
+1044	Usuń mecz
+1047	Wpisz co najmniej jeden wynik
+1048	Wpisano wynik
+1049	Wynik został zapisany
+1050	Usunięto wynik
+1051	Zablokowano miejsce
+1052	Użyj linku jako źródła przeglądarki w Streamlabs OBS (1920×1080) albo zeskanuj kod QR telewizorem/tabletem. Przegląd aktualizuje się na żywo.
+1053	Usunięto logo sponsora
+1054	Zresetować całą tablicę? Wszystkie punkty, faule i serie wrócą do początku (
+1055	Resetuj tablicę
+1056	Dodano stół
+1057	został utworzony
+1058	Najpierw zakończ mecz na stole
+1059	Usunąć {0}?
+1060	Usuń stół

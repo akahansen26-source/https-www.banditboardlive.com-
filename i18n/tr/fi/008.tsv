@@ -1,0 +1,374 @@
+2561	Ottelussa on {0} jaksoa. Ota käyttöön ”voidaan päättää ennenaikaisesti” tai käytä ”Keskeytä ottelu”.
+2562	Ottelussa on
+2563	jaksoa. Ota käyttöön ”voidaan päättää ennenaikaisesti” tai käytä ”Keskeytä ottelu”.
+2564	Pelaaja (valinnainen)
+2565	Keltainen kortti
+2566	Valmentajalle/toimihenkilölle
+2567	Punainen kortti
+2568	Varoitus (keltainen)
+2569	min jäähy
+2570	Jäähy
+2571	Henkilökohtainen
+2572	Tekninen
+2573	Epäurheilijamainen
+2574	Hylkäävä
+2575	Ulos
+2576	Sisään
+2577	Lisäaika
+2578	Minuutit
+2579	Rangaistuspotkukilpailu
+2580	Maali
+2581	Erä {0} pelaajalle {1} ({2}-{3}, tiebreak {4}-{5})
+2583	Erä {0}{1}
+2585	Valitse, kuka voitti pisteen.
+2586	Ottelu ei ole vielä ratkennut.
+2587	Ensimmäinen syöttäjä
+2588	Finaali
+2589	Välierä
+2590	Puolivälierä
+2591	Kierros, jossa {0} ottelua
+2592	Kierros, jossa
+2593	Tili ei ole aktiivinen.
+2594	Roolillasi ei ole oikeutta: {0}.
+2595	Roolillasi ei ole oikeutta:
+2596	Tuntematon laji.
+2598	Sääntöjä ei ole olemassa, tai sinulla ei ole pääsyä.
+2599	muuttaa lajisääntöjä
+2600	{0} – omat säännöt
+2601	– omat säännöt
+2602	Voit muuttaa vain omia sääntöjäsi.
+2603	Säännöt kuuluvat toiseen lajiin.
+2604	Tallennetut säännöt ({0})
+2605	Tallennetut säännöt (
+2606	{0} · versio {1}{2}
+2607	· versio
+2608	· julkaistu
+2609	Voit arkistoida vain omat sääntösi.
+2610	Arkistoi säännöt
+2611	Vakio{0} ({1})
+2612	Säännöillä ei ole tallennettua versiota.
+2613	Ottelua ei ole olemassa.
+2614	Ottelu ei ole julkinen.
+2615	luoda otteluita
+2616	{0} vaatii vähintään {1} osallistujaa.
+2617	vaatii vähintään
+2618	pelataan kahden osallistujan/joukkueen välillä.
+2619	Reikäpeli vaatii tasan kaksi pelaajaa.
+2620	Loi ottelun ({0})
+2621	Loi ottelun (
+2622	Sinulla ei ole oikeutta kirjata tapahtumia tähän otteluun.
+2623	Ottelu odottaa, että osallistujat ratkeavat aiemmilla kierroksilla.
+2624	Vain turnauksen johtaja/tuomari, jolla on oikeus hyväksyä tuloksia, voi tehdä tämän päätöksen.
+2625	Päätös: {0}
+2626	Päätös:
+2627	Ottelupäätös ({0})
+2628	Ottelupäätös (
+2629	Ottelu päättyi
+2630	Odottaa
+2631	Sinulla ei ole oikeutta muokata tätä ottelua.
+2632	Tapahtumaa ei ole olemassa.
+2633	Tapahtuma on jo mitätöity.
+2634	Kirjoita, miksi tapahtuma mitätöidään.
+2635	Ottelu on päättynyt. Vain turnauksen johtaja voi korjata tuloksen.
+2636	Ei voi mitätöidä: tapahtuma #{0} perustuu siihen ({1}) Mitätöi myöhemmät tapahtumat ensin.
+2637	Ei voi mitätöidä: tapahtuma #
+2638	perustuu siihen (
+2639	) Mitätöi myöhemmät tapahtumat ensin.
+2640	Mitätöi tapahtuman #{0} ({1})
+2641	Mitätöi tapahtuman #
+2642	Korjasi tilannetta
+2643	Sinulla ei ole oikeutta hyväksyä tuloksia.
+2644	Vain päättyneet ottelut voidaan hyväksyä.
+2645	Hyväksyi tuloksen
+2646	Vain omistaja näkee tuloshistorian.
+2647	Sinulla ei ole oikeutta poistaa otteluita.
+2648	Ottelu kuuluu turnaukseen. Poista turnaus sen sijaan.
+2649	Poisti ottelun
+2650	luoda turnauksia
+2651	{0} ei tue tätä turnausmuotoa.
+2652	ei tue tätä turnausmuotoa.
+2653	Turnaus vaatii vähintään kaksi osallistujaa.
+2654	{0} – osakilpailu 1
+2655	– osakilpailu 1
+2656	Osakilpailu 1
+2657	Kilpailu
+2658	Lohko {0}
+2659	Lohko
+2660	Loi turnauksen ({0})
+2661	Loi turnauksen (
+2662	{0} · {1} · {2} osallistujaa · {3} ottelua · {4}
+2663	osallistujaa ·
+2664	ottelua ·
+2665	Turnausta ei ole olemassa.
+2666	Turnaus ei ole julkinen.
+2667	Voit muuttaa vain omia turnauksiasi.
+2668	Osakilpailuja käytetään vain kenttäkilpailuissa.
+2669	{0} – osakilpailu {1}
+2670	– osakilpailu
+2671	Osakilpailu {0}
+2672	Osakilpailu
+2673	poistaa turnauksia
+2674	Voit poistaa vain omia turnauksiasi.
+2675	Arkistoi turnauksen
+2676	Perusasetukset
+2677	Ottelumuoto
+2678	Pistejärjestelmä
+2679	Säännöt ja rangaistukset
+2680	Aika ja ottelun kulku
+2681	Osallistujat ja joukkueet
+2682	Tuloslaskenta
+2683	Turnausmuoto
+2684	Live-scoreboard
+2685	OBS-overlay
+2686	Lisäasetukset
+2687	Tekninen apu
+2688	Käyttäjä/tili
+2689	Tulos/pisteet
+2690	LIVE-scoreboard
+2691	Mobiilisovellus
+2692	Ehdotus
+2693	Virheraportti
+2694	Yhteistyö
+2695	Muu
+2696	Uusi
+2697	Käsittelyssä
+2698	Odottaa käyttäjää
+2699	Ratkaistu
+2700	Suljettu
+2704	Liian monta yhteydenottoa. Yritä uudelleen tunnin päästä.
+2705	Liitteen on oltava kuva (JPG, PNG, WEBP) tai alle 600 kt:n PDF.
+2706	Viestiä ei voitu lähettää.
+2707	Täytä nimi, sähköposti, aihe ja vähintään 8 merkin viesti.
+2708	Valitse kategoria.
+2710	Loi tukipyynnön
+2712	Vain tuki näkee kaikki pyynnöt.
+2715	Vain tuki näkee työntekijät.
+2716	Pyyntönumeroa ei ole olemassa.
+2717	Et voi nähdä tätä pyyntöä.
+2719	Kirjoita vastaus.
+2720	Et voi vastata tähän pyyntöön.
+2721	Vain tuki voi kirjoittaa sisäisiä muistiinpanoja.
+2722	Vain tuki voi päivittää pyyntöä.
+2723	Työntekijää ei löytynyt.
+2724	Osoitti tukipyynnön
+2725	Kirjaudu sisään.
+2726	Vain scoreboardin hallinnoija voi muokata turnausta.
+2727	Et saa poistaa turnaustietoja.
+2728	Kirjoita nimesi.
+2729	Kirjoita nimi.
+2730	Kirjoita ottelun nimi.
+2731	Kirjoita kelvollinen sähköposti.
+2732	Kirjoita pubin tai seuran nimi.
+2733	”{0}” ei näytä linkiltä. Kirjoita esim. facebook.com/teidansivu
+2734	” ei näytä linkiltä. Kirjoita esim. facebook.com/teidansivu
+2735	Käyttäjä puuttuu.
+2736	Vain ylläpitäjä näkee lokin.
+2737	Kirjoita salasanasi.
+2738	Käyttäjä tai rooli puuttuu.
+2739	Sähköpostiosoite näyttää väärältä.
+2740	Live-scoreboard biljardiin, dartsiin ja yli 35 lajiin. Hoida seurailta, turnaus ja iso näyttö yhdeltä tililtä.
+2741	Ylläpitoa ei voitu avata.
+2742	Vain ylläpitäjä
+2743	Vain ylläpitäjä voi käyttää tätä sivua.
+2744	Takaisin tilille
+2745	Käyttäjää ei voitu luoda.
+2746	Salasana on kopioitu.
+2747	Valitse salasana ja kopioi se itse.
+2748	Pubit ja seurat
+2749	Hae käyttäjä ja valitse rooli. Vieraat eivät voi avata scoreboardia.
+2750	Voit tehdä sen, mihin roolisi antaa pääsyn.
+2751	Uusi käyttäjä
+2752	Pubi, seura tai paikka
+2753	Kulmapubi
+2754	Yhteyshenkilö
+2755	Sähköposti
+2757	Puhelin
+2758	Osoite
+2759	Postinumero
+2760	Kaupunki
+2761	Muistiinpano
+2762	Lainattu seurailtaan, haetaan perjantaina…
+2763	Salasana — jätä kenttä tyhjäksi, niin se luodaan automaattisesti
+2765	Luodaan…
+2766	Luo käyttäjä ja salasana
+2767	voi kirjautua tunnuksella
+2768	Kopioi salasana
+2769	Piilota
+2770	Käyttäjät
+2771	Hae
+2772	Nimi tai sähköposti, esim. bro
+2773	Ei vielä osoitetta
+2774	· SULJETTU
+2775	{0} on nyt {1}.
+2776	on nyt
+2777	Se olet sinä
+2778	on hyväksytty.
+2779	Hyväksy
+2780	on hylätty.
+2781	Hylkää
+2782	Sulje
+2783	Muokkaa
+2784	Uusi salasana käyttäjälle {0}: {1}
+2785	Uusi salasana käyttäjälle
+2786	Uusi salasana
+2787	Sulje pääsy
+2788	Avaa pääsy
+2789	Poistetaanko {0}? Myös heidän taulunsa poistetaan.
+2790	Poista
+2791	? Myös heidän taulunsa poistetaan.
+2792	Tiedot on tallennettu.
+2793	Haku ei vastaa yhtään käyttäjää.
+2794	Loki
+2795	Ei vielä toimintoja.
+2796	Alatunniste on päivitetty.
+2797	Lisää linkit sivuillenne – https:// lisätään automaattisesti. Kuvakkeet näkyvät aina alhaalla — niistä tulee klikattavia, kun linkki on lisätty.
+2798	Puhelin alatunnisteessa
+2799	Sähköposti alatunnisteessa
+2800	Tallenna alatunniste
+2801	Nimi
+2802	Tallennetaan…
+2803	Tallenna muutokset
+2804	DATABASE_URL puuttuu live-sivustolta. Vercelissä muuttujan nimen on oltava DATABASE_URL, sen on koskettava Productionia ja alettava postgresql://. Tallenna ja paina Redeploy uusimmassa julkaisussa.
+2805	Tallennus epäonnistui.
+2806	Pelaajalinkki on virheellinen.
+2807	OBS-linkki on virheellinen.
+2808	Virheellinen sisältö.
+2809	Ei löytynyt
+2810	Live ja turnaus
+2811	Katso otteluita, turnausohjelmaa, rankingia ja historiaa. Sama kuin sivustolla, koottuna puhelimeen.
+2812	Sama tili
+2813	Kirjaudu kerran. Taulu, pelaajat ja asetukset kulkevat mukana puhelimessa, TV:ssä ja tietokoneella.
+2814	Scoreboard ja etäohjaus
+2815	Jos sinulla on pääsy tauluun, voit ohjata ottelua puhelimesta, kun iso näyttö näyttää tuloksen.
+2816	Pelaajat
+2817	Etsi itsesi, rekisteröidy seuran linkin kautta ja katso sijoituksesi. Vieras näkee julkisen sisällön, mutta ei voi ohjata taulua.
+2818	Kirjoita BanditBoard Liveen suoraan sovelluksesta ja seuraa vastausta pyyntöösi.
+2820	Uusin versio on haettu. Sulje sovellus kokonaan ja avaa se uudelleen.
+2821	BanditBoard Live puhelimessa
+2822	Sovellus on BanditBoard Live aloitusnäytöllä. Se käyttää samaa tiliä ja samaa taulua kuin sivusto. Google Play ja App Store tulevat myöhemmin. Siihen asti saat sovelluksen täältä.
+2823	Sovellus on asennettu
+2824	Lataa sovellus
+2825	Haetaan…
+2826	Päivitä sovellus
+2827	Tätä sovellus osaa
+2828	Näin saat sovelluksen
+2829	Avaa banditboardlive.com Safarissa.
+2830	Napauta jakopainiketta.
+2831	Valitse Lisää Koti-valikkoon.
+2832	Napauta Lisää. Kuvakkeen nimi on BanditBoard.
+2834	Avaa banditboardlive.com Chromessa.
+2835	Napauta tästä Lataa sovellus, jos painike näkyy.
+2836	Muuten avaa valikko ja valitse Asenna sovellus tai Lisää aloitusnäytölle.
+2837	Päivitä sovellus hakee uusimman version sivustolta. Jos jokin näyttää yhä vanhalta, sulje sovellus kokonaan ja avaa se uudelleen kuvakkeesta.
+2838	Puhelimessa voit
+2839	hakea sovelluksen
+2840	ja lisätä BanditBoard Liven aloitusnäytölle.
+2841	Asenna BanditBoard Live
+2842	Avaa scoreboard
+2843	Katso turnaus
+2844	Katso live
+2845	Demo-scoreboard kuvitteellisella ottelulla
+2846	Live · Demo
+2847	Koti
+2848	Vieras
+2849	TV ja OBS
+2850	verkossa
+2851	Kuvitus — ottelu ja tulos ovat kuvitteellisia.
+2852	Muokkaa sivustoa · BanditBoard Live
+2853	Otsikko
+2854	Ladataan…
+2855	Tarkistetaan pääsyä…
+2856	Ei pääsyä
+2857	Vain ylläpitäjät, joilla on oikeus sivuston sisältöön, voivat muokata sivuja.
+2858	Jokin meni pieleen.
+2859	Sivu on julkaistu.
+2860	Muutokset on tallennettu.
+2861	Poistetaanko sivu ”{0}”? Tätä ei voi perua.
+2862	Poistetaanko sivu ”
+2863	”? Tätä ei voi perua.
+2864	Sivu on poistettu.
+2865	Valikon järjestys on tallennettu.
+2866	Ylläpito
+2867	Luo sivuja, rakenna ne osioista, lataa kuvia ja valitse, mitä valikossa näkyy. Sivu, jonka osoite on
+2868	näytetään lisäosioina etusivulla.
+2869	Kuvat (
+2870	Uusi sivu
+2871	Etusivu on ladattu oletussisällöllä. Muokkaa sitä ja paina Julkaise.
+2872	Muokkaa etusivua
+2873	Kaikki sivut
+2874	Ei vielä sivuja.
+2875	Julkaistu
+2876	Luonnos
+2877	Järjestys valikossa
+2878	(luonnos)
+2879	Siirrä {0} ylös
+2880	Siirrä
+2881	Siirrä {0} alas
+2882	Valitse sivu tai luo uusi.
+2883	Otsikko
+2884	Näkyy osoitteessa {0}. Vain a-z, 0-9 ja yhdysmerkki.
+2885	Näkyy osoitteessa
+2886	Lyhyt kuvaus (hakukoneille)
+2887	Näytä valikossa
+2888	Tila:
+2889	Luonnos (näkyy vain täällä)
+2890	Siirrä osio ylös
+2891	Siirrä osio alas
+2892	Poista osio
+2893	Osion tyyppi
+2894	Lisää osio
+2895	Tallenna
+2896	muutokset
+2897	Muuta luonnokseksi
+2898	Julkaise
+2899	Näytä sivu
+2900	Poista sivu
+2901	Lataa ensin kuvia Kuvat-välilehdellä.
+2902	Ei kuvaa
+2903	Pieni otsikko
+2904	Teksti
+2905	Painikkeen teksti
+2906	Painikkeen linkki
+2907	Näytä kirjautumispainikkeet (Luo tili / Avaa scoreboard) ja scoreboard-esimerkki, kun kuvaa ei ole valittu
+2908	Otsikko (valinnainen)
+2909	Vaihtoehtoinen teksti
+2910	Kuvateksti (valinnainen)
+2911	Poista kohta
+2912	Lisää kohta
+2913	Lajilista haetaan automaattisesti sovelluksen lajiluettelosta.
+2914	Merkki, esim. Virallinen
+2915	Selitys
+2916	Poista kysymys
+2917	Lisää kysymys
+2918	Johdanto (valinnainen)
+2919	Valitse JPG-, PNG-, WEBP- tai GIF-kuva.
+2920	Tiedostoa ei voitu lukea.
+2921	Kuva on ladattu.
+2922	Kuvan kuvaus (vaihtoehtoinen teksti)
+2923	Lataa kuva
+2924	JPG, PNG, WEBP tai GIF, enintään 2 Mt. Kuvat tallennetaan tietokantaan ja niitä voi valita osioissa.
+2925	Ei vielä kuvia.
+2926	Poista {0}
+2927	Poistetaanko ”{0}”? Osiot, jotka käyttävät kuvaa, eivät enää näytä sitä.
+2928	Poistetaanko ”
+2929	”? Osiot, jotka käyttävät kuvaa, eivät enää näytä sitä.
+2930	Kuva on poistettu.
+2931	Haetaan ottelua …
+2933	Kirjoita perustelu korjaukselle.
+2934	← Turnaus
+2935	← Ohjauspaneeli
+2936	Hyväksytty tulos
+2937	Alustava tulos
+2938	Yksityinen
+2939	Live-taulu ↗
+2940	Kopioi OBS-linkki
+2941	Voit seurata ottelua, mutta et kirjata tapahtumia.
+2942	Tulos on alustava. Hyväksy se, kun se on tarkistettu – silloin se lasketaan lopulliseksi sarjataulukossa.
+2943	Hyväksy tulos
+2944	Näytä tuloshistoria
+2945	Poistetaanko ottelu pysyvästi?
+2946	Poista ottelu
+2947	Ei vielä muutoksia.
+2948	Mitätöi tapahtuma
+2949	Tapahtumaa ei poisteta – se merkitään mitätöidyksi, ja tulos lasketaan uudelleen. Korjaus kirjataan nimelläsi.
+2950	Perustelu

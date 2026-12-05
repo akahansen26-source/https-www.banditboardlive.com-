@@ -1,0 +1,332 @@
+1421	Gangbare praktijk in competities en clubs, bijv. 3-1-0 punten voor winst, gelijkspel en verlies. Geen officiële spelregel.
+1422	Jullie eigen
+1423	Skomager en eigen sporten hebben geen gedeelde regels. Jullie bepalen zelf gebeurtenissen, bonus- en minpunten.
+1424	Plaats
+1425	Bij gelijke punten bepaalt het toernooi de volgorde, bijv. punten → onderling resultaat → doelsaldo.
+1426	Uitlenen
+1427	Leen het bord uit aan een café of club
+1428	Gast
+1429	Nieuwe accounts beginnen als gast en kunnen toernooi, ranglijst en geschiedenis zien.
+1430	Rol
+1431	In het beheer zoek je ze op en geef je ze een rol, bijv. gebruiker of scoreboard-admin.
+1432	Eigen bord
+1433	Ze loggen in met hun eigen account en gebruiken alleen hun eigen bord.
+1434	Vragen
+1435	Goed om te weten
+1436	Zijn de regels officieel?
+1437	Elke regel is gemarkeerd als officieel, gangbare standaard of BanditBoard-functie. De standaardwaarden volgen de genoemde regelbron, maar bonden en toernooien kunnen eigen versies hebben — controleer altijd de geldende editie en pas de regels aan voor de wedstrijd.
+1438	Kunnen we onze eigen caféregels gebruiken?
+1439	Ja. Skomager en "Eigen sport" hebben geen gedeelde officiële regels — jullie maken zelf gebeurtenissen, bonus- en minpunten aan. Voorbeelden als "kegel" en "fout" zijn alleen suggesties die je kunt aanpassen.
+1440	Moeten we iets installeren?
+1441	Nee. BanditBoard Live draait in de browser op telefoon, tablet, computer en tv. Op de telefoon kun je de pagina als app op het beginscherm zetten.
+1442	Kan het café het bord lenen?
+1443	Ja. Een beheerder maakt het café of de club aan met e-mail en contactpersoon en geeft een rol. Zij loggen in en gebruiken alleen hun eigen bord.
+1444	Voor het bewerken van de website moet je inloggen met een echt beheerdersaccount.
+1446	Wacht op goedkeuring
+1447	Goedgekeurd
+1448	Afgewezen
+1449	Tijdelijk gedeactiveerd
+1450	Gedeactiveerd
+1451	Gebruiker
+1452	Scoreboard-admin
+1453	Scoreboard beheren
+1454	Beheerder-manager
+1455	Instellingen beheren
+1456	Verhuur
+1457	Alleen openbare weergave. Geen scoreboard.
+1458	Eigen bord en eigen functies. Geen beheer.
+1459	Live scoreboard draaien: punten, spelers, timer, wedstrijden en afstandsbediening.
+1460	Alles wat scoreboard-admin kan, plus toernooien, spelers en import.
+1461	Gebruikers, cafés, instellingen en scoreboard. Geen andere managers.
+1462	Volledige toegang, ook tot andere beheerders en managers.
+1463	De uitslag moet worden goedgekeurd
+1464	De wedstrijd wordt als voorlopig gemarkeerd tot een toernooileider de uitslag goedkeurt.
+1465	Automatische ranglijst inschakelen
+1466	Live-updates inschakelen
+1467	De livepagina haalt nieuwe gebeurtenissen automatisch op.
+1468	Weergave op groot scherm
+1469	Eenvoudig
+1470	Gedetailleerde tv-weergave
+1471	Gebeurtenissenlog op het bord tonen
+1472	OBS-overlay inschakelen
+1473	Overlay-stijl
+1474	Scorebalk bovenaan
+1475	Vak in de hoek
+1476	Volledig bord (1920×1080)
+1477	Klok/fase in overlay tonen
+1478	Punten voor winst
+1479	Punten voor gelijkspel
+1480	Punten voor verlies
+1481	Volgorde bij gelijke punten
+1482	Punten → doelsaldo → gescoorde doelpunten → onderling
+1483	Punten → onderling resultaat → doelsaldo → gescoorde doelpunten
+1484	Punten → aantal overwinningen → doelsaldo → gescoord
+1486	Punten → overwinningen → setquotiënt → puntenquotiënt → onderling
+1488	Punten → onderling → setquotiënt
+1489	Punten → leg-/frameverschil → gewonnen → onderling
+1491	Punten → onderling → verschil
+1493	Punten → Buchholz → Sonneborn-Berger → overwinningen
+1495	Punten → Sonneborn-Berger → Buchholz → onderling
+1497	Punten → onderling → overwinningen
+1499	Punten → overwinningen → podiumplaatsen → beste resultaat
+1501	Punten → beste afzonderlijke resultaat
+1502	Wedstrijdklok inschakelen
+1503	Zonder wedstrijdklok worden gebeurtenissen zonder minuut geregistreerd en kunnen tijdstraffen niet aftellen.
+1504	Aantal {0}
+1505	Aantal
+1506	Lengte per {0} (minuten)
+1507	Lengte per
+1508	(minuten)
+1509	Pauzelengte
+1510	De klok telt
+1511	Op (0 → einde)
+1512	Af (resterende tijd)
+1513	Blessuretijd inschakelen
+1514	Verlenging inschakelen
+1515	Zonder verlenging moeten gelijke knock-outwedstrijden op een andere manier worden beslist.
+1516	Aantal periodes in de verlenging
+1517	Lengte per verlengingsperiode
+1518	Strafschoppenserie inschakelen
+1519	De wedstrijd mag in gelijkspel eindigen
+1520	Is gelijkspel niet toegestaan, dan moet verlenging of een strafschoppenserie aan staan.
+1521	De wedstrijd kan voortijdig worden beëindigd
+1522	De wedstrijd heeft een scheidsrechter/wedstrijdleider
+1523	Doelpunt
+1524	Strafschopdoelpunt
+1525	Eigen doelpunt
+1526	eigen doelpunt
+1527	Strafschop toegekend
+1528	Strafschop gemist
+1529	Strafschop gestopt
+1530	Strafschop over
+1531	Vrije trap
+1532	Indirecte vrije trap
+1533	Hoekschop
+1534	Doelschop
+1535	Inworp
+1536	Verlenging
+1537	Strafschoppenserie
+1539	2025/26 (controleer de nieuwste editie)
+1540	De spelregels volgen de IFAB. Competitiepunten (3-1-0) en tiebreak zijn toernooiregels, geen IFAB-regels.
+1541	Kegel (voorbeeld)
+1542	Voorbeeld – pas naam en waarde aan jullie eigen regels aan
+1543	Fout (voorbeeld)
+1544	Voorbeeld van minpunten: de punten gaan naar de tegenstanders
+1545	Voetbal
+1546	Balsporten en teamsporten
+1547	doelpunten
+1548	Doelpunten, wedstrijdklok, helften, blessuretijd, kaarten, strafschoppen en strafschoppenserie.
+1549	11-tegen-11 · 2 × 45 min
+1550	7-tegen-7 · 2 × 25 min
+1551	5-tegen-5 · 2 × 20 min
+1552	Lokaal toernooi · 2 × 20 min
+1553	Knock-out · verlenging + strafschoppen
+1554	Spelers per team op het veld
+1555	Wissels inschakelen
+1556	De IFAB staat in veel competities tot vijf toe – het toernooi beslist.
+1557	Gele en rode kaarten inschakelen
+1558	Een tweede gele kaart betekent een rode kaart
+1559	Kaarten voor trainer/teamofficial
+1560	Strafschoppen inschakelen
+1561	Vrije trappen, hoekschoppen, inworpen enz. tonen
+1562	Niet nodig in een eenvoudig toernooi.
+1564	Zaalvoetbal: 2 × 20 min effectieve tijd, vliegende wissels, time-outs.
+1566	controleer de nieuwste editie
+1567	Time-outs per team
+1568	Vrije trappen, hoekschoppen enz. tonen
+1569	Handbal
+1570	Doelpunten, 2 × 30 min, time-outs, 2 minuten tijdstraf, rode kaarten en 7-meterworpen.
+1572	Het aantal time-outs en de verlenging hangen af van de toernooiregels.
+1573	7-meterdoelpunt
+1574	7-meterworp toegekend
+1575	7-meterworp gemist
+1576	Wissels inschakelen (log)
+1577	Wissels zijn vrij bij handbal – zet aan om ze te loggen.
+1578	Team-time-outs per team in de wedstrijd
+1579	Waarschuwingen en rode kaarten inschakelen
+1580	Duur van de tijdstraf
+1581	Aantal tijdstraffen dat tot diskwalificatie leidt
+1582	Basketbal
+1583	1, 2 en 3 punten, 4 periodes, verlenging, speler- en teamfouten, vrije worpen en time-outs.
+1585	2024 (controleer de nieuwste editie)
+1586	De NBA gebruikt andere periodelengtes en foutgrenzen – stel de regels daarop in.
+1587	Vrije worp (1)
+1588	Vrije worp gemist
+1589	Verlenging
+1590	Punten voor vrije worp
+1591	Punten voor een score binnen de driepuntslijn
+1592	Punten voor een driepunter
+1593	Time-outs per helft (2e helft)
+1594	FIBA: 2 in de eerste helft, 3 in de tweede, 1 per verlenging.
+1595	Persoonlijke fouten voordat een speler het veld moet verlaten
+1596	Teamfouten per periode voor vrije worpen (bonus)
+1597	IJshockey
+1598	3 × 20 min, kleine/grote straffen en powerplay, verlenging en shoot-out.
+1600	Het puntensysteem 3-2-1-0 is een toernooiregel (IIHF-standaard).
+1601	Penalty shot toegekend
+1602	Shoot-out
+1603	Spelers op het ijs (incl. keeper)
+1604	Kleine straf
+1605	Grote straf
+1606	Misconduct
+1607	Speciale punten na verlenging/shoot-out
+1608	Punten voor winst na verlenging/shoot-out
+1609	Punten voor verlies na verlenging/shoot-out
+1611	Try, conversie, strafschop en drop goal, sin bin, rode kaarten en bonuspunten.
+1614	Bonuspunten (4 tries / verlies met maximaal 7) zijn een toernooiregel.
+1616	Conversie
+1617	Strafschop
+1619	Straftry
+1622	Spelers per team
+1623	Punten voor een try
+1624	Punten voor een conversie
+1625	Punten voor een strafschop
+1626	Punten voor een drop goal
+1627	Punten voor een straftry
+1628	Tijdstraf bij gele kaart (sin bin)
+1629	Rode kaart kan na 20 min worden vervangen (proefregel)
+1630	Gebruikt in sommige toernooien – controleer jullie regels.
+1631	Scrum en line-out tonen
+1632	Bonuspunt voor veel tries
+1633	Aantal tries voor een bonuspunt
+1634	Bonuspunt voor een nipt verlies
+1635	Volleybal
+1636	sets
+1637	Rally point tot 25, beslissende set tot 15, best of 5, time-outs en service.
+1639	2025–2028 (controleer de nieuwste editie)
+1640	Best of 5 sets
+1641	Best of 3 sets (lokaal)
+1642	Punten om een set te winnen
+1643	Een set wordt gewonnen met minstens
+1644	Sets om de wedstrijd te winnen
+1645	Het aantal sets bepaalt wanneer de wedstrijd voorbij is.
+1646	Punten in de beslissende set
+1647	Time-outs per team per set
+1648	De service gaat naar wie de rally won
+1649	Service-informatie tonen
+1650	Punten op basis van setstand (3-2 geeft 2-1)
+1651	Punten voor winst 3-2
+1652	Punten voor verlies 2-3
+1653	Beachvolleybal
+1654	2 tegen 2, sets tot 21, beslissende set tot 15, best of 3.
+1657	Racketsporten
+1658	15-30-40, voordeel of no-ad, games, sets, tiebreak en beslissende set. Enkel of dubbel.
+1659	De beslissende set varieert: gewone tiebreak, match-tiebreak tot 10 of voordeelset – kies op basis van het toernooi.
+1660	Best of 3 sets
+1661	Match-tiebreak in de 3e set
+1662	Discipline
+1663	Enkel
+1664	Dubbel
+1665	Games om een set te winnen
+1666	No-ad (beslissend punt bij 40-40)
+1667	Tiebreak inschakelen
+1668	Tiebreak bij
+1669	Punten in de tiebreak
+1670	Beslissende set
+1671	Gewone set met tiebreak
+1672	Match-tiebreak
+1673	Voordeelset (geen tiebreak)
+1674	Punten in de match-tiebreak
+1676	Dubbel, tennistelling, tiebreak en optioneel golden point.
+1678	Golden point bij 40-40
+1679	Voordeelset
+1681	Rally point tot 21, winnen met 2, maximum 30, best of 3. Enkel en dubbel.
+1682	Gemengd dubbel
+1683	Puntenmaximum
+1684	Tafeltennis
+1685	Sets tot 11, winnen met 2, servicewissel elke 2 punten, best of 5 of 7.
+1686	Servicewissel na aantal punten
+1687	Time-outs per team in de wedstrijd
+1689	Punt per rally tot 11, winnen met 2, best of 5 games.
+1691	Punten om een game te winnen
+1692	Een game wordt gewonnen met minstens
+1693	Games om de wedstrijd te winnen
+1695	Darts, biljart en caféspellen
+1696	Resterende punten, bust, double-in/-out, checkout-hulp, legs en sets.
+1699	Het aantal legs/sets en de uitgooiregel bepaalt het toernooi.
+1701	701 (teams)
+1702	501 straight-out (café)
+1703	Startscore
+1704	Start (in)
+1705	Uitgooien (out)
+1706	Double-out (bull telt als double)
+1707	Master-out (double of triple)
+1709	De uitgooiregel bepaalt of een checkout geldig is.
+1710	Legs om te winnen (set of wedstrijd)
+1711	In sets spelen
+1712	Sets om de wedstrijd te winnen
+1713	Wisselende starter in elke leg
+1714	Bij het maximum aantal rondes wint de laagste rest.
+1715	Beurtvolgorde controleren
+1716	Checkout-suggesties tonen
+1718	Sluit 15–20 en bull, scoor op open nummers. Standaard of no-score.
+1719	Cricket (spelvariant)
+1720	lokale regels verschillen
+1721	Cricket is geen gestandaardiseerde toernooidiscipline – de regels worden lokaal afgesproken.
+1722	Variant
+1723	Standaard (met punten)
+1724	No-score (alleen sluiten)
+1725	Legs om te winnen
+1727	Racks, eerst naar N, break-regel, fouten en ball in hand.
+1729	Caféregels (blackball/Engelse 8-ball) wijken af – stel de regels in.
+1730	Racks om te winnen (race to)
+1731	Bepaalt wanneer de wedstrijd voorbij is.
+1732	Wie breekt af
+1733	Om de beurt
+1734	De winnaar van het rack
+1735	De verliezer van het rack
+1736	Ball in hand na een fout
+1737	Drie fouten op rij verliezen het rack
+1739	Racks, eerst naar N, drie fouten op rij, golden break.
+1741	Call shot, racks, eerst naar N.
+1743	Punten per bal, juiste volgorde, fouten 4–7, breaks en frames.
+1744	15 rode
+1745	6-rode snooker
+1746	10 rode
+1747	Aantal rode
+1748	Frames om te winnen
+1749	Minimale strafpunten bij een fout
+1750	Volgorde van de ballen controleren
+1751	Zwart wordt bij gelijke stand opnieuw geplaatst
+1753	Jullie eigen puntenregels: kegels, ballen, combinaties, bonus- en minpunten.
+1754	Lokale regels
+1755	Geen officiële regelbron
+1756	Skomager heeft geen gedeelde officiële regels. De gebeurtenissen (bijv. kegels en fouten) maken jullie zelf aan en ze worden niet met pool gemengd.
+1757	Winnaar
+1758	Hoogste score
+1759	Laagste score
+1760	Negatieve score toestaan
+1761	Bij minpunten verliest de speler ook de punten
+1762	Uit: alleen de tegenstanders krijgen de punten. Aan: de speler wordt ook gekort.
+1763	Automatisch beëindigen als het doel is bereikt
+1764	Ranglijstpunten op plaats
+1765	Quiz
+1766	Denksporten en e-sport
+1767	Teams, rondes, punten per antwoord, bonus- en minpunten, totale ranglijst.
+1769	Aantal rondes
+1770	Punten voor een goed antwoord
+1771	Tijdslimiet gebruiken (klok)
+1772	Automatisch beëindigen na de laatste ronde
+1773	Eigen sport
+1774	Aangepast
+1775	Bouw een regelset vanaf nul met eigen punten, straffen en tijdslimieten.
+1776	Jullie eigen regelset
+1777	Bij punten voor de tegenstander verliest de speler ook de punten
+1778	Wedstrijdklok gebruiken
+1780	Bowling en golf
+1781	10 frames, strike en spare met bonus, 10e frame, series, handicap en teamresultaat.
+1784	Aantal series
+1785	Handicap inschakelen
+1786	Handicap per serie wordt per deelnemer opgegeven.
+1787	Teamresultaten tonen
+1789	Strokeplay, Stableford en matchplay, par per hole, handicap met strokeindex en strafslagen.
+1790	2023 (controleer de nieuwste editie)
+1791	Vul par en strokeindex van de baan in.
+1792	Strokeplay
+1794	Matchplay
+1795	Spelvorm
+1796	Matchplay (2 spelers)
+1797	De spelvorm bepaalt de hele uitslagberekening.
+1798	Aantal holes
+1799	Par per hole
+1800	Pas aan op de scorekaart van de baan.

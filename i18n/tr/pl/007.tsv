@@ -1,0 +1,350 @@
+2181	Rack {0} dla {1}{2}
+2183	golden break
+2184	bila przy rozbiciu
+2185	przeciwnik popełnił przegrywający faul
+2186	Faul – {0}{1}{2}
+2187	Faul –
+2188	3 faule z rzędu
+2189	Rack {0} · pierwszy do {1}
+2190	· pierwszy do
+2191	Faul {0}
+2192	Faul
+2193	{0} faule z rzędu
+2194	faule z rzędu
+2201	Nikt nie osiągnął wymaganej liczby racków.
+2202	Wygrał racka
+2203	Sposób
+2204	Zwykły
+2205	Decydująca bila przy rozbiciu
+2206	Przeciwnik przegrał przez faul
+2207	Rodzaj faulu
+2208	Rozbija
+2209	Prawidłowe uderzenie (zeruje faule z rzędu)
+2210	Czerwona
+2211	Żółta
+2212	Zielona
+2213	Brązowa
+2214	Niebieska
+2215	Różowa
+2216	Czarna
+2217	Frame {0} dla {1} ({2}{3})
+2219	Remis – czarna jest ponownie ustawiana
+2220	Faul – {0} ({1} dla {2})
+2221	Frame {0} · do {1}
+2222	· do
+2227	Najwyższy break {0}
+2228	Najwyższy break
+2229	Pozostało czerwonych: {0} · punktów na stole: {1}
+2230	Pozostało czerwonych:
+2231	· punktów na stole:
+2232	Następna: czerwona
+2233	Następna: kolorowa
+2234	Następna: {0}
+2235	Następna:
+2236	Potrzebne snookery
+2237	Wybierz bilę.
+2238	Trzeba zagrać czerwoną.
+2239	Po czerwonej trzeba zagrać kolorową.
+2240	Teraz trzeba wbić {0}.
+2241	Teraz trzeba wbić
+2242	do łuzy.
+2243	Nie ma już czerwonych.
+2244	Faul daje {0}–7 punktów.
+2245	Faul daje
+2246	–7 punktów.
+2247	Nikt nie wygrał wymaganej liczby frame'ów.
+2248	Bile
+2249	Faul i zmiana
+2250	Punkty karne (4–7)
+2251	Czerwona zniknęła przy faulu
+2252	Brak bili – zmiana gracza
+2253	Poddaje frame'a
+2254	Przyznaj frame'a
+2255	Używane, gdy frame jest rozstrzygnięty poza normalną kolejnością
+2256	Runda {0}
+2257	każdy przeciwnik
+2258	{0}: {1} odpowiedzi ({2}{3})
+2259	odpowiedzi (
+2260	Korekta {0}: {1}{2}{3}
+2261	Korekta
+2262	Pierwszy do {0}
+2263	Pierwszy do
+2264	W toku
+2265	{0} zdarzeń czeka na zatwierdzenie
+2266	zdarzeń czeka na zatwierdzenie
+2267	Ex aequo pierwsze miejsce
+2268	Rozstrzygnięte na punkty
+2269	Wybierz gracza lub drużynę.
+2270	Zdarzenie nie istnieje w zestawie zasad.
+2271	„{0}” można zarejestrować tylko raz.
+2272	” można zarejestrować tylko raz.
+2273	Wpisz liczbę całkowitą, np. -6 lub 5.
+2274	Liczba jest za duża.
+2275	Nie ma oczekującego zdarzenia do zatwierdzenia.
+2276	dla przeciwn.
+2277	Poprawna odpowiedź
+2278	Odpowiedzi
+2279	Punkty bonusowe
+2280	Błędna odpowiedź
+2281	Następna runda
+2282	Rundy
+2283	Popraw wynik (±)
+2284	Liczba (np. -6 lub 5)
+2285	Zatwierdź: {0}
+2286	Zatwierdź:
+2287	Do zatwierdzenia
+2288	Odrzuć: {0}
+2289	Odrzuć:
+2290	Leg {0} dla {1} ({2})
+2292	Set {0} dla {1}
+2296	{0}: bust ({1})
+2298	najniższa reszta po
+2299	Set {0} · leg {1}
+2302	Set {0} · legi {1}
+2303	· legi
+2304	Legi {0}
+2305	Legi
+2306	Średnia {0}
+2307	Średnia
+2308	Ostatni {0}
+2309	Ostatni
+2310	Rzuca: {0}
+2311	Rzuca:
+2314	nie da się zamknąć trzema lotkami
+2315	Set {0}
+2316	Kolej gracza {0}.
+2317	Kolej gracza
+2319	Rzut trzema lotkami daje 0–180.
+2320	nie da się rzucić trzema lotkami.
+2321	Liczba lotek musi wynosić 1, 2 lub 3.
+2322	nie da się rzucić
+2323	nie da się zamknąć przy double-out.
+2324	Zarejestruj rzut
+2325	Wynik (0–180)
+2326	Liczba lotek
+2327	Zamknięte na podwójnym (przy checkoucie)
+2328	Zaczyna w legu
+2329	Leg {0} dla {1}
+2330	{0} nie jest używane w Crickecie.
+2331	nie jest używane w Crickecie.
+2332	Nieprawidłowa liczba oznaczeń.
+2333	Za dużo oznaczeń na {0}.
+2334	Za dużo oznaczeń na
+2335	Maksymalnie trzy lotki na kolejkę.
+2336	Zarejestruj kolejkę
+2337	Bull (oznaczenia)
+2338	{0} (oznaczenia)
+2339	(oznaczenia)
+2340	Match play · dołek {0}
+2341	Match play · dołek
+2343	{0} uderzeń · {1}/{2} dołków{3}
+2344	uderzeń ·
+2345	· {0} uderzeń karnych
+2346	Remis (all square)
+2347	Najwięcej punktów Stableford
+2348	Najmniej uderzeń
+2349	Dołek musi wynosić 1–{0}.
+2350	Dołek musi wynosić 1–
+2351	Uderzenia muszą wynosić 1–20.
+2352	Uderzenia karne muszą wynosić 0–10.
+2353	Dołek {0} jest już zarejestrowany dla {1}. Najpierw anuluj stary wpis.
+2354	Dołek
+2355	jest już zarejestrowany dla
+2356	Zarejestruj dołek
+2357	Karta wyników
+2358	Uderzenia (bez karnych)
+2359	Uderzenia karne
+2360	Kara czasowa (s)
+2362	Okrążenie karne
+2363	Kara miejsc
+2364	Dodany czas okrążenia (s)
+2365	Punkty karne (ranking)
+2366	Pole position: {0}
+2368	{0}: okrążenie {1} – {2}
+2369	: okrążenie
+2370	{0} na mecie: {1}
+2371	na mecie:
+2372	{0}: czas końcowy {1}
+2373	: czas końcowy
+2374	nie ukończył (DNF)
+2375	nie wystartował (DNS)
+2376	zdyskwalifikowany (DSQ)
+2377	status zresetowany
+2378	Falstart – {0}{1}
+2379	Falstart –
+2380	· zdyskwalifikowany
+2381	· ostrzeżenie
+2382	Kara {0}: {1}{2} – {3}{4}
+2383	proponowana
+2384	Kara {0}: {1} – {2}
+2385	Wyścig
+2386	Czas wyścigu
+2387	+{0} okr.
+2388	Najlepsze okrążenie {0}
+2389	Najlepsze okrążenie
+2390	Kara czasowa +{0} s
+2391	Kara czasowa +
+2392	Kara miejsc {0}
+2393	Najszybsze okrążenie: {0} {1}
+2394	Najszybsze okrążenie:
+2395	{0} kar czeka na zatwierdzenie
+2396	kar czeka na zatwierdzenie
+2397	Pomiar czasu: wpis ręczny
+2398	Klasyfikacja
+2399	Wpisz prawidłowy czas okrążenia.
+2400	{0} jest {1}.
+2401	{0} przejechał już wszystkie {1} okrążenia.
+2402	przejechał już wszystkie
+2403	Wpisz prawidłowy czas końcowy.
+2404	Najpierw rozpocznij wyścig – meta używa zegara wyścigu.
+2405	Wybierz rodzaj kary.
+2406	Wpisz wartość kary większą niż 0.
+2407	Wpisz powód kary.
+2408	Kara nie istnieje.
+2409	Nieprawidłowy status.
+2410	Czas okrążenia
+2411	Czasy
+2412	Czas
+2413	Na mecie teraz (zegar wyścigu)
+2414	Wpisz czas końcowy
+2415	Czas końcowy
+2417	Status
+2418	Nie ukończył (DNF)
+2419	Nie wystartował (DNS)
+2420	Zdyskwalifikowany (DSQ)
+2421	Resetuj status
+2422	Wartość (s/miejsca/punkty)
+2423	Falstart
+2425	Decyzje karne
+2426	Odbyta: {0}
+2427	Odbyta:
+2428	Anuluj: {0}
+2429	Anuluj:
+2430	Wynik: {0}{1}
+2431	Wynik:
+2432	{0}+{1} · ruch {2}
+2433	· ruch
+2434	Białe
+2435	{0} przekroczył czas (chorągiewka). Zarejestruj wynik.
+2436	przekroczył czas (chorągiewka). Zarejestruj wynik.
+2437	Remis
+2438	Zwycięstwo
+2439	Partia jest rozstrzygnięta.
+2440	Wybierz 1-0, 0-1 lub ½-½.
+2441	Zegar szachowy jest wyłączony.
+2442	Nie działa zegar tego gracza.
+2443	Wygrywają białe (1-0)
+2444	Sposób (mat, poddanie, czas …)
+2445	Remis (½-½)
+2446	Wygrywają czarne (0-1)
+2447	Naciśnij zegar (ruch wykonany)
+2448	Zegar szachowy
+2449	Mapa {0}
+2450	Mapa
+2451	Punkty karne {0} – {1}{2}
+2452	Punkty karne
+2453	{0} · do {1}
+2454	Rundy {0}
+2455	Mapy {0}
+2456	Mapy
+2457	Wybierz zwycięzcę mapy.
+2458	Seria jest rozstrzygnięta.
+2459	Nikt nie wygrał jeszcze {0} map.
+2460	Nikt nie wygrał jeszcze
+2461	map.
+2462	Wygrał mapę/rundę
+2463	Wynik (zwycięzca)
+2464	Wynik (przegrany)
+2465	Przerwa – {0}
+2466	Przerwa –
+2467	Set {0} dla {1} ({2}-{3})
+2468	Mecz
+2469	Zagrywa: {0}
+2470	Zagrywa:
+2471	{0}piłka setowa dla {1}
+2472	piłka setowa dla
+2473	Decydujący set –
+2474	{0}-{1} w setach
+2475	w setach
+2476	Wybierz, kto wygrał akcję.
+2477	Mecz jest rozstrzygnięty – nie można przyznać więcej punktów.
+2478	Mecz jest wstrzymany.
+2479	Przerwy są wyłączone.
+2480	{0} wykorzystał przerwy w tym secie.
+2481	wykorzystał przerwy w tym secie.
+2482	Mecz nie jest jeszcze rozstrzygnięty. Użyj Przerwij lub Walkower przy decyzji specjalnej.
+2483	Zagrywający
+2484	Zagrywka
+2485	Przerwa
+2486	🟨 Żółta kartka{0} – {1}{2}
+2487	🟨 Żółta kartka
+2488	(osoba funkcyjna)
+2489	2. żółta kartka
+2491	czerwona kartka
+2492	🟥 Czerwona kartka – {0}{1}
+2493	🟥 Czerwona kartka –
+2494	(drużyna)
+2495	Czerwona kartka – drużyna gra w osłabieniu
+2496	Czerwona kartka (zastępstwo po 20 min)
+2497	⏱ {0} min kary – {1}
+2498	min kary –
+2499	{0}. kara
+2500	🟥 {0}. kara oznacza dyskwalifikację – {1}
+2501	Podwójna mniejsza kara
+2502	Kara meczu
+2503	(drużyna nie w osłabieniu)
+2506	Faul osobisty
+2507	Faul techniczny
+2508	Faul niesportowy
+2509	Faul dyskwalifikujący
+2510	faul dyskwalifikujący
+2511	2 faule techniczne/niesportowe
+2512	🚫 {0} nie może grać dalej ({1})
+2513	nie może grać dalej (
+2514	Zmiana {0}: {1} schodzi, {2} wchodzi
+2515	Zmiana
+2516	schodzi,
+2517	Doliczony czas: +{0} min
+2518	Doliczony czas: +
+2519	pudłuje
+2520	Doliczony czas +{0}
+2521	Doliczony czas +
+2522	{0}: {1} – {2} (zostało {3}:{4})
+2523	zostało)
+2524	Faule drużynowe {0}: {1}{2}
+2525	Faule drużynowe
+2526	– rzuty wolne (bonus)
+2527	Po {0}
+2528	Po
+2529	Regulaminowy czas gry
+2530	Remis – mecz musi zostać rozstrzygnięty. Rozpocznij {0}.
+2531	Remis – mecz musi zostać rozstrzygnięty. Rozpocznij
+2532	Remis – mecz rozstrzygnie {0}.
+2533	Remis – mecz rozstrzygnie
+2534	Wybierz drużynę.
+2535	Mecz nie trwa.
+2536	{0} jest wyłączone w zestawie zasad.
+2537	jest wyłączone w zestawie zasad.
+2538	{0} jest poza meczem ({1}) i nie może zdobywać punktów.
+2539	jest poza meczem (
+2540	) i nie może zdobywać punktów.
+2541	odbywa karę czasową i nie może zdobywać punktów.
+2542	Kartki są wyłączone w zestawie zasad.
+2543	jest już poza meczem.
+2544	Zmiany są wyłączone.
+2545	Drużyna wykorzystała wszystkie {0} zmiany.
+2546	Drużyna wykorzystała wszystkie
+2547	{0} został wykluczony i nie może wrócić.
+2548	został wykluczony i nie może wrócić.
+2549	Drużyna nie ma już przerw.
+2550	{0} jest wyłączone.
+2551	jest wyłączone.
+2552	Najpierw rozegraj {0}.
+2553	najpierw.
+2554	Rzuty karne zaczynają się dopiero po zakończeniu czasu gry.
+2555	Mecz nie jest remisowy.
+2556	Mecz nie może zakończyć się remisem. Rozegraj {0}.
+2557	Mecz nie może zakończyć się remisem. Rozegraj
+2558	Mecz nie może zakończyć się remisem. Rozstrzygnij go: {0}.
+2559	Mecz nie może zakończyć się remisem. Rozstrzygnij go:
+2560	Według zestawu zasad mecz nie może zakończyć się remisem.

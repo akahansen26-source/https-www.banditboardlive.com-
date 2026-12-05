@@ -11,8 +11,11 @@
     { code: "sv", name: "Svenska", flag: "🇸🇪" },
     { code: "nb", name: "Norsk", flag: "🇳🇴" },
     { code: "de", name: "Deutsch", flag: "🇩🇪" },
+    { code: "fi", name: "Suomi", flag: "🇫🇮" },
+    { code: "nl", name: "Nederlands", flag: "🇳🇱" },
+    { code: "pl", name: "Polski", flag: "🇵🇱" },
   ];
-  var VERSION = "1";
+  var VERSION = "2";
   var KEY = "bb-lang";
   var codes = LANGS.map(function (l) { return l.code; });
 
@@ -48,13 +51,12 @@
   };
   window.bbI18n = api;
   try { document.documentElement.lang = lang === "nb" ? "no" : lang; } catch (e) {}
-  if (lang === "da") { api.ready = true; return; }
-
   // Skjul siden et øjeblik, så man ikke ser dansk blinke – højst 2,5 sekunder.
   var style = document.createElement("style");
   style.textContent = "html.bb-i18n-wait body{visibility:hidden}";
   document.head.appendChild(style);
-  document.documentElement.classList.add("bb-i18n-wait");
+  // Dansk er sidens eget sprog – der oversættes kun få ting (fx regelkilder), så intet skjules.
+  if (lang !== "da") document.documentElement.classList.add("bb-i18n-wait");
   var reveal = function () { document.documentElement.classList.remove("bb-i18n-wait"); };
   setTimeout(reveal, 2500);
 

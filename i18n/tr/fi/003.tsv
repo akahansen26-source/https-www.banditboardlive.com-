@@ -1,0 +1,329 @@
+701	Vie tapahtumaloki
+702	Kaikki toiminnot tallennetaan pysyvästi eikä niitä koskaan poisteta automaattisesti.
+703	Ei vielä turnauksia. Ottelut saavat automaattisesti nimen Turnaukset-välilehdeltä, ja niitä voi myös muuttaa jälkikäteen.
+704	Tilanne – pelaajat
+705	Tilanne – joukkueet
+706	Historia & tulokset
+708	Hae pelaajaa, joukkuetta tai turnausta
+709	Kaikki turnaukset
+710	Kaikki pöydät
+711	Kaikki
+712	Aina
+713	Tänään
+714	Eilen
+715	Viikko
+716	Kuukausi
+717	Valitse päivät
+718	Nollaa suodattimet
+719	Nro
+720	Pelaaja / joukkue
+721	Lyönnit / sarjat
+722	· paras {0} legistä{1} · tulos ajassa {2}
+723	· tulos ajassa
+724	· pudotus
+725	· korjannut {0} {1}
+726	· korjannut
+727	Muokkaa ottelun tulosta
+728	Pisteet –
+729	Muutti ottelun tulosta
+730	Tulos on korjattu
+731	Uusinta ·
+732	Tallennettu:
+733	Odota hetki ja yritä uudelleen
+734	Ladattu:
+735	Tiedostoa ei voitu tallentaa tähän
+737	Voitti
+738	Kyllä
+739	Ottelu (päivämäärä)
+740	Pistemuutos
+741	Vanha tilanne
+742	Uusi tilanne
+743	Ajankohta
+744	Kirjannut
+745	Kumoaminen
+746	Virheet (virhelyönnit)
+747	Pistehistoria
+748	Haku:
+749	– historia & tulokset
+750	Tulostettu
+751	Tulostaminen ei ole sallittua tässä
+752	Vei historian PDF:nä
+753	Logot
+754	Taustat
+755	Seuran logo
+756	Sponsorinauha
+757	Nauhan tausta
+758	Mediakirjasto logoineen, sponsoreineen ja nauhoineen haetaan BanditBoardista. Jos sitä ei vielä näy, lataa sivu uudelleen.
+759	Ei valittu
+760	Järjestelmälogo – BanditBoard Live
+761	Näytetään ylhäällä, TV:ssä/isolla näytöllä, kirjautumisessa ja mobiilissa. Sijaitsee kansiossa
+762	(tai .svg/.webp). Logo näytetään täsmälleen tiedoston mukaisena – ilman rajausta tai värimuutoksia.
+763	Avaa kansio tietokoneella
+764	Uusi laji
+765	Valitse seuran logo, nauha ja sponsorit kirjastosta. Valinta tallennetaan tilillenne ja näkyy myös TV:ssä ja puhelimessa. Omia sponsorilogoja voi lisätä myös kohdassa Asetukset.
+766	Tiedostot ovat kansiossa
+767	Vaihda järjestelmälogo
+768	Teksti asetuksista
+769	Tyhjennä valinta
+770	Tyhjä kansio – lisää kuvia tai laita ne kansioon
+771	Kansiossa ei vielä ole lajeja.
+772	ei ole kuva
+773	Vaihtoi kuvan
+774	Lisäsi kuvan
+775	Kuva on vaihdettu
+776	Kuvat lisätty
+777	Vuorot
+778	yhteensä
+779	Ei vielä vuoroja.
+780	→ vast.
+781	Pisteitä ei ole vielä kirjattu.
+782	on lukittu – pisteitä ei voi muuttaa
+783	Ei kumottavia pisteitä
+784	Kumosi pisteet
+785	{0} pelaajalle {1} ({2} → {3})
+786	pelaajalle
+787	Kumottu {0} – {1}: {2}
+788	Nykyinen tilanne
+789	Kirjoita pisteet, esim. 6 tai -6
+790	Kirjoita pisteet – miinus menee vastustajille
+791	Manuaalinen
+792	· vain kokonaislukuja
+793	Kumoa viimeisimmät pisteet
+794	Mukauta pisteitä
+795	🔒 Lukittu sijalle
+796	– pisteitä ei voi muuttaa
+797	· jäljellä
+798	Positiiviset pisteet
+799	– pisteet menevät vastustajille
+800	vähentää ·
+801	antaa pisteitä
+802	Pistemoottori – mukauta pisteitä
+803	Valitse, mitkä painikkeet näytetään Pistetaulussa (ja kiinteinä lukuina Skomagerissa). Napauta kytkeäksesi päälle/pois.
+804	Miinuspainikkeet
+805	Uusi arvo, esim. 18 tai -20
+806	Lisää painike
+807	Palauta oletukset
+810	alle 0
+811	jäljellä 1
+812	ei tupla
+816	(darts 501, paras {0} legistä{1})
+817	(darts 501, paras
+818	, paras
+819	Kirjasi vuoron
+820	{0}{1} · jäljellä {2}
+821	· jäljellä
+822	Bust –
+823	on edelleen
+827	voittaa ottelun
+828	🎯 NINE-DARTER! {0} voittaa legin
+829	voittaa legin
+830	{0} voittaa legin {1} {2} tikalla
+831	voittaa legin
+832	Enintään 180 yhdellä vuorolla
+833	ei voi heittää 3 tikalla
+834	{0} ei sulkeudu 3 tikalla – tarkista luku
+835	ei sulkeudu 3 tikalla – tarkista luku
+836	Checkout:
+837	Viimeisen tikan on osuttava tuplaan tai bulliin. Montako tikkaa käytettiin?
+838	Ei – bust
+839	Darts – syöttö
+840	Ota käyttöön tavat, joita haluatte käyttää taululla. Jos molemmat ovat päällä, niitä voi vaihtaa kesken ottelun.
+841	Tikka kerrallaan
+842	Single/Double/Triple + luku jokaiselle tikalle – antaa checkout-apua tikka tikalta
+843	Kirjoita kolmen tikan summa, esim. 140
+844	Pikapainikkeet
+845	T20, T19, D20, Bull … ja 180, 140, 100 …
+846	Bogey –
+847	ei sulkeudu 3 tikalla
+848	Ei checkoutia luvulla
+849	Viimeisin
+850	Tikat
+851	Aloittaa tämän legin
+852	● aloitus
+853	Tämä vuoro:
+854	· erä
+856	Tikka
+858	Päätä vuoro
+859	Ei pisteitä
+860	Syöttö
+861	Tämä vuoro
+862	501 · ensin
+863	Jäljellä
+867	Tulossa myöhemmin
+869	Paras kolmesta
+870	Paras viidestä
+871	Ei mitään
+872	Aktiivinen nyt
+873	Aktiivinen joukkue
+874	Aktiivinen pelaaja
+875	▶ Aloita vuoro
+876	⏮ Edellinen
+877	⏩ Seuraava vuoro
+878	· pelaaja {0}/{1}
+879	(lukittu)
+880	Päätä tai poista käynnissä olevan vuoron tikat ensin
+881	Operaattori
+882	Jatkoi ottelua
+883	▶ Ottelu jatkuu
+884	Ottelu on jo käynnissä
+885	Aloitti uuden ottelun etäohjaimesta
+886	Samat pelaajat
+887	Määritä ensimmäinen ottelu päätietokoneella
+888	Etäohjaus
+889	Yhdistetään BanditBoard Liveen …
+890	Etäohjaus edellyttää, että puhelin on samassa verkossa kuin päätietokone ja että sivu on avattu palvelimen osoitteesta.
+891	Esim. OP-4827
+892	Etäkoodi
+893	Yhdistä
+894	Ilman koodia voit silti seurata:
+895	avaa TV-näkymä
+896	Etäohjaus on suljettu päätietokoneella.
+897	Koodi ei toimi (enää). Pyydä ylläpitäjältä uusi koodi.
+898	Kirjoita koodi, joka näkyy päätietokoneella kohdassa Asetukset → Etäohjaus.
+899	Ei aktiivista ottelua
+900	Aloita uusi ottelu viimeisimmällä asetuksella tai määritä ottelu päätietokoneella.
+901	Määritä ensimmäinen ottelu päätietokoneella.
+902	▶ Aloita ottelu
+903	· ottelu on päättynyt
+904	🟢 Aktiivinen pelaaja
+905	⏭ Seuraava pelaaja
+906	Otteluohjaus
+907	▶ Uusi ottelu
+908	🔄 Uusi kierros
+909	🏁 Päätä ottelu
+910	Etäohjaus vaatii BanditBoard Live -palvelimen. Käynnistä se tiedostolla
+911	Käynnistä BanditBoard Live
+912	, niin puhelimet ja tabletit voivat ohjata taulua.
+913	Avaa
+914	puhelimella/tabletilla ja kirjoita koodi – tai skannaa QR-koodi. Päätietokone on aina admin. Laitteet ilman koodia voivat vain katsoa.
+915	Luo uudet koodit
+916	Uudet koodit kirjaavat ulos kaikki etälaitteet.
+917	Yhdistetyt laitteet (
+918	Aktiivinen
+919	🔒 Sulje etäohjaus
+920	🟢 Ota etäohjaus käyttöön
+921	Voi muuttaa kaikkea
+922	Pisteet, pelaaja ja vuoro
+923	Voi vain katsoa
+924	· alkaen
+925	Päätietokone
+926	Ei kelvollinen xlsx-tiedosto
+927	Selain ei voi lukea xlsx:ää – tallenna tiedosto CSV:nä
+932	Tiedostossa ei ole laskentataulukkoa
+935	koko nimi
+936	koko nimi
+937	Tiedosto on tyhjä
+938	Väärät sarakkeet: nimisaraketta ei löytynyt. Löydetyt sarakkeet: {0}. Odotettiin esim.: Nro, Etunimi, Sukunimi, Joukkue.
+939	Väärät sarakkeet: nimisaraketta ei löytynyt. Löydetyt sarakkeet:
+940	(ei mitään)
+941	Ei joukkuesaraketta – pelaajat tuodaan ilman joukkuetta.
+942	Nimi puuttuu
+943	Virheellinen numero
+944	Joukkue puuttuu
+945	Pelaajanumero
+946	Pelaajan ID
+947	{0} saa {1} pelaaja{2} – joukkueessa on oltava 2–8
+948	saa
+949	– joukkueessa on oltava 2–8
+950	{0} tyhjää riviä ohitetaan.
+951	tyhjää riviä ohitetaan.
+952	Vanhoja .xls-tiedostoja ei tueta – tallenna .xlsx- tai CSV-muodossa
+953	JSONin on oltava pelaajaluettelo
+954	Tuo pelaajia
+955	Valitse tiedosto, jossa on osallistujaluettelo:
+957	Nro, Etunimi, Sukunimi, Joukkue
+958	(valinnainen: Seura, Sponsori, ID, PIN).
+959	📂 Valitse tiedosto
+960	Lataa Excel-pohja
+961	Lataa CSV-pohja
+962	Tuodaan
+963	Valitse toinen tiedosto
+964	· {0} uutta, {1} päivitetään (sama ID)
+965	uutta,
+966	rivi
+967	sisältää virheitä – korjaa tiedosto ja valitse se uudelleen. Mitään ei tuoda ennen kuin kaikki virheet on korjattu.
+968	(rivi
+969	↻ Päivitetään
+970	Toi pelaajat
+971	{0} pelaajaa, {1} joukkuetta tiedostosta {2}
+972	pelaajaa,
+973	joukkuetta tiedostosta
+974	pelaajaa tuotu
+975	uutta)
+976	Nro
+978	Joukkue 1
+982	Joukkue 2
+985	käynnissä
+986	Tiedosto ei ole BanditBoard-turnaus
+987	Avasi turnauksen
+988	{0} (tallennettu {1})
+989	(tallennettu
+990	Turnaus ”
+991	” on avattu
+992	Turnausprofiili
+993	Tallenna koko turnaus – pelaajat, joukkueet, ID:t, pisteet, kierrokset, pöytä, aktiivinen pelaaja/joukkue ja ottelun tila – ja jatka myöhemmin.
+994	💾 Tallenna turnaus
+995	📂 Avaa tiedostosta
+996	Tallennettu tietokoneelle
+997	pelaajaa ·
+998	joukkuetta · ottelu:
+999	Ei vielä tallennettuja turnauksia.
+1000	⏸ Ottelu on tauolla – napauta ▶ Jatka
+1001	Paneelit ovat oletuspaikoillaan
+1002	Piilotettu moduuli
+1003	Piilotettu. Ota se uudelleen käyttöön kohdassa Mukauta.
+1004	Kolme punaista peräkkäin ilman keiloja on virhe – napauta Sarja päättyi
+1005	Aseta raja
+1006	Pelaajat rajalla tai sen yli
+1007	lukitaan heti
+1008	on voittanut
+1009	Kirjoita luku miinuksen jälkeen, esim. −6
+1010	Kirjoita ensin luku
+1011	Kirjoita nimi
+1012	Iso näyttö ja overlay on päivitetty
+1013	Päätetäänkö ottelu nyt? Eniten pisteitä voittaa.
+1014	Päätä ja selvitä voittaja
+1015	Päätetäänkö ottelu ilman voittajaa?
+1016	Päätä ottelu
+1017	Keskeytti ottelun
+1018	sai nyt pöydän
+1019	Poistetaanko {0}?
+1020	Poisti pelaajan
+1021	Pelaaja poistettu
+1022	Valitsi scoreboard-ulkoasun
+1023	Valitsi sponsoritaulun
+1024	(kopio)
+1025	Poistetaanko ulkoasu ”{0}”?
+1026	Poistetaanko ulkoasu ”
+1027	Poisti ulkoasun
+1028	Anna ulkoasulle nimi
+1029	Muokkasi ulkoasua
+1030	Loi ulkoasun
+1031	Ulkoasu on tallennettu
+1032	Poistetaanko sponsoritaulu ”{0}”?
+1033	Poistetaanko sponsoritaulu ”
+1034	Poisti sponsoritaulun
+1035	Anna sponsoritaululle nimi
+1036	Muokkasi sponsoritaulua
+1037	Loi sponsoritaulun
+1038	sponsoria)
+1039	Sponsoritaulu on tallennettu
+1040	Omia ulkoasuja tai sponsoritauluja ei vielä ole
+1041	Enintään 4 joukkuetta per ottelu
+1042	Päätä pöydän ottelu ennen sen poistamista
+1043	Poistetaanko ottelu {0}?
+1044	Poista ottelu
+1047	Kirjoita vähintään yksi tulos
+1048	Syötti tuloksen
+1049	Tulos on tallennettu
+1050	Poisti tuloksen
+1051	Lukitsi sijoituksen
+1052	Käytä linkkiä selainlähteenä Streamlabs OBS:ssä (1920×1080) tai skannaa QR-koodi TV:llä/tabletilla. Yleiskuva päivittyy reaaliajassa.
+1053	Poisti sponsorilogon
+1054	Nollataanko koko taulu? Kaikki pisteet, virheet ja sarjat palautetaan alkuun (
+1055	Nollaa taulu
+1056	Lisäsi pöydän
+1057	on luotu
+1058	Päätä ensin pöydän ottelu
+1059	Poistetaanko {0}?
+1060	Poista pöytä
