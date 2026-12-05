@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Facebook, Instagram, Youtube } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
+import { SocialIcon } from "@/components/social-icon";
+import { socialLabel } from "@/lib/socials";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { hasGateSessionMarker } from "@/lib/auth/gate-session-marker";
 import { signOut } from "@/lib/auth/client";
@@ -13,9 +15,7 @@ import { LanguagePicker, useStartI18n } from "@/components/language-picker";
 import { getBillingPublic } from "@/lib/billing";
 
 const emptySettings: PublicSettings = {
-  facebook: "",
-  instagram: "",
-  youtube: "",
+  socials: [],
   contactEmail: "",
   contactPhone: "",
 };
@@ -84,11 +84,24 @@ export function SiteShell({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const socials = [
-    { href: settings.facebook, label: "Facebook", icon: Facebook },
-    { href: settings.instagram, label: "Instagram", icon: Instagram },
-    { href: settings.youtube, label: "YouTube", icon: Youtube },
+  const footerLinks: { label: string; node: ReactNode }[] = [
+    { label: "Forside", node: <Link to="/">Forside</Link> },
+    { label: "Sportsgrene og regler", node: <Link to="/sport">Sportsgrene og regler</Link> },
+    { label: "Resultater", node: <Link to="/resultater">Resultater</Link> },
+    { label: "Live", node: <Link to="/live">Live</Link> },
+    ...(billingOn ? [{ label: "Priser", node: <Link to="/priser" search={{ betaling: "" }}>Priser</Link> }] : []),
+    { label: "App", node: <Link to="/app">App</Link> },
+    ...navPages.map((p) => ({ label: p.title, node: <a href={`/side/${p.slug}`}>{p.title}</a> })),
+    { label: "Kontakt", node: <Link to="/kontakt">Kontakt</Link> },
+    { label: "Min support", node: <Link to="/support" search={{ sag: "", k: "" }}>Min support</Link> },
+    ...(knownUser
+      ? [{ label: "Min konto", node: <Link to="/konto">Min konto</Link> }]
+      : [
+          { label: "Log ind", node: <Link to="/login" search={{ next: "/konto" }}>Log ind</Link> },
+          { label: "Opret bruger", node: <Link to="/opret">Opret bruger</Link> },
+        ]),
   ];
+  const tel = settings.contactPhone.replace(/[^\d+]/g, "");
 
   const approved = accountStatus === "approved";
   const board = knownUser && role && canOpenBoard(role) && approved ? { href: "/board.html", label: canRunLiveBoard(role) ? "Scoreboard" : "Min tavle" } : null;
@@ -163,65 +176,68 @@ export function SiteShell({ children }: { children: ReactNode }) {
         ) : null}
       </header>
       <main className="flex-1">{children}</main>
-      <footer className="border-t border-line bg-surface-2">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-[1.4fr_1fr_1fr]">
-          <div>
-            <img src="/branding/logo-nav.png" alt="" className="mb-3 h-14 w-auto object-contain" />
-            <p className="max-w-sm text-sm text-muted">
-              Live scoreboard til billard, dart og turneringer. Samme tavle på telefon, TV og storskærm.
-            </p>
-          </div>
-          <div>
-            <h2 className="mb-3 font-display text-xl text-fg">Sider</h2>
-            <ul className="space-y-2 text-sm text-muted">
-              <li><Link to="/" className="hover:text-fg">Forside</Link></li>
-              <li><Link to="/login" search={{ next: "/konto" }} className="hover:text-fg">Log ind</Link></li>
-              <li><Link to="/opret" className="hover:text-fg">Opret bruger</Link></li>
-              <li><Link to="/konto" className="hover:text-fg">Min konto</Link></li>
-              <li><Link to="/app" className="hover:text-fg">App</Link></li>
-              <li><Link to="/sport" className="hover:text-fg">Sportsgrene og regler</Link></li>
-              <li><Link to="/resultater" className="hover:text-fg">Resultater</Link></li>
-              <li><Link to="/kontakt" className="hover:text-fg">Kontakt</Link></li>
-              {navPages.map((p) => <li key={p.slug}><a href={`/side/${p.slug}`} className="hover:text-fg">{p.title}</a></li>)}
-              <li><Link to="/support" search={{ sag: "", k: "" }} className="hover:text-fg">Min support</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h2 className="mb-3 font-display text-xl text-fg">Følg med</h2>
-            <div className="flex gap-2">
-              {socials.map(({ href, label, icon: Icon }) =>
-                href ? (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={label}
-                    className="grid size-11 place-items-center rounded-xl border border-line bg-surface text-primary"
-                  >
-                    <Icon className="size-5" aria-hidden="true" />
-                  </a>
-                ) : (
-                  <span
-                    key={label}
-                    title={`${label} tilføjes under Admin`}
-                    className="grid size-11 place-items-center rounded-xl border border-line bg-surface text-muted"
-                  >
-                    <Icon className="size-5" aria-hidden="true" />
-                    <span className="sr-only">{label}</span>
-                  </span>
-                ),
-              )}
+      <footer className="relative border-t border-line bg-surface-2">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent" />
+        <div className="mx-auto max-w-6xl px-4">
+          {/* Øverst: logo og tekst – og "Følg med" ud for */}
+          <div className="flex flex-col items-center gap-6 py-10 text-center lg:flex-row lg:items-center lg:justify-between lg:text-left">
+            <div className="flex flex-col items-center gap-4 sm:flex-row lg:items-center">
+              <img src="/branding/logo-nav.png" alt="BanditBoard Live" className="h-14 w-auto object-contain" />
+              <p className="max-w-sm text-sm text-muted">
+                Live scoreboard til billard, dart og turneringer. Samme tavle på telefon, TV og storskærm.
+              </p>
             </div>
-            <div className="mt-4 max-w-56"><LanguagePicker /></div>
-            <p className="mt-4 text-sm text-muted">
-              {settings.contactPhone ? <span className="block">{settings.contactPhone}</span> : null}
-              {settings.contactEmail ? <span className="block">{settings.contactEmail}</span> : null}
-              {!settings.contactPhone && !settings.contactEmail ? "Kontakt og sociale medier sættes i admin-panelet." : null}
-            </p>
+            {settings.socials.length ? (
+              <div className="flex flex-col items-center gap-3 lg:items-end">
+                <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-muted">Følg med</h2>
+                <ul className="flex max-w-xl flex-wrap justify-center gap-2 lg:justify-end">
+                  {settings.socials.map((s, i) => (
+                    <li key={`${s.platform}-${i}`}>
+                      <a
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-10 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-sm font-semibold text-fg transition hover:border-primary hover:text-primary"
+                      >
+                        <SocialIcon platform={s.platform} className="size-4 text-primary" />
+                        {socialLabel(s)}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+          </div>
+
+          {/* Midten: alle sider på én linje */}
+          <nav aria-label="Sider" className="border-y border-line py-5">
+            <ul className="flex flex-wrap justify-center gap-x-1 gap-y-1 text-sm">
+              {footerLinks.map((l) => (
+                <li key={l.label} className="[&>a]:inline-flex [&>a]:min-h-10 [&>a]:items-center [&>a]:rounded-full [&>a]:px-3 [&>a]:text-muted [&>a]:transition [&>a:hover]:bg-surface [&>a:hover]:text-fg">
+                  {l.node}
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {/* Nederst: kontakt, sprog og © */}
+          <div className="flex flex-col items-center gap-4 py-6 text-sm text-muted md:flex-row md:justify-between">
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              {settings.contactEmail ? (
+                <a href={`mailto:${settings.contactEmail}`} className="inline-flex min-h-10 items-center gap-2 hover:text-fg">
+                  <Mail className="size-4 text-primary" aria-hidden="true" />{settings.contactEmail}
+                </a>
+              ) : null}
+              {settings.contactPhone ? (
+                <a href={tel ? `tel:${tel}` : undefined} className="inline-flex min-h-10 items-center gap-2 hover:text-fg">
+                  <Phone className="size-4 text-primary" aria-hidden="true" />{settings.contactPhone}
+                </a>
+              ) : null}
+            </div>
+            <div className="w-48"><LanguagePicker /></div>
+            <p className="text-xs">© {new Date().getFullYear()} BanditBoard Live</p>
           </div>
         </div>
-        <div className="border-t border-line px-4 py-4 text-center text-xs text-muted">BanditBoard Live</div>
       </footer>
     </div>
   );

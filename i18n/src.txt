@@ -3677,3 +3677,11 @@ Vælg logo
 Link (valgfrit)
 Fjern sted
 Tilføj sted
+Facebook-gruppe
+Hjemmeside
+Andet link
+Tilføj de kanaler, I bruger – fx Facebook-gruppe, Discord, TikTok, Twitch eller Kick. https:// tilføjes automatisk. De vises nederst på siden i den rækkefølge, de står her.
+Kanal
+Navn (valgfrit)
++ Tilføj kanal
+"{0}" ligner ikke et link. Skriv fx facebook.com/jeresside eller discord.gg/…
