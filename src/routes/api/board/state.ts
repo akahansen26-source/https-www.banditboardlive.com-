@@ -27,9 +27,15 @@ export const Route = createFileRoute("/api/board/state")({
         const url = new URL(request.url);
         if (url.searchParams.get("offentlig")) {
           try {
+            // Samme svar til alle tilskuere: Vercels CDN gemmer det i 2 sekunder, så 1 eller 100
+            // tilskuere koster det samme for serveren. Browseren selv gemmer det ikke.
             return new Response(JSON.stringify({ matches: await listPublicMatches() }), {
               status: 200,
-              headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+              headers: {
+                "content-type": "application/json; charset=utf-8",
+                "cache-control": "public, max-age=0, must-revalidate",
+                "cdn-cache-control": "public, s-maxage=2, stale-while-revalidate=5",
+              },
             });
           } catch {
             return json({ matches: [] });
@@ -60,9 +66,15 @@ export const Route = createFileRoute("/api/board/state")({
         if (obs) {
           try {
             const data = await readBoardByOverlayKey(obs, url.searchParams.get("since"));
+            // OBS-overlayet spørger hvert 2. sekund med samme adresse, indtil noget ændrer sig.
+            // CDN'et svarer i 1 sekund, så flere overlays/genindlæsninger ikke rammer serveren.
             return new Response(JSON.stringify(data), {
               status: 200,
-              headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+              headers: {
+                "content-type": "application/json; charset=utf-8",
+                "cache-control": "public, max-age=0, must-revalidate",
+                "cdn-cache-control": "public, s-maxage=1",
+              },
             });
           } catch {
             return json({ error: "OBS-linket er ugyldigt." }, 404);
