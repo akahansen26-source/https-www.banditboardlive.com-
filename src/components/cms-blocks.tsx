@@ -1,7 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import type { ReactNode } from "react";
-import { mediaUrl, safeHref, type Block } from "@/lib/cms/schema";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Mail, Phone } from "lucide-react";
+import { mediaUrl, safeHref, type Block, type CtaBlock, type StatsBlock, type VenuesBlock } from "@/lib/cms/schema";
 import { SPORTS, SPORT_GROUPS } from "@/lib/sports/catalog";
+import { getSiteStats } from "@/lib/site-stats";
+import type { SiteStats } from "@/lib/site-stats-shared";
+import { getSiteSettings, type PublicSettings } from "@/lib/venues";
 
 /**
  * Viser CMS-sektioner. Alt indhold er ren tekst, som React escaper; der bruges
@@ -192,17 +196,11 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
         </Band>
       );
     case "cta":
-      return (
-        <section className="mx-auto max-w-6xl px-5 py-12">
-          <div className="flex flex-col items-start gap-5 rounded-card border border-line bg-surface-2 p-8 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h2 className="font-display text-3xl text-heading">{block.heading}</h2>
-              {block.text ? <p className="mt-2 max-w-xl text-muted">{block.text}</p> : null}
-            </div>
-            {block.label && block.href ? <SmartLink href={block.href} className={btn}>{block.label}</SmartLink> : null}
-          </div>
-        </section>
-      );
+      return <CtaSection block={block} />;
+    case "stats":
+      return <StatsSection block={block} />;
+    case "venues":
+      return <VenuesSection block={block} />;
     case "faq":
       return (
         <Band tinted={tinted} narrow>
@@ -218,6 +216,184 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
         </Band>
       );
   }
+}
+
+/* ---------- Live-tal ---------- */
+
+let statsCache: SiteStats | null = null;
+
+function useInView<T extends Element>() {
+  const ref = useRef<T | null>(null);
+  const [seen, setSeen] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || seen) return;
+    if (typeof IntersectionObserver === "undefined") { setSeen(true); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { setSeen(true); io.disconnect(); }
+    }, { threshold: 0.25 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [seen]);
+  return [ref, seen] as const;
+}
+
+/** Tæller op fra 0, når tallet kommer til syne (springes over ved "reducer bevægelse"). */
+function CountUp({ value, run }: { value: number; run: boolean }) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    if (!run) return;
+    const reduce = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || value <= 0) { setShown(value); return; }
+    const start = performance.now();
+    const ms = Math.min(1600, 500 + value * 4);
+    let raf = 0;
+    const tick = (t: number) => {
+      const k = Math.min(1, (t - start) / ms);
+      setShown(Math.round(value * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [value, run]);
+  return <span data-no-i18n="">{shown.toLocaleString("da-DK")}</span>;
+}
+
+function StatsSection({ block }: { block: StatsBlock }) {
+  const [stats, setStats] = useState<SiteStats | null>(statsCache);
+  const [ref, seen] = useInView<HTMLElement>();
+  useEffect(() => {
+    let alive = true;
+    const load = () => getSiteStats().then((s) => { statsCache = s; if (alive) setStats(s); }).catch(() => undefined);
+    void load();
+    const t = window.setInterval(load, 60_000);
+    return () => { alive = false; window.clearInterval(t); };
+  }, []);
+
+  const top: { value: number; label: string }[] = stats ? [
+    { value: stats.matchesToday, label: "Kampe spillet i dag" },
+    { value: stats.matchesWeek, label: "Kampe denne uge" },
+    { value: stats.matchesTotal, label: "Kampe i alt" },
+    { value: stats.players, label: "Spillere i kartotekerne" },
+  ] : [];
+  const bottom: { value: number; label: string }[] = stats ? [
+    { value: stats.venues, label: "Pubber, klubber og steder" },
+    { value: stats.tournaments, label: "Turneringer" },
+    { value: stats.sports, label: "Sportsgrene med egne regler" },
+    { value: stats.languages, label: "Sprog på siden" },
+  ] : [];
+
+  return (
+    <section ref={ref} aria-labelledby={block.heading ? `${block.id}-h` : undefined} className="relative overflow-hidden border-b border-line bg-bg">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-60 [background:radial-gradient(60%_80%_at_50%_0%,color-mix(in_oklab,var(--color-primary)_18%,transparent),transparent_70%)]" />
+      <div className="relative mx-auto max-w-6xl px-5 py-16">
+        <p className="flex items-center justify-center gap-2 text-center text-xs font-bold uppercase tracking-[0.25em] text-accent">
+          <span aria-hidden="true" className="relative inline-flex size-2.5">
+            <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60 motion-reduce:animate-none" />
+            <span className="relative inline-flex size-2.5 rounded-full bg-primary" />
+          </span>
+          {block.eyebrow || "Live fra BanditBoard lige nu"}
+        </p>
+        {block.heading ? <h2 id={`${block.id}-h`} className="mt-3 text-center font-display text-4xl text-heading sm:text-5xl">{block.heading}</h2> : null}
+        {stats ? (
+          <>
+            <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+              {top.map((item) => (
+                <div key={item.label} className="text-center">
+                  <dd className="font-display text-5xl font-black italic leading-none tracking-tight text-heading tabular-nums [text-shadow:0_0_32px_color-mix(in_oklab,var(--color-primary)_35%,transparent)] sm:text-7xl"><CountUp value={item.value} run={seen} /></dd>
+                  <dt className="mt-3 text-xs font-bold uppercase tracking-[0.18em] text-primary">{item.label}</dt>
+                </div>
+              ))}
+            </dl>
+            <div aria-hidden="true" className="mx-auto my-10 h-px max-w-3xl bg-gradient-to-r from-transparent via-line to-transparent" />
+            <dl className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+              {bottom.map((item) => (
+                <div key={item.label} className="text-center">
+                  <dd className="font-display text-4xl font-black italic leading-none tracking-tight text-muted tabular-nums sm:text-6xl"><CountUp value={item.value} run={seen} /></dd>
+                  <dt className="mt-3 text-xs font-bold uppercase tracking-[0.18em] text-accent">{item.label}</dt>
+                </div>
+              ))}
+            </dl>
+            {stats.liveNow > 0 ? (
+              <p className="mt-10 text-center text-sm text-muted">
+                <Link to="/live" className="font-semibold text-primary hover:underline">{stats.liveNow} {stats.liveNow === 1 ? "bord spiller lige nu" : "borde spiller lige nu"} →</Link>
+              </p>
+            ) : null}
+          </>
+        ) : (
+          <div className="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4" aria-hidden="true">
+            {Array.from({ length: 8 }).map((_, i) => <div key={i} className="mx-auto h-20 w-32 animate-pulse rounded-xl bg-surface-2" />)}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Steder med BanditBoard ---------- */
+
+function VenuesSection({ block }: { block: VenuesBlock }) {
+  const items = block.items.filter((x) => x.imageId);
+  if (items.length === 0) return null;
+  return (
+    <section className="border-y border-line bg-surface-2/60">
+      <div className="mx-auto max-w-6xl px-5 py-20">
+        <div className="text-center">
+          {block.eyebrow ? <p className={eyebrowCls}>{block.eyebrow}</p> : null}
+          {block.heading ? <h2 className={`${block.eyebrow ? "mt-3 " : ""}${titleCls}`}>{block.heading}</h2> : null}
+          {block.text ? <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">{block.text}</p> : null}
+        </div>
+        <ul className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {items.map((item, i) => {
+            const card = (
+              <span className="group flex h-28 items-center justify-center rounded-card border border-line bg-white p-4 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+                <img src={mediaUrl(item.imageId)} alt={item.name || "Logo"} loading="lazy" className="max-h-full max-w-full object-contain" />
+              </span>
+            );
+            const href = safeHref(item.href);
+            return (
+              <li key={`${item.imageId}-${i}`}>
+                {href ? (
+                  <a href={href} title={item.name} target={href.startsWith("/") ? undefined : "_blank"} rel={href.startsWith("/") ? undefined : "noopener noreferrer nofollow"} className="block rounded-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{card}</a>
+                ) : card}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Opfordring med knapper ---------- */
+
+let settingsCache: PublicSettings | null = null;
+
+function CtaSection({ block }: { block: CtaBlock }) {
+  const [settings, setSettings] = useState<PublicSettings | null>(settingsCache);
+  useEffect(() => {
+    if (!block.phoneButton || settingsCache) return;
+    getSiteSettings().then((s) => { settingsCache = s; setSettings(s); }).catch(() => undefined);
+  }, [block.phoneButton]);
+  const phone = block.phoneButton ? (settings?.contactPhone || "").trim() : "";
+  const tel = phone ? safeHref(`tel:${phone.replace(/[^\d+]/g, "")}`) : "";
+  const ghost = "inline-flex min-h-12 items-center gap-2 rounded-full border border-line bg-bg px-6 text-base font-semibold text-fg transition hover:border-primary";
+  const buttons = [
+    block.label && block.href ? <SmartLink key="1" href={block.href} className={btn}>{block.href.startsWith("mailto:") ? <Mail className="mr-2 size-4" aria-hidden="true" /> : null}{block.label}</SmartLink> : null,
+    tel ? <a key="tel" href={tel} className={ghost}><Phone className="size-4" aria-hidden="true" />Ring {phone}</a> : null,
+    block.label2 && block.href2 ? <SmartLink key="2" href={block.href2} className={ghost}>{block.label2}</SmartLink> : null,
+    block.label3 && block.href3 ? <SmartLink key="3" href={block.href3} className={ghost}>{block.label3}</SmartLink> : null,
+  ].filter(Boolean);
+  return (
+    <section className="mx-auto max-w-6xl px-5 py-16">
+      <div className="arena-glow relative overflow-hidden rounded-[2rem] border border-line bg-surface px-6 py-14 text-center sm:px-12">
+        <div aria-hidden="true" className="pointer-events-none absolute -top-24 left-1/2 h-48 w-[36rem] -translate-x-1/2 rounded-full bg-primary/20 blur-3xl" />
+        <h2 className="relative font-display text-4xl text-heading sm:text-5xl">{block.heading}</h2>
+        {block.text ? <p className="relative mx-auto mt-4 max-w-2xl text-lg text-muted">{block.text}</p> : null}
+        {buttons.length ? <div className="relative mt-8 flex flex-wrap justify-center gap-3">{buttons}</div> : null}
+      </div>
+    </section>
+  );
 }
 
 export function NotFoundPage() {

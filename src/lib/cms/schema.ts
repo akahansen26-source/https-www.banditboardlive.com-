@@ -6,18 +6,20 @@
  * ingen rå HTML. Links tillades kun som interne stier, https/http eller mailto.
  */
 
-export const BLOCK_TYPES = ["hero", "text", "image", "features", "steps", "sports", "rules", "cta", "faq"] as const;
+export const BLOCK_TYPES = ["hero", "stats", "text", "image", "features", "steps", "sports", "rules", "venues", "cta", "faq"] as const;
 export type BlockType = (typeof BLOCK_TYPES)[number];
 
 export const BLOCK_LABEL: Record<BlockType, string> = {
   hero: "Topbanner",
+  stats: "Live-tal (automatisk)",
+  venues: "Steder med BanditBoard (logoer)",
   text: "Tekstafsnit",
   image: "Billede",
   features: "Punkter / kort",
   steps: "Trin (1-2-3)",
   sports: "Sportsgrene (automatisk liste)",
   rules: "Regler / mærkater",
-  cta: "Opfordring med knap",
+  cta: "Opfordring med knapper",
   faq: "Spørgsmål og svar",
 };
 
@@ -28,9 +30,17 @@ export type FeaturesBlock = { id: string; type: "features"; eyebrow: string; hea
 export type StepsBlock = { id: string; type: "steps"; eyebrow: string; heading: string; text: string; items: { title: string; text: string }[] };
 export type SportsBlock = { id: string; type: "sports"; eyebrow: string; heading: string; text: string };
 export type RulesBlock = { id: string; type: "rules"; eyebrow: string; heading: string; text: string; items: { tag: string; text: string }[] };
-export type CtaBlock = { id: string; type: "cta"; heading: string; text: string; label: string; href: string };
+export type CtaBlock = {
+  id: string; type: "cta"; heading: string; text: string; label: string; href: string;
+  label2: string; href2: string; label3: string; href3: string;
+  /** Vis "Ring …" med telefonnummeret fra sidefoden. */
+  phoneButton: boolean;
+};
+export type StatsBlock = { id: string; type: "stats"; eyebrow: string; heading: string };
+export type VenueItem = { name: string; imageId: string; href: string };
+export type VenuesBlock = { id: string; type: "venues"; eyebrow: string; heading: string; text: string; items: VenueItem[] };
 export type FaqBlock = { id: string; type: "faq"; eyebrow: string; heading: string; items: { q: string; a: string }[] };
-export type Block = HeroBlock | TextBlock | ImageBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | CtaBlock | FaqBlock;
+export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
 
 export type PageStatus = "draft" | "published";
 
@@ -91,6 +101,7 @@ export function safeHref(value: unknown): string {
   if (!href) return "";
   if (href.startsWith("/") && !href.startsWith("//") && !href.includes("\\")) return href;
   if (/^mailto:[^\s]+$/i.test(href)) return href;
+  if (/^tel:\+?[0-9 ]{3,20}$/i.test(href)) return href.replace(/\s+/g, "");
   try {
     const url = new URL(href);
     if (url.protocol === "https:" || url.protocol === "http:") return url.toString();
@@ -136,7 +147,17 @@ export function sanitizeBlock(raw: unknown, index: number): Block | null {
     case "rules":
       return { id, type: "rules", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 1500), items: list(b.items, 12, (x) => ({ tag: clip(x.tag, 30), text: clip(x.text, 400) }), (x) => Boolean(x.tag || x.text)) };
     case "cta":
-      return { id, type: "cta", heading: clip(b.heading, 140), text: clip(b.text, 400), label: clip(b.label, 40), href: safeHref(b.href) };
+      return {
+        id, type: "cta", heading: clip(b.heading, 140), text: clip(b.text, 400), label: clip(b.label, 40), href: safeHref(b.href),
+        label2: clip(b.label2, 40), href2: safeHref(b.href2), label3: clip(b.label3, 40), href3: safeHref(b.href3), phoneButton: b.phoneButton === true,
+      };
+    case "stats":
+      return { id, type: "stats", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140) };
+    case "venues":
+      return {
+        id, type: "venues", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 600),
+        items: list(b.items, 60, (x) => ({ name: clip(x.name, 80), imageId: mediaId(x.imageId), href: safeHref(x.href) }), (x) => Boolean(x.imageId || x.name)),
+      };
     case "faq":
       return { id, type: "faq", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), items: list(b.items, 30, (x) => ({ q: clip(x.q, 200), a: clip(x.a, 1500) }), (x) => Boolean(x.q && x.a)) };
     default:
@@ -190,6 +211,7 @@ export function sniffImage(bytes: Uint8Array): (typeof MEDIA_TYPES)[number] | nu
 export function defaultHomeBlocks(): Block[] {
   return [
     { id: "home-hero", type: "hero", eyebrow: "Live scoreboard", heading: "Scoreboardet til klubben, pubben og storskærmen", text: "BanditBoard Live holder styr på point, regler og turneringer i over 35 sportsgrene — fra billard og dart til boldspil og kampsport. Kør kampen fra telefonen, og vis den på TV, i OBS og live på nettet.", imageId: "", ctaLabel: "", ctaHref: "", accountButtons: true },
+    { id: "home-stats", type: "stats", eyebrow: "Live fra BanditBoard lige nu", heading: "" },
     { id: "home-steps", type: "steps", eyebrow: "Sådan virker det", heading: "Fra opstilling til storskærm på få minutter", text: "", items: [
       { title: "Opret en bruger", text: "Nye konti kan se live, resultater og turneringer. En administrator giver adgang til scoreboardet." },
       { title: "Vælg sport og regler", text: "Vælg sportsgren og variant, tilpas reglerne, og start en kamp eller turnering." },
@@ -218,11 +240,14 @@ export function defaultHomeBlocks(): Block[] {
       { title: "Rolle", text: "I admin søger du dem frem og giver dem en rolle, fx bruger eller scoreboard-admin." },
       { title: "Egen tavle", text: "De logger ind med deres egen konto og bruger kun deres egen tavle." },
     ] },
+    { id: "home-venues", type: "venues", eyebrow: "Referencer", heading: "Steder med BanditBoard", text: "", items: [] },
     { id: "home-faq", type: "faq", eyebrow: "Spørgsmål", heading: "Godt at vide", items: [
       { q: "Er reglerne officielle?", a: "Hver regel er mærket som officiel, almindelig standard eller BanditBoard-funktion. Standardværdierne følger den nævnte regelkilde, men forbund og turneringer kan have egne udgaver — kontrollér altid den gældende udgave, og tilpas reglerne før kampen." },
       { q: "Kan vi bruge vores egne pubregler?", a: "Ja. Skomager og \"Egen sportsgren\" har ingen fælles officielle regler — I opretter selv hændelser, bonus- og minuspoint. Eksemplerne som \"kegle\" og \"skæv\" er kun forslag, der kan rettes." },
       { q: "Skal vi installere noget?", a: "Nej. BanditBoard Live kører i browseren på telefon, tablet, computer og TV. På telefonen kan siden lægges på hjemmeskærmen som en app." },
+      { q: "Hvilket udstyr skal vi bruge?", a: "Ingen særlig hardware – en opdateret browser er det vigtigste. Tablet: iPad fra 2017 eller nyere med iPadOS 16.4+, eller Android 8+ med nyeste Chrome og mindst 3 GB RAM; 10 tommer eller større er bedst ved bordet. Telefon: iPhone 8 eller nyere (iOS 16.4+) eller Android 8+ med Chrome. Computer: Windows, Mac eller Chromebook med nyeste Chrome, Edge, Safari eller Firefox og 4 GB RAM. TV og storskærm: en HDMI-boks eller -stick med Chrome (fx Google TV/Android TV) eller en computer koblet til skærmen – almindelig 60 Hz er rigeligt. Internet: almindeligt wi-fi; tavlen bruger meget lidt data." },
       { q: "Kan pubben låne tavlen?", a: "Ja. En administrator opretter pubben eller klubben med e-mail og kontaktperson og giver en rolle. De logger ind og bruger kun deres egen tavle." },
     ] },
+    { id: "home-cta", type: "cta", heading: "Klar til at løfte spiloplevelsen?", text: "Skriv til os for en snak om den rette løsning til jeres pub, klub eller turnering.", label: "Skriv til os", href: "/support", label2: "Opret gratis bruger", href2: "/opret", label3: "Se live", href3: "/live", phoneButton: true },
   ];
 }

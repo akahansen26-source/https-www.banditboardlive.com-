@@ -68,11 +68,11 @@ describe("Forside", () => {
   it("standardforsiden er gyldigt CMS-indhold og kan gemmes, redigeres og omordnes", async () => {
     const defaults = defaultHomeBlocks();
     assert.deepEqual(sanitizeBlocks(defaults), defaults, "standardindholdet overlever valideringen uændret");
-    assert.deepEqual(defaults.map((b) => b.type), ["hero", "steps", "features", "sports", "rules", "steps", "faq"]);
+    assert.deepEqual(defaults.map((b) => b.type), ["hero", "stats", "steps", "features", "sports", "rules", "steps", "venues", "faq", "cta"]);
     const blocks = [...defaults].reverse().map((b) => (b.type === "hero" ? { ...b, heading: "Ny overskrift" } : b));
     const home = await savePage(sql, admin, { title: "Forside", slug: "forside", status: "published", blocks });
     const read = await readPublishedPage(sql, "forside");
-    assert.equal(read?.blocks[0].type, "faq");
+    assert.equal(read?.blocks[0].type, "cta");
     const hero = read?.blocks.find((b) => b.type === "hero");
     assert.equal(hero?.type === "hero" && hero.heading, "Ny overskrift");
     assert.equal(hero?.type === "hero" && hero.accountButtons, true);
@@ -124,6 +124,8 @@ describe("Sikkert indhold", () => {
     assert.equal(safeHref("/opret"), "/opret");
     assert.equal(safeHref("https://banditboardlive.com/x"), "https://banditboardlive.com/x");
     assert.equal(safeHref("mailto:info@example.com"), "mailto:info@example.com");
+    assert.equal(safeHref("tel:+45 32 44 49 55"), "tel:+4532444955");
+    assert.equal(safeHref("tel:javascript:alert(1)"), "");
     const [cta] = sanitizeBlocks([{ type: "cta", heading: "h", label: "l", href: "javascript:alert(1)" }]);
     assert.equal(cta.type === "cta" && cta.href, "");
   });
