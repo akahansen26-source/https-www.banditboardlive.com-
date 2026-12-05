@@ -1,0 +1,174 @@
+3375	Payment is turned off, so others cannot see or open the page.
+3376	Stripe is not set up yet. You can click through the flow with a test payment without a card.
+3377	Test mode: pay with card number 4242 4242 4242 4242, any future date and any code. No money is charged.
+3378	Prices
+3379	Subscription
+3380	Payment
+3382	Monthly
+3383	Quarterly
+3384	Half-yearly
+3385	Yearly
+3386	per month
+3387	per quarter
+3388	per half-year
+3389	per year
+3390	Basic
+3391	Public live page and results
+3392	Account for the pub or club
+3393	Run the scoreboard yourself – points, players, timer and remote
+3394	Create tournaments and events
+3395	Ranking, history and export
+3396	TV, big screen and OBS overlay
+3397	Sponsor board with your own logos
+3398	Import of players and teams
+3399	Trial period
+3400	Payment missing
+3401	Cancelled
+3402	Unpaid
+3403	Not completed
+3404	Expired
+3405	Paused
+3406	Stripe is not set up yet.
+3407	The payment could not be started at Stripe: {0}
+3408	The payment could not be started at Stripe:
+3409	Payment is not open yet.
+3410	This account cannot buy a subscription. Contact us.
+3411	That payment period does not exist.
+3412	You already have an active subscription. If you want to change period, write to us.
+3413	Payment is not set up yet.
+3414	Payment is turned off. With live Stripe keys, payments are only possible when payment is turned on.
+3415	VAT
+3416	Danish VAT 25 %
+3417	The payment belongs to another account.
+3418	Test payment without Stripe is only for administrators, before Stripe is set up.
+3419	You have no subscription.
+3420	The subscription is managed by an administrator.
+3421	Only administrators can see payments.
+3422	Turned payment on
+3423	Turned payment off
+3424	Saved payment settings
+3425	(hidden)
+3426	The account already pays via Stripe.
+3427	{0} months by {1}
+3428	months by
+3429	Choose a payment period.
+3430	Prices must be between 3 and 100,000 kr.
+3431	The test payment failed.
+3432	That did not work.
+3433	SUBSCRIPTION
+3434	Your subscription
+3435	Test payment without Stripe
+3436	Here the customer would be sent on to Stripe's payment page. Stripe is not set up yet, so you can complete a test payment without a card. No money is charged.
+3437	· Pro ·
+3438	Completing…
+3439	Complete test payment
+3440	Thank you! The payment went through
+3441	Pro is unlocked right away: the scoreboard, tournaments and events are ready under your account.
+3442	Go to your account
+3443	The payment is still being processed. Refresh the page in a moment – the rights are unlocked as soon as Stripe has confirmed the payment.
+3444	Valid until
+3445	Renews
+3446	Given by BanditBoard Live
+3447	Stripe test mode
+3448	You do not have a paid subscription. With Pro you can run the scoreboard yourself and create tournaments and events.
+3449	The latest payment did not go through. Update your card under Manage payment so you do not lose access.
+3450	Cancel test subscription
+3451	Manage payment
+3452	See prices
+3453	Under Manage payment you can change card, download receipts and cancel.
+3454	· PRO (paid)
+3455	{0} is approved.
+3456	{0} is rejected.
+3457	Payment started
+3458	Returned from payment
+3459	Test payment completed
+3460	Test subscription cancelled
+3461	Pro given manually
+3462	Pro removed
+3463	Payment completed
+3464	Subscription created
+3465	Subscription changed
+3466	Subscription stopped
+3467	Invoice paid
+3468	Payment failed
+3469	Test without Stripe
+3470	Given manually
+3471	Confirm that payment may be opened for everyone.
+3472	Saved.
+3473	{0} has been given Pro for {1} months.
+3474	has been given Pro for
+3475	months.
+3476	Pro has been removed from {0}.
+3477	Pro has been removed from
+3478	Payment and subscriptions
+3479	See the price page
+3480	My subscription
+3481	Stripe is not connected
+3482	Stripe: test keys
+3483	Stripe: live keys
+3484	Until then, administrators can use a test payment without a card.
+3485	No real money is charged.
+3486	Customers pay with real money when payment is turned on.
+3487	Webhook is set up
+3488	Webhook missing
+3489	Address for Stripe: {0}
+3490	Address for Stripe:
+3491	Payment is open to everyone
+3492	Payment is hidden
+3493	The price page is shown in the menu.
+3494	Only administrators can see the price page and buy.
+3495	Open payment for everyone (show prices in the menu)
+3496	I confirm that payment may be opened for all visitors.
+3497	Stripe is in test mode – nobody can pay real money.
+3498	Stripe is not connected, so ordinary users cannot buy yet.
+3499	Add 25 % VAT on top of the prices
+3500	In kroner
+3501	excl. VAT
+3502	incl. VAT
+3503	. New prices apply to new purchases – existing subscriptions keep their price.
+3504	Price {0}
+3505	Price
+3506	Can be bought
+3507	Give Pro for free
+3508	E.g. to a partner or a club that pays by invoice. The rights are unlocked right away.
+3509	Search name or email
+3510	Number of months
+3511	Give Pro
+3512	Subscribers (
+3513	active)
+3514	No subscriptions yet.
+3515	Period
+3516	Expiry/renewal
+3517	· cancelled
+3518	· no access
+3519	(test)
+3520	Remove Pro
+3521	Latest events
+3522	. An administrator must approve the account before the scoreboard can be opened. You can still see the public live page.
+3523	Or
+3524	buy Pro
+3525	– then the scoreboard is unlocked right away.
+3526	Subscription:
+3527	See payment, receipts and renewal.
+3528	Unlock the scoreboard, tournaments and events with Pro.
+3529	The payment could not be started.
+3530	Choose subscription
+3531	One subscription per pub or club. Pay monthly, quarterly, half-yearly or yearly – the longer the period, the cheaper per month. The rights are unlocked as soon as the payment has gone through.
+3532	The payment was interrupted. Nothing has been charged.
+3533	Payment period
+3534	Free
+3535	For following along and getting started.
+3536	Create a free account
+3537	Save
+3538	· equals {0} per month
+3539	· equals
+3540	days free trial
+3541	You have Pro – see your subscription
+3542	Opening payment…
+3543	Buy Pro
+3544	Secure payment via Stripe. Cancel any time – the subscription runs until the end of the period.
+3545	Only visible to administrators.
+3546	Prices for Pro
+3547	Free trial (days, 0 = none)
+3548	PRICES
+3549	mo.

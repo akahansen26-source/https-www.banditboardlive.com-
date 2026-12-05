@@ -1,0 +1,174 @@
+3375	Maksaminen on pois päältä, joten muut eivät näe sivua eivätkä voi avata sitä.
+3376	Stripeä ei ole vielä otettu käyttöön. Voit kokeilla kulkua testimaksulla ilman korttia.
+3377	Testitila: maksa kortinnumerolla 4242 4242 4242 4242, millä tahansa tulevalla päivämäärällä ja koodilla. Rahaa ei veloiteta.
+3378	Hinnat
+3379	Tilaus
+3380	Maksu
+3382	Kuukausittain
+3383	Neljännesvuosittain
+3384	Puolivuosittain
+3385	Vuosittain
+3386	kuukaudessa
+3387	neljännesvuodessa
+3388	puolessa vuodessa
+3389	vuodessa
+3390	Perus
+3391	Julkinen live-sivu ja tulokset
+3392	Tili pubille tai seuralle
+3393	Käytä scoreboardia itse – pisteet, pelaajat, ajastin ja kaukosäädin
+3394	Luo turnauksia ja tapahtumia
+3395	Ranking, historia ja vienti
+3396	TV, suuri näyttö ja OBS-overlay
+3397	Sponsoritaulu omilla logoilla
+3398	Pelaajien ja joukkueiden tuonti
+3399	Kokeilujakso
+3400	Maksu puuttuu
+3401	Irtisanottu
+3402	Maksamatta
+3403	Ei suoritettu
+3404	Vanhentunut
+3405	Tauolla
+3406	Stripeä ei ole vielä otettu käyttöön.
+3407	Maksua ei voitu aloittaa Stripessä: {0}
+3408	Maksua ei voitu aloittaa Stripessä:
+3409	Maksaminen ei ole vielä avoinna.
+3410	Tällä tilillä ei voi ostaa tilausta. Ota meihin yhteyttä.
+3411	Tätä maksujaksoa ei ole.
+3412	Sinulla on jo aktiivinen tilaus. Jos haluat vaihtaa jaksoa, kirjoita meille.
+3413	Maksamista ei ole vielä otettu käyttöön.
+3414	Maksaminen on pois päältä. Oikeilla Stripe-avaimilla voi maksaa vain, kun maksaminen on päällä.
+3415	ALV
+3416	Tanskan ALV 25 %
+3417	Maksu kuuluu toiselle tilille.
+3418	Testimaksu ilman Stripeä on vain ylläpitäjille, ennen kuin Stripe on otettu käyttöön.
+3419	Sinulla ei ole tilausta.
+3420	Tilausta hallinnoi ylläpitäjä.
+3421	Vain ylläpitäjät näkevät maksut.
+3422	Kytki maksamisen päälle
+3423	Kytki maksamisen pois
+3424	Tallensi maksuasetukset
+3425	(piilotettu)
+3426	Tili maksaa jo Stripen kautta.
+3427	{0} kk, antaja {1}
+3428	kk, antaja
+3429	Valitse maksujakso.
+3430	Hintojen on oltava 3 ja 100 000 kr. välillä.
+3431	Testimaksu epäonnistui.
+3432	Se ei onnistunut.
+3433	TILAUS
+3434	Tilauksesi
+3435	Testimaksu ilman Stripeä
+3436	Tässä asiakas ohjattaisiin Stripen maksusivulle. Stripeä ei ole vielä otettu käyttöön, joten voit tehdä testimaksun ilman korttia. Rahaa ei veloiteta.
+3437	· Pro ·
+3438	Viimeistellään…
+3439	Tee testimaksu
+3440	Kiitos! Maksu meni läpi
+3441	Pro avautui heti: scoreboard, turnaukset ja tapahtumat ovat valmiina tililläsi.
+3442	Siirry tilillesi
+3443	Maksua käsitellään vielä. Päivitä sivu hetken kuluttua – oikeudet avautuvat heti, kun Stripe on vahvistanut maksun.
+3444	Voimassa
+3445	Uusitaan
+3446	BanditBoard Liven antama
+3447	Stripen testitila
+3448	Sinulla ei ole maksullista tilausta. Prolla voit käyttää scoreboardia itse ja luoda turnauksia ja tapahtumia.
+3449	Viimeisin maksu ei mennyt läpi. Päivitä korttisi kohdassa Hallitse maksua, jotta et menetä käyttöoikeutta.
+3450	Irtisano testitilaus
+3451	Hallitse maksua
+3452	Katso hinnat
+3453	Kohdassa Hallitse maksua voit vaihtaa korttia, ladata kuitteja ja irtisanoa tilauksen.
+3454	· PRO (maksettu)
+3455	{0} on hyväksytty.
+3456	{0} on hylätty.
+3457	Maksu aloitettu
+3458	Palasi maksusta
+3459	Testimaksu tehty
+3460	Testitilaus irtisanottu
+3461	Pro annettu käsin
+3462	Pro poistettu
+3463	Maksu suoritettu
+3464	Tilaus luotu
+3465	Tilaus muuttunut
+3466	Tilaus päättynyt
+3467	Lasku maksettu
+3468	Maksu epäonnistui
+3469	Testi ilman Stripeä
+3470	Annettu käsin
+3471	Vahvista, että maksaminen saa avautua kaikille.
+3472	Tallennettu.
+3473	{0} sai Pron {1} kuukaudeksi.
+3474	sai Pron
+3475	kuukaudeksi.
+3476	Pro poistettiin käyttäjältä {0}.
+3477	Pro poistettiin käyttäjältä
+3478	Maksut ja tilaukset
+3479	Katso hintasivu
+3480	Oma tilaus
+3481	Stripeä ei ole yhdistetty
+3482	Stripe: testiavaimet
+3483	Stripe: oikeat avaimet
+3484	Siihen asti ylläpitäjät voivat käyttää testimaksua ilman korttia.
+3485	Oikeaa rahaa ei veloiteta.
+3486	Asiakkaat maksavat oikealla rahalla, kun maksaminen on päällä.
+3487	Webhook on käytössä
+3488	Webhook puuttuu
+3489	Osoite Stripelle: {0}
+3490	Osoite Stripelle:
+3491	Maksaminen on avoinna kaikille
+3492	Maksaminen on piilotettu
+3493	Hintasivu näkyy valikossa.
+3494	Vain ylläpitäjät näkevät hintasivun ja voivat ostaa.
+3495	Avaa maksaminen kaikille (näytä hinnat valikossa)
+3496	Vahvistan, että maksaminen saa avautua kaikille kävijöille.
+3497	Stripe on testitilassa – kukaan ei voi maksaa oikealla rahalla.
+3498	Stripeä ei ole yhdistetty, joten tavalliset käyttäjät eivät voi vielä ostaa.
+3499	Lisää hintoihin 25 % ALV
+3500	Kruunuina
+3501	alv 0 %
+3502	sis. alv
+3503	. Uudet hinnat koskevat uusia ostoja – nykyiset tilaukset pitävät hintansa.
+3504	Hinta {0}
+3505	Hinta
+3506	Ostettavissa
+3507	Anna Pro ilmaiseksi
+3508	Esim. yhteistyökumppanille tai seuralle, joka maksaa laskulla. Oikeudet avautuvat heti.
+3509	Hae nimeä tai sähköpostia
+3510	Kuukausien määrä
+3511	Anna Pro
+3512	Tilaajat (
+3513	aktiivista)
+3514	Ei vielä tilauksia.
+3515	Jakso
+3516	Päättyminen/uusiminen
+3517	· irtisanottu
+3518	· ei käyttöoikeutta
+3519	(testi)
+3520	Poista Pro
+3521	Viimeisimmät tapahtumat
+3522	. Ylläpitäjän on hyväksyttävä tili ennen kuin scoreboardin voi avata. Näet silti julkisen live-sivun.
+3523	Tai
+3524	osta Pro
+3525	– silloin scoreboard avautuu heti.
+3526	Tilaus:
+3527	Katso maksu, kuitit ja uusiminen.
+3528	Avaa scoreboard, turnaukset ja tapahtumat Prolla.
+3529	Maksua ei voitu aloittaa.
+3530	Valitse tilaus
+3531	Yksi tilaus pubia tai seuraa kohden. Maksa kuukausittain, neljännesvuosittain, puolivuosittain tai vuosittain – mitä pidempi jakso, sitä halvempi kuukausihinta. Oikeudet avautuvat heti, kun maksu on mennyt läpi.
+3532	Maksu keskeytettiin. Mitään ei veloitettu.
+3533	Maksujakso
+3534	Ilmainen
+3535	Seuraamiseen ja aloittamiseen.
+3536	Luo ilmainen tili
+3537	Säästä
+3538	· vastaa {0} kuukaudessa
+3539	· vastaa
+3540	päivän ilmainen kokeilujakso
+3541	Sinulla on Pro – katso tilauksesi
+3542	Avataan maksua…
+3543	Osta Pro
+3544	Turvallinen maksu Stripen kautta. Irtisano milloin tahansa – tilaus on voimassa jakson loppuun.
+3545	Näkyy vain ylläpitäjille.
+3546	Pron hinnat
+3547	Ilmainen kokeilujakso (päivää, 0 = ei mitään)
+3548	HINNAT
+3549	kk

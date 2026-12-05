@@ -1,0 +1,174 @@
+3375	Płatności są wyłączone, więc inni nie mogą zobaczyć ani otworzyć strony.
+3376	Stripe nie jest jeszcze skonfigurowany. Możesz przejść cały proces z płatnością testową bez karty.
+3377	Tryb testowy: zapłać kartą o numerze 4242 4242 4242 4242, dowolną przyszłą datą i dowolnym kodem. Żadne pieniądze nie zostaną pobrane.
+3378	Cennik
+3379	Subskrypcja
+3380	Płatności
+3382	Miesięcznie
+3383	Kwartalnie
+3384	Półrocznie
+3385	Rocznie
+3386	miesięcznie
+3387	kwartalnie
+3388	za pół roku
+3389	rocznie
+3390	Podstawowy
+3391	Publiczna strona na żywo i wyniki
+3392	Konto dla pubu lub klubu
+3393	Samodzielne prowadzenie tablicy – punkty, gracze, timer i pilot
+3394	Tworzenie turniejów i wydarzeń
+3395	Ranking, historia i eksport
+3396	TV, duży ekran i nakładka OBS
+3397	Tablica sponsorów z własnymi logo
+3398	Import graczy i drużyn
+3399	Okres próbny
+3400	Brak płatności
+3401	Anulowana
+3402	Nieopłacona
+3403	Niezakończona
+3404	Wygasła
+3405	Wstrzymana
+3406	Stripe nie jest jeszcze skonfigurowany.
+3407	Nie udało się rozpocząć płatności w Stripe: {0}
+3408	Nie udało się rozpocząć płatności w Stripe:
+3409	Płatności nie są jeszcze otwarte.
+3410	To konto nie może kupić subskrypcji. Skontaktuj się z nami.
+3411	Taki okres rozliczeniowy nie istnieje.
+3412	Masz już aktywną subskrypcję. Jeśli chcesz zmienić okres, napisz do nas.
+3413	Płatności nie są jeszcze skonfigurowane.
+3414	Płatności są wyłączone. Z prawdziwymi kluczami Stripe można płacić tylko wtedy, gdy płatności są włączone.
+3415	VAT
+3416	Duński VAT 25 %
+3417	Płatność należy do innego konta.
+3418	Płatność testowa bez Stripe jest tylko dla administratorów, zanim Stripe zostanie skonfigurowany.
+3419	Nie masz subskrypcji.
+3420	Subskrypcją zarządza administrator.
+3421	Tylko administratorzy widzą płatności.
+3422	Włączono płatności
+3423	Wyłączono płatności
+3424	Zapisano ustawienia płatności
+3425	(ukryte)
+3426	Konto płaci już przez Stripe.
+3427	{0} mies. od {1}
+3428	mies. od
+3429	Wybierz okres rozliczeniowy.
+3430	Ceny muszą wynosić od 3 do 100 000 kr.
+3431	Płatność testowa nie powiodła się.
+3432	Nie udało się.
+3433	SUBSKRYPCJA
+3434	Twoja subskrypcja
+3435	Płatność testowa bez Stripe
+3436	Tutaj klient zostałby przekierowany na stronę płatności Stripe. Stripe nie jest jeszcze skonfigurowany, więc możesz dokończyć płatność testową bez karty. Żadne pieniądze nie zostaną pobrane.
+3437	· Pro ·
+3438	Finalizowanie…
+3439	Dokończ płatność testową
+3440	Dziękujemy! Płatność przeszła
+3441	Pro jest odblokowany od razu: tablica, turnieje i wydarzenia czekają na twoim koncie.
+3442	Przejdź do konta
+3443	Płatność jest jeszcze przetwarzana. Odśwież stronę za chwilę – uprawnienia zostaną odblokowane, gdy tylko Stripe potwierdzi płatność.
+3444	Ważna do
+3445	Odnowienie
+3446	Przyznane przez BanditBoard Live
+3447	Tryb testowy Stripe
+3448	Nie masz płatnej subskrypcji. Z Pro możesz sam prowadzić tablicę oraz tworzyć turnieje i wydarzenia.
+3449	Ostatnia płatność nie przeszła. Zaktualizuj kartę w Zarządzaj płatnością, aby nie stracić dostępu.
+3450	Anuluj subskrypcję testową
+3451	Zarządzaj płatnością
+3452	Zobacz cennik
+3453	W Zarządzaj płatnością możesz zmienić kartę, pobrać potwierdzenia i anulować.
+3454	· PRO (opłacone)
+3455	{0} został zatwierdzony.
+3456	{0} został odrzucony.
+3457	Rozpoczęto płatność
+3458	Powrót z płatności
+3459	Płatność testowa zakończona
+3460	Subskrypcja testowa anulowana
+3461	Pro przyznane ręcznie
+3462	Pro usunięte
+3463	Płatność zakończona
+3464	Subskrypcja utworzona
+3465	Subskrypcja zmieniona
+3466	Subskrypcja zakończona
+3467	Faktura opłacona
+3468	Płatność nie powiodła się
+3469	Test bez Stripe
+3470	Przyznane ręcznie
+3471	Potwierdź, że płatności mogą zostać otwarte dla wszystkich.
+3472	Zapisano.
+3473	{0} otrzymał Pro na {1} mies.
+3474	otrzymał Pro na
+3475	mies.
+3476	Usunięto Pro dla {0}.
+3477	Usunięto Pro dla
+3478	Płatności i subskrypcje
+3479	Zobacz stronę z cennikiem
+3480	Moja subskrypcja
+3481	Stripe nie jest połączony
+3482	Stripe: klucze testowe
+3483	Stripe: prawdziwe klucze
+3484	Do tego czasu administratorzy mogą użyć płatności testowej bez karty.
+3485	Żadne prawdziwe pieniądze nie są pobierane.
+3486	Klienci płacą prawdziwymi pieniędzmi, gdy płatności są włączone.
+3487	Webhook jest skonfigurowany
+3488	Brak webhooka
+3489	Adres dla Stripe: {0}
+3490	Adres dla Stripe:
+3491	Płatności są otwarte dla wszystkich
+3492	Płatności są ukryte
+3493	Cennik jest widoczny w menu.
+3494	Tylko administratorzy widzą cennik i mogą kupować.
+3495	Otwórz płatności dla wszystkich (pokaż cennik w menu)
+3496	Potwierdzam, że płatności mogą zostać otwarte dla wszystkich odwiedzających.
+3497	Stripe jest w trybie testowym – nikt nie może zapłacić prawdziwymi pieniędzmi.
+3498	Stripe nie jest połączony, więc zwykli użytkownicy nie mogą jeszcze kupować.
+3499	Doliczaj 25 % VAT do cen
+3500	W koronach
+3501	netto
+3502	brutto
+3503	. Nowe ceny dotyczą nowych zakupów – istniejące subskrypcje zachowują swoją cenę.
+3504	Cena {0}
+3505	Cena
+3506	Można kupić
+3507	Przyznaj Pro za darmo
+3508	Np. partnerowi lub klubowi, który płaci na fakturę. Uprawnienia są odblokowywane od razu.
+3509	Szukaj nazwy lub e-maila
+3510	Liczba miesięcy
+3511	Przyznaj Pro
+3512	Subskrybenci (
+3513	aktywnych)
+3514	Brak subskrypcji.
+3515	Okres
+3516	Wygaśnięcie/odnowienie
+3517	· anulowana
+3518	· brak dostępu
+3519	(test)
+3520	Usuń Pro
+3521	Ostatnie zdarzenia
+3522	. Administrator musi zatwierdzić konto, zanim będzie można otworzyć tablicę. Nadal możesz oglądać publiczną stronę na żywo.
+3523	Albo
+3524	kup Pro
+3525	– wtedy tablica zostanie odblokowana od razu.
+3526	Subskrypcja:
+3527	Zobacz płatności, potwierdzenia i odnowienie.
+3528	Odblokuj tablicę, turnieje i wydarzenia z Pro.
+3529	Nie udało się rozpocząć płatności.
+3530	Wybierz subskrypcję
+3531	Jedna subskrypcja na pub lub klub. Płać miesięcznie, kwartalnie, półrocznie lub rocznie – im dłuższy okres, tym taniej za miesiąc. Uprawnienia są odblokowywane, gdy tylko płatność przejdzie.
+3532	Płatność została przerwana. Nic nie zostało pobrane.
+3533	Okres rozliczeniowy
+3534	Za darmo
+3535	Do śledzenia wyników i na początek.
+3536	Załóż darmowe konto
+3537	Oszczędzasz
+3538	· to {0} miesięcznie
+3539	· to
+3540	dni darmowego okresu próbnego
+3541	Masz Pro – zobacz swoją subskrypcję
+3542	Otwieranie płatności…
+3543	Kup Pro
+3544	Bezpieczna płatność przez Stripe. Anuluj w dowolnym momencie – subskrypcja trwa do końca okresu.
+3545	Widoczne tylko dla administratorów.
+3546	Ceny Pro
+3547	Darmowy okres próbny (dni, 0 = brak)
+3548	CENNIK
+3549	mies.

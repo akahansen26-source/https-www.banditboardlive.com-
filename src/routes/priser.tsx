@@ -1,0 +1,165 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
+import { Check } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
+import { BillingNotice } from "@/components/billing-notice";
+import { useCurrentUserState } from "@/lib/auth/use-current-user";
+import { getBillingPublic, getMySubscription, startCheckout } from "@/lib/billing";
+import {
+  PERIODS,
+  PERIOD_EVERY,
+  PERIOD_LABEL,
+  PLAN_FEATURES,
+  kr,
+  perMonth,
+  type BillingPublic,
+  type MySubscription,
+  type Period,
+} from "@/lib/billing-shared";
+
+export const Route = createFileRoute("/priser")({
+  validateSearch: (search: Record<string, unknown>) => ({
+    betaling: search.betaling === "annulleret" ? "annulleret" : "",
+  }),
+  component: PricesPage,
+});
+
+function PricesPage() {
+  const { betaling } = Route.useSearch();
+  const { user, isPending } = useCurrentUserState();
+  const [info, setInfo] = useState<BillingPublic | null>(null);
+  const [mine, setMine] = useState<MySubscription | null>(null);
+  const [period, setPeriod] = useState<Period>("year");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    if (isPending) return;
+    getBillingPublic().then(setInfo).catch(() => setInfo(null));
+    if (user) getMySubscription().then(setMine).catch(() => setMine(null));
+  }, [user, isPending]);
+
+  if (!info) {
+    return (
+      <SiteShell>
+        <div className="mx-auto max-w-6xl px-4 py-16"><div className="h-12 w-64 animate-pulse rounded-xl bg-surface-2" /></div>
+      </SiteShell>
+    );
+  }
+  if (!info.visible) {
+    return (
+      <SiteShell>
+        <div className="mx-auto max-w-3xl px-4 py-20 text-center">
+          <h1 className="font-display text-5xl">Siden findes ikke</h1>
+          <Link to="/" className="mt-6 inline-flex min-h-11 items-center text-primary">Til forsiden</Link>
+        </div>
+      </SiteShell>
+    );
+  }
+
+  const available = PERIODS.filter((p) => info.prices.some((x) => x.period === p));
+  const chosen = available.includes(period) ? period : available[0];
+  const price = info.prices.find((p) => p.period === chosen);
+  const pm = chosen ? perMonth(info.prices, "pro", chosen) : null;
+  const vatNote = info.vat ? "ekskl. moms" : "inkl. moms";
+
+  async function buy() {
+    if (!chosen) return;
+    setBusy(true);
+    setError("");
+    try {
+      const res = await startCheckout({ data: { period: chosen } });
+      window.location.assign(res.url);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Betalingen kunne ikke startes.");
+      setBusy(false);
+    }
+  }
+
+  return (
+    <SiteShell>
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <BillingNotice info={info} />
+        <p className="font-display text-lg tracking-widest text-primary">PRISER</p>
+        <h1 className="mt-1 font-display text-5xl sm:text-6xl">Vælg abonnement</h1>
+        <p className="mt-3 max-w-2xl text-muted">
+          Ét abonnement pr. pub eller klub. Betal månedligt, kvartalsvis, halvårligt eller årligt – jo længere periode, jo billigere pr. måned. Rettighederne låses op, så snart betalingen er gået igennem.
+        </p>
+        {betaling === "annulleret" ? (
+          <p className="mt-4 rounded-xl border border-line bg-surface px-4 py-3 text-sm">Betalingen blev afbrudt. Der er ikke trukket noget.</p>
+        ) : null}
+
+        <div role="radiogroup" aria-label="Betalingsperiode" className="mt-8 inline-flex flex-wrap gap-1 rounded-xl border border-line bg-surface p-1">
+          {available.map((p) => {
+            const save = perMonth(info.prices, "pro", p)?.save ?? 0;
+            return (
+              <button
+                key={p}
+                type="button"
+                role="radio"
+                aria-checked={chosen === p}
+                onClick={() => setPeriod(p)}
+                className={`min-h-11 rounded-lg px-4 text-sm font-semibold ${chosen === p ? "bg-primary text-primary-fg" : "text-muted hover:text-fg"}`}
+              >
+                {PERIOD_LABEL[p]}
+                {save > 0 ? <span className={`ml-1 text-xs ${chosen === p ? "" : "text-primary"}`}>−{save} %</span> : null}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
+          <section className="rounded-card border border-line bg-surface p-6">
+            <h2 className="font-display text-4xl">Basis</h2>
+            <p className="mt-2 font-display text-5xl">Gratis</p>
+            <p className="mt-1 text-sm text-muted">Til at følge med og komme i gang.</p>
+            <ul className="mt-5 grid gap-2 text-sm">
+              {PLAN_FEATURES.basis.map((f) => (
+                <li key={f} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />{f}</li>
+              ))}
+            </ul>
+            {!user ? (
+              <Link to="/opret" className="mt-6 inline-flex min-h-12 items-center rounded-xl border border-line px-4 font-semibold">Opret gratis bruger</Link>
+            ) : null}
+          </section>
+
+          <section className="rounded-card border-2 border-primary bg-surface p-6">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-display text-4xl">Pro</h2>
+              {pm && pm.save > 0 ? <span className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-fg">Spar {pm.save} %</span> : null}
+            </div>
+            {price && chosen ? (
+              <>
+                <p className="mt-2 font-display text-5xl">{kr(price.amountOre)}</p>
+                <p className="mt-1 text-sm text-muted">
+                  {PERIOD_EVERY[chosen]} · {vatNote}
+                  {chosen !== "month" && pm ? ` · svarer til ${kr(Math.round(pm.monthly))} pr. måned` : ""}
+                </p>
+              </>
+            ) : null}
+            {info.trialDays > 0 ? <p className="mt-2 text-sm text-primary">{info.trialDays} dages gratis prøveperiode</p> : null}
+            <ul className="mt-5 grid gap-2 text-sm">
+              {PLAN_FEATURES.pro.map((f) => (
+                <li key={f} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />{f}</li>
+              ))}
+            </ul>
+            {error ? <p role="alert" className="mt-4 text-sm text-red-400">{error}</p> : null}
+            {!user ? (
+              <div className="mt-6 flex flex-wrap gap-2">
+                <Link to="/opret" className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Opret bruger</Link>
+                <Link to="/login" search={{ next: "/priser" }} className="inline-flex min-h-12 items-center rounded-xl border border-line px-4 font-semibold">Log ind</Link>
+              </div>
+            ) : mine?.hasAccess ? (
+              <Link to="/abonnement" search={{ betaling: "", session_id: "", demo: "" }} className="mt-6 inline-flex min-h-12 items-center rounded-xl border border-primary px-5 font-semibold">Du har Pro – se dit abonnement</Link>
+            ) : (
+              <button type="button" disabled={busy || !chosen} onClick={buy} className="mt-6 min-h-12 rounded-xl bg-primary px-5 font-display text-2xl text-primary-fg disabled:opacity-60">
+                {busy ? "Åbner betaling…" : "Køb Pro"}
+              </button>
+            )}
+            <p className="mt-3 text-xs text-muted">Sikker betaling via Stripe. Opsig når som helst – abonnementet løber til periodens udløb.</p>
+          </section>
+        </div>
+      </div>
+    </SiteShell>
+  );
+}
