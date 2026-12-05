@@ -12,7 +12,6 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AbonnementRouteImport } from './routes/abonnement'
 import { Route as AdminRouteImport } from './routes/admin'
-import { Route as AdministrationRouteImport } from './routes/administration'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as BetalingRouteImport } from './routes/betaling'
 import { Route as IndholdRouteImport } from './routes/indhold'
@@ -26,6 +25,9 @@ import { Route as ResultaterRouteImport } from './routes/resultater'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as SupportCenterRouteImport } from './routes/support-center'
 import { Route as TurneringRouteImport } from './routes/turnering'
+import { Route as AdministrationIndexRouteImport } from './routes/administration.index'
+import { Route as AdministrationBundRouteImport } from './routes/administration.bund'
+import { Route as AdministrationLogRouteImport } from './routes/administration.log'
 import { Route as ApiSportsRouteImport } from './routes/api/sports'
 import { Route as KampIdRouteImport } from './routes/kamp.$id'
 import { Route as KampNyRouteImport } from './routes/kamp.ny'
@@ -54,11 +56,6 @@ const AbonnementRoute = AbonnementRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdministrationRoute = AdministrationRouteImport.update({
-  id: '/administration',
-  path: '/administration',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppRoute = AppRouteImport.update({
@@ -124,6 +121,21 @@ const SupportCenterRoute = SupportCenterRouteImport.update({
 const TurneringRoute = TurneringRouteImport.update({
   id: '/turnering',
   path: '/turnering',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdministrationIndexRoute = AdministrationIndexRouteImport.update({
+  id: '/administration/',
+  path: '/administration/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdministrationBundRoute = AdministrationBundRouteImport.update({
+  id: '/administration/bund',
+  path: '/administration/bund',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdministrationLogRoute = AdministrationLogRouteImport.update({
+  id: '/administration/log',
+  path: '/administration/log',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiSportsRoute = ApiSportsRouteImport.update({
@@ -201,7 +213,6 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
-  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -215,6 +226,8 @@ export interface FileRoutesByFullPath {
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
+  '/administration/bund': typeof AdministrationBundRoute
+  '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
@@ -222,6 +235,7 @@ export interface FileRoutesByFullPath {
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
+  '/administration/': typeof AdministrationIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -234,7 +248,6 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
-  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -248,6 +261,8 @@ export interface FileRoutesByTo {
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
+  '/administration/bund': typeof AdministrationBundRoute
+  '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
@@ -255,6 +270,7 @@ export interface FileRoutesByTo {
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
+  '/administration': typeof AdministrationIndexRoute
   '/sport': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -268,7 +284,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/abonnement': typeof AbonnementRoute
   '/admin': typeof AdminRoute
-  '/administration': typeof AdministrationRoute
   '/app': typeof AppRoute
   '/betaling': typeof BetalingRoute
   '/indhold': typeof IndholdRoute
@@ -282,6 +297,8 @@ export interface FileRoutesById {
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
+  '/administration/bund': typeof AdministrationBundRoute
+  '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
@@ -289,6 +306,7 @@ export interface FileRoutesById {
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
+  '/administration/': typeof AdministrationIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -303,7 +321,6 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
-    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -317,6 +334,8 @@ export interface FileRouteTypes {
     | '/support'
     | '/support-center'
     | '/turnering'
+    | '/administration/bund'
+    | '/administration/log'
     | '/api/sports'
     | '/kamp/$id'
     | '/kamp/ny'
@@ -324,6 +343,7 @@ export interface FileRouteTypes {
     | '/sport/$sportId'
     | '/tavle/$id'
     | '/turneringer/$id'
+    | '/administration/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -336,7 +356,6 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
-    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -350,6 +369,8 @@ export interface FileRouteTypes {
     | '/support'
     | '/support-center'
     | '/turnering'
+    | '/administration/bund'
+    | '/administration/log'
     | '/api/sports'
     | '/kamp/$id'
     | '/kamp/ny'
@@ -357,6 +378,7 @@ export interface FileRouteTypes {
     | '/sport/$sportId'
     | '/tavle/$id'
     | '/turneringer/$id'
+    | '/administration'
     | '/sport'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -369,7 +391,6 @@ export interface FileRouteTypes {
     | '/'
     | '/abonnement'
     | '/admin'
-    | '/administration'
     | '/app'
     | '/betaling'
     | '/indhold'
@@ -383,6 +404,8 @@ export interface FileRouteTypes {
     | '/support'
     | '/support-center'
     | '/turnering'
+    | '/administration/bund'
+    | '/administration/log'
     | '/api/sports'
     | '/kamp/$id'
     | '/kamp/ny'
@@ -390,6 +413,7 @@ export interface FileRouteTypes {
     | '/sport/$sportId'
     | '/tavle/$id'
     | '/turneringer/$id'
+    | '/administration/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -403,7 +427,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AbonnementRoute: typeof AbonnementRoute
   AdminRoute: typeof AdminRoute
-  AdministrationRoute: typeof AdministrationRoute
   AppRoute: typeof AppRoute
   BetalingRoute: typeof BetalingRoute
   IndholdRoute: typeof IndholdRoute
@@ -417,6 +440,8 @@ export interface RootRouteChildren {
   SupportRoute: typeof SupportRoute
   SupportCenterRoute: typeof SupportCenterRoute
   TurneringRoute: typeof TurneringRoute
+  AdministrationBundRoute: typeof AdministrationBundRoute
+  AdministrationLogRoute: typeof AdministrationLogRoute
   ApiSportsRoute: typeof ApiSportsRoute
   KampIdRoute: typeof KampIdRoute
   KampNyRoute: typeof KampNyRoute
@@ -424,6 +449,7 @@ export interface RootRouteChildren {
   SportSportIdRoute: typeof SportSportIdRoute
   TavleIdRoute: typeof TavleIdRoute
   TurneringerIdRoute: typeof TurneringerIdRoute
+  AdministrationIndexRoute: typeof AdministrationIndexRoute
   SportIndexRoute: typeof SportIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiBillingSyncRoute: typeof ApiBillingSyncRoute
@@ -454,13 +480,6 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/administration': {
-      id: '/administration'
-      path: '/administration'
-      fullPath: '/administration'
-      preLoaderRoute: typeof AdministrationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app': {
@@ -552,6 +571,27 @@ declare module '@tanstack/react-router' {
       path: '/turnering'
       fullPath: '/turnering'
       preLoaderRoute: typeof TurneringRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/administration/': {
+      id: '/administration/'
+      path: '/administration'
+      fullPath: '/administration/'
+      preLoaderRoute: typeof AdministrationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/administration/bund': {
+      id: '/administration/bund'
+      path: '/administration/bund'
+      fullPath: '/administration/bund'
+      preLoaderRoute: typeof AdministrationBundRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/administration/log': {
+      id: '/administration/log'
+      path: '/administration/log'
+      fullPath: '/administration/log'
+      preLoaderRoute: typeof AdministrationLogRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/sports': {
@@ -659,7 +699,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AbonnementRoute: AbonnementRoute,
   AdminRoute: AdminRoute,
-  AdministrationRoute: AdministrationRoute,
   AppRoute: AppRoute,
   BetalingRoute: BetalingRoute,
   IndholdRoute: IndholdRoute,
@@ -673,6 +712,8 @@ const rootRouteChildren: RootRouteChildren = {
   SupportRoute: SupportRoute,
   SupportCenterRoute: SupportCenterRoute,
   TurneringRoute: TurneringRoute,
+  AdministrationBundRoute: AdministrationBundRoute,
+  AdministrationLogRoute: AdministrationLogRoute,
   ApiSportsRoute: ApiSportsRoute,
   KampIdRoute: KampIdRoute,
   KampNyRoute: KampNyRoute,
@@ -680,6 +721,7 @@ const rootRouteChildren: RootRouteChildren = {
   SportSportIdRoute: SportSportIdRoute,
   TavleIdRoute: TavleIdRoute,
   TurneringerIdRoute: TurneringerIdRoute,
+  AdministrationIndexRoute: AdministrationIndexRoute,
   SportIndexRoute: SportIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiBillingSyncRoute: ApiBillingSyncRoute,

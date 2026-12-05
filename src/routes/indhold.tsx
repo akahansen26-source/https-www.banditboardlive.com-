@@ -556,7 +556,7 @@ function BlockFields({ block, media, onChange, fixedKey }: { block: Block; media
           <L label="Knap 2 – link"><input className={input} value={block.href2} maxLength={500} onChange={(e) => onChange({ ...block, href2: e.target.value })} /></L>
           <L label="Knap 3 – tekst (valgfri)"><input className={input} value={block.label3} maxLength={40} onChange={(e) => onChange({ ...block, label3: e.target.value })} /></L>
           <L label="Knap 3 – link"><input className={input} value={block.href3} maxLength={500} onChange={(e) => onChange({ ...block, href3: e.target.value })} /></L>
-          <label className="flex items-center gap-2 text-sm sm:col-span-2"><input type="checkbox" checked={block.phoneButton} onChange={(e) => onChange({ ...block, phoneButton: e.target.checked })} />Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes i admin)</label>
+          <label className="flex items-center gap-2 text-sm sm:col-span-2"><input type="checkbox" checked={block.phoneButton} onChange={(e) => onChange({ ...block, phoneButton: e.target.checked })} />Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes under Administration → Bund og sociale medier)</label>
         </div>
       );
     case "stats":

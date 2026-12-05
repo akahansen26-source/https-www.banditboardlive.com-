@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useState, type ReactNode } from "react";
-import { CreditCard, FileText, LifeBuoy, Lock, LogOut, RefreshCw, ShieldCheck, Smartphone, Users } from "lucide-react";
+import { CreditCard, FileText, LifeBuoy, ListChecks, Lock, LogOut, RefreshCw, Share2, ShieldCheck, Smartphone, Users } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { RecoveryCodes, SetupFlow } from "@/components/admin-lock";
 import { RedirectToSignIn } from "@/lib/auth/gates";
@@ -10,7 +10,7 @@ import { hasPermission, ROLE_LABEL, normalizeRole, type UserRole } from "@/lib/r
 import { getAdminOverview, getAdminSecurity, listAdminTwoFactor, lockAdmin, newRecoveryCodes, resetAdminTwoFactor } from "@/lib/admin-security";
 import type { AdminSecurity } from "@/lib/admin-security-shared";
 
-export const Route = createFileRoute("/administration")({
+export const Route = createFileRoute("/administration/")({
   head: () => ({ meta: [{ title: "Administration · BanditBoard Live" }, { name: "robots", content: "noindex" }] }),
   component: AdministrationPage,
 });
@@ -53,6 +53,8 @@ function Overview({ role, lock }: { role: UserRole; lock: string }) {
       stat: stats?.pages != null ? `${stats.pages} udgivne sider` : null },
     { to: "/support-center", title: "Support", text: "Besvar henvendelser fra pubber, klubber og spillere.", icon: <LifeBuoy className="size-6" />, show: can("MANAGE_SUPPORT"),
       stat: stats?.openSupport != null ? (stats.openSupport ? `${stats.openSupport} åbne sager` : "Ingen åbne sager") : null },
+    { to: "/administration/bund", title: "Bund og sociale medier", text: "Facebook-grupper, Discord, Twitch, TikTok, telefon, mail og firmaoplysninger.", icon: <Share2 className="size-6" />, show: can("MANAGE_SETTINGS") || can("MANAGE_SOCIAL") },
+    { to: "/administration/log", title: "Log", text: "Alt, hvad der er sket – søg, filtrér og hent som regneark.", icon: <ListChecks className="size-6" />, show: can("MANAGE_USERS") || can("MANAGE_ROLES") },
   ];
   return (
     <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10">

@@ -285,12 +285,14 @@ function AdminNav({ pathname, role }: { pathname: string; role: UserRole | null 
     { to: "/betaling", label: "Betaling", show: Boolean(role && hasPermission(role, "MANAGE_SETTINGS")) },
     { to: "/indhold", label: "Hjemmeside", show: Boolean(role && hasPermission(role, "MANAGE_CONTENT")) },
     { to: "/support-center", label: "Support", show: Boolean(role && hasPermission(role, "MANAGE_SUPPORT")) },
+    { to: "/administration/bund", label: "Bund og sociale medier", show: Boolean(role && (hasPermission(role, "MANAGE_SETTINGS") || hasPermission(role, "MANAGE_SOCIAL"))) },
+    { to: "/administration/log", label: "Log", show: Boolean(role && (hasPermission(role, "MANAGE_USERS") || hasPermission(role, "MANAGE_ROLES"))) },
   ].filter((t) => t.show);
   return (
     <nav aria-label="Administration" className="border-b border-line bg-surface/60">
       <div className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 py-2">
         {tabs.map((t) => {
-          const active = pathname === t.to;
+          const active = pathname === t.to || (t.to === "/administration" && pathname === "/administration/");
           return (
             <Link key={t.to} to={t.to} aria-current={active ? "page" : undefined} className={`inline-flex min-h-11 shrink-0 items-center rounded-xl px-3 text-sm font-semibold ${active ? "bg-primary text-primary-fg" : "text-muted hover:text-fg"}`}>
               {t.label}
