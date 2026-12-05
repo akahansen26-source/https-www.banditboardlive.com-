@@ -19,6 +19,10 @@ export type PublicProfile = {
   accountStatus: AccountStatus;
   publicLive: boolean;
   createdAt: string;
+  /** Rollen uden abonnement (det, en administrator har valgt). */
+  baseRole?: UserRole;
+  /** Aktivt betalt abonnement, fx "pro". */
+  plan?: string;
 };
 
 export type PublicSettings = {

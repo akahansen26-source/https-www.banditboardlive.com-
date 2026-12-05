@@ -139,6 +139,12 @@ function AdminPage() {
               ? "Søg en bruger frem og vælg rollen. Gæster kan ikke åbne scoreboardet."
               : "Du kan det, din rolle giver adgang til."}
           </p>
+          {hasPermission(me.role, "MANAGE_SETTINGS") ? (
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Link to="/betaling" className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Betaling og abonnementer</Link>
+              <Link to="/priser" search={{ betaling: "" }} className="inline-flex min-h-12 items-center rounded-xl border border-line px-4 font-semibold">Se prissiden</Link>
+            </div>
+          ) : null}
           {canAssignRoles(me.role) ? (
             <ul className="mt-4 grid gap-2 text-sm text-muted sm:grid-cols-2">
               {ASSIGNABLE_ROLES.map((role) => (
@@ -246,7 +252,8 @@ function AdminPage() {
                 </div>
                 <div className="text-right">
                   <p className="text-xs tracking-wide text-muted">
-                    {ROLE_LABEL[venue.role]}
+                    {ROLE_LABEL[venue.baseRole ?? venue.role]}
+                    {venue.plan ? " · PRO (betalt)" : ""}
                     {venue.accountStatus !== "approved" ? ` · ${ACCOUNT_STATUS_LABEL[venue.accountStatus]}` : ""}
                     {venue.role !== "admin" && venue.role !== "administrator_manager" && !venue.active ? " · LUKKET" : ""}
                   </p>
@@ -259,7 +266,7 @@ function AdminPage() {
                     <span>Rolle</span>
                     <select
                       className={inputClass}
-                      value={venue.role}
+                      value={venue.baseRole ?? venue.role}
                       onChange={(event) => {
                         const role = event.target.value as (typeof ASSIGNABLE_ROLES)[number];
                         const label = venue.venueName || venue.email;
