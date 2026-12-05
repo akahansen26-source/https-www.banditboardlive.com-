@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { EVENT_LABEL } from "@/lib/billing-labels";
 import { SiteShell } from "@/components/site-shell";
 import { inputClass } from "@/components/auth-card";
 import { RedirectToSignIn } from "@/lib/auth/gates";
@@ -27,23 +28,7 @@ function when(value: string) {
   return Number.isNaN(d.getTime()) ? value : d.toLocaleString("da-DK", { dateStyle: "short", timeStyle: "short" });
 }
 
-const EVENT_LABEL: Record<string, string> = {
-  checkout_started: "Betaling startet",
-  checkout_done: "Kom tilbage fra betaling",
-  demo_activated: "Testbetaling gennemført",
-  demo_canceled: "Testabonnement opsagt",
-  manual_granted: "Pro givet manuelt",
-  trial_granted: "Gjort til Testpilot",
-  coupon_used: "Rabatkode brugt",
-  manual_removed: "Pro fjernet",
-  prepaid_paid: "Periode betalt",
-  subscription_canceled: "Abonnement opsagt",
-  ORDER_COMPLETED: "Betaling gennemført",
-  ORDER_AUTHORISED: "Betaling godkendt",
-  ORDER_CANCELLED: "Betaling annulleret",
-  ORDER_PAYMENT_DECLINED: "Betaling afvist",
-  ORDER_PAYMENT_FAILED: "Betaling mislykkedes",
-};
+
 
 const SOURCE_LABEL: Record<string, string> = {
   revolut: "Kort – automatisk",

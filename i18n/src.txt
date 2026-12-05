@@ -3957,3 +3957,19 @@ denne enhed
 reservekoder tilbage.
 Sikkerhedslog
 6-cifret kode
+Det, der står nederst på alle sider: jeres kanaler (Facebook-grupper, Discord, Twitch, TikTok, Kick …), telefon, mail og firmaoplysninger.
+Din rolle kan ikke ændre bunden af siden.
+Facebook-grupper, Discord, Twitch, TikTok, telefon, mail og firmaoplysninger.
+Alt, hvad der er sket – søg, filtrér og hent som regneark.
+Alt
+Brugere og roller
+Kampe og turneringer
+Alt, hvad der er sket: logins til administrationen, ændringer af brugere og roller, betalinger, hjemmesiden og kampe.
+Kun administratorer kan se loggen.
+Søg i loggen
+Søg navn, handling, IP …
+Hent som regneark
+Ingen hændelser
+matcher søgningen
+Vis ældre
+Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes under Administration → Bund og sociale medier)

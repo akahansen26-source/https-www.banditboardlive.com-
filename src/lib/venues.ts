@@ -195,6 +195,25 @@ export const listAuditLog = createServerFn({ method: "GET" })
     return listAudit(100);
   });
 
+export const listActivityLog = createServerFn({ method: "GET" })
+  .middleware([authMiddleware])
+  .validator((input: { category?: string; query?: string; before?: string; limit?: number }) => ({
+    category: (["sikkerhed", "brugere", "hjemmeside", "kampe", "betaling"].includes(String(input?.category)) ? input.category : "") as import("./audit.server").ActivityCategory,
+    query: String(input?.query ?? "").slice(0, 80),
+    before: String(input?.before ?? "").slice(0, 40),
+    limit: Number(input?.limit) || 100,
+  }))
+  .handler(async ({ context, data }) => {
+    const { ensureProfile } = await import("./board-store.server");
+    const { hasPermission } = await import("./roles");
+    const { listActivity } = await import("./audit.server");
+    const profile = await ensureProfile(context.userId);
+    if (!hasPermission(profile.role, "MANAGE_USERS") && !hasPermission(profile.role, "MANAGE_ROLES")) {
+      throw new Error("Kun en administrator kan se loggen.");
+    }
+    return listActivity({ ...data, withBilling: hasPermission(profile.role, "MANAGE_SETTINGS") });
+  });
+
 export const deleteMyAccount = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
   .validator((input: { password: string }) => {
