@@ -1,0 +1,174 @@
+3375	Die Zahlung ist ausgeschaltet, andere können die Seite also weder sehen noch öffnen.
+3376	Stripe ist noch nicht eingerichtet. Du kannst den Ablauf mit einer Testzahlung ohne Karte durchklicken.
+3377	Testmodus: Bezahle mit der Kartennummer 4242 4242 4242 4242, einem Datum in der Zukunft und einem beliebigen Code. Es wird kein Geld abgebucht.
+3378	Preise
+3379	Abonnement
+3380	Zahlung
+3382	Monatlich
+3383	Vierteljährlich
+3384	Halbjährlich
+3385	Jährlich
+3386	pro Monat
+3387	pro Quartal
+3388	pro Halbjahr
+3389	pro Jahr
+3390	Basis
+3391	Öffentliche Live-Seite und Ergebnisse
+3392	Konto für die Kneipe oder den Verein
+3393	Das Scoreboard selbst bedienen – Punkte, Spieler, Timer und Fernbedienung
+3394	Turniere und Veranstaltungen erstellen
+3395	Rangliste, Verlauf und Export
+3396	TV, Großbildschirm und OBS-Overlay
+3397	Sponsorentafel mit eigenen Logos
+3398	Import von Spielern und Teams
+3399	Testphase
+3400	Zahlung fehlt
+3401	Gekündigt
+3402	Unbezahlt
+3403	Nicht abgeschlossen
+3404	Abgelaufen
+3405	Pausiert
+3406	Stripe ist noch nicht eingerichtet.
+3407	Die Zahlung konnte bei Stripe nicht gestartet werden: {0}
+3408	Die Zahlung konnte bei Stripe nicht gestartet werden:
+3409	Die Zahlung ist noch nicht freigeschaltet.
+3410	Dieses Konto kann kein Abonnement kaufen. Kontaktiere uns.
+3411	Diesen Zahlungszeitraum gibt es nicht.
+3412	Du hast bereits ein aktives Abonnement. Wenn du den Zeitraum wechseln möchtest, schreib uns.
+3413	Die Zahlung ist noch nicht eingerichtet.
+3414	Die Zahlung ist ausgeschaltet. Mit echten Stripe-Schlüsseln kann nur bezahlt werden, wenn die Zahlung eingeschaltet ist.
+3415	MwSt.
+3416	Dänische MwSt. 25 %
+3417	Die Zahlung gehört zu einem anderen Konto.
+3418	Testzahlung ohne Stripe ist nur für Administratoren, bevor Stripe eingerichtet ist.
+3419	Du hast kein Abonnement.
+3420	Das Abonnement wird von einem Administrator verwaltet.
+3421	Nur Administratoren können Zahlungen sehen.
+3422	Zahlung eingeschaltet
+3423	Zahlung ausgeschaltet
+3424	Zahlungseinstellungen gespeichert
+3425	(ausgeblendet)
+3426	Das Konto zahlt bereits über Stripe.
+3427	{0} Mon. von {1}
+3428	Mon. von
+3429	Wähle einen Zahlungszeitraum.
+3430	Die Preise müssen zwischen 3 und 100.000 kr. liegen.
+3431	Die Testzahlung ist fehlgeschlagen.
+3432	Das hat nicht geklappt.
+3433	ABONNEMENT
+3434	Dein Abonnement
+3435	Testzahlung ohne Stripe
+3436	Hier würde der Kunde zur Zahlungsseite von Stripe weitergeleitet. Stripe ist noch nicht eingerichtet, daher kannst du eine Testzahlung ohne Karte abschließen. Es wird kein Geld abgebucht.
+3437	· Pro ·
+3438	Wird abgeschlossen…
+3439	Testzahlung abschließen
+3440	Danke! Die Zahlung ist durchgegangen
+3441	Pro ist sofort freigeschaltet: Scoreboard, Turniere und Veranstaltungen stehen unter deinem Konto bereit.
+3442	Zu deinem Konto
+3443	Die Zahlung wird noch bearbeitet. Lade die Seite gleich neu – die Rechte werden freigeschaltet, sobald Stripe die Zahlung bestätigt hat.
+3444	Gültig bis
+3445	Verlängert sich am
+3446	Vergeben von BanditBoard Live
+3447	Stripe-Testmodus
+3448	Du hast kein bezahltes Abonnement. Mit Pro kannst du das Scoreboard selbst bedienen und Turniere und Veranstaltungen erstellen.
+3449	Die letzte Zahlung ist nicht durchgegangen. Aktualisiere deine Karte unter Zahlung verwalten, damit du den Zugang nicht verlierst.
+3450	Testabonnement kündigen
+3451	Zahlung verwalten
+3452	Preise ansehen
+3453	Unter Zahlung verwalten kannst du die Karte wechseln, Quittungen herunterladen und kündigen.
+3454	· PRO (bezahlt)
+3455	{0} ist freigegeben.
+3456	{0} ist abgelehnt.
+3457	Zahlung gestartet
+3458	Von der Zahlung zurückgekehrt
+3459	Testzahlung abgeschlossen
+3460	Testabonnement gekündigt
+3461	Pro manuell vergeben
+3462	Pro entfernt
+3463	Zahlung abgeschlossen
+3464	Abonnement erstellt
+3465	Abonnement geändert
+3466	Abonnement beendet
+3467	Rechnung bezahlt
+3468	Zahlung fehlgeschlagen
+3469	Test ohne Stripe
+3470	Manuell vergeben
+3471	Bestätige, dass die Zahlung für alle geöffnet werden darf.
+3472	Gespeichert.
+3473	{0} hat Pro für {1} Monate erhalten.
+3474	hat Pro erhalten für
+3475	Monate.
+3476	Pro wurde von {0} entfernt.
+3477	Pro wurde entfernt von
+3478	Zahlung und Abonnements
+3479	Preisseite ansehen
+3480	Mein Abonnement
+3481	Stripe ist nicht verbunden
+3482	Stripe: Testschlüssel
+3483	Stripe: echte Schlüssel
+3484	Bis dahin können Administratoren eine Testzahlung ohne Karte nutzen.
+3485	Es wird kein echtes Geld abgebucht.
+3486	Die Kunden zahlen mit echtem Geld, wenn die Zahlung eingeschaltet ist.
+3487	Webhook ist eingerichtet
+3488	Webhook fehlt
+3489	Adresse für Stripe: {0}
+3490	Adresse für Stripe:
+3491	Die Zahlung ist für alle geöffnet
+3492	Die Zahlung ist ausgeblendet
+3493	Die Preisseite wird im Menü angezeigt.
+3494	Nur Administratoren können die Preisseite sehen und kaufen.
+3495	Zahlung für alle öffnen (Preise im Menü zeigen)
+3496	Ich bestätige, dass die Zahlung für alle Besucher geöffnet werden darf.
+3497	Stripe ist im Testmodus – niemand kann mit echtem Geld bezahlen.
+3498	Stripe ist nicht verbunden, daher können normale Nutzer noch nicht kaufen.
+3499	25 % MwSt. auf die Preise aufschlagen
+3500	In Kronen
+3501	zzgl. MwSt.
+3502	inkl. MwSt.
+3503	. Neue Preise gelten für neue Käufe – bestehende Abonnements behalten ihren Preis.
+3504	Preis {0}
+3505	Preis
+3506	Kann gekauft werden
+3507	Pro kostenlos vergeben
+3508	Z. B. an einen Partner oder einen Verein, der per Rechnung zahlt. Die Rechte werden sofort freigeschaltet.
+3509	Name oder E-Mail suchen
+3510	Anzahl Monate
+3511	Pro vergeben
+3512	Abonnenten (
+3513	aktiv)
+3514	Noch keine Abonnements.
+3515	Zeitraum
+3516	Ablauf/Verlängerung
+3517	· gekündigt
+3518	· kein Zugang
+3519	(Test)
+3520	Pro entfernen
+3521	Letzte Ereignisse
+3522	. Ein Administrator muss das Konto freigeben, bevor das Scoreboard geöffnet werden kann. Du kannst weiterhin die öffentliche Live-Seite sehen.
+3523	Oder
+3524	kaufe Pro
+3525	– dann wird das Scoreboard sofort freigeschaltet.
+3526	Abonnement:
+3527	Zahlung, Quittungen und Verlängerung ansehen.
+3528	Schalte Scoreboard, Turniere und Veranstaltungen mit Pro frei.
+3529	Die Zahlung konnte nicht gestartet werden.
+3530	Abonnement wählen
+3531	Ein Abonnement pro Kneipe oder Verein. Zahle monatlich, vierteljährlich, halbjährlich oder jährlich – je länger der Zeitraum, desto günstiger pro Monat. Die Rechte werden freigeschaltet, sobald die Zahlung durchgegangen ist.
+3532	Die Zahlung wurde abgebrochen. Es wurde nichts abgebucht.
+3533	Zahlungszeitraum
+3534	Kostenlos
+3535	Zum Mitverfolgen und für den Einstieg.
+3536	Kostenloses Konto erstellen
+3537	Spare
+3538	· entspricht {0} pro Monat
+3539	· entspricht
+3540	Tage kostenlose Testphase
+3541	Du hast Pro – sieh dein Abonnement an
+3542	Zahlung wird geöffnet…
+3543	Pro kaufen
+3544	Sichere Zahlung über Stripe. Jederzeit kündbar – das Abonnement läuft bis zum Ende des Zeitraums.
+3545	Nur für Administratoren sichtbar.
+3546	Preise für Pro
+3547	Kostenlose Testphase (Tage, 0 = keine)
+3548	PREISE
+3549	Mon.

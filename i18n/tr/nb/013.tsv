@@ -1,0 +1,174 @@
+3375	Betaling er slått av, så andre kan ikke se eller åpne siden.
+3376	Stripe er ikke satt opp ennå. Du kan klikke deg gjennom flyten med en testbetaling uten kort.
+3377	Testmodus: betal med kortnummer 4242 4242 4242 4242, en dato i fremtiden og en vilkårlig kode. Ingen penger blir trukket.
+3378	Priser
+3379	Abonnement
+3380	Betaling
+3382	Månedlig
+3383	Kvartalsvis
+3384	Halvårlig
+3385	Årlig
+3386	per måned
+3387	per kvartal
+3388	per halvår
+3389	per år
+3390	Basis
+3391	Offentlig live-side og resultater
+3392	Konto for puben eller klubben
+3393	Kjør scoreboardet selv – poeng, spillere, tidtaker og fjernkontroll
+3394	Opprett turneringer og arrangementer
+3395	Rangering, historikk og eksport
+3396	TV, storskjerm og OBS-overlegg
+3397	Sponsortavle med egne logoer
+3398	Import av spillere og lag
+3399	Prøveperiode
+3400	Betaling mangler
+3401	Oppsagt
+3402	Ubetalt
+3403	Ikke fullført
+3404	Utløpt
+3405	Satt på pause
+3406	Stripe er ikke satt opp ennå.
+3407	Betalingen kunne ikke startes hos Stripe: {0}
+3408	Betalingen kunne ikke startes hos Stripe:
+3409	Betaling er ikke åpnet ennå.
+3410	Kontoen kan ikke kjøpe abonnement. Kontakt oss.
+3411	Den betalingsperioden finnes ikke.
+3412	Du har allerede et aktivt abonnement. Vil du bytte periode, så skriv til oss.
+3413	Betaling er ikke satt opp ennå.
+3414	Betaling er slått av. Med ekte Stripe-nøkler kan det bare betales når betaling er slått på.
+3415	MVA
+3416	Dansk moms 25 %
+3417	Betalingen tilhører en annen konto.
+3418	Testbetaling uten Stripe er bare for administratorer, før Stripe er satt opp.
+3419	Du har ikke noe abonnement.
+3420	Abonnementet styres av en administrator.
+3421	Bare administratorer kan se betalinger.
+3422	Slo betaling på
+3423	Slo betaling av
+3424	Lagret betalingsinnstillinger
+3425	(skjult)
+3426	Kontoen betaler allerede via Stripe.
+3427	{0} mnd. av {1}
+3428	mnd. av
+3429	Velg en betalingsperiode.
+3430	Prisene må være mellom 3 og 100 000 kr.
+3431	Testbetalingen mislyktes.
+3432	Det gikk ikke.
+3433	ABONNEMENT
+3434	Ditt abonnement
+3435	Testbetaling uten Stripe
+3436	Her ville kunden blitt sendt videre til Stripes betalingsside. Stripe er ikke satt opp ennå, så du kan fullføre en testbetaling uten kort. Ingen penger blir trukket.
+3437	· Pro ·
+3438	Fullfører…
+3439	Fullfør testbetaling
+3440	Takk! Betalingen er gjennomført
+3441	Pro er låst opp med en gang: scoreboardet, turneringer og arrangementer er klare under kontoen din.
+3442	Gå til kontoen din
+3443	Betalingen behandles fortsatt. Oppdater siden om litt – rettighetene låses opp så snart Stripe har bekreftet betalingen.
+3444	Gjelder til
+3445	Fornyes
+3446	Gitt av BanditBoard Live
+3447	Stripe testmodus
+3448	Du har ikke et betalt abonnement. Med Pro kan du selv kjøre scoreboardet og opprette turneringer og arrangementer.
+3449	Den siste betalingen gikk ikke gjennom. Oppdater kortet ditt under Administrer betaling, så du ikke mister tilgangen.
+3450	Si opp testabonnement
+3451	Administrer betaling
+3452	Se priser
+3453	Under Administrer betaling kan du bytte kort, hente kvitteringer og si opp.
+3454	· PRO (betalt)
+3455	{0} er godkjent.
+3456	{0} er avvist.
+3457	Betaling startet
+3458	Kom tilbake fra betaling
+3459	Testbetaling fullført
+3460	Testabonnement sagt opp
+3461	Pro gitt manuelt
+3462	Pro fjernet
+3463	Betaling fullført
+3464	Abonnement opprettet
+3465	Abonnement endret
+3466	Abonnement stoppet
+3467	Faktura betalt
+3468	Betaling mislyktes
+3469	Test uten Stripe
+3470	Gitt manuelt
+3471	Bekreft at betaling kan åpnes for alle.
+3472	Lagret.
+3473	{0} har fått Pro i {1} måneder.
+3474	har fått Pro i
+3475	måneder.
+3476	Pro er fjernet fra {0}.
+3477	Pro er fjernet fra
+3478	Betaling og abonnementer
+3479	Se prissiden
+3480	Mitt abonnement
+3481	Stripe er ikke tilkoblet
+3482	Stripe: testnøkler
+3483	Stripe: ekte nøkler
+3484	Inntil da kan administratorer bruke en testbetaling uten kort.
+3485	Ingen ekte penger blir trukket.
+3486	Kundene betaler med ekte penger når betaling er slått på.
+3487	Webhook er satt opp
+3488	Webhook mangler
+3489	Adresse til Stripe: {0}
+3490	Adresse til Stripe:
+3491	Betaling er åpen for alle
+3492	Betaling er skjult
+3493	Prissiden vises i menyen.
+3494	Bare administratorer kan se prissiden og kjøpe.
+3495	Åpne betaling for alle (vis priser i menyen)
+3496	Jeg bekrefter at betaling kan åpnes for alle besøkende.
+3497	Stripe står i testmodus – ingen kan betale med ekte penger.
+3498	Stripe er ikke tilkoblet, så vanlige brukere kan ikke kjøpe ennå.
+3499	Legg 25 % moms på prisene
+3500	I kroner
+3501	ekskl. moms
+3502	inkl. moms
+3503	. Nye priser gjelder for nye kjøp – eksisterende abonnementer beholder prisen sin.
+3504	Pris {0}
+3505	Pris
+3506	Kan kjøpes
+3507	Gi Pro gratis
+3508	F.eks. til en samarbeidspartner eller en klubb som betaler mot faktura. Rettighetene låses opp med en gang.
+3509	Søk navn eller e-post
+3510	Antall måneder
+3511	Gi Pro
+3512	Abonnenter (
+3513	aktive)
+3514	Ingen abonnementer ennå.
+3515	Periode
+3516	Utløp/fornyelse
+3517	· oppsagt
+3518	· ingen tilgang
+3519	(test)
+3520	Fjern Pro
+3521	Siste hendelser
+3522	. En administrator må godkjenne kontoen før scoreboardet kan åpnes. Du kan fortsatt se den offentlige live-siden.
+3523	Eller
+3524	kjøp Pro
+3525	– da låses scoreboardet opp med en gang.
+3526	Abonnement:
+3527	Se betaling, kvitteringer og fornyelse.
+3528	Lås opp scoreboardet, turneringer og arrangementer med Pro.
+3529	Betalingen kunne ikke startes.
+3530	Velg abonnement
+3531	Ett abonnement per pub eller klubb. Betal månedlig, kvartalsvis, halvårlig eller årlig – jo lengre periode, jo billigere per måned. Rettighetene låses opp så snart betalingen er gjennomført.
+3532	Betalingen ble avbrutt. Ingenting er trukket.
+3533	Betalingsperiode
+3534	Gratis
+3535	For å følge med og komme i gang.
+3536	Opprett gratis bruker
+3537	Spar
+3538	· tilsvarer {0} per måned
+3539	· tilsvarer
+3540	dagers gratis prøveperiode
+3541	Du har Pro – se abonnementet ditt
+3542	Åpner betaling…
+3543	Kjøp Pro
+3544	Sikker betaling via Stripe. Si opp når som helst – abonnementet løper til periodens slutt.
+3545	Bare synlig for administratorer.
+3546	Priser for Pro
+3547	Gratis prøveperiode (dager, 0 = ingen)
+3548	PRISER
+3549	mnd.

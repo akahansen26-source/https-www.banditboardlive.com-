@@ -1,0 +1,174 @@
+3375	Betalen staat uit, dus anderen kunnen de pagina niet zien of openen.
+3376	Stripe is nog niet ingesteld. Je kunt de flow doorlopen met een testbetaling zonder kaart.
+3377	Testmodus: betaal met kaartnummer 4242 4242 4242 4242, een datum in de toekomst en een willekeurige code. Er wordt geen geld afgeschreven.
+3378	Prijzen
+3379	Abonnement
+3380	Betaling
+3382	Maandelijks
+3383	Per kwartaal
+3384	Halfjaarlijks
+3385	Jaarlijks
+3386	per maand
+3387	per kwartaal
+3388	per halfjaar
+3389	per jaar
+3390	Basis
+3391	Openbare livepagina en uitslagen
+3392	Account voor de kroeg of club
+3393	Bedien het scoreboard zelf – punten, spelers, timer en afstandsbediening
+3394	Toernooien en evenementen aanmaken
+3395	Ranglijst, geschiedenis en export
+3396	Tv, groot scherm en OBS-overlay
+3397	Sponsorbord met eigen logo's
+3398	Import van spelers en teams
+3399	Proefperiode
+3400	Betaling ontbreekt
+3401	Opgezegd
+3402	Onbetaald
+3403	Niet voltooid
+3404	Verlopen
+3405	Gepauzeerd
+3406	Stripe is nog niet ingesteld.
+3407	De betaling kon niet worden gestart bij Stripe: {0}
+3408	De betaling kon niet worden gestart bij Stripe:
+3409	Betalen is nog niet geopend.
+3410	Dit account kan geen abonnement kopen. Neem contact met ons op.
+3411	Die betaalperiode bestaat niet.
+3412	Je hebt al een actief abonnement. Wil je van periode wisselen, schrijf ons dan.
+3413	Betalen is nog niet ingesteld.
+3414	Betalen staat uit. Met echte Stripe-sleutels kan er alleen betaald worden als betalen aan staat.
+3415	Btw
+3416	Deense btw 25 %
+3417	De betaling hoort bij een ander account.
+3418	Testbetaling zonder Stripe is alleen voor beheerders, voordat Stripe is ingesteld.
+3419	Je hebt geen abonnement.
+3420	Het abonnement wordt beheerd door een beheerder.
+3421	Alleen beheerders kunnen betalingen zien.
+3422	Betalen aangezet
+3423	Betalen uitgezet
+3424	Betaalinstellingen opgeslagen
+3425	(verborgen)
+3426	Het account betaalt al via Stripe.
+3427	{0} mnd. door {1}
+3428	mnd. door
+3429	Kies een betaalperiode.
+3430	De prijzen moeten tussen 3 en 100.000 kr. liggen.
+3431	De testbetaling is mislukt.
+3432	Dat is niet gelukt.
+3433	ABONNEMENT
+3434	Jouw abonnement
+3435	Testbetaling zonder Stripe
+3436	Hier zou de klant worden doorgestuurd naar de betaalpagina van Stripe. Stripe is nog niet ingesteld, dus je kunt een testbetaling zonder kaart afronden. Er wordt geen geld afgeschreven.
+3437	· Pro ·
+3438	Bezig met afronden…
+3439	Testbetaling afronden
+3440	Bedankt! De betaling is gelukt
+3441	Pro is meteen ontgrendeld: het scoreboard, toernooien en evenementen staan klaar onder je account.
+3442	Naar je account
+3443	De betaling wordt nog verwerkt. Ververs de pagina zo – de rechten worden ontgrendeld zodra Stripe de betaling heeft bevestigd.
+3444	Geldig tot
+3445	Wordt verlengd op
+3446	Gegeven door BanditBoard Live
+3447	Stripe-testmodus
+3448	Je hebt geen betaald abonnement. Met Pro kun je het scoreboard zelf bedienen en toernooien en evenementen aanmaken.
+3449	De laatste betaling is niet gelukt. Werk je kaart bij onder Betaling beheren, zodat je de toegang niet verliest.
+3450	Testabonnement opzeggen
+3451	Betaling beheren
+3452	Bekijk prijzen
+3453	Onder Betaling beheren kun je van kaart wisselen, bonnen downloaden en opzeggen.
+3454	· PRO (betaald)
+3455	{0} is goedgekeurd.
+3456	{0} is afgewezen.
+3457	Betaling gestart
+3458	Terug van betaling
+3459	Testbetaling voltooid
+3460	Testabonnement opgezegd
+3461	Pro handmatig gegeven
+3462	Pro verwijderd
+3463	Betaling voltooid
+3464	Abonnement aangemaakt
+3465	Abonnement gewijzigd
+3466	Abonnement gestopt
+3467	Factuur betaald
+3468	Betaling mislukt
+3469	Test zonder Stripe
+3470	Handmatig gegeven
+3471	Bevestig dat betalen voor iedereen geopend mag worden.
+3472	Opgeslagen.
+3473	{0} heeft Pro gekregen voor {1} maanden.
+3474	heeft Pro gekregen voor
+3475	maanden.
+3476	Pro is verwijderd bij {0}.
+3477	Pro is verwijderd bij
+3478	Betaling en abonnementen
+3479	Bekijk de prijspagina
+3480	Mijn abonnement
+3481	Stripe is niet gekoppeld
+3482	Stripe: testsleutels
+3483	Stripe: echte sleutels
+3484	Tot die tijd kunnen beheerders een testbetaling zonder kaart gebruiken.
+3485	Er wordt geen echt geld afgeschreven.
+3486	Klanten betalen met echt geld zodra betalen aan staat.
+3487	Webhook is ingesteld
+3488	Webhook ontbreekt
+3489	Adres voor Stripe: {0}
+3490	Adres voor Stripe:
+3491	Betalen is open voor iedereen
+3492	Betalen is verborgen
+3493	De prijspagina staat in het menu.
+3494	Alleen beheerders kunnen de prijspagina zien en kopen.
+3495	Betalen openen voor iedereen (prijzen tonen in het menu)
+3496	Ik bevestig dat betalen voor alle bezoekers geopend mag worden.
+3497	Stripe staat in testmodus – niemand kan met echt geld betalen.
+3498	Stripe is niet gekoppeld, dus gewone gebruikers kunnen nog niet kopen.
+3499	25 % btw bovenop de prijzen rekenen
+3500	In kronen
+3501	excl. btw
+3502	incl. btw
+3503	. Nieuwe prijzen gelden voor nieuwe aankopen – bestaande abonnementen houden hun prijs.
+3504	Prijs {0}
+3505	Prijs
+3506	Kan worden gekocht
+3507	Pro gratis geven
+3508	Bijv. aan een partner of een club die op factuur betaalt. De rechten worden meteen ontgrendeld.
+3509	Zoek naam of e-mail
+3510	Aantal maanden
+3511	Pro geven
+3512	Abonnees (
+3513	actief)
+3514	Nog geen abonnementen.
+3515	Periode
+3516	Verloop/verlenging
+3517	· opgezegd
+3518	· geen toegang
+3519	(test)
+3520	Pro verwijderen
+3521	Laatste gebeurtenissen
+3522	. Een beheerder moet het account goedkeuren voordat het scoreboard kan worden geopend. Je kunt de openbare livepagina nog steeds zien.
+3523	Of
+3524	koop Pro
+3525	– dan wordt het scoreboard meteen ontgrendeld.
+3526	Abonnement:
+3527	Bekijk betaling, bonnen en verlenging.
+3528	Ontgrendel het scoreboard, toernooien en evenementen met Pro.
+3529	De betaling kon niet worden gestart.
+3530	Kies een abonnement
+3531	Eén abonnement per kroeg of club. Betaal maandelijks, per kwartaal, halfjaarlijks of jaarlijks – hoe langer de periode, hoe goedkoper per maand. De rechten worden ontgrendeld zodra de betaling is gelukt.
+3532	De betaling is afgebroken. Er is niets afgeschreven.
+3533	Betaalperiode
+3534	Gratis
+3535	Om mee te kijken en te beginnen.
+3536	Gratis account aanmaken
+3537	Bespaar
+3538	· komt neer op {0} per maand
+3539	· komt neer op
+3540	dagen gratis proefperiode
+3541	Je hebt Pro – bekijk je abonnement
+3542	Betaling wordt geopend…
+3543	Koop Pro
+3544	Veilig betalen via Stripe. Altijd opzegbaar – het abonnement loopt tot het einde van de periode.
+3545	Alleen zichtbaar voor beheerders.
+3546	Prijzen voor Pro
+3547	Gratis proefperiode (dagen, 0 = geen)
+3548	PRIJZEN
+3549	mnd.
