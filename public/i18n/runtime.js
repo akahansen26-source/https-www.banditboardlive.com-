@@ -15,7 +15,7 @@
     { code: "nl", name: "Nederlands", flag: "🇳🇱" },
     { code: "pl", name: "Polski", flag: "🇵🇱" },
   ];
-  var VERSION = "8";
+  var VERSION = "9";
   var KEY = "bb-lang";
   var codes = LANGS.map(function (l) { return l.code; });
 

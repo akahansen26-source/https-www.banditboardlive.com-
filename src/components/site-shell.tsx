@@ -4,6 +4,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Mail, Phone } from "lucide-react";
 import { SocialIcon } from "@/components/social-icon";
 import { socialLabel } from "@/lib/socials";
+import { EMPTY_COMPANY, companyCityLine } from "@/lib/company";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { hasGateSessionMarker } from "@/lib/auth/gate-session-marker";
 import { signOut } from "@/lib/auth/client";
@@ -16,6 +17,7 @@ import { getBillingPublic } from "@/lib/billing";
 
 const emptySettings: PublicSettings = {
   socials: [],
+  company: EMPTY_COMPANY,
   contactEmail: "",
   contactPhone: "",
 };
@@ -235,8 +237,28 @@ export function SiteShell({ children }: { children: ReactNode }) {
               ) : null}
             </div>
             <div className="w-48"><LanguagePicker /></div>
-            <p className="text-xs">© {new Date().getFullYear()} BanditBoard Live</p>
+            <p className="text-xs">© {new Date().getFullYear()} {settings.company.name || "BanditBoard Live"}</p>
           </div>
+          {(() => {
+            const c = settings.company;
+            const parts = [
+              c.name,
+              c.address,
+              companyCityLine(c),
+              c.country && c.country.toLowerCase() !== "danmark" ? c.country : "",
+              c.cvr ? `CVR: ${c.cvr}` : "",
+              c.ean ? `EAN: ${c.ean}` : "",
+              c.hours,
+              c.note,
+            ].filter(Boolean);
+            return parts.length ? (
+              <p className="border-t border-line pb-6 pt-4 text-center text-xs uppercase tracking-[0.12em] text-muted">
+                {parts.map((part, i) => (
+                  <span key={i} className="inline-block whitespace-nowrap">{i ? <span aria-hidden="true" className="mx-2 text-primary/70">•</span> : null}{part}</span>
+                ))}
+              </p>
+            ) : null;
+          })()}
         </div>
       </footer>
     </div>

@@ -3685,3 +3685,17 @@ Kanal
 Navn (valgfrit)
 + Tilføj kanal
 "{0}" ligner ikke et link. Skriv fx facebook.com/jeresside eller discord.gg/…
+Firmanavn
+Postnummer
+Land
+CVR-nummer
+EAN-nummer (valgfrit)
+Åbnings- eller telefontid
+Ekstra linje (valgfri)
+Fx bank eller momsregistrering
+Hverdage 10-16
+Firmaoplysninger
+Udfyld det, I har – resten kan tilføjes senere. Det, der er udfyldt, vises nederst på alle sider og på Kontakt-siden.
+Bund, firma og sociale medier
+CVR-nummeret skal være 8 cifre (eller et udenlandsk momsnummer med landekode, fx SE123456789001).
+EAN-nummeret skal være 13 cifre.
