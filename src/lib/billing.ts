@@ -34,13 +34,59 @@ export const getMySubscription = createServerFn({ method: "GET" })
 
 export const startCheckout = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
-  .validator((input: { period: string; method: string }) => ({
+  .validator((input: { period: string; method: string; coupon?: string }) => ({
     period: period(input?.period),
     method: (input?.method === "prepaid" ? "prepaid" : "card") as PayMethod,
+    coupon: String(input?.coupon ?? "").slice(0, 40),
   }))
   .handler(async ({ context, data }) => {
     const m = await import("./billing.server");
-    return m.startCheckout(context.userId, data.period, data.method);
+    return m.startCheckout(context.userId, data.period, data.method, data.coupon);
+  });
+
+export const previewCoupon = createServerFn({ method: "POST" })
+  .middleware([optionalUser])
+  .validator((input: { code: string }) => ({ code: String(input?.code ?? "").slice(0, 40) }))
+  .handler(async ({ context, data }) => {
+    const m = await import("./billing.server");
+    return m.previewCoupon(context.userId, data.code);
+  });
+
+export const createCoupon = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .validator((input: { code?: string; percent: number; duration: string; maxUses?: number | null; validUntil?: string; isPublic?: boolean; note?: string }) => {
+    const max = input?.maxUses === null || input?.maxUses === undefined || String(input.maxUses) === "" ? null : Math.round(Number(input.maxUses));
+    if (max !== null && (!Number.isFinite(max) || max < 1 || max > 100000)) throw new Error("Antal brug skal være et tal fra 1 – eller tomt for ubegrænset.");
+    const until = String(input?.validUntil ?? "").slice(0, 10);
+    if (until && !/^\d{4}-\d{2}-\d{2}$/.test(until)) throw new Error("Vælg en gyldig dato.");
+    return {
+      code: String(input?.code ?? "").slice(0, 40),
+      percent: Math.round(Number(input?.percent)),
+      duration: (input?.duration === "forever" ? "forever" : "once") as "once" | "forever",
+      maxUses: max,
+      validUntil: until,
+      isPublic: Boolean(input?.isPublic),
+      note: String(input?.note ?? "").slice(0, 200),
+    };
+  })
+  .handler(async ({ context, data }) => {
+    const m = await import("./billing.server");
+    return m.createCoupon(context.userId, data);
+  });
+
+export const updateCoupon = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .validator((input: { code: string; active?: boolean; isPublic?: boolean; remove?: boolean }) => ({
+    code: String(input?.code ?? "").slice(0, 40),
+    patch: {
+      active: typeof input?.active === "boolean" ? input.active : undefined,
+      isPublic: typeof input?.isPublic === "boolean" ? input.isPublic : undefined,
+      remove: input?.remove === true,
+    },
+  }))
+  .handler(async ({ context, data }) => {
+    const m = await import("./billing.server");
+    return m.updateCoupon(context.userId, data.code, data.patch);
   });
 
 export const confirmCheckout = createServerFn({ method: "POST" })
@@ -52,10 +98,10 @@ export const confirmCheckout = createServerFn({ method: "POST" })
 
 export const activateDemo = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
-  .validator((input: { period: string }) => ({ period: period(input?.period) }))
+  .validator((input: { period: string; coupon?: string }) => ({ period: period(input?.period), coupon: String(input?.coupon ?? "").slice(0, 40) }))
   .handler(async ({ context, data }) => {
     const m = await import("./billing.server");
-    return m.demoActivate(context.userId, data.period);
+    return m.demoActivate(context.userId, data.period, data.coupon);
   });
 
 export const cancelSubscription = createServerFn({ method: "POST" })
@@ -105,13 +151,14 @@ export const saveBillingAdmin = createServerFn({ method: "POST" })
 
 export const grantManualPro = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
-  .validator((input: { userId: string; months: number }) => ({
+  .validator((input: { userId: string; days: number; kind?: string }) => ({
     userId: String(input?.userId ?? "").slice(0, 80),
-    months: Math.max(0, Math.min(36, Math.round(Number(input?.months) || 0))),
+    days: Math.max(0, Math.min(1100, Math.round(Number(input?.days) || 0))),
+    kind: (input?.kind === "trial" ? "trial" : "manual") as "trial" | "manual",
   }))
   .handler(async ({ context, data }) => {
     const m = await import("./billing.server");
-    return m.grantManual(context.userId, data.userId, data.months);
+    return m.grantAccess(context.userId, data.userId, data.days, data.kind);
   });
 
 export const findBillingAccounts = createServerFn({ method: "GET" })

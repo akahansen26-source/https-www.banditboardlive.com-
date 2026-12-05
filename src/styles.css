@@ -83,3 +83,5 @@
 .arena-glow {
   box-shadow: 0 0 0 1px rgb(255 90 31 / 0.18), 0 18px 50px -24px rgb(0 212 255 / 0.35), 0 10px 40px -28px rgb(255 90 31 / 0.45);
 }
+
+@keyframes fadein { from { opacity: 0 } to { opacity: 1 } }

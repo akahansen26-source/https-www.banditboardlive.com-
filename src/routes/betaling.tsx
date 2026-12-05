@@ -4,8 +4,8 @@ import { SiteShell } from "@/components/site-shell";
 import { inputClass } from "@/components/auth-card";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { connectRevolutWebhook, findBillingAccounts, getBillingAdmin, grantManualPro, saveBillingAdmin, syncBillingNow } from "@/lib/billing";
-import { PERIODS, PERIOD_LABEL, kr, type Period } from "@/lib/billing-shared";
+import { connectRevolutWebhook, createCoupon, findBillingAccounts, getBillingAdmin, grantManualPro, saveBillingAdmin, syncBillingNow, updateCoupon } from "@/lib/billing";
+import { COUPON_PERCENTS, PERIODS, PERIOD_LABEL, TRIAL_DAYS, kr, type Period } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/betaling")({ component: BillingAdminPage });
 
@@ -33,6 +33,8 @@ const EVENT_LABEL: Record<string, string> = {
   demo_activated: "Testbetaling gennemført",
   demo_canceled: "Testabonnement opsagt",
   manual_granted: "Pro givet manuelt",
+  trial_granted: "Gjort til Testpilot",
+  coupon_used: "Rabatkode brugt",
   manual_removed: "Pro fjernet",
   prepaid_paid: "Periode betalt",
   subscription_canceled: "Abonnement opsagt",
@@ -47,6 +49,7 @@ const SOURCE_LABEL: Record<string, string> = {
   revolut: "Kort – automatisk",
   prepaid: "Betalt for perioden",
   demo: "Test uden Revolut",
+  trial: "Testpilot",
   manual: "Givet manuelt",
 };
 
@@ -60,7 +63,8 @@ function BillingAdminPage() {
   const [confirmOn, setConfirmOn] = useState(false);
   const [query, setQuery] = useState("");
   const [found, setFound] = useState<Awaited<ReturnType<typeof findBillingAccounts>>>([]);
-  const [months, setMonths] = useState("12");
+  // Gratis adgang: "trial:14" = Testpilot i 14 dage, "manual:365" = Pro gratis i et år.
+  const [grantChoice, setGrantChoice] = useState("trial:14");
 
   useEffect(() => {
     if (!user) return;
@@ -114,13 +118,15 @@ function BillingAdminPage() {
     }
   }
 
-  async function grant(userId: string, m: number, label: string) {
+  async function grant(userId: string, choice: string, label: string) {
     setError("");
     setNote("");
+    const [kind, daysText] = choice.split(":");
+    const days = Number(daysText) || 0;
     try {
-      const next = await grantManualPro({ data: { userId, months: m } });
+      const next = await grantManualPro({ data: { userId, days, kind } });
       setAdmin(next);
-      setNote(m > 0 ? `${label} har fået Pro i ${m} måneder.` : `Pro er fjernet fra ${label}.`);
+      setNote(days <= 0 ? `Adgangen er fjernet fra ${label}.` : kind === "trial" ? `${label} er Testpilot i ${days} dage.` : `${label} har fået Pro gratis i ${days} dage.`);
       setQuery("");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Det lykkedes ikke.");
@@ -240,12 +246,19 @@ function BillingAdminPage() {
         </section>
 
         <section className="mt-5 rounded-card border border-line bg-surface p-5">
-          <h2 className="font-display text-3xl">Giv Pro gratis</h2>
-          <p className="mt-1 text-sm text-muted">Fx til en samarbejdspartner eller en klub, der betaler på faktura. Rettighederne låses op med det samme.</p>
+          <h2 className="font-display text-3xl">Testpilot og gratis Pro</h2>
+          <p className="mt-1 text-sm text-muted">
+            <b>Testpilot</b> giver en person en prøveperiode med alle Pro-rettigheder – fx til at teste scoreboardet før en turnering. <b>Gratis Pro</b> er til samarbejdspartnere eller klubber, der betaler på faktura. Adgangen låses op med det samme og udløber af sig selv.
+          </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input className={`${inputClass} max-w-sm`} placeholder="Søg navn eller e-mail" value={query} onChange={(e) => setQuery(e.target.value)} />
-            <select className={`${inputClass} sm:max-w-[9rem]`} value={months} onChange={(e) => setMonths(e.target.value)} aria-label="Antal måneder">
-              {[1, 3, 6, 12, 24].map((m) => <option key={m} value={m}>{m} mdr.</option>)}
+            <select className={`${inputClass} sm:max-w-[16rem]`} value={grantChoice} onChange={(e) => setGrantChoice(e.target.value)} aria-label="Type og varighed">
+              <optgroup label="Testpilot">
+                {TRIAL_DAYS.map((d) => <option key={`t${d}`} value={`trial:${d}`}>Testpilot – {d} dage</option>)}
+              </optgroup>
+              <optgroup label="Gratis Pro">
+                {[[1, 30], [3, 91], [6, 182], [12, 365], [24, 730]].map(([m, d]) => <option key={`m${m}`} value={`manual:${d}`}>Gratis Pro – {m} mdr.</option>)}
+              </optgroup>
             </select>
           </div>
           {found.length ? (
@@ -253,14 +266,18 @@ function BillingAdminPage() {
               {found.map((a) => (
                 <li key={a.user_id} className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line px-3 py-2 text-sm">
                   <span><b>{a.venue_name || a.email}</b> <span className="text-muted">{a.email}</span></span>
-                  <button type="button" className="min-h-11 rounded-xl bg-primary px-4 font-semibold text-primary-fg" onClick={() => grant(a.user_id, Number(months), a.venue_name || a.email)}>Giv Pro</button>
+                  <button type="button" className="min-h-11 rounded-xl bg-primary px-4 font-semibold text-primary-fg" onClick={() => grant(a.user_id, grantChoice, a.venue_name || a.email)}>
+                    {grantChoice.startsWith("trial") ? "Gør til Testpilot" : "Giv Pro"}
+                  </button>
                 </li>
               ))}
             </ul>
           ) : null}
         </section>
 
-        <BillingStatsView admin={admin} onRemove={(id, label) => grant(id, 0, label)} />
+        <CouponsSection admin={admin} onChange={setAdmin} setError={setError} setNote={setNote} />
+
+        <BillingStatsView admin={admin} onRemove={(id, label) => grant(id, "manual:0", label)} />
 
         <section className="mt-5 rounded-card border border-line bg-surface p-5">
           <h2 className="font-display text-3xl">Seneste hændelser</h2>
@@ -320,7 +337,7 @@ function StatTiles({ admin }: { admin: Admin }) {
         <Tile label="Betalende" value={st.paying} sub={`${st.autoRenew} fornyes automatisk · ${st.prepaid} betalt for perioden`} />
         <Tile label="Nye Pro (30 dage)" value={st.newPro30} sub={`${st.ended30} stoppet de sidste 30 dage`} />
         <Tile label="Opsagt, løber stadig" value={st.cancelling} sub={st.trialing ? `${st.trialing} i prøveperiode` : undefined} />
-        <Tile label="Betaling mangler" value={st.pastDue} sub={`Revolut prøver kortet igen · ${st.manual} givet gratis`} />
+        <Tile label="Betaling mangler" value={st.pastDue} sub={`Revolut prøver kortet igen · ${st.manual} gratis Pro · ${st.trial} Testpiloter`} />
       </div>
       <div className="mt-3 rounded-card border border-line bg-surface p-4">
         <p className="text-sm text-muted">Betalende fordelt på periode</p>
@@ -398,10 +415,160 @@ function BillingStatsView({ admin, onRemove }: { admin: Admin; onRemove: (userId
                     <td className="py-2 pr-3">{a.plan === "pro" ? <>{PERIOD_LABEL[a.period as Period] ?? "—"}{a.amountOre ? <span className="block text-xs text-muted">{kr(a.amountOre)}</span> : null}</> : "—"}</td>
                     <td className="py-2 pr-3">{a.plan === "pro" ? day(a.currentPeriodEnd) : "—"}</td>
                     <td className="py-2 pr-3">{a.plan === "pro" ? <>{SOURCE_LABEL[a.source] ?? a.source}{(a.source === "revolut" || a.source === "prepaid") && !a.livemode ? " (test)" : ""}</> : "—"}</td>
-                    <td className="py-2">{a.plan === "pro" && (a.source === "manual" || a.source === "demo") ? <button type="button" className="min-h-11 text-primary" onClick={() => onRemove(a.userId, label)}>Fjern Pro</button> : null}</td>
+                    <td className="py-2">{a.plan === "pro" && (a.source === "manual" || a.source === "demo" || a.source === "trial") ? <button type="button" className="min-h-11 text-primary" onClick={() => onRemove(a.userId, label)}>{a.source === "trial" ? "Stop testperiode" : "Fjern Pro"}</button> : null}</td>
                   </tr>
                 );
               })}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  );
+}
+
+/* ---------- Rabatkoder ---------- */
+
+function CouponsSection({ admin, onChange, setError, setNote }: {
+  admin: Admin;
+  onChange: (a: Admin) => void;
+  setError: (s: string) => void;
+  setNote: (s: string) => void;
+}) {
+  const [percent, setPercent] = useState("10");
+  const [custom, setCustom] = useState("");
+  const [code, setCode] = useState("");
+  const [duration, setDuration] = useState<"once" | "forever">("once");
+  const [maxUses, setMaxUses] = useState("");
+  const [validUntil, setValidUntil] = useState("");
+  const [isPublic, setIsPublic] = useState(false);
+  const [note, setNoteText] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function create() {
+    setBusy(true);
+    setError("");
+    setNote("");
+    try {
+      const p = percent === "custom" ? Number(custom) : Number(percent);
+      const next = await createCoupon({ data: { code, percent: p, duration, maxUses: maxUses ? Number(maxUses) : null, validUntil, isPublic, note } });
+      onChange(next);
+      setNote(`Rabatkoden ${next.coupons[0]?.code ?? ""} er oprettet.`);
+      setCode("");
+      setNoteText("");
+      setMaxUses("");
+      setValidUntil("");
+      setIsPublic(false);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Koden kunne ikke oprettes.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function patch(c: string, change: { active?: boolean; isPublic?: boolean; remove?: boolean }) {
+    setError("");
+    try {
+      onChange(await updateCoupon({ data: { code: c, ...change } }));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Det lykkedes ikke.");
+    }
+  }
+
+  async function copy(c: string) {
+    try {
+      await navigator.clipboard.writeText(c);
+      setNote(`${c} er kopieret.`);
+    } catch {
+      setNote(c);
+    }
+  }
+
+  const today = new Date().toISOString().slice(0, 10);
+  const status = (c: Admin["coupons"][number]) => {
+    if (!c.active) return "Slået fra";
+    if (c.validUntil && new Date(c.validUntil).getTime() < Date.now()) return "Udløbet";
+    if (c.maxUses !== null && c.uses >= c.maxUses) return "Brugt op";
+    return "Aktiv";
+  };
+
+  return (
+    <section className="mt-5 rounded-card border border-line bg-surface p-5">
+      <h2 className="font-display text-3xl">Rabatkoder</h2>
+      <p className="mt-1 text-sm text-muted">Lav en kode, du kan sende ud eller give til bestemte personer. Kunden skriver den på prissiden. Hver konto kan bruge en kode én gang. En offentlig kode vises på prissiden, så længe den er aktiv.</p>
+
+      <div className="mt-4 grid gap-3 rounded-xl bg-surface-2 p-4 sm:grid-cols-2 lg:grid-cols-4">
+        <label className="grid gap-1 text-sm">
+          <span>Rabat</span>
+          <select className={inputClass} value={percent} onChange={(e) => setPercent(e.target.value)}>
+            {COUPON_PERCENTS.map((p) => <option key={p} value={p}>{p} %</option>)}
+            <option value="custom">Anden sats …</option>
+          </select>
+        </label>
+        {percent === "custom" ? (
+          <label className="grid gap-1 text-sm">
+            <span>Procent (1–90)</span>
+            <input className={inputClass} inputMode="numeric" value={custom} onChange={(e) => setCustom(e.target.value.replace(/\D/g, ""))} />
+          </label>
+        ) : null}
+        <label className="grid gap-1 text-sm">
+          <span>Kode (tom = lav en automatisk)</span>
+          <input className={`${inputClass} uppercase`} value={code} maxLength={32} placeholder="Fx JULE10" onChange={(e) => setCode(e.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, ""))} />
+        </label>
+        <label className="grid gap-1 text-sm">
+          <span>Gælder</span>
+          <select className={inputClass} value={duration} onChange={(e) => setDuration(e.target.value === "forever" ? "forever" : "once")}>
+            <option value="once">Kun første betaling</option>
+            <option value="forever">Alle betalinger</option>
+          </select>
+        </label>
+        <label className="grid gap-1 text-sm">
+          <span>Antal personer (tom = ubegrænset)</span>
+          <input className={inputClass} inputMode="numeric" value={maxUses} placeholder="Fx 5" onChange={(e) => setMaxUses(e.target.value.replace(/\D/g, ""))} />
+        </label>
+        <label className="grid gap-1 text-sm">
+          <span>Gyldig til og med (valgfri)</span>
+          <input className={inputClass} type="date" min={today} value={validUntil} onChange={(e) => setValidUntil(e.target.value)} />
+        </label>
+        <label className="grid gap-1 text-sm sm:col-span-2">
+          <span>Note til jer selv (valgfri)</span>
+          <input className={inputClass} value={note} maxLength={200} placeholder="Fx til deltagerne i juleturneringen" onChange={(e) => setNoteText(e.target.value)} />
+        </label>
+        <label className="flex min-h-11 items-center gap-2 text-sm sm:col-span-2">
+          <input type="checkbox" className="size-5" checked={isPublic} onChange={(e) => setIsPublic(e.target.checked)} />
+          Vis koden offentligt på prissiden, mens den er aktiv
+        </label>
+        <button type="button" disabled={busy} onClick={create} className="min-h-12 rounded-xl bg-primary px-5 font-display text-xl text-primary-fg disabled:opacity-60 sm:col-span-2 lg:col-span-1">
+          {busy ? "Opretter…" : "Opret rabatkode"}
+        </button>
+      </div>
+
+      {admin.coupons.length === 0 ? <p className="mt-4 text-sm text-muted">Ingen rabatkoder endnu.</p> : (
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[760px] text-left text-sm">
+            <thead className="text-muted">
+              <tr><th className="py-2 pr-3">Kode</th><th className="pr-3">Rabat</th><th className="pr-3">Brugt</th><th className="pr-3">Gyldig til</th><th className="pr-3">Status</th><th className="pr-3">Offentlig</th><th /></tr>
+            </thead>
+            <tbody>
+              {admin.coupons.map((c) => (
+                <tr key={c.code} className="border-t border-line align-top">
+                  <td className="py-2 pr-3">
+                    <button type="button" className="font-mono font-bold text-primary hover:underline" onClick={() => copy(c.code)} title="Kopiér">{c.code}</button>
+                    {c.note ? <span className="block text-xs text-muted">{c.note}</span> : null}
+                  </td>
+                  <td className="py-2 pr-3">{c.percent} %<span className="block text-xs text-muted">{c.duration === "forever" ? "alle betalinger" : "første betaling"}</span></td>
+                  <td className="py-2 pr-3 tabular-nums">{c.uses}{c.maxUses !== null ? ` / ${c.maxUses}` : ""}</td>
+                  <td className="py-2 pr-3">{c.validUntil ? new Date(c.validUntil).toLocaleDateString("da-DK") : "—"}</td>
+                  <td className="py-2 pr-3">{status(c)}</td>
+                  <td className="py-2 pr-3">
+                    <input type="checkbox" className="size-5" aria-label={`Vis ${c.code} offentligt`} checked={c.isPublic} onChange={(e) => patch(c.code, { isPublic: e.target.checked })} />
+                  </td>
+                  <td className="py-2 text-right">
+                    <button type="button" className="min-h-11 px-2 text-primary" onClick={() => patch(c.code, { active: !c.active })}>{c.active ? "Slå fra" : "Slå til"}</button>
+                    <button type="button" className="min-h-11 px-2 text-red-300" onClick={() => window.confirm(`Slet ${c.code}? Er den allerede brugt, bliver den i stedet slået fra.`) && patch(c.code, { remove: true })}>Slet</button>
+                  </td>
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>

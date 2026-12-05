@@ -25,6 +25,8 @@ export type PublicProfile = {
   baseRole?: UserRole;
   /** Aktivt betalt abonnement, fx "pro". */
   plan?: string;
+  /** revolut, prepaid, manual, trial (Testpilot) eller demo. */
+  planSource?: string;
 };
 
 export type PublicSettings = {

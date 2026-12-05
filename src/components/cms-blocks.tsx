@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Mail, Phone } from "lucide-react";
-import { mediaUrl, safeHref, type Block, type CtaBlock, type StatsBlock, type VenuesBlock } from "@/lib/cms/schema";
+import { ChevronLeft, ChevronRight, Mail, Pause, Phone, Play } from "lucide-react";
+import { mediaUrl, safeHref, youtubeId, type Block, type CtaBlock, type SlideshowBlock, type StatsBlock, type VenuesBlock } from "@/lib/cms/schema";
 import { SPORTS, SPORT_GROUPS } from "@/lib/sports/catalog";
 import { getSiteStats } from "@/lib/site-stats";
 import type { SiteStats } from "@/lib/site-stats-shared";
@@ -199,6 +199,8 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
       return <CtaSection block={block} />;
     case "stats":
       return <StatsSection block={block} />;
+    case "slideshow":
+      return <SlideshowSection block={block} />;
     case "venues":
       return <VenuesSection block={block} />;
     case "faq":
@@ -325,6 +327,108 @@ function StatsSection({ block }: { block: StatsBlock }) {
             {Array.from({ length: 8 }).map((_, i) => <div key={i} className="mx-auto h-20 w-32 animate-pulse rounded-xl bg-surface-2" />)}
           </div>
         )}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Diashow ---------- */
+
+function SlideshowSection({ block }: { block: SlideshowBlock }) {
+  const items = block.items.filter((x) => (x.kind === "image" ? x.imageId : x.videoUrl));
+  const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [hover, setHover] = useState(false);
+  const [reduce, setReduce] = useState(false);
+  const startX = useRef<number | null>(null);
+  const count = items.length;
+  const current = items[Math.min(index, Math.max(0, count - 1))];
+
+  useEffect(() => {
+    setReduce(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false);
+  }, []);
+  // Skift automatisk mellem billeder – men ikke når en video vises, musen er over, eller man har trykket pause.
+  useEffect(() => {
+    if (count < 2 || paused || hover || reduce || current?.kind === "video") return;
+    const t = window.setTimeout(() => setIndex((i) => (i + 1) % count), block.seconds * 1000);
+    return () => window.clearTimeout(t);
+  }, [index, count, paused, hover, reduce, current?.kind, block.seconds]);
+
+  if (!block.visible || count === 0 || !current) return null;
+  const go = (i: number) => setIndex(((i % count) + count) % count);
+  const yt = current.kind === "video" ? youtubeId(current.videoUrl) : "";
+
+  return (
+    <section className="border-b border-line">
+      <div className="mx-auto max-w-6xl px-5 py-16">
+        <div className="text-center">
+          {block.eyebrow ? <p className={eyebrowCls}>{block.eyebrow}</p> : null}
+          {block.heading ? <h2 className={`${block.eyebrow ? "mt-3 " : ""}${titleCls}`}>{block.heading}</h2> : null}
+          {block.text ? <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">{block.text}</p> : null}
+        </div>
+        <div
+          role="region"
+          aria-roledescription="diashow"
+          aria-label={block.heading || "Diashow"}
+          tabIndex={0}
+          className="relative mt-10 overflow-hidden rounded-[1.5rem] border border-line bg-surface-2 shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          onMouseEnter={() => setHover(true)}
+          onMouseLeave={() => setHover(false)}
+          onKeyDown={(e) => { if (e.key === "ArrowLeft") go(index - 1); if (e.key === "ArrowRight") go(index + 1); }}
+          onPointerDown={(e) => { startX.current = e.clientX; }}
+          onPointerUp={(e) => {
+            if (startX.current === null) return;
+            const dx = e.clientX - startX.current;
+            startX.current = null;
+            if (Math.abs(dx) > 50) go(index + (dx < 0 ? 1 : -1));
+          }}
+        >
+          <div className="relative aspect-video w-full" aria-live={paused || hover ? "polite" : "off"}>
+            {current.kind === "image" ? (
+              <img key={current.imageId} src={mediaUrl(current.imageId)} alt={current.caption || ""} className="absolute inset-0 size-full object-cover motion-safe:animate-[fadein_.5s_ease]" draggable={false} />
+            ) : yt ? (
+              <iframe
+                key={yt}
+                title={current.caption || "Video"}
+                src={`https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1`}
+                className="absolute inset-0 size-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                allowFullScreen
+                loading="lazy"
+              />
+            ) : (
+              <video key={current.videoUrl} src={current.videoUrl} className="absolute inset-0 size-full bg-black object-contain" controls playsInline preload="metadata" />
+            )}
+            {current.caption && current.kind === "image" ? (
+              <p className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-5 pb-4 pt-12 text-left text-sm font-semibold text-white sm:text-base">{current.caption}</p>
+            ) : null}
+          </div>
+          {current.caption && current.kind === "video" ? <p className="border-t border-line px-5 py-3 text-left text-sm font-semibold">{current.caption}</p> : null}
+          {count > 1 ? (
+            <>
+              <button type="button" aria-label="Forrige" onClick={() => go(index - 1)} className="absolute left-3 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-primary">
+                <ChevronLeft className="size-5" aria-hidden="true" />
+              </button>
+              <button type="button" aria-label="Næste" onClick={() => go(index + 1)} className="absolute right-3 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-primary">
+                <ChevronRight className="size-5" aria-hidden="true" />
+              </button>
+            </>
+          ) : null}
+        </div>
+        {count > 1 ? (
+          <div className="mt-4 flex items-center justify-center gap-3">
+            <button type="button" aria-label={paused ? "Afspil" : "Pause"} onClick={() => setPaused((p) => !p)} className="grid size-11 place-items-center rounded-full border border-line text-muted hover:text-fg">
+              {paused ? <Play className="size-4" aria-hidden="true" /> : <Pause className="size-4" aria-hidden="true" />}
+            </button>
+            <div className="flex flex-wrap justify-center gap-1">
+              {items.map((_, i) => (
+                <button key={i} type="button" aria-label={`Vis ${i + 1} af ${count}`} aria-current={i === index} onClick={() => go(i)} className="grid size-11 place-items-center">
+                  <span className={`block h-2 rounded-full transition-all ${i === index ? "w-6 bg-primary" : "w-2 bg-line"}`} />
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
       </div>
     </section>
   );

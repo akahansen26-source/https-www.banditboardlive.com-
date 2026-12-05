@@ -6,7 +6,7 @@
  * ingen rå HTML. Links tillades kun som interne stier, https/http eller mailto.
  */
 
-export const BLOCK_TYPES = ["hero", "stats", "text", "image", "features", "steps", "sports", "rules", "venues", "cta", "faq"] as const;
+export const BLOCK_TYPES = ["hero", "stats", "text", "image", "slideshow", "features", "steps", "sports", "rules", "venues", "cta", "faq"] as const;
 export type BlockType = (typeof BLOCK_TYPES)[number];
 
 export const BLOCK_LABEL: Record<BlockType, string> = {
@@ -15,6 +15,7 @@ export const BLOCK_LABEL: Record<BlockType, string> = {
   venues: "Steder med BanditBoard (logoer)",
   text: "Tekstafsnit",
   image: "Billede",
+  slideshow: "Diashow (billeder og video)",
   features: "Punkter / kort",
   steps: "Trin (1-2-3)",
   sports: "Sportsgrene (automatisk liste)",
@@ -36,11 +37,20 @@ export type CtaBlock = {
   /** Vis "Ring …" med telefonnummeret fra sidefoden. */
   phoneButton: boolean;
 };
+export type SlideItem = { kind: "image" | "video"; imageId: string; videoUrl: string; caption: string };
+export type SlideshowBlock = {
+  id: string; type: "slideshow"; eyebrow: string; heading: string; text: string;
+  /** Slukket indtil der er materiale – så vises sektionen ikke. */
+  visible: boolean;
+  /** Sekunder pr. billede ved automatisk skift. */
+  seconds: number;
+  items: SlideItem[];
+};
 export type StatsBlock = { id: string; type: "stats"; eyebrow: string; heading: string };
 export type VenueItem = { name: string; imageId: string; href: string };
 export type VenuesBlock = { id: string; type: "venues"; eyebrow: string; heading: string; text: string; items: VenueItem[] };
 export type FaqBlock = { id: string; type: "faq"; eyebrow: string; heading: string; items: { q: string; a: string }[] };
-export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
+export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | SlideshowBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
 
 export type PageStatus = "draft" | "published";
 
@@ -111,6 +121,30 @@ export function safeHref(value: unknown): string {
   return "";
 }
 
+/** YouTube-id fra et almindeligt YouTube-link (watch, youtu.be, shorts, live, embed). */
+export function youtubeId(url: string): string {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\.|^m\./, "");
+    let id = "";
+    if (host === "youtu.be") id = u.pathname.slice(1);
+    else if (host === "youtube.com" || host === "youtube-nocookie.com") {
+      id = u.searchParams.get("v") || u.pathname.match(/^\/(?:shorts|live|embed)\/([^/?]+)/)?.[1] || "";
+    }
+    return /^[A-Za-z0-9_-]{6,20}$/.test(id) ? id : "";
+  } catch {
+    return "";
+  }
+}
+
+/** Kun YouTube-links eller https-videofiler (.mp4/.webm) tillades i diashowet. */
+export function videoHref(value: unknown): string {
+  const href = safeHref(value);
+  if (!href.startsWith("https://")) return "";
+  if (youtubeId(href)) return href;
+  return /\.(mp4|webm)(\?.*)?$/i.test(new URL(href).pathname + new URL(href).search) ? href : "";
+}
+
 export function mediaId(value: unknown): string {
   const id = clip(value, 40);
   return ID.test(id) ? id : "";
@@ -153,6 +187,18 @@ export function sanitizeBlock(raw: unknown, index: number): Block | null {
       };
     case "stats":
       return { id, type: "stats", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140) };
+    case "slideshow": {
+      const seconds = Math.round(Number(b.seconds));
+      return {
+        id, type: "slideshow", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 600),
+        visible: b.visible === true,
+        seconds: Number.isFinite(seconds) ? Math.max(3, Math.min(30, seconds)) : 6,
+        items: list(b.items, 30, (x) => {
+          const kind = x.kind === "video" ? "video" : "image";
+          return { kind, imageId: kind === "image" ? mediaId(x.imageId) : "", videoUrl: kind === "video" ? videoHref(x.videoUrl) : "", caption: clip(x.caption, 200) } as SlideItem;
+        }, (x) => Boolean(x.imageId || x.videoUrl)),
+      };
+    }
     case "venues":
       return {
         id, type: "venues", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 600),
@@ -212,6 +258,7 @@ export function defaultHomeBlocks(): Block[] {
   return [
     { id: "home-hero", type: "hero", eyebrow: "Live scoreboard", heading: "Scoreboardet til klubben, pubben og storskærmen", text: "BanditBoard Live holder styr på point, regler og turneringer i over 35 sportsgrene — fra billard og dart til boldspil og kampsport. Kør kampen fra telefonen, og vis den på TV, i OBS og live på nettet.", imageId: "", ctaLabel: "", ctaHref: "", accountButtons: true },
     { id: "home-stats", type: "stats", eyebrow: "Live fra BanditBoard lige nu", heading: "" },
+    { id: "home-slideshow", type: "slideshow", eyebrow: "Se det i aktion", heading: "BanditBoard Live i aktion", text: "", visible: false, seconds: 6, items: [] },
     { id: "home-steps", type: "steps", eyebrow: "Sådan virker det", heading: "Fra opstilling til storskærm på få minutter", text: "", items: [
       { title: "Opret en bruger", text: "Nye konti kan se live, resultater og turneringer. En administrator giver adgang til scoreboardet." },
       { title: "Vælg sport og regler", text: "Vælg sportsgren og variant, tilpas reglerne, og start en kamp eller turnering." },

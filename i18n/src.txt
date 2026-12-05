@@ -3699,3 +3699,110 @@ Udfyld det, I har – resten kan tilføjes senere. Det, der er udfyldt, vises ne
 Bund, firma og sociale medier
 CVR-nummeret skal være 8 cifre (eller et udenlandsk momsnummer med landekode, fx SE123456789001).
 EAN-nummeret skal være 13 cifre.
+Diashow
+Forrige
+Afspil
+Vis {0} af {1}
+Betalingen kunne ikke gennemføres hos Revolut:
+Skriv en rabatkode.
+Rabatkoden findes ikke eller er ikke aktiv.
+Rabatkoden er udløbet.
+Rabatkoden er brugt op.
+Du har allerede brugt denne rabatkode.
+Rabatten skal være mellem 1 og 90 %. Brug “Giv Pro gratis” til 100 %.
+Koden skal være mindst 4 tegn (A–Z, 0–9 og bindestreg).
+Den kode findes allerede.
+Datoen ser forkert ud.
+Antal brug skal være et tal fra 1 – eller tomt for ubegrænset.
+Vælg en gyldig dato.
+Diashow (billeder og video)
+Se det i aktion
+BanditBoard Live i aktion
+Rabatkoden
+trækkes fra, når testbetalingen gennemføres.
+Testpilot – gratis prøveperiode
+Du er Testpilot og har alle Pro-funktioner gratis til
+. Vil du fortsætte bagefter, kan du købe Pro under priser.
+Gjort til Testpilot
+Rabatkode brugt
+Testpilot
+Adgangen er fjernet fra
+er Testpilot i
+har fået Pro gratis i
+Testpilot og gratis Pro
+giver en person en prøveperiode med alle Pro-rettigheder – fx til at teste scoreboardet før en turnering.
+Gratis Pro
+er til samarbejdspartnere eller klubber, der betaler på faktura. Adgangen låses op med det samme og udløber af sig selv.
+Type og varighed
+Testpilot –
+dage
+Gratis Pro –
+Gør til Testpilot
+Revolut prøver kortet igen ·
+gratis Pro ·
+Testpiloter
+Stop testperiode
+er oprettet.
+Koden kunne ikke oprettes.
+er kopieret.
+Slået fra
+Brugt op
+Rabatkoder
+Lav en kode, du kan sende ud eller give til bestemte personer. Kunden skriver den på prissiden. Hver konto kan bruge en kode én gang. En offentlig kode vises på prissiden, så længe den er aktiv.
+Rabat
+Anden sats …
+Procent (1–90)
+Fx JULE10
+Gælder
+Kun første betaling
+Alle betalinger
+Fx 5
+Gyldig til og med (valgfri)
+Note til jer selv (valgfri)
+Fx til deltagerne i juleturneringen
+Vis koden offentligt på prissiden, mens den er aktiv
+Opret rabatkode
+Ingen rabatkoder endnu.
+Kode
+Brugt
+Gyldig til
+Offentlig
+alle betalinger
+første betaling
+offentligt
+Slå fra
+Slå til
+? Er den allerede brugt, bliver den i stedet slået fra.
+Diashowet er tændt
+Diashowet er slukket
+det vises på siden.
+men vises først, når der er mindst ét billede eller én video.
+det vises ikke på siden, før du tænder det.
+Sekunder pr. billede
+Vælg billede (upload under fanen Billeder)
+Videolink
+Tekst under billedet (valgfri)
+Tilføj billede
+Tilføj video
+Rabatkoden kan ikke bruges.
+% rabat
+med koden
+– på alle betalinger
+– på første betaling
+· gælder til
+Brug koden
+rabatten gælder alle betalinger
+rabatten gælder første betaling
+Rabatkode
+Skift kode
+Brug kode
+Koden
+giver
+% rabat.
+Skifter automatisk mellem billeder. Videoer skifter ikke af sig selv.
+YouTube-link (fx https://youtu.be/…) eller et https-link til en .mp4/.webm-fil.
+Antal brug (valgfri)
+Ubegrænset
+Kode (tom = lav en automatisk)
+Antal personer (tom = ubegrænset)
+Video

@@ -5,7 +5,7 @@ import {
   deleteMedia, deletePage, ensureCmsSchema, listMedia, listNav, listPages, readMedia,
   readPublishedPage, reorderNav, requireEditor, savePage, uploadMedia, type Actor, type CmsSql,
 } from "./core.ts";
-import { CmsError, defaultHomeBlocks, safeHref, sanitizeBlocks, sanitizePageInput, slugify, sniffImage } from "./schema.ts";
+import { CmsError, defaultHomeBlocks, safeHref, videoHref, youtubeId, sanitizeBlocks, sanitizePageInput, slugify, sniffImage } from "./schema.ts";
 import { hasPermission } from "../roles.ts";
 
 const admin: Actor = { id: "u-admin", role: "admin", accountStatus: "approved" };
@@ -68,7 +68,7 @@ describe("Forside", () => {
   it("standardforsiden er gyldigt CMS-indhold og kan gemmes, redigeres og omordnes", async () => {
     const defaults = defaultHomeBlocks();
     assert.deepEqual(sanitizeBlocks(defaults), defaults, "standardindholdet overlever valideringen uændret");
-    assert.deepEqual(defaults.map((b) => b.type), ["hero", "stats", "steps", "features", "sports", "rules", "steps", "venues", "faq", "cta"]);
+    assert.deepEqual(defaults.map((b) => b.type), ["hero", "stats", "slideshow", "steps", "features", "sports", "rules", "steps", "venues", "faq", "cta"]);
     const blocks = [...defaults].reverse().map((b) => (b.type === "hero" ? { ...b, heading: "Ny overskrift" } : b));
     const home = await savePage(sql, admin, { title: "Forside", slug: "forside", status: "published", blocks });
     const read = await readPublishedPage(sql, "forside");
@@ -125,6 +125,12 @@ describe("Sikkert indhold", () => {
     assert.equal(safeHref("https://banditboardlive.com/x"), "https://banditboardlive.com/x");
     assert.equal(safeHref("mailto:info@example.com"), "mailto:info@example.com");
     assert.equal(safeHref("tel:+45 32 44 49 55"), "tel:+4532444955");
+    assert.equal(youtubeId("https://www.youtube.com/watch?v=dQw4w9WgXcQ"), "dQw4w9WgXcQ");
+    assert.equal(youtubeId("https://youtu.be/dQw4w9WgXcQ?t=3"), "dQw4w9WgXcQ");
+    assert.equal(youtubeId("https://www.youtube.com/shorts/abcDEF12345"), "abcDEF12345");
+    assert.equal(videoHref("https://cdn.example.com/film.mp4"), "https://cdn.example.com/film.mp4");
+    assert.equal(videoHref("javascript:alert(1)"), "");
+    assert.equal(videoHref("https://example.com/side"), "");
     assert.equal(safeHref("tel:javascript:alert(1)"), "");
     const [cta] = sanitizeBlocks([{ type: "cta", heading: "h", label: "l", href: "javascript:alert(1)" }]);
     assert.equal(cta.type === "cta" && cta.href, "");

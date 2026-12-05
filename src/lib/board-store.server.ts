@@ -43,6 +43,8 @@ export type Profile = {
   baseRole: UserRole;
   /** Aktivt betalt abonnement, fx "pro". Tom = intet. */
   plan: string;
+  /** Hvor adgangen kommer fra: revolut, prepaid, manual, trial (Testpilot) eller demo. */
+  planSource: string;
 };
 
 export type SiteSettings = {
@@ -70,6 +72,7 @@ type ProfileRow = {
   public_live: boolean | null;
   created_at: string | Date;
   sub_plan?: string | null;
+  sub_source?: string | null;
 };
 
 function asText(value: string | Date | null | undefined): string {
@@ -98,6 +101,7 @@ function mapProfile(row: ProfileRow): Profile {
   return {
     baseRole,
     plan,
+    planSource: plan ? row.sub_source ?? "" : "",
     userId: row.user_id,
     email: row.email ?? "",
     accountName: row.account_name ?? "",
@@ -138,7 +142,7 @@ const ACTIVE_SUB_JOIN = `
 const PROFILE_SELECT = `
   select p.user_id, u.email, u.name as account_name, p.role, p.venue_name, p.contact_name,
          p.phone, p.address, p.postal_code, p.city, p.notes, p.access_code, p.active,
-         p.account_status, p.public_live, p.created_at::text as created_at, s.plan as sub_plan
+         p.account_status, p.public_live, p.created_at::text as created_at, s.plan as sub_plan, s.source as sub_source
   from profiles p
   join "user" u on u.id = p.user_id
   ${ACTIVE_SUB_JOIN}
