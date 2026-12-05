@@ -50,11 +50,29 @@ function rawSessionToken(request: Request): string {
   return "";
 }
 
-function currentSessionHash(): string {
+function tokenHash(raw: string): string {
+  // Cookie-værdien er "token.signatur"; bearer-tokenet er kun "token". Brug token-delen, så begge giver samme hash.
+  const token = decodeURIComponent(raw).split(".")[0];
+  return token ? createHash("sha256").update(`admin-unlock:${token}`).digest("hex") : "";
+}
+
+async function callerInfo(): Promise<{ userId: string; token: string } | null> {
+  const { currentCaller } = await import("@/lib/auth/verify.server");
+  const known = currentCaller();
+  if (known) return known;
   const request = getRequest();
-  if (!request) return "";
-  const raw = rawSessionToken(request);
-  return raw ? createHash("sha256").update(`admin-unlock:${raw}`).digest("hex") : "";
+  if (!request) return null;
+  // Ikke verificeret endnu i denne forespørgsel: slå sessionen op nu.
+  const { getSessionUser } = await import("@/lib/auth/verify.server");
+  await getSessionUser().catch(() => null);
+  return currentCaller();
+}
+
+async function currentSessionHash(): Promise<string> {
+  const caller = await callerInfo();
+  if (caller?.token) return tokenHash(caller.token);
+  const request = getRequest();
+  return request ? tokenHash(rawSessionToken(request)) : "";
 }
 
 function requestMeta(): { ip: string; ua: string } {
@@ -62,22 +80,6 @@ function requestMeta(): { ip: string; ua: string } {
   const h = r?.headers;
   const ip = (h?.get("x-vercel-forwarded-for") || h?.get("x-real-ip") || h?.get("x-forwarded-for") || "").split(",")[0].trim();
   return { ip: ip.slice(0, 64), ua: (h?.get("user-agent") || "").slice(0, 200) };
-}
-
-/** Hvem er logget ind i den aktuelle forespørgsel? (husket pr. forespørgsel) */
-const sessionUserMemo = new WeakMap<Request, Promise<string | null>>();
-async function currentSessionUserId(): Promise<string | null> {
-  const request = getRequest();
-  if (!request) return null;
-  let hit = sessionUserMemo.get(request);
-  if (!hit) {
-    hit = import("@/lib/auth/verify.server")
-      .then(({ getSessionUserCached }) => getSessionUserCached())
-      .then((u) => u?.id ?? null)
-      .catch(() => null);
-    sessionUserMemo.set(request, hit);
-  }
-  return hit;
 }
 
 /* ---------- TOTP (RFC 6238) ---------- */
@@ -237,9 +239,11 @@ export function deviceLabel(ua: string): string {
 export async function applyAdminLock(userId: string, role: UserRole): Promise<{ role: UserRole; fullRole: UserRole; adminLock: AdminLock }> {
   if (!isAdminRole(role)) return { role, fullRole: role, adminLock: "none" };
   if (twoFactorDisabled()) return { role, fullRole: role, adminLock: "off" };
-  const sessionUser = await currentSessionUserId();
-  if (sessionUser !== userId) return { role, fullRole: role, adminLock: "none" };
-  const [mfa, unlock] = await Promise.all([readMfa(userId), readUnlock(userId, currentSessionHash())]);
+  const caller = await callerInfo();
+  // En anden brugers profil (fx i en admin-liste) vises med sin rigtige rolle.
+  if (caller && caller.userId !== userId) return { role, fullRole: role, adminLock: "none" };
+  // Ingen forespørgsel (fx cron) eller ukendt afsender: lås – aldrig fuld adgang i tvivlstilfælde.
+  const [mfa, unlock] = await Promise.all([readMfa(userId), caller ? readUnlock(userId, tokenHash(caller.token)) : Promise.resolve(null)]);
   if (mfa?.enabled && unlock) return { role, fullRole: role, adminLock: "open" };
   return { role: ADMIN_LOCKED_ROLE[role] ?? "bruger", fullRole: role, adminLock: mfa?.enabled ? "locked" : "setup" };
 }
@@ -252,7 +256,7 @@ export async function requireRecentAdminCode(userId: string): Promise<void> {
   if (twoFactorDisabled()) return;
   // Ikke-administratorer stoppes af de almindelige rettighedstjek.
   if (!isAdminRole(await fullRoleOf(userId))) return;
-  const unlock = await readUnlock(userId, currentSessionHash());
+  const unlock = await readUnlock(userId, (await currentSessionHash()));
   const fresh = unlock && Date.now() - new Date(unlock.strong_at).getTime() < strongMs();
   if (!fresh) throw new Error(`${REAUTH_PREFIX} Bekræft med koden fra din godkendelses-app for at fortsætte.`);
 }
@@ -273,7 +277,7 @@ async function requireAdminAccount(userId: string): Promise<UserRole> {
 
 export async function securityStatus(userId: string): Promise<AdminSecurity> {
   const role = await fullRoleOf(userId);
-  const hash = currentSessionHash();
+  const hash = (await currentSessionHash());
   const sql = await getSql();
   const [mfa, unlock] = await Promise.all([readMfa(userId), readUnlock(userId, hash)]);
   const sessions = await sql<{ session_hash: string; created_at: string | Date; strong_at: string | Date; expires_at: string | Date; ip: string; user_agent: string }>`
@@ -354,7 +358,7 @@ export async function confirmSetup(userId: string, code: string, secretFromClien
 }
 
 async function openSession(userId: string) {
-  const hash = currentSessionHash();
+  const hash = (await currentSessionHash());
   if (!hash) throw new Error("Log ind igen, og prøv en gang til.");
   const meta = requestMeta();
   const sql = await getSql();
@@ -406,15 +410,19 @@ export async function lock(userId: string, everywhere: boolean): Promise<void> {
   const sql = await getSql();
   if (everywhere) {
     // Behold denne enhed; alle andre mister admin-adgangen med det samme og bliver logget ud.
-    await sql`delete from admin_unlocks where user_id = ${userId} and session_hash <> ${currentSessionHash()}`;
+    await sql`delete from admin_unlocks where user_id = ${userId} and session_hash <> ${(await currentSessionHash())}`;
     const request = getRequest();
     if (request) {
       const { auth } = await import("@/lib/auth/server");
-      await auth.api.revokeOtherSessions({ headers: request.headers });
+      const headers = new Headers(request.headers);
+      const caller = await callerInfo();
+      // Logget ind med bearer-token (fx Google i pop-up)? Så send det med, så Better Auth kender sessionen.
+      if (caller?.token && !rawSessionToken(request)) headers.set("authorization", `Bearer ${caller.token}`);
+      await auth.api.revokeOtherSessions({ headers });
     }
     await audit(userId, "Sikkerhed: Alle andre enheder logget ud");
   } else {
-    await sql`delete from admin_unlocks where session_hash = ${currentSessionHash()}`;
+    await sql`delete from admin_unlocks where session_hash = ${(await currentSessionHash())}`;
     await audit(userId, "Sikkerhed: Administration låst");
   }
 }
@@ -445,7 +453,7 @@ export async function resetFor(managerId: string, targetUserId: string): Promise
 export async function adminsWithStatus(managerId: string) {
   const role = await fullRoleOf(managerId);
   if (!isFullManager(role)) return [];
-  if (!twoFactorDisabled() && !(await readUnlock(managerId, currentSessionHash()))) return [];
+  if (!twoFactorDisabled() && !(await readUnlock(managerId, (await currentSessionHash())))) return [];
   const sql = await getSql();
   const rows = await sql<{ user_id: string; email: string; name: string; role: string; enabled: boolean | null }>`
     select p.user_id, u.email, coalesce(nullif(p.venue_name, ''), u.name) as name, p.role, m.enabled
