@@ -1,4 +1,10 @@
 {
   "installCommand": "npm install --omit=dev --no-audit --no-fund",
-  "buildCommand": "node build.mjs"
+  "buildCommand": "node build.mjs",
+  "crons": [
+    {
+      "path": "/api/billing/sync",
+      "schedule": "23 4 * * *"
+    }
+  ]
 }

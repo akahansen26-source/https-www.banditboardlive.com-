@@ -118,7 +118,7 @@ function AccountPage() {
           </p>
         ) : null}
         {profile && billingVisible ? (
-          <Link to="/abonnement" search={{ betaling: "", session_id: "", demo: "" }} className="mt-4 flex min-h-12 items-center justify-between gap-3 rounded-card border border-line bg-surface px-4 py-3 hover:border-primary">
+          <Link to="/abonnement" search={{ betaling: "", demo: "" }} className="mt-4 flex min-h-12 items-center justify-between gap-3 rounded-card border border-line bg-surface px-4 py-3 hover:border-primary">
             <span><b>Abonnement: {profile.plan ? "Pro" : "Basis"}</b><span className="block text-sm text-muted">{profile.plan ? "Se betaling, kvitteringer og fornyelse." : "Lås scoreboard, turneringer og arrangementer op med Pro."}</span></span>
             <span className="text-primary">→</span>
           </Link>

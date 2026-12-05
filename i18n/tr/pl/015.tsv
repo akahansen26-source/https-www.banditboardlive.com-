@@ -1,0 +1,62 @@
+3585	Revolut nie jest jeszcze skonfigurowany. Możesz przejść cały proces z płatnością testową bez karty.
+3586	Tryb testowy (Revolut sandbox): zapłać jedną z kart testowych Revolut. Żadne pieniądze nie zostaną pobrane.
+3587	Revolut nie jest jeszcze skonfigurowany.
+3588	Nie udało się zrealizować płatności w Revolut: {0}
+3589	Revolut nie zwrócił planu.
+3590	Masz już subskrypcję, która odnawia się automatycznie.
+3591	Masz już Pro. Automatyczne odnawianie można włączyć po zakończeniu bieżącego okresu.
+3592	Płatności są wyłączone. Z prawdziwymi kluczami Revolut można płacić tylko wtedy, gdy płatności są włączone.
+3593	Revolut nie zwrócił strony płatności.
+3594	Płatność testowa bez Revolut jest tylko dla administratorów, zanim Revolut zostanie skonfigurowany.
+3595	Nie masz aktywnej subskrypcji.
+3596	Nie ma automatycznego odnawiania do anulowania.
+3597	Najpierw dodaj REVOLUT_SECRET_KEY w Vercel.
+3598	Webhook wymaga adresu https – połącz go z prawdziwej strony.
+3599	Konto płaci już przez Revolut.
+3600	Anulować subskrypcję? Zachowasz Pro do końca okresu.
+3601	Płatność testowa bez Revolut
+3602	Tutaj klient zostałby przekierowany na stronę płatności Revolut. Revolut nie jest jeszcze skonfigurowany, więc możesz dokończyć płatność testową bez karty. Żadne pieniądze nie zostaną pobrane.
+3603	Płatność jest jeszcze przetwarzana. Uprawnienia zostaną odblokowane, gdy tylko Revolut potwierdzi płatność – zwykle trwa to chwilę.
+3604	Karta – odnawia się automatycznie
+3605	Karta – anulowana, aktywna do końca
+3606	Opłacone za okres – nie odnawia się automatycznie
+3607	Ostatnia płatność nie przeszła. Revolut spróbuje ponownie obciążyć kartę. Zadbaj o środki na koncie lub napisz do nas, jeśli chcesz zmienić kartę.
+3608	Twój okres wkrótce wygaśnie. Przedłuż go, aby nie stracić dostępu.
+3609	Przedłuż okres
+3610	Anuluj subskrypcję
+3611	Jeśli anulujesz, zachowasz Pro do końca okresu.
+3612	Okres opłacony
+3613	Subskrypcja anulowana
+3614	Płatność autoryzowana
+3615	Płatność anulowana
+3616	Płatność odrzucona
+3617	Karta – automatycznie
+3618	Opłacone za okres
+3619	Test bez Revolut
+3620	Revolut nie jest połączony
+3621	Revolut: środowisko testowe (sandbox)
+3622	Revolut: prawdziwe płatności
+3623	Dodaj REVOLUT_SECRET_KEY w Vercel. Do tego czasu administratorzy mogą użyć płatności testowej bez karty.
+3624	Webhook jest połączony
+3625	Adres: {0}
+3626	Webhook został ponownie połączony.
+3627	Webhook jest połączony.
+3628	Połącz webhook ponownie
+3629	Połącz webhook w Revolut
+3630	Płatności zostały sprawdzone w Revolut.
+3631	Sprawdź płatności teraz
+3632	Ostatnio sprawdzono w Revolut:
+3633	Revolut jest w trybie testowym – nikt nie może zapłacić prawdziwymi pieniędzmi.
+3634	Revolut nie jest połączony, więc zwykli użytkownicy nie mogą jeszcze kupować.
+3635	Płacący
+3636	{0} odnawia się automatycznie · {1} opłacone za okres
+3637	Revolut ponawia obciążenie karty · {0} przyznane za darmo
+3638	Masz Pro do
+3639	. Jeśli zapłacisz za nowy okres, zostanie on doliczony.
+3640	Zapłać kartą
+3641	Visa lub Mastercard · odnawia się automatycznie · anuluj w każdej chwili
+3642	Zapłać za okres
+3643	Apple Pay, Google Pay lub karta · bez automatycznego odnawiania
+3644	Razem
+3645	z 25 % VAT.
+3646	Bezpieczna płatność przez Revolut. Uprawnienia są odblokowywane, gdy tylko płatność przejdzie.

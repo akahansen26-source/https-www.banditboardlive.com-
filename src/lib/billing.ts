@@ -1,6 +1,6 @@
 import { createMiddleware, createServerFn } from "@tanstack/react-start";
 import { authMiddleware } from "@/lib/auth/middleware";
-import { isPeriod, type Period } from "@/lib/billing-shared";
+import { isPeriod, type PayMethod, type Period } from "@/lib/billing-shared";
 
 const optionalUser = createMiddleware({ type: "function" })
   .client(async ({ next }) => {
@@ -34,18 +34,20 @@ export const getMySubscription = createServerFn({ method: "GET" })
 
 export const startCheckout = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
-  .validator((input: { period: string }) => ({ period: period(input?.period) }))
+  .validator((input: { period: string; method: string }) => ({
+    period: period(input?.period),
+    method: (input?.method === "prepaid" ? "prepaid" : "card") as PayMethod,
+  }))
   .handler(async ({ context, data }) => {
     const m = await import("./billing.server");
-    return m.startCheckout(context.userId, data.period);
+    return m.startCheckout(context.userId, data.period, data.method);
   });
 
 export const confirmCheckout = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
-  .validator((input: { sessionId: string }) => ({ sessionId: String(input?.sessionId ?? "").slice(0, 200) }))
-  .handler(async ({ context, data }) => {
+  .handler(async ({ context }) => {
     const m = await import("./billing.server");
-    return m.confirmCheckout(context.userId, data.sessionId);
+    return m.confirmCheckout(context.userId);
   });
 
 export const activateDemo = createServerFn({ method: "POST" })
@@ -56,11 +58,25 @@ export const activateDemo = createServerFn({ method: "POST" })
     return m.demoActivate(context.userId, data.period);
   });
 
-export const manageBilling = createServerFn({ method: "POST" })
+export const cancelSubscription = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
   .handler(async ({ context }) => {
     const m = await import("./billing.server");
-    return m.manageBilling(context.userId);
+    return m.cancelSubscription(context.userId);
+  });
+
+export const connectRevolutWebhook = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .handler(async ({ context }) => {
+    const m = await import("./billing.server");
+    return m.connectWebhook(context.userId);
+  });
+
+export const syncBillingNow = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .handler(async ({ context }) => {
+    const m = await import("./billing.server");
+    return m.syncNow(context.userId);
   });
 
 export const getBillingAdmin = createServerFn({ method: "GET" })
