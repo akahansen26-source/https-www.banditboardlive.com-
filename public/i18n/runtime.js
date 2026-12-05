@@ -15,7 +15,7 @@
     { code: "nl", name: "Nederlands", flag: "🇳🇱" },
     { code: "pl", name: "Polski", flag: "🇵🇱" },
   ];
-  var VERSION = "2";
+  var VERSION = "3";
   var KEY = "bb-lang";
   var codes = LANGS.map(function (l) { return l.code; });
 
@@ -52,6 +52,33 @@
   window.bbI18n = api;
   try { document.documentElement.lang = lang === "nb" ? "no" : lang; } catch (e) {}
   // Skjul siden et øjeblik, så man ikke ser dansk blinke – højst 2,5 sekunder.
+  // Vi oversætter selv. Chromes/Googles sideoversættelse pakker tekst ind i egne elementer,
+  // og så går React i stykker ("removeChild … not a child"). Slå den fra, og gør React robust.
+  try {
+    document.documentElement.setAttribute("translate", "no");
+    document.documentElement.classList.add("notranslate");
+    if (!document.querySelector('meta[name="google"]')) {
+      var gm = document.createElement("meta"); gm.name = "google"; gm.content = "notranslate";
+      document.head.appendChild(gm);
+    }
+  } catch (e) {}
+  if (typeof Node === "function" && Node.prototype && !Node.prototype.__bbSafe) {
+    Node.prototype.__bbSafe = true;
+    var origRemove = Node.prototype.removeChild;
+    Node.prototype.removeChild = function (child) {
+      if (child && child.parentNode !== this) {
+        if (child.parentNode) return origRemove.call(child.parentNode, child);
+        return child;
+      }
+      return origRemove.apply(this, arguments);
+    };
+    var origInsert = Node.prototype.insertBefore;
+    Node.prototype.insertBefore = function (node, ref) {
+      if (ref && ref.parentNode !== this) return this.appendChild(node);
+      return origInsert.apply(this, arguments);
+    };
+  }
+
   var style = document.createElement("style");
   style.textContent = "html.bb-i18n-wait body{visibility:hidden}";
   document.head.appendChild(style);
@@ -179,6 +206,16 @@
     }
   }
 
+  // Sidetitlen: ret kun teksten i den eksisterende tekstnode. document.title = … udskifter
+  // noden, og så fejler React ("removeChild … not a child"), når den senere skifter titel.
+  function doTitle() {
+    var el = document.querySelector("title");
+    if (!el) return;
+    for (var c = el.firstChild; c; c = c.nextSibling) {
+      if (c.nodeType === 3 && c.nodeValue) { var t = tr(c.nodeValue); if (t !== c.nodeValue) c.nodeValue = t; }
+    }
+  }
+
   var busy = false;
   var obs = new MutationObserver(function (list) {
     if (busy) return;
@@ -190,7 +227,7 @@
         else if (r.type === "attributes") { if (r.target.nodeType === 1 && !skipEl(r.target)) doAttrs(r.target); }
         else for (var j = 0; j < r.addedNodes.length; j++) walk(r.addedNodes[j]);
       }
-      if (document.title) { var tt = tr(document.title); if (tt !== document.title) document.title = tt; }
+      doTitle();
     } finally { busy = false; obs.takeRecords(); }
   });
 
@@ -198,7 +235,7 @@
     if (started || !dict || !wantStart) return;
     started = true;
     walk(document.body);
-    document.title = tr(document.title);
+    doTitle();
     obs.observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat(["value"]) });
     api.ready = true;
     reveal();
