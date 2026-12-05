@@ -167,3 +167,31 @@ describe("Billeder", () => {
     assert.equal(await readMedia(sql, "../../x"), null);
   });
 });
+
+describe("Faste sider og nye sektionstyper", () => {
+  it("en fast side får altid top først og præcis ét fast indhold", () => {
+    const p = sanitizePageInput({ title: "Live", slug: "fast-live", showInNav: true, blocks: [
+      { type: "text", body: "Hej" }, { type: "pagecontent" }, { type: "pagecontent" }, { type: "pagetop", heading: "Se live" },
+    ] });
+    assert.deepEqual(p.blocks.map((b) => b.type), ["pagetop", "text", "pagecontent"]);
+    assert.equal(p.showInNav, false);
+    const empty = sanitizePageInput({ title: "App", slug: "fast-app", blocks: [] });
+    assert.deepEqual(empty.blocks.map((b) => b.type), ["pagetop", "pagecontent"]);
+  });
+  it("ukendte fast-adresser afvises, og almindelige sider mister top/fast indhold", () => {
+    assert.throws(() => sanitizePageInput({ title: "X", slug: "fast-hemmelig" }), CmsError);
+    const p = sanitizePageInput({ title: "Om os", slug: "om-os", blocks: [{ type: "pagetop" }, { type: "pagecontent" }, { type: "text", body: "x" }] });
+    assert.deepEqual(p.blocks.map((b) => b.type), ["text"]);
+  });
+  it("nye sektioner renses", () => {
+    const [btns, notice, mt] = sanitizeBlocks([
+      { type: "buttons", items: [{ label: "Ok", href: "/kontakt" }, { label: "Ond", href: "javascript:alert(1)" }] },
+      { type: "notice", tone: "rød", body: "Hej" },
+      { type: "mediatext", heading: "H", videoUrl: "https://example.com/side", side: "left" },
+    ]);
+    assert.equal(btns.type === "buttons" && btns.items.length, 1);
+    assert.equal(notice.type === "notice" && notice.tone, "info");
+    assert.equal(mt.type === "mediatext" && mt.videoUrl, "");
+    assert.equal(mt.type === "mediatext" && mt.side, "left");
+  });
+});

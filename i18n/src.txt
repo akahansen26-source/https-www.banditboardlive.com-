@@ -3806,3 +3806,57 @@ Ubegrænset
 Kode (tom = lav en automatisk)
 Antal personer (tom = ubegrænset)
 Video
+Tekst + billede/video
+Citat / anmeldelse
+Infoboks
+Knaprække
+Sidens top (overskrift og indledning)
+Sidens faste indhold
+Link
+Nulstil "
+" til standard? Dine sektioner og ændringer på siden slettes.
+Siden er nulstillet til standard.
+Faste sider
+Ret toppen, og tilføj tekst, billeder og video over eller under sidens eget indhold.
+Tilpasset
+Egne sider
+Fast side på
+. Ret toppen, og tilføj sektioner over eller under sidens eget indhold. Ændringerne vises først, når du trykker Udgiv.
+Tomme felter viser standardteksten (den grå tekst). Billede eller video vises under indledningen.
+Indledning
+Ingen indledning som standard
+Her står sidens eget indhold – fx resultater, live-kampe, formularen eller priserne. Det kommer automatisk og kan ikke redigeres her. Flyt denne boks op eller ned for at vælge, om dine sektioner står over eller under det.
+Billedet/videoen står
+Til højre for teksten
+Til venstre for teksten
+Alternativ tekst til billedet
+Knaptekst (valgfri)
+Vælger du både billede og video, vises videoen.
+Tekst under videoen (valgfri)
+Citat
+Fx: Vores gæster elsker at følge med på storskærmen.
+Fx Jens Hansen
+Titel eller sted (valgfri)
+Fx Ejer, Café Højden
+Farve
+Blå – information
+Grøn – god nyhed
+Gul – vigtigt / advarsel
+Orange – nyhed / kampagne
+Midt på
+Til venstre
+Link, fx /kontakt eller https://…
+Orange
+Diskret
+Fjern knap
+Link (fx https://… eller /kontakt)
+Fed
+Kursiv
+Mindre overskrift
+Punktliste
+Nummereret liste
+Formatering:
+Forhåndsvis
+Intet at vise endnu.
+Video (valgfri)
+Markér tekst og tryk på en knap. Tom linje = nyt afsnit.

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowUp, ImagePlus, Plus, Trash2 } from "lucide-react";
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { ArrowDown, ArrowUp, Bold, Eye, Heading2, Heading3, ImagePlus, Italic, Link2, List, ListOrdered, Plus, Quote, Trash2 } from "lucide-react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { RichText } from "@/components/cms-blocks";
 import { SiteShell } from "@/components/site-shell";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
@@ -10,8 +11,14 @@ import { cmsDeleteMedia, cmsDeletePage, cmsListMedia, cmsListPages, cmsReorderNa
 import {
   BLOCK_LABEL,
   BLOCK_TYPES,
+  FIXED_ONLY,
+  FIXED_PAGES,
   HOME_SLUG,
   MAX_MEDIA_BYTES,
+  defaultFixedBlocks,
+  fixedPageFor,
+  fixedSlug,
+  isFixedSlug,
   MEDIA_TYPES,
   defaultHomeBlocks,
   slugify,
@@ -51,6 +58,13 @@ function emptyBlock(type: BlockType): Block {
     case "stats": return { id, type, eyebrow: "Live fra BanditBoard lige nu", heading: "" };
     case "venues": return { id, type, eyebrow: "Referencer", heading: "Steder med BanditBoard", text: "", items: [] };
     case "faq": return { id, type, eyebrow: "", heading: "Spørgsmål og svar", items: [{ q: "", a: "" }] };
+    case "mediatext": return { id, type, eyebrow: "", heading: "Overskrift", body: "", imageId: "", videoUrl: "", alt: "", side: "right", ctaLabel: "", ctaHref: "" };
+    case "video": return { id, type, heading: "", text: "", videoUrl: "", caption: "" };
+    case "quote": return { id, type, text: "", name: "", role: "", imageId: "" };
+    case "notice": return { id, type, tone: "info", heading: "", body: "" };
+    case "buttons": return { id, type, align: "center", items: [{ label: "", href: "", style: "primary" }] };
+    case "pagetop": return { ...defaultFixedBlocks()[0], id };
+    case "pagecontent": return { id, type };
   }
 }
 
@@ -114,11 +128,11 @@ function Editor() {
     await reload();
   }, status === "published" ? "Siden er udgivet." : "Ændringerne er gemt.");
 
-  const remove = () => draft?.id && window.confirm(`Slet siden "${draft.title}"? Det kan ikke fortrydes.`) && run(async () => {
+  const remove = () => draft?.id && window.confirm(isFixedSlug(draft.slug) ? `Nulstil "${draft.title}" til standard? Dine sektioner og ændringer på siden slettes.` : `Slet siden "${draft.title}"? Det kan ikke fortrydes.`) && run(async () => {
     await cmsDeletePage({ data: { id: draft.id } });
     setDraft(null);
     await reload();
-  }, "Siden er slettet.");
+  }, draft && isFixedSlug(draft.slug) ? "Siden er nulstillet til standard." : "Siden er slettet.");
 
   const navPages = pages.filter((p) => p.showInNav && p.slug !== HOME_SLUG);
   const moveNav = (index: number, dir: -1 | 1) => run(async () => {
@@ -160,10 +174,31 @@ function Editor() {
               setNote(home ? "" : "Forsiden er indlæst med standardindholdet. Ret det, og tryk Udgiv."); setError("");
             }}>Rediger forsiden</button>
             <div className="rounded-card border border-line bg-surface p-3">
-              <p className="px-2 pb-2 text-xs font-semibold uppercase tracking-wider text-muted">Alle sider</p>
-              {pages.length === 0 ? <p className="px-2 text-sm text-muted">Ingen sider endnu.</p> : null}
+              <p className="px-2 pb-1 text-xs font-semibold uppercase tracking-wider text-muted">Faste sider</p>
+              <p className="px-2 pb-2 text-xs text-muted">Ret toppen, og tilføj tekst, billeder og video over eller under sidens eget indhold.</p>
               <ul className="grid gap-1">
-                {pages.map((p) => (
+                {FIXED_PAGES.map((f) => {
+                  const saved = pages.find((p) => p.slug === fixedSlug(f.key));
+                  const active = draft?.slug === fixedSlug(f.key);
+                  return (
+                    <li key={f.key}>
+                      <button type="button" onClick={() => {
+                        setDraft(saved ?? { ...newPage(), slug: fixedSlug(f.key), title: f.label, blocks: defaultFixedBlocks() });
+                        setNote(""); setError("");
+                      }} className={`flex w-full items-center justify-between gap-2 rounded-lg px-2 py-2 text-left text-sm ${active ? "bg-surface-2" : "hover:bg-surface-2"}`}>
+                        <span className="truncate font-semibold">{f.label}</span>
+                        <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs ${saved?.status === "published" ? "bg-primary/10 text-primary" : "bg-surface-2 text-muted"}`}>{saved ? (saved.status === "published" ? "Tilpasset" : "Kladde") : "Standard"}</span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+            <div className="rounded-card border border-line bg-surface p-3">
+              <p className="px-2 pb-2 text-xs font-semibold uppercase tracking-wider text-muted">Egne sider</p>
+              {pages.filter((p) => !isFixedSlug(p.slug)).length === 0 ? <p className="px-2 text-sm text-muted">Ingen sider endnu.</p> : null}
+              <ul className="grid gap-1">
+                {pages.filter((p) => !isFixedSlug(p.slug)).map((p) => (
                   <li key={p.id}>
                     <button type="button" onClick={() => setDraft(p)} className={`flex w-full items-center justify-between gap-2 rounded-lg px-2 py-2 text-left text-sm ${draft?.id === p.id ? "bg-surface-2" : "hover:bg-surface-2"}`}>
                       <span className="truncate font-semibold">{p.title}</span>
@@ -228,16 +263,27 @@ function PageForm({ draft, setDraft, media, busy, onSave, onDelete }: {
     [blocks[i], blocks[j]] = [blocks[j], blocks[i]];
     set({ blocks });
   };
-  const publicUrl = draft.slug === HOME_SLUG ? "/" : `/side/${draft.slug}`;
+  const fixed = fixedPageFor(draft.slug);
+  const publicUrl = fixed ? fixed.path : draft.slug === HOME_SLUG ? "/" : `/side/${draft.slug}`;
+  const firstMovable = fixed ? 1 : 0;
 
   return (
     <form className="grid gap-6" onSubmit={(e) => { e.preventDefault(); onSave(); }}>
       <div className="grid gap-4 rounded-card border border-line bg-surface p-6 sm:grid-cols-2">
-        <L label="Titel"><input className={input} value={draft.title} maxLength={120} required onChange={(e) => set({ title: e.target.value, slug: draft.id || draft.slug ? draft.slug : "" })} onBlur={() => !draft.slug && set({ slug: slugify(draft.title) })} /></L>
-        <L label="Adresse" hint={`Vises på ${publicUrl}. Kun a-z, 0-9 og bindestreg.`}><input className={input} value={draft.slug} maxLength={60} onChange={(e) => set({ slug: e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, "") })} /></L>
-        <L label="Kort beskrivelse (til søgemaskiner)"><input className={input} value={draft.description} maxLength={300} onChange={(e) => set({ description: e.target.value })} /></L>
+        {fixed ? (
+          <div className="sm:col-span-2">
+            <h2 className="font-display text-3xl">{fixed.label}</h2>
+            <p className="mt-1 text-sm text-muted">Fast side på <a href={fixed.path} target="_blank" rel="noreferrer" className="font-semibold text-primary">{fixed.path}</a>. Ret toppen, og tilføj sektioner over eller under sidens eget indhold. Ændringerne vises først, når du trykker Udgiv.</p>
+          </div>
+        ) : (
+          <>
+            <L label="Titel"><input className={input} value={draft.title} maxLength={120} required onChange={(e) => set({ title: e.target.value, slug: draft.id || draft.slug ? draft.slug : "" })} onBlur={() => !draft.slug && set({ slug: slugify(draft.title) })} /></L>
+            <L label="Adresse" hint={`Vises på ${publicUrl}. Kun a-z, 0-9 og bindestreg.`}><input className={input} value={draft.slug} maxLength={60} onChange={(e) => set({ slug: e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, "") })} /></L>
+            <L label="Kort beskrivelse (til søgemaskiner)"><input className={input} value={draft.description} maxLength={300} onChange={(e) => set({ description: e.target.value })} /></L>
+          </>
+        )}
         <div className="grid content-end gap-3 text-sm">
-          <label className="flex items-center gap-2"><input type="checkbox" checked={draft.showInNav} disabled={draft.slug === HOME_SLUG} onChange={(e) => set({ showInNav: e.target.checked })} />Vis i menuen</label>
+          {fixed ? null : <label className="flex items-center gap-2"><input type="checkbox" checked={draft.showInNav} disabled={draft.slug === HOME_SLUG} onChange={(e) => set({ showInNav: e.target.checked })} />Vis i menuen</label>}
           <p className="text-muted">Status: <strong className="text-fg">{draft.status === "published" ? "Udgivet" : "Kladde (kun synlig her)"}</strong></p>
         </div>
       </div>
@@ -247,16 +293,20 @@ function PageForm({ draft, setDraft, media, busy, onSave, onDelete }: {
           <section key={block.id} className="rounded-card border border-line bg-surface p-5">
             <div className="mb-4 flex items-center gap-2">
               <h3 className="mr-auto font-display text-2xl">{i + 1}. {BLOCK_LABEL[block.type]}</h3>
-              <button type="button" className={iconBtn} disabled={i === 0} onClick={() => move(i, -1)} aria-label="Flyt sektion op"><ArrowUp className="size-4" /></button>
-              <button type="button" className={iconBtn} disabled={i === draft.blocks.length - 1} onClick={() => move(i, 1)} aria-label="Flyt sektion ned"><ArrowDown className="size-4" /></button>
-              <button type="button" className={iconBtn} onClick={() => set({ blocks: draft.blocks.filter((_, j) => j !== i) })} aria-label="Fjern sektion"><Trash2 className="size-4" /></button>
+              {block.type === "pagetop" ? null : (
+                <>
+                  <button type="button" className={iconBtn} disabled={i <= firstMovable} onClick={() => move(i, -1)} aria-label="Flyt sektion op"><ArrowUp className="size-4" /></button>
+                  <button type="button" className={iconBtn} disabled={i === draft.blocks.length - 1} onClick={() => move(i, 1)} aria-label="Flyt sektion ned"><ArrowDown className="size-4" /></button>
+                </>
+              )}
+              {FIXED_ONLY.includes(block.type) ? null : <button type="button" className={iconBtn} onClick={() => set({ blocks: draft.blocks.filter((_, j) => j !== i) })} aria-label="Fjern sektion"><Trash2 className="size-4" /></button>}
             </div>
-            <BlockFields block={block} media={media} onChange={(b) => setBlock(i, b)} />
+            <BlockFields block={block} media={media} fixedKey={fixed?.key} onChange={(b) => setBlock(i, b)} />
           </section>
         ))}
         <div className="flex flex-wrap items-center gap-2 rounded-card border border-dashed border-line p-4">
           <select className={`${input} w-auto`} value={addType} onChange={(e) => setAddType(e.target.value as BlockType)} aria-label="Sektionstype">
-            {BLOCK_TYPES.map((t) => <option key={t} value={t}>{BLOCK_LABEL[t]}</option>)}
+            {BLOCK_TYPES.filter((t) => !FIXED_ONLY.includes(t)).map((t) => <option key={t} value={t}>{BLOCK_LABEL[t]}</option>)}
           </select>
           <button type="button" className={btnGhost} onClick={() => set({ blocks: [...draft.blocks, emptyBlock(addType)] })}><Plus className="size-4" />Tilføj sektion</button>
         </div>
@@ -270,7 +320,7 @@ function PageForm({ draft, setDraft, media, busy, onSave, onDelete }: {
           <button type="button" className={btnPrimary} disabled={busy} onClick={() => onSave("published")}>Udgiv</button>
         )}
         {draft.id && draft.status === "published" ? <a href={publicUrl} target="_blank" rel="noreferrer" className="text-sm font-semibold text-primary">Se siden</a> : null}
-        {draft.id ? <button type="button" className={`${btn} ml-auto text-danger`} disabled={busy} onClick={onDelete}><Trash2 className="size-4" />Slet side</button> : null}
+        {draft.id ? <button type="button" className={`${btn} ml-auto text-danger`} disabled={busy} onClick={onDelete}><Trash2 className="size-4" />{fixed ? "Nulstil til standard" : "Slet side"}</button> : null}
       </div>
     </form>
   );
@@ -287,8 +337,94 @@ function ImagePick({ value, media, onChange }: { value: string; media: MediaInfo
   );
 }
 
-function BlockFields({ block, media, onChange }: { block: Block; media: MediaInfo[]; onChange: (b: Block) => void }) {
+function BlockFields({ block, media, onChange, fixedKey }: { block: Block; media: MediaInfo[]; onChange: (b: Block) => void; fixedKey?: string }) {
   switch (block.type) {
+    case "pagetop": {
+      const def = FIXED_PAGES.find((p) => p.key === fixedKey);
+      return (
+        <div className="grid gap-3">
+          <p className="text-sm text-muted">Tomme felter viser standardteksten (den grå tekst). Billede eller video vises under indledningen.</p>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <L label="Lille overskrift"><input className={input} value={block.eyebrow} maxLength={60} placeholder={def?.eyebrow} onChange={(e) => onChange({ ...block, eyebrow: e.target.value })} /></L>
+            <L label="Overskrift"><input className={input} value={block.heading} maxLength={140} placeholder={def?.heading} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
+          </div>
+          <RichArea label="Indledning" rows="min-h-28" max={1200} value={block.text} placeholder={def?.text || "Ingen indledning som standard"} onChange={(text) => onChange({ ...block, text })} />
+          <div className="grid gap-3 sm:grid-cols-2">
+            <ImagePick value={block.imageId} media={media} onChange={(imageId) => onChange({ ...block, imageId })} />
+            <VideoField value={block.videoUrl} onChange={(videoUrl) => onChange({ ...block, videoUrl })} />
+          </div>
+        </div>
+      );
+    }
+    case "pagecontent":
+      return <p className="rounded-xl border border-dashed border-primary/60 bg-primary/5 px-4 py-3 text-sm text-muted">Her står sidens eget indhold – fx resultater, live-kampe, formularen eller priserne. Det kommer automatisk og kan ikke redigeres her. Flyt denne boks op eller ned for at vælge, om dine sektioner står over eller under det.</p>;
+    case "mediatext":
+      return (
+        <div className="grid gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <L label="Lille overskrift"><input className={input} value={block.eyebrow} maxLength={60} onChange={(e) => onChange({ ...block, eyebrow: e.target.value })} /></L>
+            <L label="Overskrift"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
+          </div>
+          <RichArea label="Tekst" max={4000} value={block.body} onChange={(body) => onChange({ ...block, body })} />
+          <div className="grid gap-3 sm:grid-cols-2">
+            <ImagePick value={block.imageId} media={media} onChange={(imageId) => onChange({ ...block, imageId, alt: block.alt || media.find((m) => m.id === imageId)?.alt || "" })} />
+            <VideoField value={block.videoUrl} onChange={(videoUrl) => onChange({ ...block, videoUrl })} />
+            <L label="Billedet/videoen står"><select className={input} value={block.side} onChange={(e) => onChange({ ...block, side: e.target.value === "left" ? "left" : "right" })}><option value="right">Til højre for teksten</option><option value="left">Til venstre for teksten</option></select></L>
+            <L label="Alternativ tekst til billedet"><input className={input} value={block.alt} maxLength={200} onChange={(e) => onChange({ ...block, alt: e.target.value })} /></L>
+            <L label="Knaptekst (valgfri)"><input className={input} value={block.ctaLabel} maxLength={40} onChange={(e) => onChange({ ...block, ctaLabel: e.target.value })} /></L>
+            <L label="Knaplink" hint="Fx /kontakt eller https://…"><input className={input} value={block.ctaHref} maxLength={500} onChange={(e) => onChange({ ...block, ctaHref: e.target.value })} /></L>
+          </div>
+          <p className="text-xs text-muted">Vælger du både billede og video, vises videoen.</p>
+        </div>
+      );
+    case "video":
+      return (
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="sm:col-span-2"><VideoField value={block.videoUrl} onChange={(videoUrl) => onChange({ ...block, videoUrl })} /></div>
+          <L label="Overskrift (valgfri)"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
+          <L label="Tekst under videoen (valgfri)"><input className={input} value={block.caption} maxLength={200} onChange={(e) => onChange({ ...block, caption: e.target.value })} /></L>
+          <div className="sm:col-span-2"><L label="Indledning (valgfri)"><input className={input} value={block.text} maxLength={600} onChange={(e) => onChange({ ...block, text: e.target.value })} /></L></div>
+        </div>
+      );
+    case "quote":
+      return (
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="sm:col-span-2"><L label="Citat"><textarea className={area} value={block.text} maxLength={800} placeholder="Fx: Vores gæster elsker at følge med på storskærmen." onChange={(e) => onChange({ ...block, text: e.target.value })} /></L></div>
+          <L label="Navn"><input className={input} value={block.name} maxLength={80} placeholder="Fx Jens Hansen" onChange={(e) => onChange({ ...block, name: e.target.value })} /></L>
+          <L label="Titel eller sted (valgfri)"><input className={input} value={block.role} maxLength={120} placeholder="Fx Ejer, Café Højden" onChange={(e) => onChange({ ...block, role: e.target.value })} /></L>
+          <ImagePick value={block.imageId} media={media} onChange={(imageId) => onChange({ ...block, imageId })} />
+        </div>
+      );
+    case "notice":
+      return (
+        <div className="grid gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <L label="Farve"><select className={input} value={block.tone} onChange={(e) => onChange({ ...block, tone: (["info", "success", "warning", "accent"] as const).find((t) => t === e.target.value) ?? "info" })}>
+              <option value="info">Blå – information</option>
+              <option value="success">Grøn – god nyhed</option>
+              <option value="warning">Gul – vigtigt / advarsel</option>
+              <option value="accent">Orange – nyhed / kampagne</option>
+            </select></L>
+            <L label="Overskrift"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
+          </div>
+          <RichArea label="Tekst" rows="min-h-28" max={2000} value={block.body} onChange={(body) => onChange({ ...block, body })} />
+        </div>
+      );
+    case "buttons":
+      return (
+        <div className="grid gap-3">
+          <L label="Placering"><select className={`${input} max-w-xs`} value={block.align} onChange={(e) => onChange({ ...block, align: e.target.value === "left" ? "left" : "center" })}><option value="center">Midt på</option><option value="left">Til venstre</option></select></L>
+          {block.items.map((item, i) => (
+            <div key={i} className="grid gap-2 rounded-xl bg-surface-2 p-3 sm:grid-cols-[1fr_1.4fr_auto_auto]">
+              <input className={input} placeholder="Knaptekst" value={item.label} maxLength={40} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, label: e.target.value } : x)) })} />
+              <input className={input} placeholder="Link, fx /kontakt eller https://…" value={item.href} maxLength={500} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, href: e.target.value } : x)) })} />
+              <select className={`${input} w-auto`} aria-label="Udseende" value={item.style} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, style: (e.target.value === "ghost" ? "ghost" : "primary") as "ghost" | "primary" } : x)) })}><option value="primary">Orange</option><option value="ghost">Diskret</option></select>
+              <button type="button" className={iconBtn} onClick={() => onChange({ ...block, items: block.items.filter((_, j) => j !== i) })} aria-label="Fjern knap"><Trash2 className="size-4" /></button>
+            </div>
+          ))}
+          {block.items.length < 6 ? <button type="button" className={`${btnGhost} justify-self-start`} onClick={() => onChange({ ...block, items: [...block.items, { label: "", href: "", style: (block.items.length ? "ghost" : "primary") as "ghost" | "primary" }] })}><Plus className="size-4" />Tilføj knap</button> : null}
+        </div>
+      );
     case "hero":
       return (
         <div className="grid gap-3 sm:grid-cols-2">
@@ -307,7 +443,7 @@ function BlockFields({ block, media, onChange }: { block: Block; media: MediaInf
       return (
         <div className="grid gap-3">
           <L label="Overskrift (valgfri)"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
-          <L label="Tekst" hint="Tom linje = nyt afsnit. Linjer der starter med “- ” bliver punkter."><textarea className={`${area} min-h-48`} value={block.body} maxLength={8000} onChange={(e) => onChange({ ...block, body: e.target.value })} /></L>
+          <RichArea label="Tekst" value={block.body} onChange={(body) => onChange({ ...block, body })} />
         </div>
       );
     case "image":
@@ -465,13 +601,85 @@ function BlockFields({ block, media, onChange }: { block: Block; media: MediaInf
                 <input className={input} placeholder="Spørgsmål" value={item.q} maxLength={200} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, q: e.target.value } : x)) })} />
                 <button type="button" className={iconBtn} onClick={() => onChange({ ...block, items: block.items.filter((_, j) => j !== i) })} aria-label="Fjern spørgsmål"><Trash2 className="size-4" /></button>
               </div>
-              <textarea className={area} placeholder="Svar" value={item.a} maxLength={1500} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, a: e.target.value } : x)) })} />
+              <RichArea label="Svar" rows="min-h-28" max={1500} value={item.a} onChange={(a) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, a } : x)) })} />
             </div>
           ))}
           <button type="button" className={`${btnGhost} justify-self-start`} onClick={() => onChange({ ...block, items: [...block.items, { q: "", a: "" }] })}><Plus className="size-4" />Tilføj spørgsmål</button>
         </div>
       );
   }
+}
+
+/** Tekstfelt med knapper til formatering. Gemmes som enkel tekst-markering (ingen HTML). */
+function RichArea({ label, value, onChange, max = 8000, rows = "min-h-48", placeholder }: { label: string; value: string; onChange: (v: string) => void; max?: number; rows?: string; placeholder?: string }) {
+  const ref = useRef<HTMLTextAreaElement>(null);
+  const [preview, setPreview] = useState(false);
+  const apply = (kind: "bold" | "italic" | "link" | "h2" | "h3" | "ul" | "ol" | "quote") => {
+    const el = ref.current;
+    if (!el) return;
+    const a = el.selectionStart, b = el.selectionEnd;
+    const sel = value.slice(a, b);
+    let next = value, from = a, to = b;
+    const wrap = (l: string, r: string, fallback: string) => {
+      const t = sel || fallback;
+      next = value.slice(0, a) + l + t + r + value.slice(b);
+      from = a + l.length; to = from + t.length;
+    };
+    if (kind === "bold") wrap("**", "**", "fed tekst");
+    else if (kind === "italic") wrap("*", "*", "kursiv tekst");
+    else if (kind === "link") {
+      const url = window.prompt("Link (fx https://… eller /kontakt)", "https://");
+      if (!url) return;
+      wrap("[", `](${url.trim()})`, "linktekst");
+    } else {
+      // Linjeformater: sæt præfiks på hver markeret linje.
+      const lineStart = value.lastIndexOf("\n", a - 1) + 1;
+      const lineEnd = value.indexOf("\n", b) === -1 ? value.length : value.indexOf("\n", b);
+      const lines = value.slice(lineStart, lineEnd).split("\n");
+      const prefix = (i: number) => ({ h2: "## ", h3: "### ", ul: "- ", ol: `${i + 1}. `, quote: "> " }[kind]);
+      const clean = (l: string) => l.replace(/^\s*(#{1,3}\s+|[-•*]\s+|\d+[.)]\s+|>\s?)/, "");
+      const out = lines.map((l, i) => prefix(i) + (clean(l) || (kind === "h2" || kind === "h3" ? "Overskrift" : "")));
+      next = value.slice(0, lineStart) + out.join("\n") + value.slice(lineEnd);
+      from = lineStart; to = lineStart + out.join("\n").length;
+    }
+    onChange(next.slice(0, max));
+    requestAnimationFrame(() => { el.focus(); el.setSelectionRange(from, to); });
+  };
+  const tools: [Parameters<typeof apply>[0], string, ReactNode][] = [
+    ["bold", "Fed", <Bold key="b" className="size-4" />],
+    ["italic", "Kursiv", <Italic key="i" className="size-4" />],
+    ["h2", "Overskrift", <Heading2 key="h2" className="size-4" />],
+    ["h3", "Mindre overskrift", <Heading3 key="h3" className="size-4" />],
+    ["ul", "Punktliste", <List key="ul" className="size-4" />],
+    ["ol", "Nummereret liste", <ListOrdered key="ol" className="size-4" />],
+    ["quote", "Citat", <Quote key="q" className="size-4" />],
+    ["link", "Link", <Link2 key="l" className="size-4" />],
+  ];
+  return (
+    <div className="grid gap-1.5 text-sm font-semibold text-fg">
+      <span>{label}</span>
+      <div className="flex flex-wrap items-center gap-1 rounded-t-xl border border-b-0 border-line bg-surface-2 p-1" role="toolbar" aria-label={`Formatering: ${label}`}>
+        {tools.map(([k, name, icon]) => (
+          <button key={k} type="button" className="grid size-9 place-items-center rounded-lg text-muted hover:bg-surface hover:text-fg disabled:opacity-40" title={name} aria-label={name} disabled={preview} onMouseDown={(e) => e.preventDefault()} onClick={() => apply(k)}>{icon}</button>
+        ))}
+        <button type="button" className={`ml-auto inline-flex min-h-9 items-center gap-1 rounded-lg px-2 text-xs ${preview ? "bg-primary text-primary-fg" : "text-muted hover:text-fg"}`} aria-pressed={preview} onClick={() => setPreview((p) => !p)}><Eye className="size-4" />Forhåndsvis</button>
+      </div>
+      {preview ? (
+        <div className={`${rows} rounded-b-xl border border-line bg-bg p-4 font-normal`}>{value.trim() ? <RichText text={value} /> : <p className="text-muted">Intet at vise endnu.</p>}</div>
+      ) : (
+        <textarea ref={ref} className={`${area} ${rows} rounded-t-none`} value={value} maxLength={max} placeholder={placeholder} onChange={(e) => onChange(e.target.value)} />
+      )}
+      <span className="text-xs font-normal text-muted">Markér tekst og tryk på en knap. Tom linje = nyt afsnit.</span>
+    </div>
+  );
+}
+
+function VideoField({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+  return (
+    <L label="Video (valgfri)" hint="YouTube-link (fx https://youtu.be/…) eller et https-link til en .mp4/.webm-fil.">
+      <input className={input} value={value} maxLength={500} placeholder="https://www.youtube.com/watch?v=…" onChange={(e) => onChange(e.target.value)} />
+    </L>
+  );
 }
 
 type HeadBlock = Extract<Block, { eyebrow: string; heading: string; text: string }>;

@@ -2,9 +2,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { CmsBlocks, NotFoundPage } from "@/components/cms-blocks";
 import { getPublishedPage } from "@/lib/cms/api";
+import { isFixedSlug } from "@/lib/cms/schema";
 
 export const Route = createFileRoute("/side/$slug")({
-  loader: ({ params }) => getPublishedPage({ data: { slug: params.slug } }),
+  // Faste siders tilpasninger ("fast-…") vises kun på selve den faste side.
+  loader: ({ params }) => (isFixedSlug(params.slug) ? null : getPublishedPage({ data: { slug: params.slug } })),
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [{ title: `${loaderData.title} · BanditBoard Live` }, ...(loaderData.description ? [{ name: "description", content: loaderData.description }] : [])]

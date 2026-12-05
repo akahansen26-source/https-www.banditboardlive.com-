@@ -2,8 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { History, MonitorPlay, Smartphone, Trophy, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/site-shell";
+import { FixedSections, FixedTop } from "@/components/cms-blocks";
+import { loadFixedPage } from "@/lib/cms/fixed";
 
-export const Route = createFileRoute("/app")({ component: AppPage });
+export const Route = createFileRoute("/app")({ loader: () => loadFixedPage("app"), component: AppPage });
 
 const canDo = [
   { icon: Trophy, title: "Live og turnering", text: "Se kampe, turneringsplan, rangliste og historik. Det samme som på hjemmesiden, samlet på telefonen." },
@@ -14,6 +16,7 @@ const canDo = [
 ];
 
 function AppPage() {
+  const fixed = Route.useLoaderData();
   const [prompt, setPrompt] = useState<{ prompt: () => Promise<void> } | null>(null);
   const [installed, setInstalled] = useState(false);
   const [updating, setUpdating] = useState(false);
@@ -52,12 +55,8 @@ function AppPage() {
     <SiteShell>
       <div className="mx-auto max-w-5xl px-4 py-12">
         <img src="/branding/logo.png" alt="BanditBoard Live" className="mb-6 h-auto w-full max-w-[280px] object-contain" />
-        <p className="font-display text-lg tracking-widest text-primary">APP</p>
-        <h1 className="mt-1 font-display text-5xl sm:text-6xl">BanditBoard Live på telefonen</h1>
-        <p className="mt-4 max-w-2xl text-muted">
-          Appen er BanditBoard Live, lagt på hjemmeskærmen. Den bruger den samme konto og den samme tavle som hjemmesiden.
-          Google Play og App Store kommer senere. Indtil da henter du appen her.
-        </p>
+        <FixedTop page={fixed} eyebrow="APP" heading="BanditBoard Live på telefonen" text="Appen er BanditBoard Live, lagt på hjemmeskærmen. Den bruger den samme konto og den samme tavle som hjemmesiden. Google Play og App Store kommer senere. Indtil da henter du appen her." />
+        <FixedSections page={fixed} where="over" />
 
         <div className="mt-8 flex flex-wrap gap-3">
           {installed ? (
@@ -115,6 +114,7 @@ function AppPage() {
           Opdater app henter den nyeste udgave fra hjemmesiden. Ser noget stadig gammelt ud, så luk appen helt og åbn den fra ikonet igen.
         </p>
       </div>
+    <FixedSections page={fixed} where="under" />
     </SiteShell>
   );
 }

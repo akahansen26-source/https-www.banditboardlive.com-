@@ -1,18 +1,21 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/site-shell";
+import { FixedSections, FixedTop } from "@/components/cms-blocks";
+import { loadFixedPage } from "@/lib/cms/fixed";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getSportsOverview } from "@/lib/sports/api";
 import { SPORTS, SPORT_GROUPS } from "@/lib/sports/catalog";
 import { Badge, btnGhost, btnPrimary } from "@/components/sports/match-ui";
 import { hasPermission, type UserRole } from "@/lib/roles";
 
-export const Route = createFileRoute("/sport/")({ component: SportHome });
+export const Route = createFileRoute("/sport/")({ loader: () => loadFixedPage("sport"), component: SportHome });
 
 type Overview = Awaited<ReturnType<typeof getSportsOverview>>;
 const STATUS: Record<string, string> = { scheduled: "Ikke startet", live: "Live", paused: "Pause", break: "Pause", finished: "Slut", abandoned: "Afbrudt", postponed: "Udsat" };
 
 function SportHome() {
+  const fixed = Route.useLoaderData();
   const { user, isPending } = useCurrentUserState();
   const [ov, setOv] = useState<Overview | null>(null);
   const [err, setErr] = useState("");
@@ -29,9 +32,7 @@ function SportHome() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10">
         <header className="flex flex-wrap items-end gap-4">
           <div className="mr-auto">
-            <p className="font-display text-lg tracking-widest text-primary">SPORTSGRENE OG REGLER</p>
-            <h1 className="font-display text-5xl sm:text-6xl">Kontrolpanel</h1>
-            <p className="mt-2 max-w-2xl text-muted">Vælg sportsgren, tilpas reglerne, test dem og start en kamp eller turnering. Hver sport har sit eget regelsæt og sin egen beregning.</p>
+            <FixedTop page={fixed} h1Class="font-display text-5xl sm:text-6xl" eyebrow="SPORTSGRENE OG REGLER" heading="Kontrolpanel" text="Vælg sportsgren, tilpas reglerne, test dem og start en kamp eller turnering. Hver sport har sit eget regelsæt og sin egen beregning." />
           </div>
           {canRun ? (
             <div className="flex flex-wrap gap-2">
@@ -41,6 +42,7 @@ function SportHome() {
           ) : null}
           <Link to="/resultater" className={btnGhost}>Resultater</Link>
         </header>
+        <FixedSections page={fixed} where="over" />
         {!isPending && !user ? <p className="rounded-card border border-line bg-surface p-4 text-sm text-muted">Du kan se regelsættene og prøve dem i testtilstand. <Link to="/login" search={{ next: "/sport" }} className="text-primary underline">Log ind</Link> for at oprette kampe og turneringer.</p> : null}
         {err ? <p className="text-danger">{err}</p> : null}
 
@@ -98,6 +100,7 @@ function SportHome() {
           })}
         </section>
       </div>
+    <FixedSections page={fixed} where="under" />
     </SiteShell>
   );
 }

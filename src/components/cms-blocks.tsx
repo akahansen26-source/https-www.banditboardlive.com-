@@ -34,24 +34,84 @@ function SmartLink({ href, className, children }: { href: string; className: str
   return <a href={safe} className={className} rel="noopener noreferrer nofollow" target={safe.startsWith("mailto:") ? undefined : "_blank"}>{children}</a>;
 }
 
-/** Afsnit adskilles af en tom linje; linjer der starter med "- " bliver punktopstilling. */
-export function RichText({ text }: { text: string }) {
-  const parts = text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+/**
+ * Enkel, sikker formatering (ingen HTML):
+ *   ## Overskrift   ### Mindre overskrift   - punkt   1. nummereret   > citat
+ *   **fed**   *kursiv*   [linktekst](https://…)
+ * Tom linje = nyt afsnit.
+ */
+export function RichText({ text, className = "text-base text-muted" }: { text: string; className?: string }) {
+  type Group = { kind: "p" | "ul" | "ol" | "quote" | "h2" | "h3"; lines: string[] };
+  const groups: Group[] = [];
+  const push = (kind: Group["kind"], line: string) => {
+    const last = groups[groups.length - 1];
+    if (last && last.kind === kind && kind !== "h2" && kind !== "h3") last.lines.push(line);
+    else groups.push({ kind, lines: [line] });
+  };
+  for (const raw of text.split("\n")) {
+    const line = raw.trimEnd();
+    if (!line.trim()) { groups.push({ kind: "p", lines: [] }); continue; }
+    let m: RegExpMatchArray | null;
+    if ((m = line.match(/^\s*###\s+(.*)$/))) push("h3", m[1]);
+    else if ((m = line.match(/^\s*##?\s+(.*)$/))) push("h2", m[1]);
+    else if ((m = line.match(/^\s*[-•*]\s+(.*)$/))) push("ul", m[1]);
+    else if ((m = line.match(/^\s*\d+[.)]\s+(.*)$/))) push("ol", m[1]);
+    else if ((m = line.match(/^\s*>\s?(.*)$/))) push("quote", m[1]);
+    else push("p", line.trim());
+  }
   return (
-    <div className="space-y-4 text-base leading-relaxed text-muted">
-      {parts.map((part, i) => {
-        const lines = part.split("\n");
-        if (lines.every((l) => /^\s*[-•]\s+/.test(l))) {
-          return (
-            <ul key={i} className="list-disc space-y-1 pl-5">
-              {lines.map((l, j) => <li key={j}>{l.replace(/^\s*[-•]\s+/, "")}</li>)}
-            </ul>
-          );
+    <div className={`space-y-4 leading-relaxed ${className}`}>
+      {groups.filter((g) => g.lines.length).map((g, i) => {
+        switch (g.kind) {
+          case "h2": return <h3 key={i} className="pt-2 font-display text-3xl text-heading">{inline(g.lines[0])}</h3>;
+          case "h3": return <h4 key={i} className="pt-1 text-xl font-bold text-heading">{inline(g.lines[0])}</h4>;
+          case "ul": return <ul key={i} className="list-disc space-y-1 pl-5">{g.lines.map((l, j) => <li key={j}>{inline(l)}</li>)}</ul>;
+          case "ol": return <ol key={i} className="list-decimal space-y-1 pl-5">{g.lines.map((l, j) => <li key={j}>{inline(l)}</li>)}</ol>;
+          case "quote": return <blockquote key={i} className="border-l-4 border-primary pl-4 text-lg italic text-fg">{g.lines.map((l, j) => <span key={j} className="block">{inline(l)}</span>)}</blockquote>;
+          default: return <p key={i}>{g.lines.map((l, j) => <span key={j}>{j ? <br /> : null}{inline(l)}</span>)}</p>;
         }
-        return <p key={i} className="whitespace-pre-line">{part}</p>;
       })}
     </div>
   );
+}
+
+/** **fed**, *kursiv* og [tekst](link) – alt andet vises som ren tekst. */
+function inline(text: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const re = /\*\*([^*]+?)\*\*|\*([^*\s][^*]*?)\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  let k = 0;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    if (m[1] !== undefined) out.push(<strong key={k++} className="font-bold text-fg">{m[1]}</strong>);
+    else if (m[2] !== undefined) out.push(<em key={k++}>{m[2]}</em>);
+    else {
+      const href = safeHref(m[4]);
+      out.push(href ? <SmartLink key={k++} href={href} className="font-semibold text-primary underline underline-offset-2">{m[3]}</SmartLink> : m[3]);
+    }
+    last = re.lastIndex;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
+/** Billede eller video (YouTube / mp4) i 16:9. */
+export function MediaFrame({ imageId, videoUrl, alt = "", title = "Video", className = "" }: { imageId?: string; videoUrl?: string; alt?: string; title?: string; className?: string }) {
+  if (videoUrl) {
+    const yt = youtubeId(videoUrl);
+    return (
+      <div className={`relative aspect-video overflow-hidden rounded-card border border-line bg-black ${className}`}>
+        {yt ? (
+          <iframe title={title} src={`https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1`} className="absolute inset-0 size-full" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen loading="lazy" />
+        ) : (
+          <video src={videoUrl} className="absolute inset-0 size-full object-contain" controls playsInline preload="metadata" />
+        )}
+      </div>
+    );
+  }
+  if (imageId) return <img src={mediaUrl(imageId)} alt={alt} className={`w-full rounded-card border border-line object-cover ${className}`} loading="lazy" />;
+  return null;
 }
 
 const btn = "inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-base font-semibold text-primary-fg transition hover:opacity-90";
@@ -109,6 +169,73 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
           <RichText text={block.body} />
         </section>
       );
+    case "pagetop":
+    case "pagecontent":
+      return null;
+    case "mediatext": {
+      const media = <MediaFrame imageId={block.imageId} videoUrl={block.videoUrl} alt={block.alt} title={block.heading || "Video"} />;
+      const hasMedia = Boolean(block.imageId || block.videoUrl);
+      return (
+        <section className="mx-auto max-w-6xl px-5 py-14">
+          <div className={`grid items-center gap-10 ${hasMedia ? "lg:grid-cols-2" : ""}`}>
+            <div className={block.side === "left" ? "lg:order-2" : ""}>
+              <Head eyebrow={block.eyebrow} heading={block.heading} />
+              {block.body ? <div className={block.heading || block.eyebrow ? "mt-5" : ""}><RichText text={block.body} className="text-lg text-muted" /></div> : null}
+              {block.ctaLabel && block.ctaHref ? <div className="mt-7"><SmartLink href={block.ctaHref} className={btn}>{block.ctaLabel}</SmartLink></div> : null}
+            </div>
+            {hasMedia ? <div className={block.side === "left" ? "lg:order-1" : ""}>{media}</div> : null}
+          </div>
+        </section>
+      );
+    }
+    case "video":
+      return block.videoUrl ? (
+        <section className="mx-auto max-w-5xl px-5 py-12">
+          {block.heading || block.text ? <div className="mb-6 text-center"><Head heading={block.heading} /> {block.text ? <p className="mx-auto mt-3 max-w-2xl text-lg text-muted">{block.text}</p> : null}</div> : null}
+          <MediaFrame videoUrl={block.videoUrl} title={block.heading || block.caption || "Video"} className="shadow-xl" />
+          {block.caption ? <p className="mt-3 text-center text-sm text-muted">{block.caption}</p> : null}
+        </section>
+      ) : null;
+    case "quote":
+      return block.text ? (
+        <section className="mx-auto max-w-4xl px-5 py-14">
+          <figure className="relative rounded-[1.5rem] border border-line bg-surface p-8 sm:p-12">
+            <span aria-hidden="true" className="absolute -top-6 left-8 font-display text-8xl leading-none text-primary">“</span>
+            <blockquote className="font-display text-2xl leading-snug text-heading sm:text-3xl">{block.text}</blockquote>
+            {block.name || block.role ? (
+              <figcaption className="mt-6 flex items-center gap-4">
+                {block.imageId ? <img src={mediaUrl(block.imageId)} alt="" className="size-14 rounded-full border border-line object-cover" loading="lazy" /> : null}
+                <span><b className="block text-fg">{block.name}</b>{block.role ? <span className="text-sm text-muted">{block.role}</span> : null}</span>
+              </figcaption>
+            ) : null}
+          </figure>
+        </section>
+      ) : null;
+    case "notice": {
+      const tone = { info: "border-sky-400/50 bg-sky-400/10", success: "border-emerald-400/50 bg-emerald-400/10", warning: "border-amber-400/60 bg-amber-400/10", accent: "border-primary/60 bg-primary/10" }[block.tone];
+      const icon = { info: "ℹ️", success: "✅", warning: "⚠️", accent: "📣" }[block.tone];
+      return block.heading || block.body ? (
+        <section className="mx-auto max-w-4xl px-5 py-8">
+          <div role={block.tone === "warning" ? "alert" : "note"} className={`flex gap-4 rounded-card border-2 p-5 sm:p-6 ${tone}`}>
+            <span aria-hidden="true" className="text-2xl leading-none">{icon}</span>
+            <div className="min-w-0">
+              {block.heading ? <h2 className="font-display text-2xl text-heading">{block.heading}</h2> : null}
+              {block.body ? <div className={block.heading ? "mt-2" : ""}><RichText text={block.body} className="text-base text-fg" /></div> : null}
+            </div>
+          </div>
+        </section>
+      ) : null;
+    }
+    case "buttons":
+      return block.items.length ? (
+        <section className="mx-auto max-w-6xl px-5 py-8">
+          <div className={`flex flex-wrap gap-3 ${block.align === "center" ? "justify-center" : ""}`}>
+            {block.items.map((b, i) => (
+              <SmartLink key={i} href={b.href} className={b.style === "ghost" ? "inline-flex min-h-12 items-center rounded-full border border-line bg-surface px-6 text-base font-semibold text-fg transition hover:border-primary" : btn}>{b.label}</SmartLink>
+            ))}
+          </div>
+        </section>
+      ) : null;
     case "image":
       return block.imageId ? (
         <figure className="mx-auto max-w-5xl px-5 py-10">
@@ -211,7 +338,7 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
             {block.items.map((item, i) => (
               <details key={i} className="px-6 py-5">
                 <summary className="cursor-pointer list-none font-semibold text-fg">{item.q}</summary>
-                <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-muted">{item.a}</p>
+                <div className="mt-3"><RichText text={item.a} className="text-sm text-muted" /></div>
               </details>
             ))}
           </div>
@@ -508,4 +635,41 @@ export function NotFoundPage() {
       <Link to="/" className="mt-8 inline-flex min-h-12 items-center rounded-full bg-primary px-6 font-semibold text-primary-fg">Til forsiden</Link>
     </section>
   );
+}
+
+/* ---------- Faste sider: redigerbar top og ekstra sektioner ---------- */
+
+/** Overskrift, indledning og evt. billede/video øverst på en fast side. Tomme felter = standardteksten. */
+export function FixedTop({ page, eyebrow, heading, text, h1Class = "mt-1 font-display text-5xl sm:text-6xl", children }: {
+  page: CmsPageLike | null | undefined;
+  eyebrow: string;
+  heading: string;
+  text?: string;
+  h1Class?: string;
+  children?: ReactNode;
+}) {
+  const top = page?.blocks.find((b) => b.type === "pagetop");
+  const t = top && top.type === "pagetop" ? top : null;
+  const intro = t?.text || text || "";
+  return (
+    <>
+      <p className="font-display text-lg tracking-widest text-primary">{t?.eyebrow || eyebrow}</p>
+      <h1 className={h1Class}>{t?.heading || heading}</h1>
+      {intro ? (t?.text ? <div className="mt-3 max-w-2xl"><RichText text={intro} /></div> : <p className="mt-3 max-w-2xl text-muted">{intro}</p>) : null}
+      {children}
+      {t && (t.imageId || t.videoUrl) ? <div className="mt-6 max-w-4xl"><MediaFrame imageId={t.imageId} videoUrl={t.videoUrl} title={t.heading || heading} /></div> : null}
+    </>
+  );
+}
+
+type CmsPageLike = { blocks: Block[] };
+
+/** Sektioner før ("over") eller efter ("under") sidens faste indhold. */
+export function FixedSections({ page, where }: { page: CmsPageLike | null | undefined; where: "over" | "under" }) {
+  if (!page) return null;
+  const blocks = page.blocks.filter((b) => b.type !== "pagetop");
+  const at = blocks.findIndex((b) => b.type === "pagecontent");
+  const list = (where === "over" ? blocks.slice(0, Math.max(0, at)) : blocks.slice(at + 1)).filter((b) => b.type !== "pagecontent");
+  if (!list.length) return null;
+  return <div className={where === "over" ? "-mx-4 sm:-mx-5" : ""}><CmsBlocks blocks={list} /></div>;
 }
