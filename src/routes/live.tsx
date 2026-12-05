@@ -156,7 +156,7 @@ function LivePage() {
     let stop = false;
     async function pull() {
       try {
-        const response = await fetch("/api/board/state?offentlig=1", { cache: "no-store" });
+        const response = await fetch("/api/board/state?offentlig=1");
         if (!response.ok) throw new Error("offline");
         const data = (await response.json()) as { matches?: Match[] };
         if (stop) return;
