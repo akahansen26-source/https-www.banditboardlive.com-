@@ -48,6 +48,35 @@ export class UnauthorizedError extends Error {
 export type VerifiedUser = { id: string; email: string | null };
 
 /**
+ * Hvem der står bag den aktuelle forespørgsel, og med hvilket login-bevis (cookie eller
+ * bearer-token). Bruges af administrationslåsen, så den kender sessionen, uanset hvordan
+ * man er logget ind (fx Google-login i et pop-up-vindue, der bruger bearer-token).
+ */
+const callers = new WeakMap<Request, { userId: string; token: string }>();
+
+function rawCookieToken(request: Request): string {
+  for (const part of (request.headers.get("cookie") || "").split(";")) {
+    const [name, ...rest] = part.trim().split("=");
+    if (name === SESSION_TOKEN_COOKIE) return decodeURIComponent(rest.join("="));
+  }
+  return "";
+}
+
+function rememberCaller(userId: string, bearerToken?: string) {
+  const request = getRequest();
+  if (!request) return;
+  const auth = request.headers.get("authorization") || "";
+  const token = bearerToken || (/^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "").trim() : "") || rawCookieToken(request);
+  callers.set(request, { userId, token: decodeURIComponent(token) });
+}
+
+/** Den verificerede bruger og login-beviset for den aktuelle forespørgsel (eller null). */
+export function currentCaller(): { userId: string; token: string } | null {
+  const request = getRequest();
+  return request ? callers.get(request) ?? null : null;
+}
+
+/**
  * Resolve the signed-in user from the current request, or `null` when auth isn't
  * configured / nobody is signed in. Safe to call from server functions and SSR
  * loaders.
@@ -70,6 +99,7 @@ export async function getSessionUser(
   }
   const session = await auth.api.getSession({ headers });
   if (!session?.user) return null;
+  rememberCaller(session.user.id, bearerToken);
   return { id: session.user.id, email: session.user.email ?? null };
 }
 
@@ -100,7 +130,9 @@ export async function getSessionUserCached(bearerToken?: string): Promise<Verifi
     const hit = await cacheGet(key, 30);
     if (hit) {
       try {
-        return JSON.parse(hit) as VerifiedUser;
+        const cached = JSON.parse(hit) as VerifiedUser;
+        rememberCaller(cached.id, bearerToken);
+        return cached;
       } catch {
         // ignorer
       }
