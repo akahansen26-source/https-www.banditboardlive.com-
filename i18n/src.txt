@@ -3547,3 +3547,38 @@ Priser for Pro
 Gratis prøveperiode (dage, 0 = ingen)
 PRISER
 mdr.
+under 1 dag
+{0} dage
+{0} mdr.
+{0} år {1} mdr.
+{0} år
+{0} % af {1} kunder
+Gratis (Basis)
+{0} administratorer tælles ikke med
+Månedlig omsætning
+Test: {0} · ekskl. moms
+Betalende kunder, omregnet pr. måned
+Gennemsnitlig tid som Pro
+Betaler via Stripe
+{0} givet gratis · {1} test uden Stripe
+Nye Pro (30 dage)
+{0} stoppet de sidste 30 dage
+Opsagt, løber stadig
+{0} i prøveperiode
+Betalende fordelt på periode
+Alle konti
+Filtrér konti
+Søg i konti
+Vis administratorer
+Ingen konti passer.
+Udgave
+Hvor længe
+Periode og pris
+Fornyes / udløber
+· administrator
+Pro i
+siden
+Gratis i
+oprettet
+· Pro stoppede {0}
+· Pro stoppede
