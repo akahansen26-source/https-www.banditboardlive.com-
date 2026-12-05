@@ -1,0 +1,415 @@
+2951	Np. zarejestrowano złego gracza
+2952	Anuluj zdarzenie
+2953	Cofnij
+2954	Liga / każdy z każdym
+2955	Grupy
+2956	Puchar / system pucharowy
+2957	Konkurencja indywidualna (wszyscy w jednej stawce)
+2958	Gospodarze: Anders, Bo, Carl Goście
+2959	Anna (hcp 12) Jan (hcp 18)
+2960	Gracz 1 Gracz 2 Gracz 3
+2961	{0} rozgrywa się między dokładnie dwoma {1}.
+2962	rozgrywa się między dokładnie dwoma
+2963	Wpisz co najmniej {0} uczestników – jednego w wierszu.
+2964	Wpisz co najmniej
+2965	uczestników – jednego w wierszu.
+2966	Maksymalnie {0} uczestników.
+2967	Najpierw się zaloguj
+2968	Musisz być zalogowany, aby tworzyć mecze i turnieje.
+2969	Nowy turniej
+2970	Nowy mecz
+2971	Pojedynczy mecz
+2972	Dyscyplina
+2973	Zestaw zasad
+2974	Standard –
+2975	Własny
+2976	Zasady są blokowane, gdy
+2977	Zobacz lub dostosuj zasady
+2978	Nazwa turnieju
+2979	Tytuł (opcjonalnie)
+2980	Np. półfinał
+2981	Uczestnicy
+2982	– jeden w wierszu
+2983	Opcjonalnie wpisz graczy po dwukropku: „Nazwa drużyny: gracz1, gracz2” – wtedy bramki i kartki można rejestrować na graczy.
+2984	Handicap można wpisać jako „Imię (hcp 12)”.
+2985	Format
+2986	Każdy z każdym dwukrotnie (mecz i rewanż)
+2987	Liczba grup
+2988	Seria: runda 1 jest tworzona teraz – kolejne rundy dodaje się ze strony turnieju, a punkty są sumowane w tabeli.
+2989	Publiczny – pokazuj w Wynikach i na tablicy na żywo bez logowania
+2990	Tworzenie …
+2991	Utwórz turniej
+2992	Utwórz mecz
+2993	Plik może mieć maksymalnie 600 KB.
+2994	SUPPORT
+2995	Kontakt z BanditBoard Live
+2996	Masz pytania, problemy lub propozycje? Wyślij nam wiadomość, a odpowiemy jak najszybciej.
+2997	Dziękujemy za wiadomość. Twoje zapytanie zostało przyjęte.
+2998	Twoje zgłoszenie:
+2999	Zachowaj numer. Odpowiedź znajdziesz w zgłoszeniu. E-mail i powiadomienia push będą wysyłane, gdy zostaną podłączone.
+3000	Otwórz zgłoszenie
+3001	Kategoria
+3002	Temat
+3003	Turniej (opcjonalnie)
+3004	Mecz lub stół (opcjonalnie)
+3005	Wiadomość
+3006	Załącz plik (opcjonalnie)
+3007	Wysyłanie…
+3008	Wyślij wiadomość
+3009	Gra, punkty, faule i aktywny gracz.
+3010	Rejestr
+3011	Gracze, drużyny i import.
+3012	Turnieje
+3013	Zapisz, otwórz i prowadź turniej.
+3014	Przegląd
+3015	Drużyny, stoły i plan meczów.
+3016	Duży ekran dla stołu 1.
+3017	Nakładka w 1920×1080.
+3018	Ekran turnieju
+3019	Przegląd na duży ekran.
+3020	Sponsorzy
+3021	Sama tablica sponsorów.
+3022	Historia
+3023	Mecze, punkty i eksport.
+3024	Ustawienia
+3025	Wygląd, timer, stoły i pilot.
+3026	Kody do telefonu na wieczór.
+3027	Strona graczy
+3028	Kod QR, aby gracze mogli siebie zobaczyć.
+3029	Nie udało się wczytać konta.
+3030	ZALOGOWANY
+3031	Publiczny live
+3032	Włącz, jeśli goście bez logowania mogą oglądać mecze na stronie Na żywo. E-mail, hasła i dane administratora nie są pokazywane.
+3033	Tablica jest widoczna na stronie Na żywo.
+3034	Tablica jest ukryta przed gośćmi.
+3035	Ukryj tablicę
+3036	Pokaż tablicę publicznie
+3037	Wpisz ten adres w OBS w źródle Przeglądarka. Szerokość 1920, wysokość 1080. OBS nie jest zalogowany, więc zwykły link do nakładki tam nie działa.
+3038	Link został skopiowany.
+3039	Kopiuj
+3040	Link dla graczy
+3041	Wyślij link lub pokaż kod QR z tablicy. Gracz zapisuje się w BanditBoard Live bez bycia w sieci klubu i bez logowania.
+3042	Link dla graczy został skopiowany.
+3043	Dostęp jest zablokowany. Skontaktuj się z administratorem.
+3044	Admin — użytkownicy i role
+3045	Plan turnieju
+3046	Zapisy
+3047	Zapisz się jako gracz.
+3048	Ranking
+3049	Punkty i zwycięstwa.
+3050	Poprzednie mecze.
+3051	Lokal i kontakt
+3052	Twoje hasło:
+3053	Zapisz dane
+3054	Usunąć konto całkowicie? Tablica, zapisy i logowanie znikną.
+3055	Nie udało się usunąć konta.
+3056	Usuń konto
+3057	Konto zostanie usunięte z użytkowników, tablicy i turnieju. Tego nie można cofnąć.
+3058	Hasło
+3059	Usuwanie…
+3060	Usuń moje konto
+3061	Teraz grają
+3062	Historia punktów
+3063	Ostatnie uderzenia
+3064	Brak uderzeń
+3068	Historia pojawi się po zarejestrowaniu pierwszego uderzenia.
+3069	PUBLICZNE
+3070	Tutaj każdy widzi, kto gra. Imię, zdjęcie, klub i wynik aktualizują się same.
+3071	Utracono połączenie. Liczby mogą być nieaktualne.
+3072	Ostatnia aktualizacja: {0}.
+3073	Ostatnia aktualizacja:
+3074	Zaktualizowano
+3075	Brak publicznej tablicy
+3076	Gdy administrator tablicy włączy „Pokaż tablicę publicznie” w Koncie, mecze pojawią się tutaj.
+3077	Logowanie jeszcze nie działa. Baza danych nie jest podłączona do strony live.
+3078	E-mail lub hasło jest nieprawidłowe.
+3079	Nie masz konta?
+3080	Ten e-mail jest już zarejestrowany. Zaloguj się zamiast tego.
+3081	Strona odrzuciła rejestrację. Otwórz banditboardlive.com i spróbuj ponownie.
+3082	Nie można jeszcze zapisać konta. Baza danych nie jest podłączona do strony live.
+3083	Nie udało się utworzyć konta. Spróbuj ponownie za chwilę.
+3084	Wpisz nazwę klubu, pubu lub lokalu.
+3085	Hasło musi mieć co najmniej 8 znaków.
+3086	Hasła nie są takie same.
+3087	Nie udało się utworzyć konta. Sprawdź połączenie i spróbuj ponownie.
+3088	Masz już konto?
+3089	Klub, pub lub lokal
+3090	Opcjonalnie
+3091	ty@poczta.pl
+3092	Powtórz hasło
+3093	Pokaż hasło
+3094	Hasło jest wystarczająco długie.
+3095	Co najmniej 8 znaków.
+3096	Hasła nie są takie same.
+3097	Hasła są takie same.
+3098	Wyniki – BanditBoard Live
+3099	Wyniki na żywo, mecze i tabele turniejowe z BanditBoard Live.
+3100	Ostateczny
+3101	Wstępny
+3102	WYNIKI PUBLICZNE
+3103	Filtruj dyscyplinę
+3104	Wszystkie dyscypliny
+3105	Ładowanie …
+3106	Nie ma jeszcze publicznych meczów.
+3107	Teraz na żywo
+3108	Ostatnie mecze
+3111	Strona nie istnieje · BanditBoard Live
+3112	Oficjalna zasada
+3113	Dostosowanie turniejowe
+3114	Funkcja BanditBoard
+3115	Gospodarze
+3116	Goście
+3117	Drużyna 3
+3118	Drużyna 4
+3119	Gracz testowy 1
+3120	Gracz testowy 2
+3121	Gracz testowy 3
+3122	Gracz testowy 4
+3123	Gracz testowy 5
+3124	Gracz testowy 6
+3125	Nieznana dyscyplina
+3126	Wstecz
+3127	Zdarzenia i punkty
+3128	Test zasad
+3129	Zapis i wersje
+3130	{0} – zasady turnieju
+3131	– zasady turnieju
+3132	Nowy zestaw zasad – kopia standardu. Dostosuj i zapisz.
+3133	Zapisano jako wersję {0}{1}.{2}
+3134	Zapisano jako wersję
+3135	i opublikowano
+3136	Notatka: {0}
+3137	Notatka:
+3138	← Wszystkie dyscypliny
+3139	Rozpocznij mecz
+3140	Rozpocznij turniej
+3141	Źródło zasad:
+3142	· wydanie:
+3143	Oznaczenia:
+3144	A · Standardowy zestaw zasad
+3145	– nie można zmienić
+3146	Turniejowy zestaw zasad
+3147	+ Turniejowy zestaw zasad (B)
+3148	+ Własny zestaw zasad (C)
+3149	Twoja rola może przeglądać i testować zasady. Zmiany wymagają roli Zarządzaj tablicą.
+3150	Zaloguj się, aby zapisywać własne zestawy zasad.
+3151	Przeglądasz standardowy zestaw zasad. Utwórz turniejowy zestaw zasad, aby dostosować zasady do swojego turnieju – standard dla wszystkich pozostałych się nie zmienia.
+3152	Sekcje
+3153	ustawień jest ukrytych, ponieważ zasada, do której należą, jest wyłączona.
+3154	Zestawu zasad nie można jeszcze użyć:
+3155	Zestaw zasad jest prawidłowy.
+3156	Poziom
+3157	B · Turniejowy zestaw zasad (kopia standardu)
+3158	C · Własny zestaw zasad
+3159	Notatka do wersji (co się zmieniło?)
+3160	Każdy zapis tworzy nową, zablokowaną wersję. Turnieje i mecze używają wersji obowiązującej przy ich utworzeniu – późniejsze zmiany nie zmieniają rozegranych meczów.
+3161	Zapisz nową wersję
+3162	Zapisz i opublikuj
+3163	Archiwizuj
+3164	Kopiuj do własnego turniejowego zestawu zasad
+3165	Historia wersji
+3166	Wersja {0} została wczytana do edytora. Zapisz, aby utworzyć nową wersję.
+3167	Wersja
+3168	została wczytana do edytora. Zapisz, aby utworzyć nową wersję.
+3169	Wczytaj
+3170	Wyłączyć „
+3171	”?
+3172	Wyłącz mimo to
+3173	Zachowaj
+3176	Wymagane dla wyniku
+3177	Musi być liczbą
+3178	Włączone
+3179	np. 25, 18, 15, 12
+3180	Twórz własne zdarzenia – np. przewrócony kręgiel, wbita konkretna bila, kombinacje, punkty bonusowe i ujemne. Nie ma stałych zasad: używane jest tylko to, co tu utworzysz.
+3181	Wartość punktowa
+3182	Opis
+3183	Efekt
+3184	Dodaje punkty graczowi
+3185	Odejmuje punkty graczowi
+3186	Daje punkty przeciwnikom
+3187	Można rejestrować wielokrotnie
+3188	Wymaga zatwierdzenia
+3189	Pokaż na tablicy
+3190	Usuń
+3191	Nowe zdarzenie
+3192	+ Dodaj zdarzenie
+3193	Test
+3194	Tryb testowy: wszystko tutaj działa tylko w twojej przeglądarce. Nic nie jest zapisywane, a prawdziwe turnieje i wyniki nie są zmieniane.
+3195	Uczestnicy testowi (jeden w wierszu)
+3196	+ Uczestnik
+3197	Resetuj test
+3198	Podgląd tablicy
+3199	Ranking (obliczony z meczu testowego)
+3200	Wynik
+3201	DYSCYPLINY I ZASADY
+3202	Panel sterowania
+3203	Wybierz dyscyplinę, dostosuj zasady, przetestuj je i rozpocznij mecz lub turniej. Każda dyscyplina ma własny zestaw zasad i własne obliczanie.
+3204	Możesz przeglądać zestawy zasad i wypróbować je w trybie testowym.
+3205	aby tworzyć mecze i turnieje.
+3206	Moje mecze i turnieje
+3207	· turniej ·
+3208	Wstępny
+3209	Wybierz dyscyplinę
+3210	Szukaj dyscypliny …
+3211	Szukaj dyscypliny
+3212	Nie masz dostępu do Centrum wsparcia.
+3213	ADMINISTRACJA
+3214	Centrum wsparcia
+3215	Nowe
+3216	Rozwiązane
+3217	Wszystkie statusy
+3218	Wszystkie kategorie
+3219	Szukaj imienia, e-maila lub zgłoszenia
+3220	Przydziel
+3221	Nieprzydzielone
+3222	Usuń przydział
+3223	Brak pasujących zgłoszeń.
+3224	Nie udało się wysłać odpowiedzi.
+3225	MÓJ SUPPORT
+3226	Moje zgłoszenia
+3227	Nowa wiadomość
+3228	Nie masz jeszcze zgłoszeń.
+3229	Zaloguj się, aby zobaczyć swoje zgłoszenia, lub otwórz link z potwierdzenia.
+3230	Wybierz zgłoszenie lub wyślij nową wiadomość.
+3231	· Przydzielono {0}
+3232	· Przydzielono
+3233	· Notatka wewnętrzna
+3234	Notatka wewnętrzna. Użytkownik jej nie widzi.
+3235	Napisz odpowiedź
+3236	Notatka wewnętrzna
+3237	Zapisz notatkę
+3238	Wyślij odpowiedź
+3240	Wynik końcowy
+3241	Nie udało się wczytać turnieju.
+3242	Nie udało się cię zapisać.
+3243	GOŚĆ
+3244	Zapisz się jako gracz i zobacz plan turnieju, ranking i historię.
+3245	Plan nie został jeszcze ustalony.
+3246	Plan
+3247	Zapisz plan
+3248	Zapisz się jako gracz
+3249	Zapisz się jako gość
+3250	zaloguj się
+3251	aby się zapisać.
+3252	Jesteś zapisany.
+3253	Wypisz mnie
+3254	Drużyna, poziom lub stół
+3255	Zapisz się
+3256	Nikt się jeszcze nie zapisał.
+3257	punktów ·
+3258	Brak rankingu.
+3259	Zwycięstwa
+3260	Dodaj
+3261	Brak meczów w historii.
+3262	Zapisz w historii
+3263	Nie rozegrano
+3265	Podia
+3266	Najszybsze okrążenie
+3267	Kręgle
+3268	Bonus
+3269	Liga
+3270	Puchar
+3271	Indywidualnie
+3272	Ładowanie turnieju …
+3273	+ Nowa runda
+3274	Zarchiwizować turniej? Zniknie z przeglądów.
+3275	Tabela
+3276	Zawiera wyniki wstępne
+3277	Plan meczów
+3278	Mecze
+3279	{0} zagra ze zwycięzcą poprzedniej rundy
+3280	zagra ze zwycięzcą poprzedniej rundy
+3281	Czeka na zwycięzców poprzedniej rundy
+3282	(puste = dzisiejsza data)
+3283	. Logo sponsorów przesyła się poniżej w sekcji Livestream.
+3284	. Strona sama pobiera nowe punkty.
+3285	0 = bez limitu
+3286	{0} plików
+3287	{0} godz.
+3288	{0} godz. {1}
+3289	{0} min
+3290	2 graczy
+3291	= punkty bilardowe w meczach.
+3292	= faule popełnione przez graczy drużyny.
+3293	= punkty turniejowe za zwycięstwo/remis/porażkę.
+3294	{0} w trybie 2 graczy
+3295	{0} w trybie Klasycznym
+3296	{0} w trybie Nowoczesnym
+3297	{0} w trybie TV
+3298	Wszystko jest zapisywane lokalnie w tej przeglądarce. Dziennik działań nigdy nie jest usuwany automatycznie – nawet przyciskiem poniżej
+3299	{0} · Wbudowany
+3300	{0} · Folder
+3301	Stół {0}
+3302	Użyj e-maila i hasła, które otrzymałeś — lub własnego konta.
+3303	{0} · {1} sponsorów
+3304	Przykład – lokalni sponsorzy
+3305	Trafia do przeciwników
+3306	Działania ({0})
+3307	Drużyny ({0})
+3308	Gracze ({0})
+3309	Zapisani ({0})
+3310	Brak meczów w rundzie. Stuknij
+3311	Mecze w {0}
+3312	Barwy klubowe – bordowe
+3313	Konto zaczyna jako gość i czeka na zatwierdzenie. Do tego czasu widzisz publiczną stronę na żywo.
+3314	Maks. zmian (0 = bez limitu)
+3315	Nazwa {0}
+3316	Reset trafia do {0}
+3317	Nowy czas
+3318	Nowy czas: 10 · 1:30:00 · 90 min
+3319	Tablica – {0}
+3320	Tablica sponsorów – {0}
+3321	Język
+3322	Sezon {0}
+3323	Suma podejścia
+3324	Odejmowane od własnego wyniku (tylko tablica punktowa)
+3325	Waza-ari, ippon, shido (3 = hansoku-make), golden score.
+3326	uczestników
+3327	lub
+3328	mecz
+3329	zostaje utworzony.
+3330	ten sam
+3331	jak
+3332	dyscypliny
+3333	różnią się
+3334	⏱ Następny mecz ·
+3335	📥 Importuj wygląd/tablicę sponsorów (.json)
+3336	{0} rejestracji
+3337	{0} · runda {1}
+3338	Spacja = Dalej · Esc = Cofnij
+3339	Faule {0}
+3340	Faule od {0}
+3341	{0} · Zarejestrował {1}
+3342	Faule −{0}
+3343	Uruchom timer
+3344	punktów
+3345	Faul
+3346	Cofnij przez ✕ / Cofnij.
+3347	Przepisy zawodów (Competition Rules)
+3348	Przepisy zawodów i techniczne (Competition and Technical Rules)
+3349	Przepisy gry w futsal (Futsal Laws of the Game)
+3350	Międzynarodowe przepisy zapaśnicze (International Wrestling Rules)
+3351	Przepisy zawodów kumite (Kumite Competition Rules)
+3352	Przepisy gry w badmintona (Laws of Badminton)
+3353	Przepisy gry w szachy (Laws of Chess)
+3354	Przepisy tenisa stołowego (Laws of Table Tennis)
+3355	Przepisy gry w piłkę nożną (Laws of the Game)
+3356	Przepisy gry – rugby union (Laws of the Game – Rugby Union)
+3357	Oficjalne przepisy gry w koszykówkę (Official Basketball Rules)
+3358	Oficjalne przepisy siatkówki plażowej (Official Beach Volleyball Rules)
+3359	Oficjalny regulamin (Official Rule Book)
+3360	Oficjalne przepisy snookera i bilardu angielskiego (Official Rules of the Games of Snooker and English Billiards)
+3361	Oficjalne przepisy gry w siatkówkę (Official Volleyball Rules)
+3362	Przepisy gry (Playing Rules)
+3363	Przepisy gry – kręgle (Playing Rules – Tenpin)
+3364	Przepisy gry w padla (Reglamento de juego de pádel)
+3365	Przepisy (sporty ringowe) (Rules (ring sports))
+3366	Reguły golfa (+ World Handicap System) (Rules of Golf (+ World Handicap System))
+3367	Przepisy squasha – singiel (Rules of Singles Squash)
+3368	Przepisy tenisa (Rules of Tennis)
+3369	Przepisy gry w piłkę ręczną (halową) (Rules of the Game (Indoor Handball))
+3370	Przepisy sportowe i organizacyjne (Sport and Organisation Rules)
+3371	Przepisy pływackie (Swimming Rules)
+3372	Przepisy kolarskie UCI (UCI Cycling Regulations)
+3373	Ujednolicone przepisy MMA (Unified Rules of Mixed Martial Arts)
+3374	Światowe ujednolicone przepisy (pool) (World Standardized Rules)

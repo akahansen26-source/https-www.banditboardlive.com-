@@ -1,0 +1,334 @@
+331	Jak lista drużyn (alfabetycznie)
+332	Losowanie
+333	Według miejsca (1 na 2, 3 na 4 …)
+334	Pierwszy stół
+335	Miejsce –
+336	Automatyczne miejsce:
+337	Zablokowane miejsce
+338	Brak stołu
+339	Czeka na stół
+340	Brak meczów w rundzie.
+341	Zasady turnieju
+342	Liczba stołów
+343	Porażki
+344	Miejsce według
+345	Sortuj drużyny
+346	Statystyki
+347	Gra na start
+348	Rundy – jedna na linię
+349	jest liczone automatycznie – stuknij nazwę drużyny, aby zablokować je ręcznie.
+350	Punkty, potem wynik
+351	Wynik, potem punkty
+352	Według nazwy
+353	Według miejsca
+354	Cały turniej
+355	Tylko wybrana runda
+356	Przegląd turnieju
+357	Otwórz na dużym ekranie
+358	Link OBS / QR
+359	Wyświetlany stół (aktywny mecz)
+360	Mecze w
+361	⚡ Utwórz terminarz
+362	+ Nowy mecz
+363	Stuknij
+364	, stuknij puste pole w przeglądzie albo pozwól systemowi utworzyć terminarz.
+365	Stół:
+366	Runda:
+367	Graczy w drużynie:
+368	Drużyn na stół:
+369	🏆 Turniej
+370	Brak meczów w rundzie.
+371	Wspólne
+372	Klasyczny pasek
+373	Zielone sukno (bilard)
+374	Arena (stadion)
+375	Miedź (dart)
+376	Zielone sukno (dart)
+377	Championship – duży ekran
+378	Neon Arena – duży ekran
+379	Pasek
+380	Tylko loga
+381	Przewijany
+382	Galeria (sukno)
+383	Tło góra
+384	Tło środek
+385	Tło dół
+386	Krawędź / akcent
+387	Jasny akcent (aktywny)
+388	Wynik góra
+389	Wynik dół
+390	Nazwy
+391	Podpis
+392	Pasek góra
+393	Pasek dół
+394	Tekst paska
+395	Miedź Classic
+396	Zielone sukno
+397	Arena – niebieski stadion
+399	Dart – czerwono-czarny
+400	Minimalistyczny ciemny
+401	Dart – Miedź
+402	Dart – Zielone sukno
+403	Dart – Championship
+404	Dart – Neon Arena
+405	Wbudowany
+406	Własny
+407	Standard (lista sponsorów)
+408	Galeria sponsorów (sukno)
+409	Galeria sponsorów
+410	Dziękujemy naszym sponsorom
+426	Folder
+427	Bez nazwy
+428	🎨 Wygląd tablicy i tablica sponsorów
+429	Wybierz wygląd i sponsorów dla każdej dyscypliny. Gdy gra się w darta, automatycznie używany jest wybór dartowy – w przeciwnym razie bilardowy.
+430	Teraz pokazywane w OBS/TV
+431	Tablica –
+432	+ Nowy wygląd
+433	Tablica sponsorów –
+434	+ Nowa tablica sponsorów
+435	⤓ Eksportuj wszystkie własne
+436	Pokaż samą tablicę sponsorów
+437	Więcej wyglądów: umieść
+438	-pliki w
+439	(tablice sponsorów w
+441	) – pojawią się tu automatycznie. Sama tablica sponsorów dla OBS: adres +
+442	Automatycznie (według gry)
+443	Zapisz jako plik
+444	✓ Wybrany
+445	Np. Barwy klubu
+446	Szablon
+447	Zapisz wygląd
+448	Edytuj wygląd
+449	Nowy wygląd
+450	Szablony „Zielone sukno” i „Arena” mają stałe kolory. Wybierz „Klasyczny pasek”, aby samodzielnie ustalić kolory.
+451	Np. Sponsorzy dartowi
+452	Sponsorzy – jeden na linię (logo jest znajdowane automatycznie po nazwie)
+453	Zapisz tablicę sponsorów
+454	Edytuj tablicę sponsorów
+455	Nowa tablica sponsorów
+456	Tekst na pasku
+457	Plik nie jest poprawnym JSON
+458	W pliku nie znaleziono wyglądów ani tablic sponsorów
+459	Zaimportowano wyglądy
+460	{0} wyglądów, {1} tablic sponsorów
+461	wyglądów,
+462	Zaimportowano: {0} wyglądów · {1} tablic sponsorów
+463	Zaimportowano:
+464	wyglądów ·
+467	Bogey – nie da się zamknąć
+468	Rzuca
+469	Leg {0}{1}
+470	· pierwszy do {0}{1}
+471	Leg:
+472	Średnia:
+473	Set:
+474	Następny mecz wkrótce
+475	– twoja kolej
+476	· zablokowany nr
+477	Zablokowany · nr
+478	Następny w kolejce
+479	· Set
+480	jest wolny
+481	– zarezerwował
+482	Stuknij dwukrotnie, aby włączyć pełny ekran
+483	Wybierz graczy dla co najmniej dwóch stron
+484	Wybierz co najmniej dwóch graczy
+485	Maksymalnie 10 stron w jednym meczu
+486	Rozpoczęto mecz
+487	kręgiel, cel
+488	, cel
+489	, eliminacja
+490	Nie ma czego cofnąć
+491	Cofnięto ostatnią czynność
+492	Ostatnie uderzenie zostało cofnięte
+493	{0} jest zablokowany jako nr {1}{2}
+494	jest zablokowany jako nr
+495	– pozostali grają dalej
+496	jest odblokowany
+497	Limit można zmienić tylko przy liczeniu w górę
+498	Zmieniono limit z
+499	Limit wynosi teraz
+500	Czy przy uderzeniu przewrócono kręgle?
+501	Skomar można zakończyć tylko uderzeniem, które przewraca kręgle. Bez kręgli uderzenie się nie liczy, a kolejka przechodzi dalej.
+502	Nie
+503	Tak, kręgle przewrócone
+504	Brak kręgli
+505	Uderzenie się nie liczy – grę trzeba zakończyć kręglami
+506	Zarejestrowano
+507	Faul bez punktów karnych
+508	{0} −{1} fauli · +{2} dla {3}
+509	fauli · +
+510	wszyscy pozostali
+511	Faul bez kary
+512	Zarejestrowano serię gracza
+513	{0} osiągnął cel – pozostali dostają ostatnią serię (nowe rozbicie)
+514	osiągnął cel – pozostali dostają ostatnią serię (nowe rozbicie)
+515	Dart 501 – w skrócie
+516	Trzeba trafić dokładnie 0, a ostatnia lotka musi trafić w podwójne pole lub bull.
+517	Bust
+518	– kolejka jest anulowana i obowiązuje ostatni zapisany wynik – jeśli zejdziesz poniżej 0, zostanie ci 1 albo trafisz 0 bez podwójnego.
+519	Liczb bogey (169, 168, 166, 165, 163, 162, 159) nie da się zamknąć 3 lotkami. Najkrótszy możliwy leg to 9 lotek – nine-darter.
+520	Tablica punktów – jak działa
+521	Wybierz drużynę lub gracza u góry (albo stuknij kartę) i stuknij przycisk punktów. Wynik zmienia się od razu na wszystkich ekranach.
+522	Niebieskie przyciski dodają, czerwone odejmują.
+523	✕ Cofnij ostatnie punkty
+524	cofa ostatni wpis – zostaje on w historii, więc nic nie znika.
+525	Jeśli ustawiono cel, drużyna jest blokowana po jego osiągnięciu (eliminacja), w przeciwnym razie mecz się kończy. Przyciski można dostosować w Ustawienia → Silnik punktów.
+526	Bilard kręglowy – w skrócie
+527	Kręgiel to 2 punkty, czerwona (czerwona trafia obie białe) 4 punkty. Seria trwa, dopóki nie padnie błąd lub nie zostanie osiągnięty dystans – stuknij
+528	Obaj gracze dostają tyle samo serii. Gdy rozbijający osiągnie cel, przeciwnik dostaje ostatnią serię z nowym rozbiciem. Jeśli obaj osiągną cel, mecz kończy się remisem.
+529	Trzy czerwone z rzędu bez kręgli to faul – aplikacja ostrzega, gdy po raz trzeci stukniesz Czerwona.
+530	Skomar – w skrócie
+531	Jedno uderzenie na kolejkę. Kręgiel 2, król sam 6, czerwona/blada 4, biała w łuzie 2, wszystkie kręgle za jednym razem 16.
+532	Przy faulu punkty trafiają do przeciwnika jako faule.
+533	Faul + punkty
+534	: czerwona przewraca kręgle po białej i bandzie albo została wepchnięta.
+535	: 2 faule + punkty.
+536	: wszystkie inne faule, np. czerwona w kręgle przed białą, bezpośrednio w kręgle, brak bandy, dotknięcie.
+537	Grę można zakończyć tylko przewracając kręgle albo gdy przeciwnik popełni konieczne faule. Nie ma dobicia. W skomarze parami partnerzy zmieniają się automatycznie.
+538	Fragment zasad DDBU przez billard.dk.
+539	Okno zostało zablokowane. Skopiuj link w Ustawieniach.
+540	Zapisz gracza
+541	Edytuj gracza
+542	Imię
+543	Nazwisko
+544	Sponsor
+545	PIN (4 cyfry, opcjonalnie)
+546	Usuń gracza
+547	Wpisz co najmniej imię
+548	PIN musi mieć 4 cyfry
+549	Utworzono gracza
+550	Zmieniono gracza
+551	Gracz utworzony
+552	Gracz zapisany
+568	Dodano graczy demo
+569	6 graczy
+570	Dodano sześciu graczy demo
+571	Brak meczów do eksportu
+572	Turniej / wydarzenie
+573	Gracze / drużyny
+574	Zarezerwuj stół
+575	Do dwóch rezerwacji. Pierwsza dostaje stół, gdy mecz się skończy – jest to też pokazywane na dużym ekranie.
+576	Brak rezerwacji
+577	Klawiatura, Dalej i faule
+578	Przyciski uderzeń (kręgiel, król, czerwona, łuza)
+579	Historia punktów i dolne przyciski
+580	✎ Popraw liczbę ręcznie
+581	Wiersze historii punktów
+582	Panel aktywnego gracza
+583	Ostatnie uderzenie na kartach
+584	Pokaż
+585	Jeśli wyłączysz przyciski punktów, tablica wypełni cały ekran – punkty nadal można przyznawać z pilota. Dostępne przyciski punktów (np. +2 … +16) wybiera się w Ustawienia → Silnik punktów.
+586	Klawisze na klawiaturze
+587	Każdy klawisz można wyłączyć. Jeśli chcesz tylko Cofnij uderzenie i Dalej, odznacz pozostałe.
+588	Dostosuj widok
+589	Wybierz, co ma być pokazywane w każdym module. Zmiany zapisują się od razu.
+590	Włącz wszystko
+591	Wpisz
+592	aby dodać,
+593	aby odjąć – albo liczbę bez znaku (np.
+594	), aby ustawić wynik bezpośrednio. Naciśnij Enter, aby wykonać.
+595	Wykonaj
+596	· 🔒 zablokowany
+598	Nie rozumiem liczby – wpisz np. +5, 5- lub 40
+599	Poprawiono liczbę ręcznie
+600	ma teraz
+601	Liczby zostały poprawione
+602	Zresetowano tablicę
+603	Tablica została zresetowana
+604	Punkty ujemne / faule – kto je popełnił?
+605	Wpisz punkty ujemne, np. -6
+606	Ręczne punkty ujemne
+607	i naciśnij Enter: wybrany gracz dostaje 6 fauli (własne punkty się nie zmieniają), a przeciwnicy dostają 6 punktów
+608	(odejmowane od ich reszty)
+609	faule
+610	(ręcznie)
+611	z fauli
+612	Ręczne punkty ujemne: {0} −{1}
+613	Ręczne punkty ujemne:
+614	Faule: {0} popełnił {1}
+615	punktów dla
+616	{0}: {1} fauli · +{2} dla {3}
+617	Wpisz liczbę ujemną, np. -6
+618	Nieprawidłowe dane – wpisz liczbę całkowitą z minusem z przodu, np. -6
+619	0 punktów nie jest rejestrowane
+620	To pole jest tylko na punkty ujemne – wpisz np. -
+621	Liczba jest za duża
+622	Cofnięto
+623	Cofnięto faule
+624	Cofnij faule
+625	Stuknij, aby dodać logo
+626	Nazwa drużyny
+627	Np. Team Sanderum
+628	Gracze w drużynie
+629	Zapisz drużynę
+630	Edytuj drużynę
+631	Najpierw utwórz graczy.
+632	Usuń drużynę
+633	Nadaj drużynie nazwę
+634	Drużyna musi mieć 2–8 graczy
+635	Utworzono drużynę
+636	Zmieniono drużynę
+637	Drużyna utworzona
+638	Drużyna zapisana
+639	Brak drużyn. Utwórz np. Team Sanderum lub Team Ebeltoft i wybierz graczy oraz kapitana.
+640	zwycięstw w
+641	· Kapitan
+642	Usunięta drużyna
+643	Bez klubu
+644	Zwycięstwa %
+645	Bilans fauli
+646	Sezon
+647	Wszech czasów
+648	Wszystkie gry
+649	Skomar
+650	Kluby
+651	Turniej:
+652	Brak zakończonych meczów w tym okresie.
+653	Pokazano najnowsze 400 z
+654	Nie znaleziono czynności.
+655	Data/godzina
+656	Czynność
+657	Obiekt
+658	Dostęp operatora
+659	Tylko podgląd
+660	To urządzenie może sterować punktami, graczem i kolejką. Graczy, drużyny i ustawienia zmienia się na komputerze głównym lub kodem administratora.
+661	To urządzenie może tylko wyświetlać tablicę. Użyj kodu pilota, aby sterować.
+662	PIN administratora
+663	Wpisz PIN administratora, aby zmienić graczy, drużyny, limity i ustawienia.
+664	Link prowadzi do BanditBoard Live. Gracz nie musi być w sieci klubu.
+665	Telefony mogą zapisywać zmiany w klubie tylko wtedy, gdy BanditBoard Live działa przez serwer w sieci klubu (zob. README).
+666	Nie udało się wczytać kodu QR – użyj linku poniżej
+667	Nie znaleziono graczy.
+668	Połączono z BanditBoard Live. To, co zapiszesz, trafi na tablicę klubu.
+669	Zmiany są zapisywane tylko na tym telefonie.
+670	Utracono połączenie z BanditBoard Live klubu.
+671	Brak połączenia z BanditBoard Live klubu.
+672	Znajdź siebie
+673	Utwórz mnie jako nowego gracza
+674	Gracz nie istnieje
+675	Cześć
+676	Wpisz swój PIN, aby edytować profil.
+677	Stuknij, aby zrobić lub wybrać zdjęcie
+678	Zapisz mnie
+679	Zarejestruj się
+680	Mój profil
+681	To nie ty? Znajdź siebie
+682	Wpisz co najmniej swoje imię
+683	Zapisano w BanditBoard Live
+684	Nie udało się zapisać
+685	Nie udało się zapisać w BanditBoard Live
+686	Gracz (QR)
+687	Zapisano na tym telefonie
+689	Dart – 501
+690	Bilard – Bilard kręglowy
+691	Bilard – Tablica punktów
+692	Bilard – Skomar
+693	Żaden mecz nie pasuje do filtrów.
+694	Czynności
+695	Poprawiono
+696	Pokaż więcej (
+697	Duży ekran pokazuje mecz z
+698	Zatrzymaj wyświetlanie
+699	Szukaj użytkownika, czynności lub nazwy
+700	Szukaj w czynnościach

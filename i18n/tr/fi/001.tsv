@@ -1,0 +1,313 @@
+6	Vapaa
+7	Pöydät
+8	Ei ottelua
+9	+ Pöytä
+10	Jokaisella pöydällä on oma ottelunsa, aktiivinen pelaaja, kierros sekä oma TV- ja OBS-overlay. Käytä linkkejä OBS:ssä selainlähteenä (1920×1080).
+11	Avaa ”Kaikki pöydät” TV:ssä
+12	Koko osoite:
+13	jne. · Yleiskuva kaikista pöydistä:
+14	+ Lisää pöytä
+15	Varattu:
+16	Pöytä on vapaa
+17	Darts · leg
+18	Biljardi –
+19	· kierros
+20	● vuoro
+21	Tallennus epäonnistui. Tallennustila on täynnä – poista joitakin kuvia.
+22	Tämä laite voi vain näyttää taulun – käytä etäkoodia ohjataksesi
+23	Tuntematon
+24	Kapteeni
+25	Puuttuu
+26	Media
+27	Tilille
+28	Pisteenlaskija
+29	Offline
+30	Haetaan lajeja…
+31	Lajeja ei voitu hakea. Katso ne kohdasta
+32	Ei vielä pelaajia
+33	Luo pelaajat rekisteriin tai hae kuusi demopelaajaa ja kokeile ottelua heti.
+34	Hae demopelaajat
+35	Avaa rekisteri
+36	Valitse pelaajat
+37	Napauta siinä järjestyksessä, jossa he lyövät
+38	Paripeli – kaksi pelaajaa per puoli
+39	Pelisäännöt
+40	Biljardi
+41	Skomager · Keilabiljardi · Pistetaulu
+42	Darts
+43	501 · double-out
+44	Järjestys
+45	Lisää lajeja
+46	Jalkapallo, tennis, kamppailulajit, juoksu ja muuta
+47	Biljardia ja dartsia pelataan tässä taululla. Muilla lajeilla on omat sääntönsä ja pistelaskunsa BanditBoardin otteluohjelmassa – valitse laji luodaksesi ottelun valitulla lajilla. Täällä taululla pelatut pelit tallennetaan.
+48	Tai valitse joukkueet
+49	Pelityyppi
+50	Keilabiljardi
+51	Pistetaulu
+52	Ei mitään
+53	Pudotus – joukkueet/pelaajat lukitaan tavoitteessa, muut jatkavat
+54	Suunta
+55	Lopetus vain kaatuneilla keiloilla (DDBU-sääntö)
+56	Pudotus – pelaajat lukitaan rajan saavuttaessa, ja muut jatkavat kunnes yksi on jäljellä
+57	Laske alas
+58	Laske ylös
+59	Vapaat pisteet pistemoottorin painikkeilla. Valitse joukkue/pelaaja ja napauta – tilanne päivittyy heti.
+60	Keila 2 · punainen 4 · yhtä monta sarjaa kummallekin
+61	Keila 2 · kuningas yksin 6 · punainen/vaalea 4 · valkoinen pussiin 2 · kaikki keilat 16
+62	Siirrä ylös
+63	Siirrä alas
+64	Valitse vasemmalta vähintään kaksi pelaajaa.
+65	Viimeiset joukkueet uudelleen:
+66	🔒 Nro
+67	Viimeksi
+68	Avaa lukitus
+69	Lukitse
+70	Valittu
+71	Sinun vuorosi
+72	SINUN VUOROSI
+73	Alku:
+74	Virheet:
+75	Ei vielä lyöntejä
+76	🔒 Valmis
+77	Ottelu on päättynyt
+78	· pelaaja
+79	⏸ TAUKO
+80	Viimeisimmät pisteet
+81	Lyönnin pisteet
+82	· tavoite
+83	Pöydän on varannut
+84	ja sen jälkeen
+85	Virheet
+86	Keila
+87	Kuningas yksin
+88	Punainen / vaalea
+89	Valkoinen pussiin
+90	Kaikki keilat
+91	Punainen
+92	Piilota lyöntipainikkeet
+93	Lyönti
+94	Piilota historia
+95	Nollaa
+96	Säännöt
+97	Pistehistoria on pois päältä kohdassa Mukauta.
+98	Kiinteät luvut
+99	Kirjoita luku
+100	Sarja päättyi
+101	Seuraava
+102	Syöttökenttä
+103	Numerot 1–9
+104	Poista numero
+105	Plus
+106	Miinus
+107	Enter
+108	Kumoa lyönti
+109	Virhepisteet
+110	Punainen pussiin
+111	Virhe 6 + pisteet
+112	miinuspisteet ·
+113	saa pisteet
+114	Lisää sarjaan
+115	Lisää luku lyöntiin
+116	Enter ↵
+119	2 + pistettä
+120	6 + pistettä
+121	Kaikki näppäimet on piilotettu. Ota ne takaisin käyttöön alta kohdasta Mukauta.
+122	Näkymä
+123	Valitse, mitä kussakin moduulissa näytetään
+124	⚙ Mukauta
+125	Siirrä paneeleja
+126	Varaa
+127	Isonäyttöikkuna
+128	Lähetys (OBS)
+129	Pakota synkronointi
+130	Lopeta
+131	Klassinen
+132	Moderni
+133	legit ·
+134	Sisääntulo
+135	Laske rajaa 5:llä
+136	Kirjoita uusi raja
+137	Raja
+138	Nosta rajaa 5:llä
+139	Alas luvusta
+140	Ylös lukuun
+141	Pudotus ·
+142	Lopeta keiloilla
+143	✎ Korjaa luku
+144	↺ Nollaa taulu
+145	▶ Jatka
+146	⏸ Tauko
+147	⏸ Ottelu on tauolla – pisteiden syöttö on lukittu.
+148	Uusi ottelu, samat pelaajat
+149	Asetuksiin
+150	Tasapeli – molemmat saavuttivat tavoitteen
+151	jäi viimeiseksi
+152	Anna pöytä pelaajalle
+153	Painikkeet
+154	Vuoro
+155	Näppäimistö
+156	Siirrä paneeleja
+157	Pidä paneelia pohjassa ja vedä se ylös, vasemmalle, oikealle tai alas.
+158	Valmis
+159	Mikään pelaaja ei vastaa hakua ”
+160	Luo joukkue
+161	Rekisteri on tyhjä
+162	Luo seuran pelaajat nimellä, seuralla, sponsorilla ja kuvalla – tai anna heidän rekisteröityä itse skannaamalla QR-koodi.
+163	Luo pelaaja
+164	📥 Tuo tiedostosta
+165	QR pelaajille
+166	Hae nimeä, seuraa tai sponsoria
+167	📥 Tuo pelaajia
+168	QR ilmoittautumiseen
+169	Nykyinen turnaus
+170	Nimi – näytetään TV:ssä ja rankingissa
+171	Ilmoittautuneet (
+172	Ilmoita manuaalisesti
+173	🏆 Turnauksen yleiskuva
+174	Otteluohjelma, pöydät 1–10, kierrokset (neljännesvälieristä finaaliin), ajastin ja live-tilanne virheineen, pisteineen ja sijoituksineen.
+175	Avaa turnauksen yleiskuva
+176	Näytä isolla näytöllä
+177	Ei vielä ketään. Pelaajat ilmoittautuvat skannaamalla QR-koodin, tai napauta heitä alla.
+178	Kaikki pelaajat ovat ilmoittautuneet.
+179	Ulkoasu
+180	Väriteema
+181	Vaalea/tumma
+182	Taulun fontti
+183	Paikka
+184	Livestream (OBS / Streamlabs)
+185	Otsikko keskellä
+186	Alaotsikko
+187	Sponsorit – yksi per rivi, enintään kuusi
+188	Avaa overlay
+189	Avaa vihreällä taustalla
+190	Avaa iso näyttö
+191	Overlay-linkki selainlähteeksi:
+192	Ison näytön linkki:
+193	Näkymä moduuleittain
+194	Kytke elementtejä päälle ja pois näkymissä Klassinen, 2-pelaaja, Moderni ja TV. Löytyy myös kohdasta ⚙ Mukauta Peli-välilehdellä.
+195	Käyttäjät ja pääsy
+196	Kuka istuu tietokoneella – käytetään tapahtumalokissa
+197	Esim. Martin
+198	Admin-PIN – tyhjä tarkoittaa, ettei lukitusta ole
+199	PIN-koodilla pisteenlaskija voi vain kirjata pisteitä ja virheitä. Pelaajat, joukkueet, rajat, poistot ja asetukset vaativat PIN-koodin.
+200	Verkko ja live
+201	QR TV-näkymään
+202	Tiedot
+203	Kaikki tallennetaan paikallisesti tähän selaimeen
+204	Poista kaikki tiedot
+210	Tumma
+211	Vaalea
+212	Alla olevat linkit toimivat vain tällä laitteella. Muiden laitteiden (TV, tabletit, puhelimet, OBS toisella tietokoneella) on käytettävä BanditBoard Live -palvelimen osoitteita – käynnistä se tiedostolla BanditBoard-Live.zip.
+213	Yhdistetty BanditBoard Live -palvelimeen – kaikki laitteet päivittyvät reaaliajassa.
+214	Käytä ensimmäistä osoitetta puhelimissa, tableteissa ja TV:ssä. Jos se ei toimi, kokeile muita tai avaa osoite +
+215	tarkistaaksesi yhteyden.
+216	Live-data (JSON) OBS:lle ja muille järjestelmille:
+217	Tietokone ei ole verkossa – muut laitteet eivät voi yhdistää.
+218	🌐 Verkkoversio (staattinen hosting, esim. Cloudflare Pages)
+219	Kaikki tallennetaan tähän selaimeen. TV ja OBS-overlay toimivat muissa välilehdissä/ikkunoissa
+220	selaimessa. Etäohjaus puhelimesta, OBS toisella tietokoneella ja mediakansio vaativat paikallisen BanditBoard Live -palvelimen (katso README). Vinkki: OBS:ssä voit käyttää
+221	Ikkunan kaappaus
+222	selainikkunasta, jossa on
+223	Toimii paikallisesti tässä selaimessa
+224	– yhteys palvelimeen on katkennut
+225	ja palvelimella
+226	Kirjoita sponsorit yllä – sitten voit antaa kullekin logon.
+227	Näytä nimi logon vieressä nauhassa
+228	Vinkki: lisää myös tiedosto täsmälleen samalla nimellä (esim.
+229	, niin se löytyy automaattisesti.
+230	Ei logoa
+231	Ladattu
+232	Mediakansiosta
+233	Vaihda logo
+234	Lataa logo
+235	Alkukierros
+236	Neljännesvälierät
+237	Seuraava ottelu
+238	(poistettu joukkue)
+239	Ei vielä joukkueita – luo joukkueet kohdassa Rekisteri → Joukkueet tai tuo pelaajat joukkuesarakkeen kanssa.
+240	Valmis
+241	Käynnissä
+242	Aika on loppunut
+243	Ajastinta jatkettiin
+244	Ajastin käynnistettiin
+245	Ajastin pysäytettiin
+246	Ajastin nollattiin
+247	Ajastinta säädettiin
+248	min →
+249	Aikaa ei ymmärretty – kirjoita esim. 10, 10:00, 1:30:00 tai 90 min
+250	Ajastin asetettiin
+251	Ajastin on asetettu:
+252	Aseta ajastin
+253	Kirjoita esim.
+254	(minuuttia),
+255	90 min
+256	1 tunti ja 30 minuuttia
+257	Teksti kellon alla
+258	Esim. Seuraava ottelu, Tauko, Ottelun alku
+259	1 tunti
+260	1 h 30 min
+262	Nollaus palauttaa arvoon
+263	Ajastin
+264	Ajastin – aseta kohdassa Asetukset
+265	⏱ Ajastin
+266	sunnuntai
+267	lauantai
+268	🕐 Alku
+269	⏱ Ajastin, päivämäärä, aika ja paikka
+270	Yksi keskitetty ajastin: admin, etäohjain, TV ja OBS näyttävät täsmälleen saman ajan. Päivämäärä, alkamisaika ja paikka tallennetaan turnauksen mukana.
+271	Esim. Kulmapubi, Tampere
+272	Päivämäärä
+273	Päivämäärän muoto
+274	Alkamisaika
+275	Kellonaika näyttää
+276	Teksti ajastimen kohdalla
+277	Esim. Seuraava ottelu
+278	Näytä OBS:ssä ja TV:ssä
+279	Ajastin datana muille ohjelmille:
+280	28. syyskuuta 2026
+281	maanantai 28. syyskuuta
+282	Nykyinen kellonaika
+283	Turnauksen alkamisaika
+284	Kellonaika
+285	Turnauksen nimi
+286	Mitään ei ole valittu – ota käyttöön vähintään yksi asia.
+291	Ajastin on päättynyt
+292	Käynnissä olevalla ottelulla on oltava pöytä
+293	on toisen ottelun käytössä
+294	Siirsi ottelun
+295	ei pöytää
+296	Valitse ensin ottelulle pöytä
+297	Ottelusta puuttuu vähintään kaksi joukkuetta pelaajineen
+298	{0} on varattu – päätä ottelu siellä tai siirrä ottelu toiseen pöytään
+299	on varattu – päätä ottelu siellä tai siirrä ottelu toiseen pöytään
+300	Aloitti turnausottelun
+301	Ottelu on alkanut: {0}
+302	Ottelu on alkanut:
+303	Ottelu ei ole käynnissä
+304	Kierroksella on oltava vähintään kaksi joukkuetta ilman ottelua
+305	Loi otteluohjelman
+306	{0}: {1} ottelua
+307	on vapaavuorossa
+308	ottelua luotu:
+309	– {0} on vapaavuorossa
+310	Ei vielä pöytää
+311	Live pöydässä
+312	Päättynyt
+313	(syötetty)
+314	Suunniteltu
+315	(valitse 2–4
+316	– ei voi muuttaa ottelun ollessa käynnissä
+317	Luo ensin joukkueet kohdassa Rekisteri → Joukkueet.
+318	Valitse 2–4 joukkuetta
+319	Loi ottelun
+320	Ottelu on luotu
+321	Muokkasi ottelua
+322	Korjaa tulos
+323	– otteluille, joita ei pelattu taululla (esim. kirjattu paperille).
+324	Automaattinen (korkein tilanne)
+325	Luo otteluohjelma
+326	joukkueella ei ole vielä ottelua kierroksella. Ottelut jaetaan vapaille pöydille. Jos otteluita on enemmän kuin pöytiä, ne jonottavat pöytiin.
+327	Joukkueita per pöytä
+328	2 joukkuetta (1 vs 1)
+329	3 joukkuetta
+330	4 joukkuetta

@@ -1,0 +1,313 @@
+6	Wolny
+7	Stoły
+8	Brak meczu
+9	+ Stół
+10	Każdy stół ma własny mecz, aktywnego gracza, rundę oraz własną nakładkę TV i OBS. Użyj linków w OBS jako źródła przeglądarki (1920×1080).
+11	Otwórz „Wszystkie stoły” na TV
+12	Pełny adres:
+13	itd. · Przegląd wszystkich stołów:
+14	+ Dodaj stół
+15	Zarezerwowany:
+16	Stół jest wolny
+17	Dart · leg
+18	Bilard –
+19	· runda
+20	● kolejka
+21	Nie udało się zapisać. Pamięć jest pełna – usuń kilka zdjęć.
+22	To urządzenie może tylko wyświetlać tablicę – użyj kodu pilota, aby sterować
+23	Nieznany
+24	Kapitan
+25	Brak
+26	Media
+27	Do konta
+28	Sędzia punktowy
+29	Offline
+30	Wczytywanie dyscyplin…
+31	Nie udało się wczytać dyscyplin. Zobacz je w
+32	Brak graczy
+33	Dodaj graczy w kartotece albo wczytaj sześciu graczy demo i od razu wypróbuj mecz.
+34	Wczytaj graczy demo
+35	Otwórz kartotekę
+36	Wybierz graczy
+37	Stuknij ich w kolejności, w jakiej uderzają
+38	Gra w parach – dwóch graczy na stronę
+39	Zasady gry
+40	Bilard
+41	Skomager · Bilard kręglowy · Tablica punktów
+42	Dart
+43	501 · double-out
+44	Kolejność
+45	Więcej dyscyplin
+46	Piłka nożna, tenis, sporty walki, bieganie i więcej
+47	Bilard i dart prowadzi się tutaj na tablicy. Pozostałe dyscypliny mają własne zasady i liczenie punktów w silniku meczowym BanditBoard – wybierz dyscyplinę, aby utworzyć mecz z wybraną dyscypliną. Wasze gry tutaj na tablicy są zapisywane.
+48	Albo wybierz drużyny
+49	Typ gry
+50	Bilard kręglowy
+51	Tablica punktów
+52	Brak
+53	Eliminacja – drużyny/gracze są blokowani po osiągnięciu celu, reszta gra dalej
+54	Kierunek
+55	Kończ tylko przewróconymi kręglami (zasada DDBU)
+56	Eliminacja – gracze są blokowani po osiągnięciu limitu, a reszta gra dalej, aż zostanie jeden
+57	Odliczaj w dół
+58	Liczy w górę
+59	Wolne punkty przyciskami silnika punktów. Wybierz drużynę/gracza i stuknij – wynik aktualizuje się od razu.
+60	Kręgiel 2 · czerwona 4 · tyle samo serii dla obu
+61	Kręgiel 2 · król sam 6 · czerwona/blada 4 · biała w łuzie 2 · wszystkie kręgle 16
+62	W górę
+63	W dół
+64	Wybierz po lewej co najmniej dwóch graczy.
+65	Ostatnie drużyny ponownie:
+66	🔒 Nr
+67	Ostatni
+68	Odblokuj
+69	Zablokuj
+70	Wybrany
+71	Twoja kolej
+72	TWOJA KOLEJ
+73	Start:
+74	Faule:
+75	Brak uderzeń
+76	🔒 Gotowe
+77	Mecz się zakończył
+78	· gracz
+79	⏸ PAUZA
+80	Ostatnie punkty
+81	Punkty za uderzenie
+82	· cel
+83	Stół zarezerwował
+84	a następnie
+85	Faule
+86	Kręgiel
+87	Król sam
+88	Czerwona / blada
+89	Biała w łuzie
+90	Wszystkie kręgle
+91	Czerwona
+92	Ukryj przyciski uderzeń
+93	Uderzenie
+94	Ukryj historię
+95	Resetuj
+96	Zasady
+97	Historia punktów jest wyłączona w Dostosuj.
+98	Stałe liczby
+99	Wpisz liczbę
+100	Koniec serii
+101	Dalej
+102	Pole wprowadzania
+103	Cyfry 1–9
+104	Usuń cyfrę
+105	Plus
+106	Minus
+107	Enter
+108	Cofnij uderzenie
+109	Punkty karne
+110	Czerwona w łuzie
+111	Faul 6 + punkty
+112	punkty ujemne ·
+113	dostaje punkty
+114	Dodaj do serii
+115	Dodaj liczbę do uderzenia
+116	Enter ↵
+119	2 + punkty
+120	6 + punktów
+121	Wszystkie klawisze są ukryte. Włącz je ponownie poniżej w Dostosuj.
+122	Widok
+123	Wybierz, co pokazuje każdy moduł
+124	⚙ Dostosuj
+125	Przeciągaj panele
+126	Rezerwuj
+127	Okno dużego ekranu
+128	Transmisja (OBS)
+129	Wymuś synchronizację
+130	Zakończ
+131	Klasyczny
+132	Nowoczesny
+133	legi ·
+134	Wejście
+135	Obniż limit o 5
+136	Wpisz nowy limit
+137	Limit
+138	Podnieś limit o 5
+139	W dół od
+140	W górę do
+141	Eliminacja ·
+142	Zakończ kręglami
+143	✎ Popraw liczbę
+144	↺ Resetuj tablicę
+145	▶ Wznów
+146	⏸ Pauza
+147	⏸ Mecz jest wstrzymany – wprowadzanie punktów jest zablokowane.
+148	Nowy mecz, ci sami gracze
+149	Do ustawień meczu
+150	Remis – obaj osiągnęli cel
+151	był ostatni
+152	Oddaj stół graczowi
+153	Przyciski
+154	Kolejka
+155	Klawiatura
+156	Przenieś panele
+157	Przytrzymaj panel i przeciągnij go do góry, w lewo, w prawo lub na dół.
+158	Gotowe
+159	Brak graczy pasujących do „
+160	Utwórz drużynę
+161	Kartoteka jest pusta
+162	Dodaj graczy klubu z nazwiskiem, klubem, sponsorem i zdjęciem – albo pozwól im zarejestrować się samodzielnie, skanując kod QR.
+163	Utwórz gracza
+164	📥 Importuj z pliku
+165	QR dla graczy
+166	Szukaj nazwiska, klubu lub sponsora
+167	📥 Importuj graczy
+168	QR do zapisów
+169	Bieżący turniej
+170	Nazwa – wyświetlana na TV i w rankingu
+171	Zapisani (
+172	Zapisz ręcznie
+173	🏆 Przegląd turnieju
+174	Terminarz, stoły 1–10, rundy (od 1/8 finału do finału), timer i tabela na żywo z faulami, wynikiem, punktami i miejscem.
+175	Otwórz przegląd turnieju
+176	Pokaż na dużym ekranie
+177	Jeszcze nikt. Gracze zapisują się, skanując kod QR, albo stuknij ich poniżej.
+178	Wszyscy gracze są zapisani.
+179	Wygląd
+180	Motyw kolorystyczny
+181	Jasny/ciemny
+182	Czcionka tablicy
+183	Miejsce
+184	Transmisja na żywo (OBS / Streamlabs)
+185	Tytuł na środku
+186	Podtytuł
+187	Sponsorzy – jeden na linię, maksymalnie sześciu
+188	Otwórz nakładkę
+189	Otwórz z zielonym tłem
+190	Otwórz duży ekran
+191	Link nakładki do źródła przeglądarki:
+192	Link do dużego ekranu:
+193	Widok dla modułu
+194	Włączaj i wyłączaj elementy w widokach Klasyczny, 2 graczy, Nowoczesny i TV. Dostępne też jako ⚙ Dostosuj na karcie Gra.
+195	Użytkownicy i dostęp
+196	Kto siedzi przy komputerze – używane w dzienniku zdarzeń
+197	Np. Martin
+198	PIN administratora – puste oznacza brak blokady
+199	Z kodem PIN sędzia punktowy może tylko rejestrować punkty i faule. Gracze, drużyny, limity, usuwanie i ustawienia wymagają PIN-u.
+200	Sieć i transmisja
+201	QR do widoku TV
+202	Dane
+203	Wszystko jest zapisywane lokalnie w tej przeglądarce
+204	Usuń wszystkie dane
+210	Ciemny
+211	Jasny
+212	Poniższe linki działają tylko na tym urządzeniu. Inne urządzenia (TV, tablety, telefony, OBS na innym komputerze) muszą używać adresów z serwera BanditBoard Live – uruchom go plikiem BanditBoard-Live.zip.
+213	Połączono z serwerem BanditBoard Live – wszystkie urządzenia aktualizują się na żywo.
+214	Użyj pierwszego adresu na telefonach, tabletach i TV. Jeśli nie działa, spróbuj innych lub otwórz adres +
+215	aby sprawdzić połączenie.
+216	Dane na żywo (JSON) dla OBS i innych systemów:
+217	Komputer nie jest w sieci – inne urządzenia nie mogą się połączyć.
+218	🌐 Wersja online (hosting statyczny, np. Cloudflare Pages)
+219	Wszystko jest zapisywane w tej przeglądarce. TV i nakładka OBS działają w innych kartach/oknach
+220	przeglądarki. Pilot z telefonu, OBS na innym komputerze i folder mediów wymagają lokalnego serwera BanditBoard Live (zob. README). Wskazówka: w OBS możesz użyć
+221	Przechwytywanie okna
+222	okna przeglądarki z
+223	Działa lokalnie w tej przeglądarce
+224	– utracono połączenie z serwerem
+225	i na serwerze
+226	Wpisz sponsorów powyżej – wtedy możesz każdemu nadać logo.
+227	Pokaż nazwę obok logo na pasku
+228	Wskazówka: dodaj też plik o dokładnie tej samej nazwie (np.
+229	, a zostanie znaleziony automatycznie.
+230	Brak logo
+231	Przesłane
+232	Z folderu mediów
+233	Zmień logo
+234	Prześlij logo
+235	Runda wstępna
+236	1/8 finału
+237	Następny mecz
+238	(usunięta drużyna)
+239	Brak drużyn – utwórz drużyny w Kartoteka → Drużyny albo zaimportuj graczy z kolumną drużyny.
+240	Gotowy
+241	Trwa
+242	Czas minął
+243	Wznowiono timer
+244	Uruchomiono timer
+245	Wstrzymano timer
+246	Zresetowano timer
+247	Dostosowano timer
+248	min →
+249	Nie rozumiem czasu – wpisz np. 10, 10:00, 1:30:00 lub 90 min
+250	Ustawiono timer
+251	Timer ustawiono na
+252	Ustaw timer
+253	Wpisz np.
+254	(minuty),
+255	90 min
+256	1 godzina i 30 minut
+257	Tekst pod zegarem
+258	Np. Następny mecz, Przerwa, Początek meczu
+259	1 godzina
+260	1 godz. 30 min
+262	Reset ustawia na
+263	Timer
+264	Timer – ustaw w Ustawieniach
+265	⏱ Timer
+266	niedziela
+267	sobota
+268	🕐 Start
+269	⏱ Timer, data, godzina i miejsce
+270	Jeden centralny timer: administrator, pilot, TV i OBS pokazują dokładnie ten sam czas. Data, godzina startu i miejsce są zapisywane z turniejem.
+271	Np. Pub Na Rogu, Kraków
+272	Data
+273	Format daty
+274	Godzina startu
+275	Zegar pokazuje
+276	Tekst przy timerze
+277	Np. Następny mecz
+278	Pokaż w OBS i na TV
+279	Timer jako dane dla innych programów:
+280	28 września 2026
+281	poniedziałek 28 września
+282	Aktualna godzina
+283	Godzina startu turnieju
+284	Godzina
+285	Nazwa turnieju
+286	Nic nie wybrano – włącz co najmniej jedną rzecz.
+291	Timer się skończył
+292	Trwający mecz musi mieć stół
+293	jest zajęty przez inny mecz
+294	Przeniesiono mecz
+295	brak stołu
+296	Najpierw wybierz stół dla meczu
+297	W meczu brakuje co najmniej dwóch drużyn z graczami
+298	{0} jest zajęty – zakończ tam mecz albo przenieś mecz na inny stół
+299	jest zajęty – zakończ tam mecz albo przenieś mecz na inny stół
+300	Rozpoczęto mecz turniejowy
+301	Mecz rozpoczął się na {0}
+302	Mecz rozpoczął się na
+303	Mecz nie trwa
+304	W rundzie muszą być co najmniej dwie drużyny bez meczu
+305	Utworzono terminarz
+306	{0}: {1} meczów
+307	pauzuje
+308	meczów utworzonych w
+309	– {0} pauzuje
+310	Jeszcze bez stołu
+311	Na żywo na
+312	Zakończony
+313	(wpisany)
+314	Zaplanowany
+315	(wybierz 2–4
+316	– nie można zmienić w trakcie meczu
+317	Najpierw utwórz drużyny w Kartoteka → Drużyny.
+318	Wybierz 2–4 drużyny
+319	Utworzono mecz
+320	Mecz został utworzony
+321	Edytowano mecz
+322	Popraw wynik
+323	– dla meczów niegranych na tablicy (np. zapisanych na papierze).
+324	Automatycznie (najwyższy wynik)
+325	Utwórz terminarz
+326	drużyny nie mają jeszcze meczu w rundzie. Mecze są rozdzielane na wolne stoły. Jeśli meczów jest więcej niż stołów, czekają w kolejce przy stołach.
+327	Drużyny na stół
+328	2 drużyny (1 na 1)
+329	3 drużyny
+330	4 drużyny

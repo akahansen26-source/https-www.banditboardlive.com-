@@ -1,0 +1,354 @@
+2181	Rack {0} pelaajalle {1}{2}
+2183	golden break
+2184	pallo aloituslyönnissä
+2185	vastustaja teki häviöön johtavan virheen
+2186	Virhe – {0}{1}{2}
+2187	Virhe –
+2188	3 virhettä peräkkäin
+2189	Rack {0} · ensin {1}
+2190	· ensin
+2191	Virhe {0}
+2192	Virhe
+2193	{0} virhettä peräkkäin
+2194	virhettä peräkkäin
+2201	Kukaan ei ole saavuttanut vaadittua rackien määrää.
+2202	Voitti rackin
+2203	Tapa
+2204	Tavallinen
+2205	Ratkaiseva pallo aloituslyönnissä
+2206	Vastustaja hävisi virheellä
+2207	Virhetyyppi
+2208	Aloittaa
+2209	Sääntöjenmukainen lyönti (nollaa peräkkäiset virheet)
+2210	Punainen
+2211	Keltainen
+2212	Vihreä
+2213	Ruskea
+2214	Sininen
+2215	Pinkki
+2216	Musta
+2217	Frame {0} pelaajalle {1} ({2}{3})
+2219	Tasan – musta palautetaan
+2220	Virhe – {0} ({1} pelaajalle {2})
+2221	Frame {0} · paras {1}
+2222	· paras
+2227	Korkein break {0}
+2228	Korkein break
+2229	Punaisia jäljellä: {0} · pisteitä pöydällä: {1}
+2230	Punaisia jäljellä:
+2231	· pisteitä pöydällä:
+2232	Seuraavaksi: punainen
+2233	Seuraavaksi: väri
+2234	Seuraavaksi: {0}
+2235	Seuraavaksi:
+2236	Snookereita tarvitaan
+2237	Valitse pallo.
+2238	On pelattava punaiseen.
+2239	Punaisen jälkeen on pelattava väriin.
+2240	Nyt {0} on pussitettava.
+2241	Nyt
+2242	on pussitettava.
+2243	Punaisia ei ole enää jäljellä.
+2244	Virhe antaa {0}–7 pistettä.
+2245	Virhe antaa
+2246	–7 pistettä.
+2247	Kukaan ei ole voittanut vaadittua framemäärää.
+2248	Pallot
+2249	Virhe ja vaihto
+2250	Rangaistuspisteet (4–7)
+2251	Punainen katosi virheessä
+2252	Ei palloa – vaihda pelaajaa
+2253	Luovuttaa framen
+2254	Myönnä frame
+2255	Käytetään, jos frame ratkaistaan normaalin järjestyksen ulkopuolella
+2256	Kierros {0}
+2257	jokainen vastustaja
+2258	{0}: {1} vastausta ({2}{3})
+2259	vastausta (
+2260	Korjaus {0}: {1}{2}{3}
+2261	Korjaus
+2262	Ensin {0}
+2263	Ensin
+2264	Käynnissä
+2265	{0} tapahtuma(a) odottaa hyväksyntää
+2266	tapahtuma(a) odottaa hyväksyntää
+2267	Jaettu ensimmäinen sija
+2268	Ratkaistu pisteillä
+2269	Valitse pelaaja tai joukkue.
+2270	Tapahtumaa ei ole säännöissä.
+2271	”{0}” voidaan kirjata vain kerran.
+2272	” voidaan kirjata vain kerran.
+2273	Kirjoita kokonaisluku, esim. -6 tai 5.
+2274	Luku on liian suuri.
+2275	Hyväksyttäviä odottavia tapahtumia ei ole.
+2276	vast.
+2277	Oikea vastaus
+2278	Vastaukset
+2279	Bonuspisteet
+2280	Väärä vastaus
+2281	Seuraava kierros
+2282	Kierrokset
+2283	Korjaa tilannetta (±)
+2284	Luku (esim. -6 tai 5)
+2285	Hyväksy: {0}
+2286	Hyväksy:
+2287	Hyväksyttäväksi
+2288	Hylkää: {0}
+2289	Hylkää:
+2290	Leg {0} pelaajalle {1} ({2})
+2292	Setti {0} pelaajalle {1}
+2293	Setti
+2296	{0}: bust ({1})
+2298	pienin jäännös kierroksen jälkeen
+2299	Setti {0} · leg {1}
+2302	Setti {0} · legit {1}
+2303	· legit
+2304	Legit {0}
+2305	Legit
+2306	Keskiarvo {0}
+2307	Keskiarvo
+2308	Viimeisin {0}
+2309	Viimeisin
+2310	Heittää: {0}
+2311	Heittää:
+2314	ei sulkeudu kolmella tikalla
+2315	Setti {0}
+2316	On pelaajan {0} vuoro.
+2317	On pelaajan
+2318	vuoro.
+2319	Kolmen tikan heitto antaa 0–180.
+2320	ei voi heittää kolmella tikalla.
+2321	Tikkojen määrän on oltava 1, 2 tai 3.
+2322	ei voi heittää määrällä
+2323	ei sulkeudu double-outilla.
+2324	Kirjaa heitto
+2325	Pisteet (0–180)
+2326	Tikkojen määrä
+2327	Suljettu tuplalla (checkoutissa)
+2328	Aloittaa legissä
+2329	Leg {0} pelaajalle {1}
+2330	{0} ei ole käytössä Cricketissä.
+2331	ei ole käytössä Cricketissä.
+2332	Virheellinen merkintöjen määrä.
+2333	Liikaa merkintöjä kohteessa {0}.
+2334	Liikaa merkintöjä kohteessa
+2335	Enintään kolme tikkaa per vuoro.
+2336	Kirjaa vuoro
+2337	Bull (merkinnät)
+2338	{0} (merkinnät)
+2339	(merkinnät)
+2340	Reikäpeli · reikä {0}
+2341	Reikäpeli · reikä
+2343	{0} lyöntiä · {1}/{2} reikää{3}
+2344	lyöntiä ·
+2345	· {0} rangaistuslyöntiä
+2346	Tasan (all square)
+2347	Eniten Stableford-pisteitä
+2348	Vähiten lyöntejä
+2349	Reiän on oltava 1–{0}.
+2350	Reiän on oltava 1–
+2351	Lyöntien on oltava 1–20.
+2352	Rangaistuslyöntien on oltava 0–10.
+2353	Reikä {0} on jo kirjattu pelaajalle {1}. Mitätöi vanha kirjaus ensin.
+2354	Reikä
+2355	on jo kirjattu pelaajalle
+2356	Kirjaa reikä
+2357	Tuloskortti
+2358	Lyönnit (ilman rangaistuslyöntejä)
+2359	Rangaistuslyönnit
+2360	Aikarangaistus (s)
+2362	Rangaistuskierros
+2363	Sijoitusrangaistus
+2364	Lisätty kierrosaika (s)
+2365	Rangaistuspisteet (ranking)
+2366	Paalupaikka: {0}
+2367	Paalupaikka:
+2368	{0}: kierros {1} – {2}
+2369	: kierros
+2370	{0} maalissa: {1}
+2371	maalissa:
+2372	{0}: loppuaika {1}
+2373	: loppuaika
+2374	keskeytti (DNF)
+2375	ei lähtenyt (DNS)
+2376	hylätty (DSQ)
+2377	tila nollattu
+2378	Varaslähtö – {0}{1}
+2379	Varaslähtö –
+2380	· hylätty
+2381	· varoitus
+2382	Rangaistus {0}: {1}{2} – {3}{4}
+2383	ehdotettu
+2384	Rangaistus {0}: {1} – {2}
+2385	Kilpailu
+2386	Kilpailuaika
+2387	+{0} kierr.
+2388	Paras kierros {0}
+2389	Paras kierros
+2390	Aikarangaistus +{0} s
+2391	Aikarangaistus +
+2392	Sijoitusrangaistus {0}
+2393	Nopein kierros: {0} {1}
+2394	Nopein kierros:
+2395	{0} rangaistus(ta) odottaa hyväksyntää
+2396	rangaistus(ta) odottaa hyväksyntää
+2397	Ajanotto: manuaalinen syöttö
+2398	Luokitus
+2399	Kirjoita kelvollinen kierrosaika.
+2400	{0} on {1}.
+2401	{0} on jo ajanut kaikki {1} kierrosta.
+2402	on jo ajanut kaikki
+2403	Kirjoita kelvollinen loppuaika.
+2404	Aloita kilpailu ensin – maaliintulo käyttää kilpailukelloa.
+2405	Valitse rangaistuksen tyyppi.
+2406	Kirjoita rangaistuksen arvo, joka on suurempi kuin 0.
+2407	Kirjoita rangaistuksen syy.
+2408	Rangaistusta ei ole olemassa.
+2409	Virheellinen tila.
+2410	Kierrosaika
+2411	Ajat
+2412	Aika
+2413	Maalissa nyt (kilpailukello)
+2414	Syötä loppuaika
+2415	Loppuaika
+2417	Tila
+2418	Keskeytti (DNF)
+2419	Ei lähtenyt (DNS)
+2420	Hylätty (DSQ)
+2421	Nollaa tila
+2422	Arvo (s/sijat/pisteet)
+2423	Varaslähtö
+2424	Paalupaikka
+2425	Rangaistuspäätökset
+2426	Suoritettu: {0}
+2427	Suoritettu:
+2428	Mitätöi: {0}
+2429	Mitätöi:
+2430	Tulos: {0}{1}
+2431	Tulos:
+2432	{0}+{1} · siirto {2}
+2433	· siirto
+2434	Valkea
+2435	{0} on ylittänyt ajan (lippu). Kirjaa tulos.
+2436	on ylittänyt ajan (lippu). Kirjaa tulos.
+2437	Tasapeli
+2438	Voitto
+2439	Peli on ratkennut.
+2440	Valitse 1-0, 0-1 tai ½-½.
+2441	Shakkikello on pois päältä.
+2442	Kyseisen pelaajan kello ei ole käynnissä.
+2443	Valkea voittaa (1-0)
+2444	Tapa (matti, luovutus, aika …)
+2445	Tasapeli (½-½)
+2446	Musta voittaa (0-1)
+2447	Paina kelloa (siirto tehty)
+2448	Shakkikello
+2449	Kartta {0}
+2450	Kartta
+2451	Rangaistuspisteet {0} – {1}{2}
+2452	Rangaistuspisteet
+2453	{0} · paras {1}
+2454	Kierrokset {0}
+2455	Kartat {0}
+2456	Kartat
+2457	Valitse kartan voittaja.
+2458	Sarja on ratkennut.
+2459	Kukaan ei ole vielä voittanut {0} karttaa.
+2460	Kukaan ei ole vielä voittanut
+2461	karttaa.
+2462	Voitti kartan/kierroksen
+2463	Pisteet (voittaja)
+2464	Pisteet (häviäjä)
+2465	Aikalisä – {0}
+2466	Aikalisä –
+2467	Erä {0} joukkueelle {1} ({2}-{3})
+2468	Ottelu
+2469	Syöttäjä: {0}
+2470	Syöttäjä:
+2471	{0}eräpallo joukkueelle {1}
+2472	eräpallo joukkueelle
+2473	Ratkaiseva erä –
+2474	{0}-{1} erissä
+2475	erissä
+2476	Valitse, kuka voitti pallon.
+2477	Ottelu on ratkennut – pisteitä ei voi enää antaa.
+2478	Ottelu on tauolla.
+2479	Aikalisät ovat pois päältä.
+2480	{0} on käyttänyt aikalisänsä tässä erässä.
+2481	on käyttänyt aikalisänsä tässä erässä.
+2482	Ottelu ei ole vielä ratkennut. Käytä Keskeytä tai Luovutusvoitto erityispäätöksessä.
+2483	Syöttäjä
+2484	Syöttö
+2485	Aikalisä
+2486	🟨 Keltainen kortti{0} – {1}{2}
+2487	🟨 Keltainen kortti
+2488	(joukkueen toimihenkilö)
+2489	2. keltainen kortti
+2491	punainen kortti
+2492	🟥 Punainen kortti – {0}{1}
+2493	🟥 Punainen kortti –
+2494	(joukkue)
+2495	Punainen kortti – joukkue pelaa yhden vähemmällä
+2496	Punainen kortti (korvattavissa 20 min jälkeen)
+2497	⏱ {0} minuutin jäähy – {1}
+2498	minuutin jäähy –
+2499	{0}. jäähy
+2500	🟥 {0}. jäähy johtaa hylkäykseen – {1}
+2501	Kaksinkertainen pieni rangaistus
+2502	Ottelurangaistus
+2503	(joukkue ei alivoimalla)
+2506	Henkilökohtainen virhe
+2507	Tekninen virhe
+2508	Epäurheilijamainen virhe
+2509	Hylkäävä virhe
+2510	hylkäävä virhe
+2511	2 teknistä/epäurheilijamaista virhettä
+2512	🚫 {0} ei saa jatkaa peliä ({1})
+2513	ei saa jatkaa peliä (
+2514	Vaihto {0}: {1} ulos, {2} sisään
+2515	Vaihto
+2516	ulos,
+2517	Lisäaika: +{0} min
+2518	Lisäaika: +
+2519	epäonnistuu
+2520	Lisäaika +{0}
+2521	Lisäaika +
+2522	{0}: {1} – {2} ({3}:{4} jäljellä)
+2523	jäljellä)
+2524	Joukkuevirheet {0}: {1}{2}
+2525	Joukkuevirheet
+2526	– vapaaheitot (bonus)
+2527	{0} jälkeen
+2528	Jälkeen
+2529	Varsinainen peliaika
+2530	Tasapeli – ottelu on ratkaistava. Aloita {0}.
+2531	Tasapeli – ottelu on ratkaistava. Aloita
+2532	Tasapeli – ottelu ratkaistaan: {0}.
+2533	Tasapeli – ottelu ratkaistaan:
+2534	Valitse joukkue.
+2535	Ottelu ei ole käynnissä.
+2536	{0} on pois päältä säännöissä.
+2537	on pois päältä säännöissä.
+2538	{0} on poissa ottelusta ({1}) eikä voi tehdä pisteitä.
+2539	on poissa ottelusta (
+2540	) eikä voi tehdä pisteitä.
+2541	istuu aikarangaistusta eikä voi tehdä pisteitä.
+2542	Kortit ovat pois päältä säännöissä.
+2543	on jo poissa ottelusta.
+2544	Vaihdot ovat pois päältä.
+2545	Joukkue on käyttänyt kaikki {0} vaihtoa.
+2546	Joukkue on käyttänyt kaikki
+2547	{0} on ajettu ulos eikä saa palata.
+2548	on ajettu ulos eikä saa palata.
+2549	Joukkueella ei ole enää aikalisiä.
+2550	{0} on pois päältä.
+2551	on pois päältä.
+2552	Pelaa ensin {0}.
+2553	ensin.
+2554	Rangaistuspotkukilpailu alkaa vasta, kun peliaika on päättynyt.
+2555	Ottelu ei ole tasan.
+2556	Ottelu ei voi päättyä tasapeliin. Pelaa {0}.
+2557	Ottelu ei voi päättyä tasapeliin. Pelaa
+2558	Ottelu ei voi päättyä tasapeliin. Ratkaise se: {0}.
+2559	Ottelu ei voi päättyä tasapeliin. Ratkaise se:
+2560	Ottelu ei voi sääntöjen mukaan päättyä tasapeliin.

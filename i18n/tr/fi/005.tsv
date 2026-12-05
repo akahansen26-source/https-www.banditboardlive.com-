@@ -1,0 +1,337 @@
+1421	Yleinen käytäntö liigoissa ja seuroissa, esim. 3-1-0 pistettä voitosta, tasapelistä ja tappiosta. Ei virallinen pelisääntö.
+1422	Teidän omanne
+1423	Skomagerilla ja omilla lajeilla ei ole yhteisiä sääntöjä. Päätätte itse tapahtumat, bonus- ja miinuspisteet.
+1424	Sijoitus
+1425	Tasapisteissä turnaus päättää järjestyksen, esim. pisteet → keskinäinen ottelu → maaliero.
+1426	Lainaus
+1427	Lainaa taulu pubille tai seuralle
+1428	Vieras
+1429	Uudet tilit aloittavat vieraina ja näkevät turnauksen, rankingin ja historian.
+1430	Rooli
+1431	Ylläpidossa haet heidät ja annat roolin, esim. käyttäjä tai scoreboard-admin.
+1432	Oma taulu
+1433	He kirjautuvat omalla tilillään ja käyttävät vain omaa tauluaan.
+1434	Kysymykset
+1435	Hyvä tietää
+1436	Ovatko säännöt virallisia?
+1437	Jokainen sääntö on merkitty viralliseksi, yleiseksi käytännöksi tai BanditBoard-ominaisuudeksi. Oletusarvot noudattavat mainittua sääntölähdettä, mutta liitoilla ja turnauksilla voi olla omia painoksiaan — tarkista aina voimassa oleva painos ja mukauta säännöt ennen ottelua.
+1438	Voimmeko käyttää omia pubisääntöjämme?
+1439	Kyllä. Skomagerilla ja ”Omalla lajilla” ei ole yhteisiä virallisia sääntöjä — luotte itse tapahtumat, bonus- ja miinuspisteet. Esimerkit kuten ”keila” ja ”virhe” ovat vain muokattavia ehdotuksia.
+1440	Pitääkö meidän asentaa jotain?
+1441	Ei. BanditBoard Live toimii selaimessa puhelimella, tabletilla, tietokoneella ja TV:ssä. Puhelimessa sivun voi lisätä aloitusnäytölle sovellukseksi.
+1442	Voiko pubi lainata taulua?
+1443	Kyllä. Ylläpitäjä luo pubin tai seuran sähköpostilla ja yhteyshenkilöllä ja antaa roolin. He kirjautuvat ja käyttävät vain omaa tauluaan.
+1444	Sivuston muokkaaminen vaatii kirjautumisen oikealla ylläpitäjätilillä.
+1446	Odottaa hyväksyntää
+1447	Hyväksytty
+1448	Hylätty
+1449	Tilapäisesti pois käytöstä
+1450	Pois käytöstä
+1451	Käyttäjä
+1452	Scoreboard-admin
+1453	Hallinnoi scoreboardia
+1454	Ylläpitäjäpäällikkö
+1455	Hallinnoi asetuksia
+1456	Vuokraus
+1457	Vain julkinen näkymä. Ei scoreboardia.
+1458	Oma taulu ja omat toiminnot. Ei ylläpitoa.
+1459	Live-scoreboardin käyttö: pisteet, pelaajat, ajastin, ottelut ja etäohjaus.
+1460	Kaikki mitä scoreboard-admin voi, sekä turnaukset, pelaajat ja tuonti.
+1461	Käyttäjät, pubit, asetukset ja scoreboard. Ei muita päälliköitä.
+1462	Täysi pääsy, myös muihin ylläpitäjiin ja päälliköihin.
+1463	Tulos on hyväksyttävä
+1464	Ottelu merkitään alustavaksi, kunnes turnauksen johtaja hyväksyy tuloksen.
+1465	Ota automaattinen ranking käyttöön
+1466	Ota live-päivitys käyttöön
+1467	Live-sivu hakee uudet tapahtumat automaattisesti.
+1468	Näkymä isolla näytöllä
+1469	Yksinkertainen
+1470	Yksityiskohtainen TV-näkymä
+1471	Näytä tapahtumaloki taululla
+1472	Ota OBS-overlay käyttöön
+1473	Overlay-tyyli
+1474	Pistepalkki ylhäällä
+1475	Laatikko kulmassa
+1476	Koko taulu (1920×1080)
+1477	Näytä kello/vaihe overlayssä
+1478	Pisteet voitosta
+1479	Pisteet tasapelistä
+1480	Pisteet tappiosta
+1481	Sijoitus tasapisteissä
+1482	Pisteet → maaliero → tehdyt maalit → keskinäiset
+1483	Pisteet → keskinäinen ottelu → maaliero → tehdyt maalit
+1484	Pisteet → voittojen määrä → maaliero → tehdyt
+1486	Pisteet → voitot → erätilanne → pistesuhde → keskinäiset
+1488	Pisteet → keskinäiset → erätilanne
+1489	Pisteet → leg-/frame-ero → voitetut → keskinäiset
+1491	Pisteet → keskinäiset → ero
+1493	Pisteet → Buchholz → Sonneborn-Berger → voitot
+1495	Pisteet → Sonneborn-Berger → Buchholz → keskinäiset
+1497	Pisteet → keskinäiset → voitot
+1499	Pisteet → voitot → palkintosijat → paras tulos
+1501	Pisteet → paras yksittäinen tulos
+1502	Ota otteluaika käyttöön
+1503	Ilman otteluaikaa tapahtumat kirjataan ilman minuuttia, eikä aikarangaistuksia voi laskea alas.
+1504	Määrä: {0}
+1505	Määrä
+1506	Pituus per {0} (minuuttia)
+1507	Pituus per
+1508	(minuuttia)
+1509	Tauon pituus
+1510	Kello laskee
+1511	Ylös (0 → loppu)
+1512	Alas (jäljellä oleva aika)
+1513	Ota lisäaika käyttöön
+1514	Ota jatkoaika käyttöön
+1515	Ilman jatkoaikaa tasapeliin päättyneet pudotusottelut on ratkaistava muulla tavalla.
+1516	Jatkoajan jaksojen määrä
+1517	Jatkoajan jakson pituus
+1518	Ota rangaistuspotkukilpailu käyttöön
+1519	Ottelu voi päättyä tasapeliin
+1520	Jos tasapeli ei ole sallittu, jatkoajan tai rangaistuspotkukilpailun on oltava päällä.
+1521	Ottelun voi päättää ennenaikaisesti
+1522	Ottelussa on erotuomari/ottelun vastuuhenkilö
+1523	Maali
+1524	Rangaistuspotkumaali
+1525	Oma maali
+1526	oma maali
+1527	Rangaistuspotku tuomittu
+1528	Rangaistuspotku ohi
+1529	Rangaistuspotku torjuttu
+1530	Rangaistuspotku uusitaan
+1531	Vapaapotku
+1532	Epäsuora vapaapotku
+1533	Kulmapotku
+1534	Maalipotku
+1535	Rajaheitto
+1536	Jatkoaika
+1537	Rangaistuspotkukilpailu
+1539	2025/26 (tarkista uusin painos)
+1540	Pelisäännöt noudattavat IFABia. Liigapisteet (3-1-0) ja tasapisteiden ratkaisu ovat turnaussääntöjä, eivät IFAB-sääntöjä.
+1541	Keila (esimerkki)
+1542	Esimerkki – muuta nimi ja arvo omien sääntöjenne mukaisiksi
+1543	Virhe (esimerkki)
+1544	Esimerkki miinuspisteistä: pisteet annetaan vastustajille
+1545	Jalkapallo
+1546	Pallopelit ja joukkuelajit
+1547	maalit
+1548	Maalit, otteluaika, puoliajat, lisäaika, kortit, rangaistuspotkut ja rangaistuspotkukilpailu.
+1549	11 pelaajaa · 2 × 45 min
+1550	7 pelaajaa · 2 × 25 min
+1551	5 pelaajaa · 2 × 20 min
+1552	Paikallinen turnaus · 2 × 20 min
+1553	Pudotuspeli · jatkoaika + rangaistuspotkut
+1554	Pelaajia per joukkue kentällä
+1555	Ota vaihdot käyttöön
+1556	IFAB sallii monissa kilpailuissa enintään viisi – turnaus päättää.
+1557	Ota keltaiset ja punaiset kortit käyttöön
+1558	Toinen keltainen kortti johtaa ulosajoon
+1559	Kortit valmentajalle/joukkueen toimihenkilölle
+1560	Ota rangaistuspotkut käyttöön
+1561	Näytä vapaapotkut, kulmapotkut, rajaheitot ym.
+1562	Ei tarpeen yksinkertaisessa turnauksessa.
+1564	Sisäjalkapallo: 2 × 20 min tehokasta peliaikaa, lentävät vaihdot, aikalisät.
+1566	tarkista uusin painos
+1567	Aikalisät per joukkue
+1568	Näytä vapaapotkut, kulmapotkut ym.
+1569	Käsipallo
+1570	Maalit, 2 × 30 min, aikalisät, 2 minuutin jäähyt, punaiset kortit ja 7 metrin heitot.
+1572	Aikalisien määrä ja jatkoaika riippuvat turnauksen säännöistä.
+1573	7 metrin maali
+1574	7 metrin heitto tuomittu
+1575	7 metrin heitto ohi
+1576	Ota vaihdot käyttöön (loki)
+1577	Vaihdot ovat vapaita käsipallossa – ota käyttöön kirjataksesi ne.
+1578	Joukkueen aikalisät ottelussa
+1579	Ota varoitukset ja punaiset kortit käyttöön
+1580	Jäähyn pituus
+1581	Jäähyjen määrä, joka johtaa hylkäykseen
+1582	Koripallo
+1583	1, 2 ja 3 pistettä, 4 neljännestä, jatkoaika, pelaaja- ja joukkuevirheet, vapaaheitot ja aikalisät.
+1585	2024 (tarkista uusin painos)
+1586	NBA käyttää eri neljännesten pituuksia ja virherajoja – säädä säännöt sen mukaan.
+1587	Vapaaheitto (1)
+1588	Vapaaheitto ohi
+1589	Jatkoaika
+1590	Pisteet vapaaheitosta
+1591	Pisteet korista 3 pisteen viivan sisältä
+1592	Pisteet 3 pisteen heitosta
+1593	Aikalisät per puoliaika (2. puoliaika)
+1594	FIBA: 2 ensimmäisellä puoliajalla, 3 toisella, 1 per jatkoaika.
+1595	Henkilökohtaiset virheet ennen kuin pelaajan on poistuttava kentältä
+1596	Joukkuevirheet per neljännes ennen vapaaheittoja (bonus)
+1597	Jääkiekko
+1598	3 × 20 min, pienet/isot rangaistukset ja ylivoima, jatkoaika ja voittolaukauskilpailu.
+1600	Pistejärjestelmä 3-2-1-0 on turnaussääntö (IIHF-standardi).
+1601	Rangaistuslaukaus tuomittu
+1602	Voittolaukauskilpailu
+1603	Pelaajia jäällä (ml. maalivahti)
+1604	Pieni rangaistus
+1605	Iso rangaistus
+1606	Käytösrangaistus
+1607	Erityiset pisteet jatkoajan/voittolaukausten jälkeen
+1608	Pisteet voitosta jatkoajan/voittolaukausten jälkeen
+1609	Pisteet tappiosta jatkoajan/voittolaukausten jälkeen
+1611	Yritys, lisäpotku, rangaistuspotku ja pudotuspotku, sin bin, punaiset kortit ja bonuspisteet.
+1614	Bonuspisteet (4 yritystä / tappio enintään 7 pisteellä) ovat turnaussääntö.
+1615	Yritys (try)
+1616	Lisäpotku
+1617	Rangaistuspotku
+1618	Pudotuspotku
+1619	Rangaistusyritys
+1622	Pelaajia per joukkue
+1623	Pisteet yrityksestä
+1624	Pisteet lisäpotkusta
+1625	Pisteet rangaistuspotkusta
+1626	Pisteet pudotuspotkusta
+1627	Pisteet rangaistusyrityksestä
+1628	Jäähy keltaisesta kortista (sin bin)
+1629	Punaisen kortin saanut voidaan korvata 20 min jälkeen (kokeilusääntö)
+1630	Käytössä joissakin turnauksissa – tarkista sääntönne.
+1631	Näytä scrum ja line-out
+1632	Bonuspiste monista yrityksistä
+1633	Yritysten määrä bonuspisteeseen
+1634	Bonuspiste niukasta tappiosta
+1635	Lentopallo
+1636	erät
+1637	Ralli 25 pisteeseen, ratkaiseva erä 15 pisteeseen, paras viidestä, aikalisät ja syöttö.
+1639	2025–2028 (tarkista uusin painos)
+1640	Paras viidestä erästä
+1641	Paras kolmesta erästä (paikallinen)
+1642	Pisteet erävoittoon
+1643	Erä voitetaan vähintään
+1644	Erät ottelun voittoon
+1645	Erien määrä ratkaisee, milloin ottelu päättyy.
+1646	Pisteet ratkaisevassa erässä
+1647	Aikalisät per joukkue per erä
+1648	Syöttö siirtyy pallon voittajalle
+1649	Näytä syöttötiedot
+1650	Pisteet erälukujen mukaan (3-2 antaa 2-1)
+1651	Pisteet voitosta 3-2
+1652	Pisteet tappiosta 2-3
+1653	Rantalentopallo
+1654	2 vs 2, erät 21 pisteeseen, ratkaiseva erä 15 pisteeseen, paras kolmesta.
+1657	Mailapelit
+1658	15-30-40, etu tai no-ad, pelit, erät, tiebreak ja ratkaiseva erä. Kaksin- tai nelinpeli.
+1659	Ratkaiseva erä vaihtelee: tavallinen tiebreak, 10 pisteen ottelutiebreak tai etuerä – valitse turnauksen mukaan.
+1660	Paras kolmesta erästä
+1661	Ottelutiebreak 3. erässä
+1662	Laji
+1663	Kaksinpeli
+1664	Nelinpeli
+1665	Pelit erävoittoon
+1666	No-ad (ratkaiseva piste tilanteessa 40-40)
+1667	Ota tiebreak käyttöön
+1668	Tiebreak tilanteessa
+1669	Pisteet tiebreakissa
+1670	Ratkaiseva erä
+1671	Tavallinen erä tiebreakilla
+1672	Ottelutiebreak
+1673	Etuerä (ei tiebreakia)
+1674	Pisteet ottelutiebreakissa
+1676	Nelinpeli, tennispistelasku, tiebreak ja valinnainen golden point.
+1678	Golden point tilanteessa 40-40
+1679	Etuerä
+1681	Ralli 21 pisteeseen, voitto kahdella, katto 30, paras kolmesta. Kaksin- ja nelinpeli.
+1682	Sekanelinpeli
+1683	Pistekatto
+1684	Pöytätennis
+1685	Erät 11 pisteeseen, voitto kahdella, syötön vaihto 2 pisteen välein, paras viidestä tai seitsemästä.
+1686	Syötön vaihto pistemäärän jälkeen
+1687	Aikalisät per joukkue ottelussa
+1689	Piste jokaisesta pallosta 11:een, voitto kahdella, paras viidestä pelistä.
+1691	Pisteet pelivoittoon
+1692	Peli voitetaan vähintään
+1693	Pelit ottelun voittoon
+1694	Darts (301 / 501)
+1695	Darts, biljardi ja pubipelit
+1696	Jäljellä olevat pisteet, bust, double-in/-out, checkout-apu, legit ja setit.
+1699	Legien/settien määrä ja lopetussääntö määräytyvät turnauksen mukaan.
+1701	701 (joukkueet)
+1702	501 straight-out (pubi)
+1703	Aloituspisteet
+1704	Aloitus (in)
+1705	Lopetus (out)
+1706	Double-out (bull lasketaan tuplaksi)
+1707	Master-out (tupla tai tripla)
+1709	Lopetussääntö ratkaisee, onko checkout kelvollinen.
+1710	Legit voittoon (setti tai ottelu)
+1711	Pelaa setteinä
+1712	Setit ottelun voittoon
+1713	Vuorotteleva aloittaja jokaisessa legissä
+1714	Kierrosten maksimissa pienin jäännös voittaa.
+1715	Tarkista vuorojärjestys
+1716	Näytä checkout-ehdotukset
+1718	Sulje 15–20 ja bull, pisteitä avoimista numeroista. Vakio tai no-score.
+1719	Cricket (pelimuunnelma)
+1720	paikalliset säännöt vaihtelevat
+1721	Cricket ei ole standardoitu turnauslaji – säännöistä sovitaan paikallisesti.
+1722	Muunnelma
+1723	Vakio (pisteillä)
+1724	No-score (vain sulkeminen)
+1725	Legit voittoon
+1727	Rackit, ensin N, aloitussääntö, virheet ja ball in hand.
+1729	Pubisäännöt (blackball/englantilainen 8-ball) poikkeavat – säädä säännöt.
+1730	Rackit voittoon (race to)
+1731	Ratkaisee, milloin ottelu päättyy.
+1732	Kuka aloittaa
+1733	Vuorotellen
+1734	Rackin voittaja
+1735	Rackin häviäjä
+1736	Ball in hand virheen jälkeen
+1737	Kolme virhettä peräkkäin häviää rackin
+1739	Rackit, ensin N, kolme virhettä peräkkäin, golden break.
+1741	Call shot, rackit, ensin N.
+1743	Pisteet palloittain, oikea järjestys, virheet 4–7, breakit ja framet.
+1744	15 punaista
+1745	6 punaisen snooker
+1746	10 punaista
+1747	Punaisten määrä
+1748	Framet voittoon
+1749	Pienin rangaistuspistemäärä virheestä
+1750	Tarkista pallojen järjestys
+1751	Musta palautetaan tasapisteissä
+1753	Omat pistesääntönne: keilat, pallot, yhdistelmät, bonus- ja miinuspisteet.
+1754	Paikalliset säännöt
+1755	Ei virallista sääntölähdettä
+1756	Skomagerilla ei ole yhteisiä virallisia sääntöjä. Tapahtumat (esim. keilat ja virheet) luotte itse, eikä niitä sekoiteta pooliin.
+1757	Voittaja
+1758	Korkein tulos
+1759	Matalin tulos
+1760	Salli negatiivinen tulos
+1761	Miinuspisteissä tekijä menettää myös pisteet
+1762	Pois: vain vastustajat saavat pisteet. Päällä: tekijältä vähennetään lisäksi.
+1763	Päätä automaattisesti, kun tavoite saavutetaan
+1764	Rankingpisteet sijoituksen mukaan
+1765	Tietovisa
+1766	Ajattelulajit ja e-urheilu
+1767	Joukkueet, kierrokset, pisteet vastauksista, bonus- ja miinuspisteet, kokonaisranking.
+1768	Tyyppi
+1769	Kierrosten määrä
+1770	Pisteet oikeasta vastauksesta
+1771	Käytä aikarajaa (kello)
+1772	Päätä automaattisesti viimeisen kierroksen jälkeen
+1773	Oma laji
+1774	Mukautettu
+1775	Rakenna säännöt alusta omilla pisteillä, rangaistuksilla ja aikarajoilla.
+1776	Omat sääntönne
+1777	Kun pisteet annetaan vastustajalle, tekijä menettää myös pisteet
+1778	Käytä otteluaikaa
+1779	Keilailu
+1780	Keilailu ja golf
+1781	10 ruutua, kaato ja paikko bonuksineen, 10. ruutu, sarjat, tasoitus ja joukkuetulos.
+1784	Sarjojen määrä
+1785	Ota tasoitus käyttöön
+1786	Tasoitus per sarja annetaan osallistujakohtaisesti.
+1787	Näytä joukkuetulokset
+1789	Lyöntipeli, Stableford ja reikäpeli, par per reikä, tasoitus lyöntijärjestyksellä ja rangaistuslyönnit.
+1790	2023 (tarkista uusin painos)
+1791	Syötä kentän par ja reikien vaikeusjärjestys.
+1792	Lyöntipeli
+1794	Reikäpeli
+1795	Pelimuoto
+1796	Reikäpeli (2 pelaajaa)
+1797	Pelimuoto määrää koko tuloslaskennan.
+1798	Reikien määrä
+1799	Par per reikä
+1800	Muuta kentän tuloskortin mukaiseksi.

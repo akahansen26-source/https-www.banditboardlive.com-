@@ -1,0 +1,410 @@
+2951	Esim. väärä pelaaja kirjattu
+2952	Mitätöi tapahtuma
+2953	Kumoa
+2954	Liiga / kaikki kaikkia vastaan
+2955	Lohkot
+2956	Pudotuspeli / cup
+2957	Yksilökilpailu (kaikki samassa kentässä)
+2960	Pelaaja 1 Pelaaja 2 Pelaaja 3
+2961	{0} pelataan tasan kahden {1} välillä.
+2962	pelataan tasan kahden välillä
+2963	Kirjoita vähintään {0} osallistujaa – yksi per rivi.
+2964	Kirjoita vähintään
+2965	osallistujaa – yksi per rivi.
+2966	Enintään {0} osallistujaa.
+2967	Kirjaudu ensin
+2968	Sinun on oltava kirjautuneena luodaksesi otteluita ja turnauksia.
+2969	Uusi turnaus
+2970	Uusi ottelu
+2971	Yksittäinen ottelu
+2972	Laji
+2973	Säännöt
+2974	Vakio –
+2975	Oma
+2976	Säännöt lukitaan, kun
+2977	Katso tai mukauta sääntöjä
+2978	Turnauksen nimi
+2979	Otsikko (valinnainen)
+2980	Esim. Välierä
+2981	Osallistujat
+2982	– yksi per rivi
+2983	Kirjoita halutessasi pelaajat kaksoispisteen jälkeen: ”Joukkue: pelaaja1, pelaaja2” – silloin maalit ja kortit voidaan kirjata pelaajille.
+2984	Tasoituksen voi kirjoittaa muodossa ”Nimi (hcp 12)”.
+2985	Muoto
+2986	Kaksinkertainen sarja (koti ja vieras)
+2987	Lohkojen määrä
+2988	Sarja: osakilpailu 1 luodaan nyt – lisää osakilpailuja lisätään turnaussivulta, ja pisteet lasketaan yhteen sarjataulukossa.
+2989	Julkinen – näytä Tuloksissa ja live-taululla ilman kirjautumista
+2990	Luodaan …
+2991	Luo turnaus
+2992	Luo ottelu
+2993	Tiedosto saa olla enintään 600 kt.
+2994	TUKI
+2995	Ota yhteyttä BanditBoard Liveen
+2996	Onko sinulla kysyttävää, ongelmia tai ehdotuksia? Lähetä meille viesti, niin palaamme asiaan mahdollisimman pian.
+2997	Kiitos viestistäsi. Yhteydenottosi on vastaanotettu.
+2998	Pyyntösi:
+2999	Tallenna numero. Vastaus löytyy pyynnöstä. Sähköposti ja push-ilmoitukset lähetetään, kun ne on otettu käyttöön.
+3000	Avaa pyyntö
+3001	Kategoria
+3002	Aihe
+3003	Turnaus (valinnainen)
+3004	Ottelu tai pöytä (valinnainen)
+3005	Viesti
+3006	Liitä tiedosto (valinnainen)
+3007	Lähetetään…
+3008	Lähetä viesti
+3009	Peli, pisteet, virheet ja aktiivinen pelaaja.
+3010	Rekisteri
+3011	Pelaajat, joukkueet ja tuonti.
+3012	Turnaukset
+3013	Tallenna, avaa ja vie turnaus läpi.
+3014	Yleiskuva
+3015	Joukkueet, pöydät ja otteluohjelma.
+3016	Iso näyttö pöydälle 1.
+3017	Overlay 1920×1080-koossa.
+3018	Turnausnäyttö
+3019	Yleiskuva isolle näytölle.
+3020	Sponsorit
+3021	Sponsoritaulu yksinään.
+3022	Historia
+3023	Ottelut, pisteet ja vienti.
+3024	Asetukset
+3025	Ulkoasu, ajastin, pöydät ja etäohjaus.
+3026	Koodit puhelimeen illaksi.
+3027	Pelaajien sivu
+3028	QR, jotta pelaajat näkevät itsensä.
+3029	Tiliä ei voitu hakea.
+3030	KIRJAUTUNUT
+3031	Julkinen live
+3032	Ota käyttöön, jos vieraat ilman kirjautumista saavat nähdä ottelut Live-sivulla. Sähköpostia, salasanoja ja ylläpitotietoja ei näytetä.
+3033	Taulu näytetään Live-sivulla.
+3034	Taulu on piilotettu vierailta.
+3035	Piilota taulu
+3036	Näytä taulu julkisesti
+3037	Lisää tämä osoite OBS:ään kohtaan Browser. Leveys 1920, korkeus 1080. OBS ei ole kirjautunut, joten tavallinen overlay-linkki ei toimi siellä.
+3038	Linkki on kopioitu.
+3039	Kopioi
+3040	Pelaajalinkki
+3041	Lähetä linkki tai näytä QR-koodi scoreboardista. Pelaaja rekisteröityy BanditBoard Liveen olematta seuran verkossa ja kirjautumatta.
+3042	Pelaajalinkki on kopioitu.
+3043	Pääsy on suljettu. Ota yhteyttä ylläpitäjään.
+3044	Ylläpito — käyttäjät ja roolit
+3045	Turnausohjelma
+3046	Ilmoittaudu
+3047	Rekisteröidy pelaajaksi.
+3048	Ranking
+3049	Pisteet ja voitot.
+3050	Aiemmat ottelut.
+3051	Paikka ja yhteystiedot
+3052	Salasananne:
+3053	Tallenna tiedot
+3054	Poistetaanko tili kokonaan? Taulu, ilmoittautuminen ja kirjautuminen katoavat.
+3055	Tiliä ei voitu poistaa.
+3056	Poista tili
+3057	Tili poistetaan käyttäjistä, taulusta ja turnauksesta. Tätä ei voi perua.
+3058	Salasana
+3059	Poistetaan…
+3060	Poista oma tilini
+3061	Pelaa nyt
+3062	Pistehistoria
+3063	Viimeisimmät lyönnit
+3064	Ei vielä lyöntejä
+3068	Historia tulee näkyviin, kun ensimmäinen lyönti on kirjattu.
+3069	JULKINEN
+3070	Täällä kaikki näkevät, kuka pelaa. Nimi, kuva, seura ja tilanne päivittyvät itsestään.
+3071	Yhteys on katkennut. Luvut voivat olla vanhentuneita.
+3072	Päivitetty viimeksi: {0}.
+3073	Päivitetty viimeksi:
+3074	Päivitetty
+3075	Ei vielä julkista taulua
+3076	Kun scoreboard-admin ottaa käyttöön ”Näytä taulu julkisesti” kohdassa Tili, ottelut tulevat tänne.
+3077	Kirjautuminen ei vielä toimi. Tietokantaa ei ole yhdistetty live-sivustoon.
+3078	Sähköposti tai salasana on väärin.
+3079	Eikö sinulla ole vielä tiliä?
+3080	Tämä sähköposti on jo rekisteröity. Kirjaudu sisään.
+3081	Sivusto hylkäsi rekisteröinnin. Avaa banditboardlive.com ja yritä uudelleen.
+3082	Tiliä ei voi vielä tallentaa. Tietokantaa ei ole yhdistetty live-sivustoon.
+3083	Tiliä ei voitu luoda. Yritä hetken päästä uudelleen.
+3084	Kirjoita seuran, pubin tai paikan nimi.
+3085	Salasanan on oltava vähintään 8 merkkiä.
+3086	Salasanat eivät täsmää.
+3087	Tiliä ei voitu luoda. Tarkista yhteys ja yritä uudelleen.
+3088	Onko sinulla jo tili?
+3089	Seura, pubi tai paikka
+3090	Valinnainen
+3091	sinä@posti.fi
+3092	Toista salasana
+3093	Näytä salasana
+3094	Salasana on tarpeeksi pitkä.
+3095	Vähintään 8 merkkiä.
+3096	Salasanat eivät täsmää.
+3097	Salasanat täsmäävät.
+3098	Tulokset – BanditBoard Live
+3099	Live-tulokset, ottelut ja turnausten sarjataulukot BanditBoard Livestä.
+3100	Lopullinen
+3101	Alustava
+3102	JULKISET TULOKSET
+3103	Suodata lajin mukaan
+3104	Kaikki lajit
+3105	Haetaan …
+3106	Julkisia otteluita ei vielä ole.
+3107	Live nyt
+3108	Viimeisimmät ottelut
+3111	Sivua ei ole olemassa · BanditBoard Live
+3112	Virallinen sääntö
+3113	Turnauskohtainen mukautus
+3114	BanditBoard-ominaisuus
+3115	Kotijoukkue
+3116	Vierasjoukkue
+3117	Joukkue 3
+3118	Joukkue 4
+3119	Testipelaaja 1
+3120	Testipelaaja 2
+3121	Testipelaaja 3
+3122	Testipelaaja 4
+3123	Testipelaaja 5
+3124	Testipelaaja 6
+3125	Tuntematon laji
+3126	Takaisin
+3127	Tapahtumat ja pisteet
+3128	Sääntötesti
+3129	Tallennus ja versiot
+3130	{0} – turnauksen säännöt
+3131	– turnauksen säännöt
+3132	Uudet säännöt – kopio vakiosäännöistä. Muokkaa ja tallenna.
+3133	Tallennettu versiona {0}{1}.{2}
+3134	Tallennettu versiona
+3135	ja julkaistu
+3136	Huom: {0}
+3137	Huom:
+3138	← Kaikki lajit
+3139	Aloita ottelu
+3140	Aloita turnaus
+3141	Sääntölähde:
+3142	· painos:
+3143	Merkit:
+3144	A · Vakiosäännöt
+3145	– ei voi muuttaa
+3146	Turnauksen säännöt
+3147	+ Turnauksen säännöt (B)
+3148	+ Mukautetut säännöt (C)
+3149	Roolisi voi katsoa ja testata sääntöjä. Muutokset vaativat roolin Hallinnoi scoreboardia.
+3150	Kirjaudu tallentaaksesi omia sääntöjä.
+3151	Katsot vakiosääntöjä. Luo turnauksen säännöt mukauttaaksesi ne turnaukseenne – kaikkien muiden vakiosäännöt eivät muutu.
+3152	Osiot
+3153	asetus(ta) on piilotettu, koska niihin liittyvä sääntö on pois päältä.
+3154	Sääntöjä ei voi vielä käyttää:
+3155	Säännöt ovat kelvolliset.
+3156	Taso
+3157	B · Turnauksen säännöt (kopio vakiosta)
+3158	C · Mukautetut säännöt
+3159	Huomautus versiolle (mitä muutettiin?)
+3160	Jokainen tallennus luo uuden, lukitun version. Turnaukset ja ottelut käyttävät versiota, joka oli voimassa niiden luontihetkellä – myöhemmät muutokset eivät muuta pelattuja otteluita.
+3161	Tallenna uusi versio
+3162	Tallenna ja julkaise
+3163	Arkistoi
+3164	Kopioi omiin turnauksen sääntöihin
+3165	Versiohistoria
+3166	Versio {0} on ladattu editoriin. Tallenna tehdäksesi siitä uuden version.
+3167	Versio
+3168	on ladattu editoriin. Tallenna tehdäksesi siitä uuden version.
+3169	Lataa
+3170	Poistetaanko ”
+3171	” käytöstä?
+3172	Poista käytöstä silti
+3173	Säilytä
+3176	Tarpeen tulokselle
+3177	On oltava luku
+3178	Käytössä
+3179	esim. 25, 18, 15, 12
+3180	Luokaa omat tapahtumanne – esim. kaatunut keila, tietty pallo pussiin, yhdistelmät, bonus- ja miinuspisteet. Kiinteitä sääntöjä ei ole: vain täällä luomanne käytetään.
+3181	Pistearvo
+3182	Kuvaus
+3183	Vaikutus
+3184	Lisää pisteitä tekijälle
+3185	Vähentää pisteitä tekijältä
+3186	Antaa pisteet vastustajille
+3187	Voidaan kirjata useita kertoja
+3188	Vaatii hyväksynnän
+3189	Näytä scoreboardilla
+3190	Poista
+3191	Uusi tapahtuma
+3192	+ Lisää tapahtuma
+3193	Testi
+3194	Testitila: kaikki täällä toimii vain selaimessasi. Mitään ei tallenneta, eikä oikeisiin turnauksiin ja tuloksiin vaikuteta.
+3195	Testiosallistujat (yksi per rivi)
+3196	+ Osallistuja
+3197	Nollaa testi
+3198	Scoreboardin esikatselu
+3199	Ranking (laskettu testiottelusta)
+3200	Tilanne
+3201	LAJIT JA SÄÄNNÖT
+3202	Ohjauspaneeli
+3203	Valitse laji, mukauta sääntöjä, testaa niitä ja aloita ottelu tai turnaus. Jokaisella lajilla on omat sääntönsä ja oma laskentansa.
+3204	Voit katsoa sääntöjä ja kokeilla niitä testitilassa.
+3205	luodaksesi otteluita ja turnauksia.
+3206	Omat otteluni ja turnaukseni
+3207	· turnaus ·
+3208	Alustava
+3209	Valitse laji
+3210	Hae lajia …
+3211	Hae lajia
+3212	Sinulla ei ole pääsyä Support Centeriin.
+3213	YLLÄPITO
+3215	Uudet
+3216	Ratkaistut
+3217	Kaikki tilat
+3218	Kaikki kategoriat
+3219	Hae nimeä, sähköpostia tai pyyntöä
+3220	Osoita
+3221	Ei osoitettu
+3222	Poista osoitus
+3223	Yksikään pyyntö ei vastaa.
+3224	Vastausta ei voitu lähettää.
+3225	OMA TUKI
+3226	Omat pyyntöni
+3227	Uusi viesti
+3228	Sinulla ei ole vielä pyyntöjä.
+3229	Kirjaudu nähdäksesi pyyntösi tai avaa linkki kuitista.
+3230	Valitse pyyntö tai lähetä uusi viesti.
+3231	· Osoitettu {0}
+3232	· Osoitettu
+3233	· Sisäinen muistiinpano
+3234	Sisäinen muistiinpano. Käyttäjä ei näe sitä.
+3235	Kirjoita vastaus
+3236	Sisäinen muistiinpano
+3237	Tallenna muistiinpano
+3238	Lähetä vastaus
+3240	Lopullinen tulos
+3241	Turnausta ei voitu hakea.
+3242	Ilmoittautuminen epäonnistui.
+3243	VIERAS
+3244	Ilmoittaudu pelaajaksi ja katso turnausohjelma, ranking ja historia.
+3245	Ohjelmaa ei ole vielä laadittu.
+3246	Ohjelma
+3247	Tallenna ohjelma
+3248	Ilmoittaudu pelaajaksi
+3249	Rekisteröidy vieraaksi
+3250	kirjaudu
+3251	ilmoittautuaksesi.
+3252	Olet ilmoittautunut.
+3253	Peru ilmoittautumiseni
+3254	Joukkue, taso tai pöytä
+3255	Ilmoittaudu
+3256	Kukaan ei ole vielä ilmoittautunut.
+3257	pistettä ·
+3258	Ei vielä rankingia.
+3259	Voitot
+3260	Lisää
+3261	Historiassa ei vielä ole otteluita.
+3262	Tallenna historiaan
+3263	Ei pelattu
+3265	Palkintosijat
+3266	Nopein kierros
+3267	Keilat
+3269	Liiga
+3270	Pudotuspeli
+3271	Yksilö
+3272	Haetaan turnausta …
+3273	+ Uusi osakilpailu
+3274	Arkistoidaanko turnaus? Se katoaa yleiskatsauksista.
+3275	Sarjataulukko
+3276	Sisältää alustavia tuloksia
+3277	Otteluohjelma
+3278	Ottelut
+3279	{0} kohtaa edellisen kierroksen voittajan
+3280	kohtaa edellisen kierroksen voittajan
+3281	Odottaa edellisen kierroksen voittajia
+3282	(tyhjä = tämä päivä)
+3283	. Sponsorien logot ladataan alla kohdassa Livestream.
+3284	. Sivu hakee uudet pisteet itse.
+3285	0 = ei rajaa
+3286	{0} tiedostoa
+3287	{0} h
+3288	{0} h {1}
+3289	{0} min
+3290	2-pelaaja
+3291	= biljardipisteet otteluissa.
+3292	= joukkueen pelaajien tekemät virheet.
+3293	= turnauspisteet voitosta/tasapelistä/tappiosta.
+3294	{0} näkymässä 2-pelaaja
+3295	{0} näkymässä Klassinen
+3296	{0} näkymässä Moderni
+3297	{0} näkymässä TV
+3298	Kaikki tallennetaan paikallisesti tähän selaimeen. Tapahtumalokia ei koskaan poisteta automaattisesti – ei edes alla olevalla painikkeella
+3299	{0} · Sisäänrakennettu
+3300	{0} · Kansio
+3301	Pöytä {0}
+3302	Käytä saamaasi sähköpostia ja salasanaa — tai omaa tiliäsi.
+3303	{0} · {1} sponsoria
+3304	Esimerkki – paikalliset sponsorit
+3305	Menee vastustajille
+3306	Toiminnot ({0})
+3307	Joukkueet ({0})
+3308	Pelaajat ({0})
+3309	Ilmoittautuneet ({0})
+3310	Kierroksella ei vielä otteluita. Napauta
+3311	Ottelut: {0}
+3312	Seuran värit – viininpunainen
+3313	Tili aloittaa vieraana ja odottaa hyväksyntää. Siihen asti näet julkisen live-sivun.
+3314	Vaihtoja enintään (0 = rajaton)
+3315	Nimi: {0}
+3316	Nollaus palauttaa arvoon {0}
+3317	Uusi aika
+3318	Uusi aika: 10 · 1:30:00 · 90 min
+3319	Scoreboard – {0}
+3320	Sponsoritaulu – {0}
+3321	Kieli
+3322	Kausi {0}
+3323	Vuoron yhteispisteet
+3324	Vähennetään omasta tuloksesta (vain pistetaulu)
+3326	osallistujaa
+3327	tai
+3328	ottelu
+3329	luodaan.
+3330	sama
+3331	kuin
+3332	lajia
+3333	vaihtelevat
+3334	⏱ Seuraava ottelu ·
+3335	📥 Tuo ulkoasu/sponsoritaulu (.json)
+3336	{0} kirjausta
+3337	{0} · kierros {1}
+3338	Välilyönti = Seuraava · Esc = Kumoa
+3339	Virheet {0}
+3340	Virheet pelaajalta {0}
+3341	{0} · Kirjannut {1}
+3342	Virheet −{0}
+3343	Käynnistä ajastin
+3344	pistettä
+3345	Virhe
+3346	Kumoa painikkeella ✕ / Kumoa.
+3364	Padelin säännöt (Reglamento de juego de pádel)
+3347	Kilpailusäännöt (Competition Rules)
+3348	Kilpailu- ja tekniset säännöt (Competition and Technical Rules)
+3349	Futsalin pelisäännöt (Futsal Laws of the Game)
+3350	Kansainväliset painisäännöt (International Wrestling Rules)
+3351	Kumiten kilpailusäännöt (Kumite Competition Rules)
+3352	Sulkapallon säännöt (Laws of Badminton)
+3353	Shakin säännöt (Laws of Chess)
+3354	Pöytätenniksen säännöt (Laws of Table Tennis)
+3355	Jalkapallon pelisäännöt (Laws of the Game)
+3356	Rugbyn pelisäännöt – Rugby Union (Laws of the Game – Rugby Union)
+3357	Viralliset koripallosäännöt (Official Basketball Rules)
+3358	Viralliset rantalentopallosäännöt (Official Beach Volleyball Rules)
+3359	Virallinen sääntökirja (Official Rule Book)
+3360	Viralliset snookerin ja englantilaisen biljardin säännöt (Official Rules of the Games of Snooker and English Billiards)
+3361	Viralliset lentopallosäännöt (Official Volleyball Rules)
+3362	Pelisäännöt (Playing Rules)
+3363	Pelisäännöt – keilailu (Playing Rules – Tenpin)
+3365	Säännöt (kehälajit) (Rules (ring sports))
+3366	Golfin säännöt (+ World Handicap System) (Rules of Golf (+ World Handicap System))
+3367	Kaksinpelisquashin säännöt (Rules of Singles Squash)
+3368	Tenniksen säännöt (Rules of Tennis)
+3369	Käsipallon pelisäännöt (sisä) (Rules of the Game (Indoor Handball))
+3370	Urheilu- ja organisaatiosäännöt (Sport and Organisation Rules)
+3371	Uintisäännöt (Swimming Rules)
+3372	UCI:n pyöräilysäännöt (UCI Cycling Regulations)
+3373	MMA:n yhtenäiset säännöt (Unified Rules of Mixed Martial Arts)
+3374	Standardoidut maailmansäännöt (pool) (World Standardized Rules)

@@ -1,0 +1,325 @@
+1061	Tafel verwijderd
+1062	TV – tafel
+1063	Scan met tv, tablet of telefoon om het livebord van de tafel te tonen. OBS: gebruik #overlay/
+1064	als browserbron.
+1065	Typ de code
+1066	Verbinden …
+1067	Wedstrijd gepauzeerd
+1068	Nieuwe ronde gestart
+1069	Ronde {0} – {1} begint
+1070	🔄 Ronde
+1071	Terug naar de vorige speler
+1072	Nieuwe remote-codes gemaakt
+1073	Afstandsbediening geactiveerd
+1074	Afstandsbediening gesloten
+1075	Nieuwe codes – remote-apparaten moeten opnieuw inloggen
+1076	🟢 De afstandsbediening is actief
+1077	🔒 De afstandsbediening is gesloten
+1078	Remote –
+1079	Scan om het bord te bedienen als {0}. De code is {1}.
+1080	Scan om het bord te bedienen als
+1081	Toernooi opslaan
+1082	Downloaden als bestand
+1083	Opslaan op de computer
+1084	Opgeslagen als
+1085	Toernooi opgeslagen
+1086	Toernooi als bestand opgeslagen
+1087	Het toernooi openen? Het huidige toernooi wordt vervangen – sla het eerst op als je het wilt bewaren.
+1088	Toernooi openen
+1089	Openen mislukt
+1090	Het opgeslagen toernooi van de computer verwijderen?
+1091	Opgeslagen toernooi verwijderd
+1092	Het team is vergrendeld
+1093	Actieve speler handmatig ingesteld
+1094	{0} ({1}, speler {2})
+1095	, speler
+1096	is aan de beurt
+1097	Naar de volgende speler van het team gewisseld
+1098	Handmatig naar de volgende beurt gegaan
+1099	Minstens één invoermanier moet aan staan
+1100	Darts-invoer gewijzigd
+1101	per pijl {0}, totaal {1}, snelknoppen {2}, standaard {3}
+1102	per pijl
+1103	, totaal
+1104	, snelknoppen
+1105	, standaard
+1106	Standaard darts-invoer gewijzigd
+1107	Typ de score van de beurt
+1108	Actief team gekozen
+1109	Ongeldig getal – typ een heel getal, bijv. 6 of -6
+1110	Puntenknoppen gewijzigd
+1111	Typ een getal tussen -999 en 999 (niet 0)
+1112	Puntenknop toegevoegd
+1113	is toegevoegd
+1114	Puntenknop verwijderd
+1115	Puntenknoppen gereset
+1116	Standaard ±2–16
+1117	Mediakeuze gewijzigd
+1118	Mediakeuze gewist
+1119	{0} uit de map verwijderen?
+1120	uit de map verwijderen?
+1121	Bestand verwijderen
+1122	Afbeelding verwijderd
+1123	Verwijderen mislukt
+1124	Kon de map niet openen
+1125	De map is geopend op de computer
+1126	Bijv. padel
+1127	Maakt een map met de submappen logo's, sponsors, balken en achtergronden.
+1128	Aanmaken
+1129	Sport aangemaakt in de mediamap
+1130	Kon de map niet aanmaken
+1131	Team verwijderd
+1132	Maximaal 4 teams in één wedstrijd
+1133	Admintoegang vergrendeld
+1134	Vergrendeld – scorekeeper-modus
+1135	Ingelogd als beheerder
+1136	Admin ontgrendeld
+1137	Verkeerde PIN
+1138	De spelers scannen de code, zoeken zichzelf op of melden zich aan bij BanditBoard Live, en schrijven zich in voor het toernooi.
+1139	Scan met de browser van een smart-tv, tablet of telefoon om het livebord te openen.
+1140	Speler aangemeld
+1141	Speler afgemeld
+1142	Rond eerst de lopende wedstrijd af
+1143	Typ PIN
+1144	Oude wedstrijd op groot scherm getoond
+1145	Herhaling op groot scherm gestopt
+1146	Nu getoond op het grote scherm
+1147	Het grote scherm toont weer de huidige wedstrijd
+1148	Geschiedenis naar Excel geëxporteerd
+1149	Wedstrijd uit de geschiedenis verwijderd
+1150	Alle wedstrijden in de geschiedenis verwijderen?
+1151	Alle wedstrijden verwijderen
+1152	Alle wedstrijden uit de geschiedenis verwijderd
+1153	Geschiedenis als CSV geëxporteerd
+1154	Instelling gewijzigd
+1155	Alle spelers, teams, wedstrijden en instellingen verwijderen?
+1156	Alle gegevens verwijderd
+1157	Het actielogboek blijft bewaard
+1161	De afbeelding kon niet worden gelezen
+1162	Tafel hernoemd
+1163	Sponsorlogo toegevoegd
+1164	Logo toegevoegd aan
+1165	Kon de afbeelding niet lezen
+1166	Kon het bestand niet lezen
+1167	Datum/tijd/locatie gewijzigd
+1168	Weergave op OBS
+1169	Timertekst
+1170	Ronde gewisseld
+1171	Getoonde tafel gewisseld
+1172	Toernooiregels gewijzigd
+1173	Weergave gewijzigd
+1174	Toets gewijzigd
+1175	Kon het bestand niet lezen:
+1176	"{0}" openen? Het huidige toernooi wordt vervangen.
+1177	"
+1178	" openen? Het huidige toernooi wordt vervangen.
+1179	Het bestand kon niet worden gelezen
+1180	Gebruik png, svg, webp of jpg
+1181	Systeemlogo vervangen
+1182	Het systeemlogo is op alle schermen bijgewerkt
+1183	Kon het logo niet opslaan
+1185	Het bord rust – wordt bij de volgende wijziging weer bijgewerkt
+1186	💤 Het scoreboard rust (30 min geen activiteit). Klik hier of ergens anders om verder te gaan.
+1187	Nieuwe versie van het scoreboard – bijwerken …
+1189	Je rol is gast of heeft geen toegang tot het bord.
+1190	Remote, tv en overlay vereisen scoreboard-admin.
+1191	Scoreboard openen…
+1192	De spelerslink is ongeldig. Haal een nieuwe op onder Account of via QR in het scoreboard.
+1193	De OBS-link is ongeldig. Haal een nieuwe op onder Account.
+1194	De toegang is gesloten
+1195	Een beheerder moet het account goedkeuren voordat het scoreboard kan worden geopend.
+1196	Neem contact op met BanditBoard als het scoreboard weer geopend moet worden.
+1197	Onafgemaakte wedstrijd hersteld
+1198	Even wachten…
+1200	sporten in de catalogus.
+1201	Alle sporten en regels bekijken
+1202	De pagina bestaat niet
+1203	Hij is misschien verplaatst of nog niet gepubliceerd.
+1204	Naar de homepage
+1210	Mijn bord
+1211	Sport
+1212	Uitslagen
+1213	Live
+1214	Toernooi
+1215	App
+1216	Mijn account
+1217	Afstandsbediening
+1218	Support
+1219	Beheer
+1220	Website bewerken
+1221	Contact
+1222	Inloggen
+1223	Uitloggen…
+1224	Uitloggen
+1225	BanditBoard Live, homepage
+1227	Hoofdmenu
+1228	Account aanmaken
+1230	Menu
+1231	Menu sluiten
+1232	Pagina's
+1233	Jouw account
+1234	Account
+1235	Live scoreboard voor biljart, darts en toernooien. Hetzelfde bord op telefoon, tv en groot scherm.
+1236	Home
+1237	Sporten en regels
+1238	Mijn support
+1239	Volg ons
+1240	{0} wordt toegevoegd onder Beheer
+1241	wordt toegevoegd onder Beheer
+1242	Contact en sociale media worden ingesteld in het beheerpaneel.
+1243	● LIVE
+1244	Kies …
+1245	Naam of nummer
+1246	bijv. 1:23.456 of 10.52
+1247	Vul "{0}" in.
+1248	Vul "
+1249	"{0}" moet een heel getal zijn.
+1250	" moet een heel getal zijn.
+1251	"{0}" moet een getal zijn.
+1252	" moet een getal zijn.
+1253	Typ de tijd als bijv. 1:23.456 of 10.52.
+1254	Deelnemer zoeken …
+1255	Registreren
+1256	Annuleren
+1257	Aftrap
+1258	Klok gepauzeerd
+1259	Klok hervat
+1260	Einde periode
+1261	Nieuwe periode
+1262	Wedstrijd afgelopen
+1263	Walkover
+1264	Diskwalificatie
+1265	Afgebroken
+1266	Uitgesteld
+1267	Heropend
+1268	Klok gecorrigeerd
+1269	Nog geen gebeurtenissen.
+1271	Geannuleerd:
+1272	Annuleren
+1287	Het account wacht op goedkeuring.
+1288	Het account is afgewezen.
+1289	Het account is tijdelijk gedeactiveerd.
+1290	De toegang is gesloten.
+1291	De gebruiker is niet gevonden.
+1292	Mijn club
+1293	Het profiel kon niet worden aangemaakt.
+1294	Het profiel kon niet worden opgeslagen.
+1295	Alleen een beheerder kan dat doen.
+1296	Het wachtwoord moet 8–40 tekens zijn: letters, cijfers en koppelteken.
+1297	Er bestaat al een gebruiker met dat e-mailadres.
+1301	Gebruiker aangemaakt
+1302	Onbekende rol.
+1303	Je kunt je eigen rol hier niet wijzigen.
+1304	Alleen een beheerder-manager kan die rol wijzigen.
+1305	Er moet minstens één beheerder zijn.
+1306	Rol gewijzigd
+1307	Je bent de enige beheerder. Geef de rol aan iemand anders voordat je jezelf verwijdert.
+1308	Het account heeft geen wachtwoord.
+1309	Het wachtwoord klopt niet.
+1312	Alleen de beheerder kan een beheerder bewerken.
+1313	Je kunt je eigen toegang niet sluiten.
+1314	Alleen de beheerder kan een beheerder blokkeren.
+1315	Onbekende status.
+1316	Je kunt je eigen goedkeuring niet wijzigen.
+1317	Alleen de beheerder kan de status van een beheerder wijzigen.
+1318	Accountstatus gewijzigd
+1319	Alleen scoreboard-admin kan het bord openbaar tonen.
+1320	Speler
+1321	Minpunten
+1322	Fouten
+1323	Club
+1324	Finaletafel
+1325	Livestream
+1326	Tafel 1
+1327	Tafel
+1328	Alleen de beheerder kan het wachtwoord van een beheerder wijzigen.
+1329	De gebruiker heeft geen wachtwoord. Maak een nieuwe gebruiker aan met e-mail.
+1330	Het wachtwoord kon niet worden opgeslagen.
+1331	Je kunt je eigen account hier niet verwijderen.
+1332	Gebruiker verwijderd
+1333	Alleen wie de instellingen beheert, kan dat doen.
+1334	Instellingen gewijzigd
+1335	Footer en sociale media
+1336	Je hebt geen rechten om het scoreboard te openen.
+1337	Het scoreboard is te groot om op te slaan.
+1338	Score gewijzigd
+1339	Van {0}. Naar {1}.
+1340	Van
+1341	Alleen scoreboard-admin kan een OBS-link maken.
+1342	Clubavond
+1343	De link is ongeldig.
+1344	Het scoreboard kon niet worden gelezen.
+1345	Vul minstens je voornaam in.
+1346	Verkeerde PIN.
+1347	Heeft zich zelf aangemeld
+1348	Eigen profiel bewerkt
+1349	Speler heeft zich via link aangemeld
+1350	Speler heeft zijn profiel via link bijgewerkt
+1351	Website: pagina opgeslagen
+1352	Website: pagina verwijderd
+1353	De afbeelding mag maximaal 2 MB zijn.
+1354	Website: afbeelding geüpload
+1355	{0} ({1} KB)
+1357	Website: afbeelding verwijderd
+1358	Je moet ingelogd zijn met een echt account.
+1359	Je account is niet goedgekeurd.
+1360	Je hebt geen toegang om de website te bewerken.
+1362	Er bestaat al een pagina met dat adres.
+1363	De pagina bestaat niet meer.
+1364	Onbekende pagina.
+1365	Het bestand kon niet worden gelezen. Kies een afbeelding.
+1366	Het bestand is leeg.
+1367	Alleen JPG, PNG, WEBP en GIF zijn toegestaan (SVG en andere bestanden worden geweigerd).
+1368	Onbekende afbeelding.
+1369	Topbanner
+1370	Tekstsectie
+1371	Afbeelding
+1372	Punten / kaarten
+1373	Stappen (1-2-3)
+1374	Sporten (automatische lijst)
+1375	Regels / labels
+1376	Oproep met knop
+1377	Vragen en antwoorden
+1378	Een pagina kan maximaal {0} secties hebben.
+1379	Een pagina kan maximaal
+1380	De pagina moet een titel hebben.
+1381	Het adres mag alleen a-z, 0-9 en koppeltekens bevatten en mag geen van de eigen adressen van de app zijn.
+1382	Live scoreboard
+1383	Het scoreboard voor de club, het café en het grote scherm
+1384	BanditBoard Live houdt punten, regels en toernooien bij in meer dan 35 sporten — van biljart en darts tot balsporten en vechtsporten. Bedien de wedstrijd vanaf je telefoon en toon hem op tv, in OBS en live online.
+1385	Zo werkt het
+1386	Van opstelling tot groot scherm in een paar minuten
+1387	Maak een account aan
+1388	Nieuwe accounts kunnen live, uitslagen en toernooien zien. Een beheerder geeft toegang tot het scoreboard.
+1389	Kies sport en regels
+1390	Kies sport en variant, pas de regels aan en start een wedstrijd of toernooi.
+1391	Toon het op het scherm
+1392	Bedien het bord vanaf je telefoon, toon het op tv of in OBS en laat het publiek live meekijken.
+1393	Functies
+1394	Dit kan het scoreboard
+1395	Meer dan 35 sporten
+1396	Van pool, snooker en darts tot voetbal, tennis, vechtsport en hardlopen. Elke sport heeft zijn eigen regels en puntentelling.
+1397	Meerdere tafels en banen
+1398	Elke tafel heeft zijn eigen wedstrijd. Het overzicht toont teams, rondes, punten en plaatsen.
+1399	Tv en OBS-overlay
+1400	Groot-schermweergave en overlay voor OBS/Streamlabs: scorebalk, hoekvak of volledig bord in 1920×1080.
+1401	Klok en fase
+1402	Een klok die op- of aftelt, datum, tijd en locatie — getoond op tv en in de overlay.
+1403	Spelers en teams
+1404	Register met spelers, teams en aanvoerder, import uit Excel of CSV, ranglijst en geschiedenis.
+1405	Toernooien en ranglijst
+1406	Competitie, poules en knock-out met automatische stand en instelbare volgorde bij gelijke punten.
+1407	Goedgekeurde uitslagen
+1408	Uitslagen kunnen als voorlopig worden gemarkeerd tot een toernooileider ze heeft goedgekeurd.
+1409	Overal hetzelfde account
+1410	Log in op je telefoon en op de tv. Het bord wordt op het account opgeslagen en gaat mee.
+1411	Alles wordt opgeslagen
+1412	Wedstrijdgeschiedenis, puntengeschiedenis en toernooien, zodat je verder kunt waar je gebleven was.
+1413	Sporten
+1414	Sporten met eigen regels
+1415	Regels in het kort
+1416	De regels volgen de sport — en jullie
+1417	Elke sport heeft een standaardregelset waarmee het bord rekent: punten, sets, legs, frames, tijd of plaatsen. Voor de wedstrijd kunnen de regels worden aangepast en varianten gekozen — bijv. 11-, 7- of 5-tegen-5-voetbal of knock-out met verlenging en strafschoppen.
+1418	Officieel
+1419	De waarde volgt de genoemde officiële regelbron. Bonden passen de regels aan — controleer altijd de nieuwste editie.
+1420	Standaard

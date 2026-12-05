@@ -1,0 +1,374 @@
+2561	De wedstrijd heeft {0} periodes. Zet "kan voortijdig worden beëindigd" aan, of gebruik "Wedstrijd afbreken".
+2562	De wedstrijd heeft
+2563	periodes. Zet "kan voortijdig worden beëindigd" aan, of gebruik "Wedstrijd afbreken".
+2564	Speler (optioneel)
+2565	Gele kaart
+2566	Voor trainer/teamofficial
+2567	Rode kaart
+2568	Waarschuwing (geel)
+2569	min tijdstraf
+2570	Tijdstraf
+2571	Persoonlijk
+2572	Technisch
+2573	Onsportief
+2574	Diskwalificerend
+2575	Eruit
+2576	Erin
+2577	Blessuretijd
+2578	Minuten
+2579	Strafschoppenserie
+2580	Gescoord
+2581	Set {0} voor {1} ({2}-{3}, tiebreak {4}-{5})
+2583	Set {0}{1}
+2585	Kies wie het punt won.
+2586	De wedstrijd is nog niet beslist.
+2587	Eerste serveerder
+2588	Finale
+2589	Halve finale
+2590	Kwartfinale
+2591	Ronde met {0} wedstrijden
+2592	Ronde met
+2593	Het account is niet actief.
+2594	Je rol heeft geen recht om {0}.
+2595	Je rol heeft geen recht om
+2596	Onbekende sport.
+2598	De regelset bestaat niet, of je hebt geen toegang.
+2599	sportregels te wijzigen
+2600	{0} – eigen regelset
+2601	– eigen regelset
+2602	Je kunt alleen je eigen regelsets wijzigen.
+2603	De regelset hoort bij een andere sport.
+2604	Opgeslagen regelsets ({0})
+2605	Opgeslagen regelsets (
+2606	{0} · versie {1}{2}
+2607	· versie
+2608	· gepubliceerd
+2609	Je kunt alleen je eigen regelsets archiveren.
+2610	Regelset gearchiveerd
+2611	Standaard{0} ({1})
+2612	De regelset heeft geen opgeslagen versie.
+2613	De wedstrijd bestaat niet.
+2614	De wedstrijd is niet openbaar.
+2615	wedstrijden aan te maken
+2616	{0} vereist minstens {1} deelnemers.
+2617	vereist minstens
+2618	wordt gespeeld tussen twee deelnemers/teams.
+2619	Matchplay vereist precies twee spelers.
+2620	Wedstrijd aangemaakt ({0})
+2621	Wedstrijd aangemaakt (
+2622	Je hebt geen recht om gebeurtenissen in deze wedstrijd te registreren.
+2623	De wedstrijd wacht tot de deelnemers in eerdere rondes bekend zijn.
+2624	Alleen een toernooileider/scheidsrechter met recht om uitslagen goed te keuren kan deze beslissing nemen.
+2625	Beslissing: {0}
+2626	Beslissing:
+2627	Wedstrijdbeslissing ({0})
+2628	Wedstrijdbeslissing (
+2629	Wedstrijd afgelopen
+2630	In afwachting
+2631	Je hebt geen recht om deze wedstrijd te bewerken.
+2632	De gebeurtenis bestaat niet.
+2633	De gebeurtenis is al geannuleerd.
+2634	Schrijf waarom de gebeurtenis wordt geannuleerd.
+2635	De wedstrijd is afgelopen. Alleen een toernooileider kan de uitslag corrigeren.
+2636	Kan niet worden geannuleerd: gebeurtenis #{0} bouwt erop voort ({1}) Annuleer eerst de latere gebeurtenissen.
+2637	Kan niet worden geannuleerd: gebeurtenis #
+2638	bouwt erop voort (
+2639	) Annuleer eerst de latere gebeurtenissen.
+2640	Gebeurtenis #{0} geannuleerd ({1})
+2641	Gebeurtenis geannuleerd #
+2642	Score gecorrigeerd
+2643	Je hebt geen recht om uitslagen goed te keuren.
+2644	Alleen afgelopen wedstrijden kunnen worden goedgekeurd.
+2645	Uitslag goedgekeurd
+2646	Alleen de eigenaar kan de uitslaggeschiedenis zien.
+2647	Je hebt geen recht om wedstrijden te verwijderen.
+2648	De wedstrijd hoort bij een toernooi. Verwijder in plaats daarvan het toernooi.
+2649	Wedstrijd verwijderd
+2650	toernooien aan te maken
+2651	{0} ondersteunt dit toernooiformat niet.
+2652	ondersteunt dit toernooiformat niet.
+2653	Een toernooi vereist minstens twee deelnemers.
+2654	{0} – manche 1
+2655	– manche 1
+2656	Manche 1
+2657	Competitie
+2658	Poule {0}
+2659	Poule
+2660	Toernooi aangemaakt ({0})
+2661	Toernooi aangemaakt (
+2662	{0} · {1} · {2} deelnemers · {3} wedstrijden · {4}
+2663	deelnemers ·
+2664	wedstrijden ·
+2665	Het toernooi bestaat niet.
+2666	Het toernooi is niet openbaar.
+2667	Je kunt alleen je eigen toernooien wijzigen.
+2668	Manches worden alleen gebruikt bij veldwedstrijden.
+2669	{0} – manche {1}
+2670	– manche
+2671	Manche {0}
+2672	Manche
+2673	toernooien te verwijderen
+2674	Je kunt alleen je eigen toernooien verwijderen.
+2675	Toernooi gearchiveerd
+2676	Basisinstellingen
+2677	Wedstrijdformat
+2678	Puntensysteem
+2679	Regels en straffen
+2680	Tijd en wedstrijdverloop
+2681	Deelnemers en teams
+2682	Uitslagberekening
+2683	Toernooiformat
+2684	Live scoreboard
+2685	OBS-overlay
+2686	Geavanceerde instellingen
+2687	Technische hulp
+2688	Gebruiker/account
+2689	Uitslag/punten
+2690	LIVE scoreboard
+2691	Mobiele app
+2692	Suggestie
+2693	Foutmelding
+2694	Samenwerking
+2695	Overig
+2696	Nieuw
+2697	In behandeling
+2698	Wacht op gebruiker
+2699	Opgelost
+2700	Gesloten
+2704	Te veel aanvragen. Probeer het over een uur opnieuw.
+2705	De bijlage moet een afbeelding (JPG, PNG, WEBP) of een pdf onder 600 KB zijn.
+2706	Het bericht kon niet worden verzonden.
+2707	Vul naam, e-mail, onderwerp en een bericht van minstens 8 tekens in.
+2708	Kies een categorie.
+2710	Supportzaak aangemaakt
+2712	Alleen support kan alle zaken zien.
+2715	Alleen support kan medewerkers zien.
+2716	Het zaaknummer bestaat niet.
+2717	Je kunt die zaak niet zien.
+2719	Schrijf een antwoord.
+2720	Je kunt niet op die zaak reageren.
+2721	Alleen support kan interne notities schrijven.
+2722	Alleen support kan de zaak bijwerken.
+2723	De medewerker is niet gevonden.
+2724	Supportzaak toegewezen
+2725	Log in.
+2726	Alleen wie het scoreboard beheert, kan het toernooi bewerken.
+2727	Je mag geen toernooigegevens verwijderen.
+2728	Vul je naam in.
+2729	Vul de naam in.
+2730	Vul in hoe de wedstrijd heette.
+2731	Vul een geldig e-mailadres in.
+2732	Vul de naam van het café of de club in.
+2733	"{0}" lijkt geen link. Typ bijv. facebook.com/jullie-pagina
+2734	" lijkt geen link. Typ bijv. facebook.com/jullie-pagina
+2735	De gebruiker ontbreekt.
+2736	Alleen een beheerder kan het logboek zien.
+2737	Vul je wachtwoord in.
+2738	De gebruiker of rol ontbreekt.
+2739	Het e-mailadres lijkt niet te kloppen.
+2740	Live scoreboard voor biljart, darts en meer dan 35 sporten. Draai de clubavond, het toernooi en het grote scherm vanaf één account.
+2741	Beheer kon niet worden geopend.
+2742	Alleen beheerder
+2743	Alleen een beheerder kan deze pagina gebruiken.
+2744	Terug naar het account
+2745	De gebruiker kon niet worden aangemaakt.
+2746	Het wachtwoord is gekopieerd.
+2747	Selecteer het wachtwoord en kopieer het zelf.
+2748	Cafés en clubs
+2749	Zoek een gebruiker op en kies de rol. Gasten kunnen het scoreboard niet openen.
+2750	Je kunt wat je rol je toestaat.
+2751	Nieuwe gebruiker
+2752	Café, club of locatie
+2753	Café De Hoek
+2754	Contactpersoon
+2755	E-mail
+2757	Telefoon
+2758	Adres
+2759	Postcode
+2760	Plaats
+2761	Notitie
+2762	Uitgeleend voor clubavond, wordt vrijdag opgehaald…
+2763	Wachtwoord — laat het veld leeg, dan wordt het automatisch gemaakt
+2765	Aanmaken…
+2766	Gebruiker en wachtwoord aanmaken
+2767	kan inloggen met
+2768	Wachtwoord kopiëren
+2769	Verbergen
+2770	Gebruikers
+2771	Zoeken
+2772	Naam of e-mail, bijv. bro
+2773	Nog geen adres
+2774	· GESLOTEN
+2775	{0} is nu {1}.
+2776	is nu
+2777	Dat ben jij
+2778	is goedgekeurd.
+2779	Goedkeuren
+2780	is afgewezen.
+2781	Afwijzen
+2782	Sluiten
+2783	Bewerken
+2784	Nieuw wachtwoord voor {0}: {1}
+2785	Nieuw wachtwoord voor
+2786	Nieuw wachtwoord
+2787	Toegang sluiten
+2788	Toegang openen
+2789	{0} verwijderen? Hun bord wordt ook verwijderd.
+2790	Verwijderen
+2791	? Hun bord wordt ook verwijderd.
+2792	De gegevens zijn opgeslagen.
+2793	Geen gebruikers gevonden.
+2794	Logboek
+2795	Nog geen acties.
+2796	De footer is bijgewerkt.
+2797	Voeg links naar jullie pagina's toe – https:// wordt automatisch toegevoegd. De pictogrammen staan altijd onderaan — ze worden klikbaar zodra er een link staat.
+2798	Telefoon in de footer
+2799	E-mail in de footer
+2800	Footer opslaan
+2801	Naam
+2802	Opslaan…
+2803	Wijzigingen opslaan
+2804	DATABASE_URL ontbreekt op de live site. In Vercel moet de variabele DATABASE_URL heten, gelden voor Production en beginnen met postgresql://. Sla op en druk op Redeploy bij de nieuwste deployment.
+2805	Opslaan mislukt.
+2806	De spelerslink is ongeldig.
+2807	De OBS-link is ongeldig.
+2808	Ongeldige inhoud.
+2809	Niet gevonden
+2810	Live en toernooi
+2811	Bekijk wedstrijden, toernooischema, ranglijst en geschiedenis. Hetzelfde als op de website, gebundeld op je telefoon.
+2812	Hetzelfde account
+2813	Log één keer in. Het bord, de spelers en de instellingen gaan mee op telefoon, tv en computer.
+2814	Scoreboard en afstandsbediening
+2815	Heb je toegang tot het bord, dan kun je de wedstrijd vanaf je telefoon bedienen terwijl het grote scherm de uitslag toont.
+2816	Spelers
+2817	Zoek jezelf op, meld je aan via de link van de club en zie je plaats. Een gast ziet het openbare deel maar kan het bord niet bedienen.
+2818	Schrijf BanditBoard Live vanuit de app en volg het antwoord op je zaak.
+2820	De nieuwste versie is opgehaald. Sluit de app helemaal en open hem opnieuw.
+2821	BanditBoard Live op je telefoon
+2822	De app is BanditBoard Live op het beginscherm. Hij gebruikt hetzelfde account en hetzelfde bord als de website. Google Play en de App Store komen later. Tot die tijd haal je de app hier.
+2823	De app is geïnstalleerd
+2824	App downloaden
+2825	Ophalen…
+2826	App bijwerken
+2827	Dit kan de app
+2828	Zo haal je de app
+2829	Open banditboardlive.com in Safari.
+2830	Tik op de deelknop.
+2831	Kies Zet op beginscherm.
+2832	Tik op Voeg toe. Het pictogram heet BanditBoard.
+2834	Open banditboardlive.com in Chrome.
+2835	Tik hier op App downloaden als de knop wordt getoond.
+2836	Open anders het menu en kies App installeren of Toevoegen aan startscherm.
+2837	App bijwerken haalt de nieuwste versie van de website. Ziet iets er nog oud uit, sluit de app dan helemaal en open hem opnieuw via het pictogram.
+2838	Op je telefoon kun je
+2839	de app halen
+2840	en BanditBoard Live op het beginscherm zetten.
+2841	BanditBoard Live installeren
+2842	Scoreboard openen
+2843	Toernooi bekijken
+2844	Live bekijken
+2845	Demo-scoreboard met een fictieve wedstrijd
+2846	Live · Demo
+2847	Thuis
+2848	Uit
+2849	Tv en OBS
+2850	online
+2851	Illustratie — wedstrijd en uitslag zijn fictief.
+2852	Website bewerken · BanditBoard Live
+2853	Kop
+2854	Laden…
+2855	Toegang controleren…
+2856	Geen toegang
+2857	Alleen beheerders met rechten op de website-inhoud kunnen pagina's bewerken.
+2858	Er ging iets mis.
+2859	De pagina is gepubliceerd.
+2860	De wijzigingen zijn opgeslagen.
+2861	De pagina "{0}" verwijderen? Dit kan niet ongedaan worden gemaakt.
+2862	De pagina "
+2863	" verwijderen? Dit kan niet ongedaan worden gemaakt.
+2864	De pagina is verwijderd.
+2865	De menuvolgorde is opgeslagen.
+2866	Beheer
+2867	Maak pagina's, bouw ze op uit secties, upload afbeeldingen en kies wat in het menu staat. De pagina met het adres
+2868	wordt als extra secties op de homepage getoond.
+2869	Afbeeldingen (
+2870	Nieuwe pagina
+2871	De homepage is geladen met de standaardinhoud. Pas hem aan en druk op Publiceren.
+2872	Homepage bewerken
+2873	Alle pagina's
+2874	Nog geen pagina's.
+2875	Gepubliceerd
+2876	Concept
+2877	Volgorde in het menu
+2878	(concept)
+2879	{0} omhoog
+2880	Verplaatsen
+2881	{0} omlaag
+2882	Kies een pagina of maak een nieuwe aan.
+2883	Titel
+2884	Wordt getoond op {0}. Alleen a-z, 0-9 en koppeltekens.
+2885	Wordt getoond op
+2886	Korte beschrijving (voor zoekmachines)
+2887	Tonen in het menu
+2888	Status:
+2889	Concept (alleen hier zichtbaar)
+2890	Sectie omhoog
+2891	Sectie omlaag
+2892	Sectie verwijderen
+2893	Sectietype
+2894	Sectie toevoegen
+2895	Opslaan
+2896	wijzigingen
+2897	Concept maken
+2898	Publiceren
+2899	Pagina bekijken
+2900	Pagina verwijderen
+2901	Upload eerst afbeeldingen op het tabblad Afbeeldingen.
+2902	Geen afbeelding
+2903	Kleine kop
+2904	Tekst
+2905	Knoptekst
+2906	Knoplink
+2907	Inlogknoppen (Account aanmaken / Scoreboard openen) en het scoreboard-voorbeeld tonen als er geen afbeelding is gekozen
+2908	Kop (optioneel)
+2909	Alternatieve tekst
+2910	Bijschrift (optioneel)
+2911	Punt verwijderen
+2912	Punt toevoegen
+2913	De lijst met sporten wordt automatisch uit de sportcatalogus van de app gehaald.
+2914	Label, bijv. Officieel
+2915	Uitleg
+2916	Vraag verwijderen
+2917	Vraag toevoegen
+2918	Inleiding (optioneel)
+2919	Kies een JPG-, PNG-, WEBP- of GIF-afbeelding.
+2920	Het bestand kon niet worden gelezen.
+2921	De afbeelding is geüpload.
+2922	Beschrijving van de afbeelding (alternatieve tekst)
+2923	Afbeelding uploaden
+2924	JPG, PNG, WEBP of GIF, maximaal 2 MB. De afbeeldingen worden in de database opgeslagen en kunnen in de secties worden gekozen.
+2925	Nog geen afbeeldingen.
+2926	{0} verwijderen
+2927	"{0}" verwijderen? Secties die de afbeelding gebruiken, tonen hem niet meer.
+2928	"
+2929	" verwijderen? Secties die de afbeelding gebruiken, tonen hem niet meer.
+2930	De afbeelding is verwijderd.
+2931	Wedstrijd laden …
+2933	Schrijf een reden voor de correctie.
+2934	← Het toernooi
+2935	← Bedieningspaneel
+2936	Goedgekeurde uitslag
+2937	Voorlopige uitslag
+2938	Privé
+2939	Livebord ↗
+2940	OBS-link kopiëren
+2941	Je kunt de wedstrijd volgen maar geen gebeurtenissen registreren.
+2942	De uitslag is voorlopig. Keur hem goed als hij is gecontroleerd – dan telt hij als definitief in de stand.
+2943	Uitslag goedkeuren
+2944	Uitslaggeschiedenis tonen
+2945	De wedstrijd definitief verwijderen?
+2946	Wedstrijd verwijderen
+2947	Nog geen wijzigingen.
+2948	Gebeurtenis annuleren
+2949	De gebeurtenis wordt niet verwijderd – ze wordt als geannuleerd gemarkeerd en de uitslag wordt opnieuw berekend. De correctie wordt met jouw naam gelogd.
+2950	Reden

@@ -1,0 +1,410 @@
+2951	Bijv. verkeerde speler geregistreerd
+2952	Gebeurtenis annuleren
+2953	Ongedaan maken
+2954	Competitie / iedereen tegen iedereen
+2955	Poules
+2956	Knock-out / beker
+2957	Individuele wedstrijd (iedereen in hetzelfde veld)
+2960	Speler 1 Speler 2 Speler 3
+2961	{0} wordt gespeeld tussen precies twee {1}.
+2962	wordt gespeeld tussen precies twee
+2963	Vul minstens {0} deelnemers in – één per regel.
+2964	Vul minstens in
+2965	deelnemers – één per regel.
+2966	Maximaal {0} deelnemers.
+2967	Eerst inloggen
+2968	Je moet ingelogd zijn om wedstrijden en toernooien aan te maken.
+2969	Nieuw toernooi
+2970	Nieuwe wedstrijd
+2971	Losse wedstrijd
+2972	Sport
+2973	Regelset
+2974	Standaard –
+2975	Eigen
+2976	De regels worden vergrendeld als
+2977	Regels bekijken of aanpassen
+2978	Naam van het toernooi
+2979	Titel (optioneel)
+2980	Bijv. Halve finale
+2981	Deelnemers
+2982	– één per regel
+2983	Schrijf eventueel spelers na een dubbele punt: "Teamnaam: speler1, speler2" – dan kunnen doelpunten en kaarten op spelers worden geregistreerd.
+2984	Handicap kun je schrijven als "Naam (hcp 12)".
+2985	Format
+2986	Dubbele competitie (thuis en uit)
+2987	Aantal poules
+2988	Serie: manche 1 wordt nu aangemaakt – meer manches voeg je toe vanaf de toernooipagina, en punten worden in de stand opgeteld.
+2989	Openbaar – tonen op Uitslagen en het livebord zonder inloggen
+2990	Aanmaken …
+2991	Toernooi aanmaken
+2992	Wedstrijd aanmaken
+2993	Het bestand mag maximaal 600 KB zijn.
+2994	SUPPORT
+2995	Contact met BanditBoard Live
+2996	Heb je vragen, problemen of suggesties? Stuur ons een bericht, dan reageren we zo snel mogelijk.
+2997	Bedankt voor je bericht. Je aanvraag is ontvangen.
+2998	Jouw zaak:
+2999	Bewaar het nummer. Het antwoord staat bij de zaak. E-mail en pushmeldingen worden verstuurd zodra ze zijn gekoppeld.
+3000	Zaak openen
+3001	Categorie
+3002	Onderwerp
+3003	Toernooi (optioneel)
+3004	Wedstrijd of tafel (optioneel)
+3005	Bericht
+3006	Bestand bijvoegen (optioneel)
+3007	Verzenden…
+3008	Bericht verzenden
+3009	Spel, punten, fouten en actieve speler.
+3010	Register
+3011	Spelers, teams en import.
+3012	Toernooien
+3013	Toernooi opslaan, openen en spelen.
+3014	Overzicht
+3015	Teams, tafels en wedstrijdschema.
+3016	Groot scherm voor tafel 1.
+3017	Overlay in 1920×1080.
+3018	Toernooischerm
+3019	Het overzicht voor het grote scherm.
+3020	Sponsors
+3021	Het sponsorbord apart.
+3022	Geschiedenis
+3023	Wedstrijden, punten en export.
+3024	Instellingen
+3025	Ontwerp, timer, tafels en afstandsbediening.
+3026	Codes voor de telefoon op de avond.
+3027	Spelerspagina
+3028	QR zodat spelers zichzelf kunnen zien.
+3029	Het account kon niet worden geladen.
+3030	INGELOGD
+3031	Openbaar live
+3032	Zet het aan als gasten zonder inloggen de wedstrijden op de Live-pagina mogen zien. E-mail, wachtwoorden en beheergegevens worden niet getoond.
+3033	Het bord wordt op de Live-pagina getoond.
+3034	Het bord is verborgen voor gasten.
+3035	Bord verbergen
+3036	Bord openbaar tonen
+3037	Zet dit adres in OBS onder Browser. Breedte 1920, hoogte 1080. OBS is niet ingelogd, daarom werkt de gewone overlay-link daar niet.
+3038	De link is gekopieerd.
+3039	Kopiëren
+3040	Spelerslink
+3041	Stuur de link of toon de QR-code vanuit het scoreboard. De speler meldt zich aan bij BanditBoard Live zonder op het clubnetwerk te zitten en zonder in te loggen.
+3042	De spelerslink is gekopieerd.
+3043	De toegang is gesloten. Neem contact op met de beheerder.
+3044	Beheer — gebruikers en rollen
+3045	Toernooischema
+3046	Inschrijven
+3047	Meld je aan als speler.
+3048	Ranglijst
+3049	Punten en overwinningen.
+3050	Eerdere wedstrijden.
+3051	Locatie en contact
+3052	Jullie wachtwoord:
+3053	Gegevens opslaan
+3054	Het account helemaal verwijderen? Bord, inschrijving en login verdwijnen.
+3055	Het account kon niet worden verwijderd.
+3056	Account verwijderen
+3057	Het account wordt verwijderd uit gebruikers, bord en toernooi. Dit kan niet ongedaan worden gemaakt.
+3058	Wachtwoord
+3059	Verwijderen…
+3060	Mijn account verwijderen
+3061	Speelt nu
+3062	Puntengeschiedenis
+3063	Laatste stoten
+3064	Nog geen stoten
+3068	De geschiedenis verschijnt zodra de eerste stoot is geregistreerd.
+3069	OPENBAAR
+3070	Hier kan iedereen zien wie er speelt. Naam, foto, club en score werken zichzelf bij.
+3071	De verbinding is verbroken. De getallen kunnen verouderd zijn.
+3072	Laatst bijgewerkt: {0}.
+3073	Laatst bijgewerkt:
+3074	Bijgewerkt
+3075	Nog geen openbaar bord
+3076	Zodra een scoreboard-admin "Bord openbaar tonen" aanzet onder Account, verschijnen de wedstrijden hier.
+3077	Inloggen werkt nog niet. De database is niet gekoppeld aan de live site.
+3078	E-mail of wachtwoord klopt niet.
+3079	Nog geen account?
+3080	Dat e-mailadres is al geregistreerd. Log in plaats daarvan in.
+3081	De site weigerde de aanmelding. Open banditboardlive.com en probeer het opnieuw.
+3082	Het account kan nog niet worden opgeslagen. De database is niet gekoppeld aan de live site.
+3083	Het account kon niet worden aangemaakt. Probeer het zo opnieuw.
+3084	Vul de naam van de club, het café of de locatie in.
+3085	Het wachtwoord moet minstens 8 tekens hebben.
+3086	De wachtwoorden komen niet overeen.
+3087	Het account kon niet worden aangemaakt. Controleer de verbinding en probeer het opnieuw.
+3088	Heb je al een account?
+3089	Club, café of locatie
+3090	Optioneel
+3091	jij@mail.nl
+3092	Wachtwoord herhalen
+3093	Wachtwoord tonen
+3094	Het wachtwoord is lang genoeg.
+3095	Minstens 8 tekens.
+3096	De wachtwoorden komen niet overeen.
+3097	De wachtwoorden komen overeen.
+3098	Uitslagen – BanditBoard Live
+3099	Live-uitslagen, wedstrijden en toernooistanden van BanditBoard Live.
+3100	Definitief
+3101	Voorlopig
+3102	OPENBARE UITSLAGEN
+3103	Sport filteren
+3104	Alle sporten
+3105	Laden …
+3106	Er zijn nog geen openbare wedstrijden.
+3107	Nu live
+3108	Laatste wedstrijden
+3111	De pagina bestaat niet · BanditBoard Live
+3112	Officiële regel
+3113	Toernooiaanpassing
+3114	BanditBoard-functie
+3115	Thuisteam
+3116	Uitteam
+3117	Team 3
+3118	Team 4
+3119	Testspeler 1
+3120	Testspeler 2
+3121	Testspeler 3
+3122	Testspeler 4
+3123	Testspeler 5
+3124	Testspeler 6
+3125	Onbekende sport
+3126	Terug
+3127	Gebeurtenissen en punten
+3128	Regeltest
+3129	Opslaan en versies
+3130	{0} – toernooiregels
+3131	– toernooiregels
+3132	Nieuwe regelset – een kopie van de standaard. Pas hem aan en sla op.
+3133	Opgeslagen als versie {0}{1}.{2}
+3134	Opgeslagen als versie
+3135	en gepubliceerd
+3136	Let op: {0}
+3137	Let op:
+3138	← Alle sporten
+3139	Wedstrijd starten
+3140	Toernooi starten
+3141	Regelbron:
+3142	· editie:
+3143	Labels:
+3144	A · Standaardregelset
+3145	– kan niet worden gewijzigd
+3146	Toernooiregelset
+3147	+ Toernooiregelset (B)
+3148	+ Aangepaste regelset (C)
+3149	Je rol kan de regels bekijken en testen. Wijzigingen vereisen de rol Scoreboard beheren.
+3150	Log in om eigen regelsets op te slaan.
+3151	Je bekijkt de standaardregelset. Maak een toernooiregelset om de regels aan te passen aan jullie toernooi – de standaard voor alle anderen verandert niet.
+3152	Secties
+3153	instelling(en) zijn verborgen omdat de bijbehorende regel uit staat.
+3154	De regelset kan nog niet worden gebruikt:
+3155	De regelset is geldig.
+3156	Niveau
+3157	B · Toernooiregelset (kopie van standaard)
+3158	C · Aangepaste regelset
+3159	Notitie bij de versie (wat is er gewijzigd?)
+3160	Elke keer opslaan maakt een nieuwe, vergrendelde versie. Toernooien en wedstrijden gebruiken de versie die gold bij het aanmaken – latere wijzigingen veranderen gespeelde wedstrijden niet.
+3161	Nieuwe versie opslaan
+3162	Opslaan en publiceren
+3163	Archiveren
+3164	Kopiëren naar eigen toernooiregelset
+3165	Versiegeschiedenis
+3166	Versie {0} is in de editor geladen. Sla op om er een nieuwe versie van te maken.
+3167	Versie
+3168	is in de editor geladen. Sla op om er een nieuwe versie van te maken.
+3169	Laden
+3170	"
+3171	" uitzetten?
+3172	Toch uitzetten
+3173	Behouden
+3176	Nodig voor de uitslag
+3177	Moet een getal zijn
+3178	Ingeschakeld
+3179	bijv. 25, 18, 15, 12
+3180	Maak jullie eigen gebeurtenissen aan – bijv. omgegooide kegel, bepaalde bal gepot, combinaties, bonus- en minpunten. Er zijn geen vaste regels: alleen wat jullie hier aanmaken, wordt gebruikt.
+3181	Puntwaarde
+3182	Beschrijving
+3183	Effect
+3184	Telt punten op bij de speler
+3185	Trekt punten af van de speler
+3186	Geeft de punten aan de tegenstanders
+3187	Mag meerdere keren worden geregistreerd
+3188	Vereist goedkeuring
+3189	Tonen op het scoreboard
+3190	Verwijderen
+3191	Nieuwe gebeurtenis
+3192	+ Gebeurtenis toevoegen
+3193	Test
+3194	Testmodus: alles hier draait alleen in je browser. Er wordt niets opgeslagen, en echte toernooien en uitslagen worden niet beïnvloed.
+3195	Testdeelnemers (één per regel)
+3196	+ Deelnemer
+3197	Test resetten
+3198	Voorbeeld van het scoreboard
+3199	Ranglijst (berekend uit de testwedstrijd)
+3200	Score
+3201	SPORTEN EN REGELS
+3202	Bedieningspaneel
+3203	Kies een sport, pas de regels aan, test ze en start een wedstrijd of toernooi. Elke sport heeft zijn eigen regelset en eigen berekening.
+3204	Je kunt de regelsets bekijken en ze in testmodus proberen.
+3205	om wedstrijden en toernooien aan te maken.
+3206	Mijn wedstrijden en toernooien
+3207	· toernooi ·
+3208	Voorlopig
+3209	Kies sport
+3210	Zoek sport …
+3211	Zoek sport
+3212	Je hebt geen toegang tot het Support Center.
+3213	BEHEER
+3215	Nieuw
+3216	Opgelost
+3217	Alle statussen
+3218	Alle categorieën
+3219	Zoek naam, e-mail of zaak
+3220	Toewijzen
+3221	Niet toegewezen
+3222	Toewijzing verwijderen
+3223	Geen zaken gevonden.
+3224	Het antwoord kon niet worden verzonden.
+3225	MIJN SUPPORT
+3226	Mijn zaken
+3227	Nieuw bericht
+3228	Je hebt nog geen zaken.
+3229	Log in om je zaken te zien, of open de link uit de bevestiging.
+3230	Kies een zaak of stuur een nieuw bericht.
+3231	· Toegewezen {0}
+3232	· Toegewezen
+3233	· Interne notitie
+3234	Interne notitie. De gebruiker kan hem niet zien.
+3235	Schrijf een antwoord
+3236	Interne notitie
+3237	Notitie opslaan
+3238	Antwoord verzenden
+3240	Definitieve uitslag
+3241	Het toernooi kon niet worden geladen.
+3242	Je kon niet worden ingeschreven.
+3243	GAST
+3244	Schrijf je in als speler en bekijk toernooischema, ranglijst en geschiedenis.
+3245	Het schema is nog niet gemaakt.
+3246	Schema
+3247	Schema opslaan
+3248	Inschrijven als speler
+3249	Aanmelden als gast
+3250	inloggen
+3251	om je in te schrijven.
+3252	Je bent ingeschreven.
+3253	Mij uitschrijven
+3254	Team, niveau of tafel
+3255	Inschrijven
+3256	Nog niemand ingeschreven.
+3257	punten ·
+3258	Nog geen ranglijst.
+3259	Overwinningen
+3260	Toevoegen
+3261	Nog geen wedstrijden in de geschiedenis.
+3262	Opslaan in geschiedenis
+3263	Niet gespeeld
+3265	Podiumplaatsen
+3266	Snelste ronde
+3267	Kegels
+3269	Competitie
+3270	Knock-out
+3271	Individueel
+3272	Toernooi laden …
+3273	+ Nieuwe manche
+3274	Het toernooi archiveren? Het verdwijnt uit de overzichten.
+3275	Stand
+3276	Bevat voorlopige uitslagen
+3277	Wedstrijdschema
+3278	Wedstrijden
+3279	{0} speelt tegen de winnaar van de vorige ronde
+3280	speelt tegen de winnaar van de vorige ronde
+3281	Wacht op winnaars van de vorige ronde
+3282	(leeg = datum van vandaag)
+3283	. Logo's voor de sponsors upload je hieronder onder Livestream.
+3284	. De pagina haalt zelf nieuwe punten op.
+3285	0 = geen grens
+3286	{0} bestanden
+3287	{0} u
+3288	{0} u {1}
+3289	{0} min
+3290	2-spelers
+3291	= biljartpunten in de wedstrijden.
+3292	= fouten die de spelers van het team hebben gemaakt.
+3293	= toernooipunten voor winst/gelijk/verlies.
+3294	{0} in 2-spelers
+3295	{0} in Klassiek
+3296	{0} in Modern
+3297	{0} in TV
+3298	Alles wordt lokaal in deze browser opgeslagen. Het actielogboek wordt nooit automatisch verwijderd – ook niet door de knop hieronder
+3299	{0} · Ingebouwd
+3300	{0} · Map
+3301	Tafel {0}
+3302	Gebruik het e-mailadres en wachtwoord die je hebt gekregen — of je eigen account.
+3303	{0} · {1} sponsors
+3304	Voorbeeld – lokale sponsors
+3305	Gaat naar de tegenstanders
+3306	Acties ({0})
+3307	Teams ({0})
+3308	Spelers ({0})
+3309	Aangemeld ({0})
+3310	Nog geen wedstrijden in de ronde. Tik op
+3311	Wedstrijden in {0}
+3312	Clubkleuren – bordeaux
+3313	Het account begint als gast en wacht op goedkeuring. Tot dan kun je de openbare livepagina zien.
+3314	Max. wissels (0 = onbeperkt)
+3315	Naam van {0}
+3316	Resetten gaat naar {0}
+3317	Nieuwe tijd
+3318	Nieuwe tijd: 10 · 1:30:00 · 90 min
+3319	Scoreboard – {0}
+3320	Sponsorbord – {0}
+3321	Taal
+3322	Seizoen {0}
+3323	Totaal van de beurt
+3324	Wordt van de eigen score afgetrokken (alleen puntenbord)
+3326	deelnemers
+3327	of
+3328	de wedstrijd
+3329	wordt aangemaakt.
+3330	zelfde
+3331	als
+3332	sporten
+3333	verschillen
+3334	⏱ Volgende wedstrijd ·
+3335	📥 Ontwerp/sponsorbord importeren (.json)
+3336	{0} registraties
+3337	{0} · ronde {1}
+3338	Spatie = Volgende · Esc = Ongedaan maken
+3339	Fouten {0}
+3340	Fouten van {0}
+3341	{0} · Geregistreerd door {1}
+3342	Fouten −{0}
+3343	Timer starten
+3344	punten
+3345	Fout
+3346	Ongedaan maken met ✕ / Ongedaan maken.
+3347	Wedstrijdregels (Competition Rules)
+3348	Wedstrijd- en technische regels (Competition and Technical Rules)
+3349	Zaalvoetbal-spelregels (Futsal Laws of the Game)
+3350	Internationale worstelregels (International Wrestling Rules)
+3351	Wedstrijdregels kumite (Kumite Competition Rules)
+3352	Badmintonregels (Laws of Badminton)
+3353	Schaakregels (Laws of Chess)
+3354	Tafeltennisregels (Laws of Table Tennis)
+3355	Voetbalspelregels (Laws of the Game)
+3356	Rugbyspelregels – Rugby Union (Laws of the Game – Rugby Union)
+3357	Officiële basketbalregels (Official Basketball Rules)
+3358	Officiële beachvolleybalregels (Official Beach Volleyball Rules)
+3359	Officieel regelboek (Official Rule Book)
+3360	Officiële regels voor snooker en Engels biljart (Official Rules of the Games of Snooker and English Billiards)
+3361	Officiële volleybalregels (Official Volleyball Rules)
+3362	Spelregels (Playing Rules)
+3363	Spelregels – bowling (Playing Rules – Tenpin)
+3364	Padelregels (Reglamento de juego de pádel)
+3365	Regels (ringsporten) (Rules (ring sports))
+3366	Golfregels (+ World Handicap System) (Rules of Golf (+ World Handicap System))
+3367	Regels voor enkelspel squash (Rules of Singles Squash)
+3368	Tennisregels (Rules of Tennis)
+3369	Handbalspelregels (zaal) (Rules of the Game (Indoor Handball))
+3370	Sport- en organisatieregels (Sport and Organisation Rules)
+3371	Zwemregels (Swimming Rules)
+3372	UCI-wielerreglement (UCI Cycling Regulations)
+3373	Uniforme MMA-regels (Unified Rules of Mixed Martial Arts)
+3374	Gestandaardiseerde wereldregels (pool) (World Standardized Rules)

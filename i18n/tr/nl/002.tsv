@@ -1,0 +1,334 @@
+331	Zoals de teamlijst (alfabetisch)
+332	Willekeurige loting
+333	Op plaats (1 tegen 2, 3 tegen 4 …)
+334	Eerste tafel
+335	Plaats –
+336	Automatische plaats:
+337	Vergrendelde plaats
+338	Geen tafel
+339	Wacht op tafel
+340	Nog geen wedstrijden in de ronde.
+341	Toernooiregels
+342	Aantal tafels
+343	Nederlagen
+344	Plaats op basis van
+345	Teams sorteren
+346	Statistieken
+347	Spel bij start
+348	Rondes – één per regel
+349	wordt automatisch berekend – tik op een teamnaam om hem handmatig vast te zetten.
+350	Punten, dan score
+351	Score, dan punten
+352	Op naam
+353	Op plaats
+354	Het hele toernooi
+355	Alleen gekozen ronde
+356	Toernooioverzicht
+357	Openen op groot scherm
+358	OBS-link / QR
+359	Getoonde tafel (actieve wedstrijd)
+360	Wedstrijden in
+361	⚡ Wedstrijdschema maken
+362	+ Nieuwe wedstrijd
+363	Tik op
+364	, tik op een leeg vak in het overzicht, of laat het systeem het wedstrijdschema maken.
+365	Tafel:
+366	Ronde:
+367	Spelers per team:
+368	Teams per tafel:
+369	🏆 Toernooi
+370	Geen wedstrijden in de ronde.
+371	Gedeeld
+372	Klassieke balk
+373	Groen laken (biljart)
+374	Arena (stadion)
+375	Koper (darts)
+376	Groen laken (darts)
+377	Championship – groot scherm
+378	Neon Arena – groot scherm
+379	Balk
+380	Alleen logo's
+381	Lopend
+382	Galerij (laken)
+383	Achtergrond boven
+384	Achtergrond midden
+385	Achtergrond onder
+386	Rand / accent
+387	Licht accent (actief)
+388	Score boven
+389	Score onder
+390	Namen
+391	Ondertekst
+392	Balk boven
+393	Balk onder
+394	Balktekst
+395	Koper Classic
+396	Groen laken
+397	Arena – blauw stadion
+399	Darts – rood/zwart
+400	Minimaal donker
+401	Darts – Koper
+402	Darts – Groen laken
+403	Darts – Championship
+404	Darts – Neon Arena
+405	Ingebouwd
+406	Eigen
+407	Standaard (sponsorlijst)
+408	Sponsorgalerij (laken)
+409	Sponsorgalerij
+410	Dank aan onze sponsors
+426	Map
+427	Zonder naam
+428	🎨 Scoreboard-ontwerp & sponsorbord
+429	Kies uiterlijk en sponsors voor elke sport. Bij darts wordt automatisch de dartskeuze gebruikt – anders biljart.
+430	Nu getoond op OBS/tv
+431	Scoreboard –
+432	+ Nieuw ontwerp
+433	Sponsorbord –
+434	+ Nieuw sponsorbord
+435	⤓ Alle eigen exporteren
+436	Sponsorbord apart tonen
+437	Meer ontwerpen: zet
+438	-bestanden in
+439	(sponsorborden in
+441	) – ze verschijnen hier automatisch. Sponsorbord apart voor OBS: het adres +
+442	Automatisch (op basis van spel)
+443	Opslaan als bestand
+444	✓ Gekozen
+445	Bijv. Clubkleuren
+446	Sjabloon
+447	Ontwerp opslaan
+448	Ontwerp bewerken
+449	Nieuw ontwerp
+450	De sjablonen "Groen laken" en "Arena" hebben vaste kleuren. Kies "Klassieke balk" om de kleuren zelf te bepalen.
+451	Bijv. Dartssponsors
+452	Sponsors – één per regel (logo wordt automatisch gevonden op naam)
+453	Sponsorbord opslaan
+454	Sponsorbord bewerken
+455	Nieuw sponsorbord
+456	Tekst in de balk
+457	Het bestand is geen geldige JSON
+458	Geen ontwerpen of sponsorborden gevonden in het bestand
+459	Ontwerpen geïmporteerd
+460	{0} ontwerpen, {1} sponsorborden
+461	ontwerpen,
+462	Geïmporteerd: {0} ontwerpen · {1} sponsorborden
+463	Geïmporteerd:
+464	ontwerpen ·
+467	Bogey – kan niet worden uitgegooid
+468	Gooit
+469	Leg {0}{1}
+470	· eerst naar {0}{1}
+471	Leg:
+472	Gem.:
+473	Set:
+474	Volgende wedstrijd begint zo
+475	– jouw beurt
+476	· vergrendeld nr.
+477	Vergrendeld · nr.
+478	Is hierna aan de beurt
+479	· Set
+480	is vrij
+481	– gereserveerd door
+482	Dubbeltik voor volledig scherm
+483	Kies spelers voor minstens twee kanten
+484	Kies minstens twee spelers
+485	Maximaal 10 kanten in één wedstrijd
+486	Wedstrijd gestart
+487	kegel, doel
+488	, doel
+489	, uitspelen
+490	Niets om ongedaan te maken
+491	Laatste actie ongedaan gemaakt
+492	De laatste stoot is ongedaan gemaakt
+493	{0} is vergrendeld als nr. {1}{2}
+494	is vergrendeld als nr.
+495	– de rest speelt door
+496	is ontgrendeld
+497	De grens kan alleen worden gewijzigd bij optellen
+498	Grens gewijzigd van
+499	De grens is nu
+500	Zijn er kegels omgegooid bij de stoot?
+501	Skomar kan alleen worden beëindigd met een stoot die kegels omgooit. Zonder kegels telt de stoot niet en gaat de beurt over.
+502	Nee
+503	Ja, kegels omgegooid
+504	Geen kegels
+505	De stoot telt niet – het spel moet met kegels worden beëindigd
+506	Geregistreerd
+507	Foutstoot zonder strafpunten
+508	{0} −{1} fouten · +{2} voor {3}
+509	fouten · +
+510	alle anderen
+511	Fout zonder straf
+512	Beurt geregistreerd van
+513	{0} heeft het doel bereikt – de rest krijgt een laatste beurt (nieuwe afstoot)
+514	heeft het doel bereikt – de rest krijgt een laatste beurt (nieuwe afstoot)
+515	Darts 501 – in het kort
+516	Je moet precies 0 gooien, en de laatste pijl moet een double of bull zijn.
+517	Bust
+518	– de beurt vervalt en de laatst genoteerde score geldt – als je onder 0 komt, op 1 uitkomt of 0 gooit zonder double.
+519	Bogey-getallen (169, 168, 166, 165, 163, 162, 159) kunnen niet met 3 pijlen worden uitgegooid. De kortst mogelijke leg is 9 pijlen – een nine-darter.
+520	Puntenbord – zo werkt het
+521	Kies bovenaan team of speler (of tik op de kaart) en tik op een puntenknop. De score verandert direct op alle schermen.
+522	Blauwe knoppen tellen op, rode trekken af.
+523	✕ Laatste punten ongedaan maken
+524	neemt de laatste registratie terug – die blijft in de geschiedenis, dus er verdwijnt niets.
+525	Is er een doel ingesteld, dan wordt het team vergrendeld als het wordt bereikt (uitspelen), anders eindigt de wedstrijd. De knoppen zijn aan te passen onder Instellingen → Puntenmotor.
+526	Kegelbiljart – in het kort
+527	Een kegel telt 2 punten, rood (rood raakt beide witte) 4 punten. De beurt gaat door tot er een fout wordt gemaakt of de afstand is bereikt – tik op
+528	Beide spelers krijgen evenveel beurten. Als degene die afstootte het doel bereikt, krijgt de tegenstander een laatste beurt met een nieuwe afstoot. Bereiken beiden het doel, dan is het gelijkspel.
+529	Drie keer rood achter elkaar zonder kegels is een fout – de app waarschuwt als je voor de derde keer op Rood tikt.
+530	Skomar – in het kort
+531	Eén stoot per beurt. Kegel 2, koning alleen 6, rood/bleek 4, wit in de zak 2, alle kegels in één keer 16.
+532	Bij een foutstoot gaan de punten als fouten naar de tegenstander.
+533	Fout + punten
+534	: rood gooit kegels om na wit en band, of erin geduwd.
+535	: 2 fouten + punten.
+536	: alle andere fouten, bijv. rood in de kegels vóór wit, direct in de kegels, geen band, aanraking.
+537	Het spel kan alleen worden beëindigd door kegels om te gooien, of als de tegenstander de nodige fouten maakt. Er is geen nastoot. Bij koppel-skomar wisselen de partners automatisch.
+538	Uittreksel uit de DDBU-regels via billard.dk.
+539	Het venster werd geblokkeerd. Kopieer de link onder Instellingen.
+540	Speler opslaan
+541	Speler bewerken
+542	Voornaam
+543	Achternaam
+544	Sponsor
+545	PIN (4 cijfers, optioneel)
+546	Speler verwijderen
+547	Vul minstens een voornaam in
+548	PIN moet 4 cijfers zijn
+549	Speler aangemaakt
+550	Speler gewijzigd
+551	Speler aangemaakt
+552	Speler opgeslagen
+568	Demospelers toegevoegd
+569	6 spelers
+570	Zes demospelers toegevoegd
+571	Geen wedstrijden om te exporteren
+572	Toernooi / evenement
+573	Spelers / teams
+574	Tafel reserveren
+575	Maximaal twee reserveringen. De eerste krijgt de tafel als de wedstrijd voorbij is – dat wordt ook op het grote scherm getoond.
+576	Geen reserveringen
+577	Toetsenbord, Volgende en fouten
+578	Stootknoppen (kegel, koning, rood, zak)
+579	Puntengeschiedenis en onderste knoppen
+580	✎ Getal handmatig corrigeren
+581	De regels in de puntengeschiedenis
+582	Paneel actieve speler
+583	Laatste stoot op de kaarten
+584	Tonen
+585	Zet je de puntenknoppen uit, dan vult het bord het hele scherm – punten kunnen nog steeds via de remote worden gegeven. Welke puntenknoppen er zijn (bijv. +2 … +16) kies je onder Instellingen → Puntenmotor.
+586	Toetsen op het toetsenbord
+587	Elke toets kan worden uitgezet. Wil je alleen Stoot ongedaan maken en Volgende, vink dan de rest uit.
+588	Weergave aanpassen
+589	Kies wat in elke module moet worden getoond. Wijzigingen worden direct opgeslagen.
+590	Alles aanzetten
+591	Typ
+592	om op te tellen,
+593	om af te trekken – of een getal zonder teken (bijv.
+594	) om de score direct in te stellen. Druk op Enter om uit te voeren.
+595	Uitvoeren
+596	· 🔒 vergrendeld
+598	Getal niet begrepen – typ bijv. +5, 5- of 40
+599	Getal handmatig gecorrigeerd
+600	heeft nu
+601	De getallen zijn gecorrigeerd
+602	Bord gereset
+603	Het bord is gereset
+604	Minpunten / fouten – wie maakte ze?
+605	Typ minpunten, bijv. -6
+606	Handmatige minpunten
+607	en druk op Enter: de gekozen speler krijgt 6 fouten (eigen punten veranderen niet), en de tegenstanders krijgen 6 punten
+608	(afgetrokken van hun rest)
+609	fouten
+610	(handmatig)
+611	van fouten
+612	Handmatige minpunten: {0} −{1}
+613	Handmatige minpunten:
+614	Fouten: {0} maakte {1}
+615	punten voor
+616	{0}: {1} fouten · +{2} voor {3}
+617	Typ een min-getal, bijv. -6
+618	Ongeldige invoer – typ een heel getal met een min ervoor, bijv. -6
+619	0 punten worden niet geregistreerd
+620	Het veld is alleen voor minpunten – typ bijv. -
+621	Het getal is te groot
+622	Ongedaan gemaakt
+623	Fouten ongedaan gemaakt
+624	Fouten ongedaan maken
+625	Tik voor logo
+626	Teamnaam
+627	Bijv. Team Sanderum
+628	Spelers in het team
+629	Team opslaan
+630	Team bewerken
+631	Maak eerst spelers aan.
+632	Team verwijderen
+633	Geef het team een naam
+634	Een team moet 2–8 spelers hebben
+635	Team aangemaakt
+636	Team gewijzigd
+637	Team aangemaakt
+638	Team opgeslagen
+639	Nog geen teams. Maak bijv. Team Sanderum of Team Ebeltoft aan en kies spelers en aanvoerder.
+640	overwinningen in
+641	· Aanvoerder
+642	Verwijderd team
+643	Zonder club
+644	Winst %
+645	Foutsaldo
+646	Seizoen
+647	Aller tijden
+648	Alle spellen
+649	Skomar
+650	Clubs
+651	Toernooi:
+652	Nog geen afgeronde wedstrijden in die periode.
+653	Toont de nieuwste 400 van
+654	Geen acties gevonden.
+655	Datum/tijd
+656	Actie
+657	Object
+658	Operatortoegang
+659	Alleen bekijken
+660	Dit apparaat kan punten, speler en beurt bedienen. Spelers, teams en instellingen wijzig je op de hoofdcomputer of met een admincode.
+661	Dit apparaat kan het bord alleen tonen. Gebruik een remote-code om te bedienen.
+662	Admin-PIN
+663	Typ de admin-PIN om spelers, teams, grenzen en instellingen te wijzigen.
+664	De link wijst naar BanditBoard Live. De speler hoeft niet op het eigen netwerk van de club te zitten.
+665	Telefoons kunnen alleen wijzigingen bij de club opslaan als BanditBoard Live via de server op het clubnetwerk draait (zie README).
+666	QR-code kon niet worden geladen – gebruik de link hieronder
+667	Geen spelers gevonden.
+668	Verbonden met BanditBoard Live. Wat je opslaat, komt op het bord van de club.
+669	Wijzigingen worden alleen op deze telefoon opgeslagen.
+670	De verbinding met BanditBoard Live van de club is verbroken.
+671	Niet verbonden met BanditBoard Live van de club.
+672	Zoek jezelf
+673	Maak mij aan als nieuwe speler
+674	De speler bestaat niet
+675	Hoi
+676	Typ je pincode om je profiel te bewerken.
+677	Tik om een foto te maken of te kiezen
+678	Meld mij aan
+679	Aanmelden
+680	Mijn profiel
+681	Niet jij? Zoek jezelf
+682	Vul minstens je voornaam in
+683	Opgeslagen op BanditBoard Live
+684	Opslaan mislukt
+685	Opslaan op BanditBoard Live mislukt
+686	Speler (QR)
+687	Opgeslagen op deze telefoon
+689	Darts – 501
+690	Biljart – Kegelbiljart
+691	Biljart – Puntenbord
+692	Biljart – Skomar
+693	Geen wedstrijden voldoen aan de filters.
+694	Acties
+695	Gecorrigeerd
+696	Meer tonen (
+697	Het grote scherm toont de wedstrijd van
+698	Tonen stoppen
+699	Zoek gebruiker, actie of naam
+700	Zoek in acties

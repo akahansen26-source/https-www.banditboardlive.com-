@@ -1,0 +1,376 @@
+2561	Mecz ma {0} części. Włącz „można zakończyć przed czasem” lub użyj „Przerwij mecz”.
+2562	Mecz ma
+2563	części. Włącz „można zakończyć przed czasem” lub użyj „Przerwij mecz”.
+2564	Gracz (opcjonalnie)
+2565	Żółta kartka
+2566	Dla trenera/osoby funkcyjnej
+2567	Czerwona kartka
+2568	Ostrzeżenie (żółta)
+2569	min wykluczenia
+2570	Wykluczenie
+2571	Osobisty
+2572	Techniczny
+2573	Niesportowy
+2574	Dyskwalifikujący
+2575	Wył.
+2576	Wł.
+2577	Doliczony czas
+2578	Minuty
+2579	Seria rzutów karnych
+2580	Trafiony
+2581	Set {0} dla {1} ({2}-{3}, tie-break {4}-{5})
+2582	, tie-break
+2583	Set {0}{1}
+2584	· tie-break
+2585	Wybierz, kto wygrał punkt.
+2586	Mecz nie jest jeszcze rozstrzygnięty.
+2587	Pierwszy serwujący
+2588	Finał
+2589	Półfinał
+2590	Ćwierćfinał
+2591	Runda z {0} meczami
+2592	Runda z
+2593	Konto nie jest aktywne.
+2594	Twoja rola nie ma uprawnień, aby {0}.
+2595	Twoja rola nie ma uprawnień, aby
+2596	Nieznana dyscyplina.
+2598	Zestaw zasad nie istnieje lub nie masz do niego dostępu.
+2599	zmieniać zasady dyscypliny
+2600	{0} – własny zestaw zasad
+2601	– własny zestaw zasad
+2602	Możesz zmieniać tylko własne zestawy zasad.
+2603	Zestaw zasad należy do innej dyscypliny.
+2604	Zapisane zestawy zasad ({0})
+2605	Zapisane zestawy zasad (
+2606	{0} · wersja {1}{2}
+2607	· wersja
+2608	· opublikowany
+2609	Możesz archiwizować tylko własne zestawy zasad.
+2610	Zarchiwizowano zestaw zasad
+2611	Standard{0} ({1})
+2612	Zestaw zasad nie ma zapisanej wersji.
+2613	Mecz nie istnieje.
+2614	Mecz nie jest publiczny.
+2615	tworzyć mecze
+2616	{0} wymaga co najmniej {1} uczestników.
+2617	wymaga co najmniej
+2618	rozgrywa się między dwoma uczestnikami/drużynami.
+2619	Match play wymaga dokładnie dwóch graczy.
+2620	Utworzono mecz ({0})
+2621	Utworzono mecz (
+2622	Nie masz uprawnień do rejestrowania zdarzeń w tym meczu.
+2623	Mecz czeka, aż uczestnicy zostaną wyłonieni we wcześniejszych rundach.
+2624	Tylko dyrektor turnieju/sędzia z uprawnieniem do zatwierdzania wyników może podjąć tę decyzję.
+2625	Decyzja: {0}
+2626	Decyzja:
+2627	Decyzja meczowa ({0})
+2628	Decyzja meczowa (
+2629	Mecz zakończony
+2630	Oczekujący
+2631	Nie masz uprawnień do edycji tego meczu.
+2632	Zdarzenie nie istnieje.
+2633	Zdarzenie zostało już anulowane.
+2634	Wpisz, dlaczego zdarzenie jest anulowane.
+2635	Mecz jest zakończony. Tylko dyrektor turnieju może poprawić wynik.
+2636	Nie można anulować: zdarzenie #{0} na nim bazuje ({1}) Najpierw anuluj późniejsze zdarzenia.
+2637	Nie można anulować: zdarzenie #
+2638	na nim bazuje (
+2639	) Najpierw anuluj późniejsze zdarzenia.
+2640	Anulowano zdarzenie #{0} ({1})
+2641	Anulowano zdarzenie #
+2642	Poprawiono wynik
+2643	Nie masz uprawnień do zatwierdzania wyników.
+2644	Zatwierdzać można tylko zakończone mecze.
+2645	Zatwierdzono wynik
+2646	Tylko właściciel widzi historię wyniku.
+2647	Nie masz uprawnień do usuwania meczów.
+2648	Mecz należy do turnieju. Usuń zamiast tego turniej.
+2649	Usunięto mecz
+2650	tworzyć turnieje
+2651	{0} nie obsługuje tego formatu turnieju.
+2652	nie obsługuje tego formatu turnieju.
+2653	Turniej wymaga co najmniej dwóch uczestników.
+2654	{0} – runda 1
+2655	– runda 1
+2656	Runda 1
+2657	Konkurs
+2658	Grupa {0}
+2659	Grupa
+2660	Utworzono turniej ({0})
+2661	Utworzono turniej (
+2662	{0} · {1} · {2} uczestników · {3} meczów · {4}
+2663	uczestników ·
+2664	meczów ·
+2665	Turniej nie istnieje.
+2666	Turniej nie jest publiczny.
+2667	Możesz zmieniać tylko własne turnieje.
+2668	Rundy są używane tylko w konkurencjach technicznych.
+2669	{0} – runda {1}
+2670	– runda
+2671	Runda {0}
+2672	Runda
+2673	usuwać turnieje
+2674	Możesz usuwać tylko własne turnieje.
+2675	Zarchiwizowano turniej
+2676	Ustawienia podstawowe
+2677	Format meczu
+2678	System punktowy
+2679	Zasady i kary
+2680	Czas i przebieg meczu
+2681	Uczestnicy i drużyny
+2682	Obliczanie wyniku
+2683	Format turnieju
+2684	Tablica na żywo
+2685	Nakładka OBS
+2686	Ustawienia zaawansowane
+2687	Pomoc techniczna
+2688	Użytkownik/konto
+2689	Wynik/punkty
+2690	Tablica LIVE
+2691	Aplikacja mobilna
+2692	Propozycja
+2693	Zgłoszenie błędu
+2694	Współpraca
+2695	Inne
+2696	Nowe
+2697	W toku
+2698	Czeka na użytkownika
+2699	Rozwiązane
+2700	Zamknięte
+2704	Za dużo zapytań. Spróbuj ponownie za godzinę.
+2705	Załącznik musi być obrazem (JPG, PNG, WEBP) lub plikiem PDF poniżej 600 KB.
+2706	Nie udało się wysłać wiadomości.
+2707	Wypełnij imię, e-mail, temat i wiadomość o długości co najmniej 8 znaków.
+2708	Wybierz kategorię.
+2710	Utworzono zgłoszenie do supportu
+2712	Tylko support widzi wszystkie zgłoszenia.
+2715	Tylko support widzi pracowników.
+2716	Numer zgłoszenia nie istnieje.
+2717	Nie masz dostępu do tego zgłoszenia.
+2719	Napisz odpowiedź.
+2720	Nie możesz odpowiedzieć na to zgłoszenie.
+2721	Tylko support może pisać notatki wewnętrzne.
+2722	Tylko support może aktualizować zgłoszenie.
+2723	Nie znaleziono pracownika.
+2724	Przydzielono zgłoszenie do supportu
+2725	Zaloguj się.
+2726	Tylko osoba zarządzająca tablicą może edytować turniej.
+2727	Nie możesz usuwać danych turnieju.
+2728	Wpisz swoje imię.
+2729	Wpisz nazwę.
+2730	Wpisz, jak nazywał się mecz.
+2731	Wpisz prawidłowy e-mail.
+2732	Wpisz nazwę pubu lub klubu.
+2733	„{0}” nie wygląda na link. Wpisz np. facebook.com/twojastrona
+2734	” nie wygląda na link. Wpisz np. facebook.com/twojastrona
+2735	Brakuje użytkownika.
+2736	Tylko administrator może zobaczyć dziennik.
+2737	Wpisz hasło.
+2738	Brakuje użytkownika lub roli.
+2739	Adres e-mail wygląda na błędny.
+2740	Tablica wyników na żywo dla bilardu, darta i ponad 35 dyscyplin. Prowadź wieczór klubowy, turniej i duży ekran z jednego konta.
+2741	Nie udało się otworzyć panelu admina.
+2742	Tylko administrator
+2743	Tylko administrator może korzystać z tej strony.
+2744	Wróć do konta
+2745	Nie udało się utworzyć użytkownika.
+2746	Hasło zostało skopiowane.
+2747	Zaznacz hasło i skopiuj je samodzielnie.
+2748	Puby i kluby
+2749	Wyszukaj użytkownika i wybierz rolę. Goście nie mogą otworzyć tablicy.
+2750	Możesz robić to, do czego daje dostęp twoja rola.
+2751	Nowy użytkownik
+2752	Pub, klub lub lokal
+2753	Pub na rogu
+2754	Osoba kontaktowa
+2755	E-mail
+2757	Telefon
+2758	Adres
+2759	Kod pocztowy
+2760	Miasto
+2761	Notatka
+2762	Wypożyczona na wieczór klubowy, odbiór w piątek…
+2763	Hasło — zostaw pole puste, a zostanie wygenerowane
+2765	Tworzenie…
+2766	Utwórz użytkownika i hasło
+2767	może zalogować się przez
+2768	Kopiuj hasło
+2769	Ukryj
+2770	Użytkownicy
+2771	Szukaj
+2772	Imię lub e-mail, np. bro
+2773	Brak adresu
+2774	· ZAMKNIĘTY
+2775	{0} ma teraz rolę {1}.
+2776	ma teraz rolę
+2777	To ty
+2778	został zatwierdzony.
+2779	Zatwierdź
+2780	został odrzucony.
+2781	Odrzuć
+2782	Zamknij
+2783	Edytuj
+2784	Nowe hasło dla {0}: {1}
+2785	Nowe hasło dla
+2786	Nowe hasło
+2787	Zablokuj dostęp
+2788	Odblokuj dostęp
+2789	Usunąć {0}? Jego tablica też zostanie usunięta.
+2790	Usuń
+2791	? Jego tablica też zostanie usunięta.
+2792	Dane zostały zapisane.
+2793	Żaden użytkownik nie pasuje do wyszukiwania.
+2794	Dziennik
+2795	Brak działań.
+2796	Stopka strony została zaktualizowana.
+2797	Wstaw linki do swoich stron – https:// jest dodawane automatycznie. Ikony są zawsze widoczne na dole — stają się klikalne, gdy jest link.
+2798	Telefon w stopce
+2799	E-mail w stopce
+2800	Zapisz stopkę
+2801	Nazwa
+2802	Zapisywanie…
+2803	Zapisz zmiany
+2804	Na stronie live brakuje DATABASE_URL. W Vercel zmienna musi nazywać się DATABASE_URL, dotyczyć Production i zaczynać się od postgresql://. Zapisz i naciśnij Redeploy przy najnowszym wdrożeniu.
+2805	Nie udało się zapisać.
+2806	Link gracza jest nieprawidłowy.
+2807	Link OBS jest nieprawidłowy.
+2808	Nieprawidłowa zawartość.
+2809	Nie znaleziono
+2810	Na żywo i turnieje
+2811	Zobacz mecze, plan turnieju, ranking i historię. To samo co na stronie, zebrane w telefonie.
+2812	To samo konto
+2813	Zaloguj się raz. Tablica, gracze i ustawienia są dostępne na telefonie, TV i komputerze.
+2814	Tablica i pilot
+2815	Jeśli masz dostęp do tablicy, możesz prowadzić mecz i sterować nim z telefonu, a duży ekran pokazuje wynik.
+2816	Gracze
+2817	Znajdź siebie, zapisz się przez link klubu i zobacz swoją pozycję. Gość widzi publiczne treści, ale nie steruje tablicą.
+2818	Napisz do BanditBoard Live z aplikacji i śledź odpowiedź na swoje zgłoszenie.
+2820	Pobrano najnowszą wersję. Zamknij aplikację całkowicie i otwórz ją ponownie.
+2821	BanditBoard Live w telefonie
+2822	Aplikacja to BanditBoard Live dodany do ekranu głównego. Używa tego samego konta i tej samej tablicy co strona. Google Play i App Store pojawią się później. Do tego czasu aplikację pobierzesz tutaj.
+2823	Aplikacja jest zainstalowana
+2824	Pobierz aplikację
+2825	Pobieranie…
+2826	Aktualizuj aplikację
+2827	Co potrafi aplikacja
+2828	Jak zdobyć aplikację
+2829	Otwórz banditboardlive.com w Safari.
+2830	Stuknij przycisk udostępniania.
+2831	Wybierz Do ekranu początkowego.
+2832	Stuknij Dodaj. Ikona nazywa się BanditBoard.
+2834	Otwórz banditboardlive.com w Chrome.
+2835	Stuknij tutaj Pobierz aplikację, jeśli przycisk jest widoczny.
+2836	W przeciwnym razie otwórz menu i wybierz Zainstaluj aplikację lub Dodaj do ekranu głównego.
+2837	Aktualizuj aplikację pobiera najnowszą wersję ze strony. Jeśli coś nadal wygląda na stare, zamknij aplikację całkowicie i otwórz ją ponownie z ikony.
+2838	Na telefonie możesz
+2839	pobrać aplikację
+2840	i dodać BanditBoard Live do ekranu głównego.
+2841	Zainstaluj BanditBoard Live
+2842	Otwórz tablicę
+2843	Zobacz turniej
+2844	Zobacz na żywo
+2845	Tablica demo z fikcyjnym meczem
+2846	Na żywo · Demo
+2847	Gospodarze
+2848	Goście
+2849	TV i OBS
+2850	online
+2851	Ilustracja — mecz i wynik są fikcyjne.
+2852	Edycja strony · BanditBoard Live
+2853	Nagłówek
+2854	Ładowanie…
+2855	Sprawdzanie dostępu…
+2856	Brak dostępu
+2857	Tylko administratorzy z uprawnieniem do treści strony mogą edytować strony.
+2858	Coś poszło nie tak.
+2859	Strona została opublikowana.
+2860	Zmiany zostały zapisane.
+2861	Usunąć stronę „{0}”? Tego nie można cofnąć.
+2862	Usunąć stronę „
+2863	”? Tego nie można cofnąć.
+2864	Strona została usunięta.
+2865	Kolejność menu została zapisana.
+2866	Administracja
+2867	Twórz strony, buduj je z sekcji, przesyłaj obrazy i wybieraj, co jest widoczne w menu. Strona z adresem
+2868	jest wyświetlana jako dodatkowe sekcje na stronie głównej.
+2869	Obrazy (
+2870	Nowa strona
+2871	Strona główna została wczytana z domyślną treścią. Edytuj ją i naciśnij Opublikuj.
+2872	Edytuj stronę główną
+2873	Wszystkie strony
+2874	Brak stron.
+2875	Opublikowana
+2876	Szkic
+2877	Kolejność w menu
+2878	(szkic)
+2879	Przesuń {0} w górę
+2880	Przesuń
+2881	Przesuń {0} w dół
+2882	Wybierz stronę lub utwórz nową.
+2883	Tytuł
+2884	Wyświetlana pod {0}. Tylko a-z, 0-9 i myślniki.
+2885	Wyświetlana pod
+2886	Krótki opis (dla wyszukiwarek)
+2887	Pokaż w menu
+2888	Status:
+2889	Szkic (widoczny tylko tutaj)
+2890	Przesuń sekcję w górę
+2891	Przesuń sekcję w dół
+2892	Usuń sekcję
+2893	Typ sekcji
+2894	Dodaj sekcję
+2895	Zapisz
+2896	zmiany
+2897	Zmień w szkic
+2898	Opublikuj
+2899	Zobacz stronę
+2900	Usuń stronę
+2901	Najpierw prześlij obrazy w zakładce Obrazy.
+2902	Brak obrazu
+2903	Mały nagłówek
+2904	Tekst
+2905	Tekst przycisku
+2906	Link przycisku
+2907	Pokaż przyciski logowania (Zarejestruj się / Otwórz tablicę) i przykład tablicy, gdy nie wybrano obrazu
+2908	Nagłówek (opcjonalnie)
+2909	Tekst alternatywny
+2910	Podpis (opcjonalnie)
+2911	Usuń element
+2912	Dodaj element
+2913	Lista dyscyplin jest pobierana automatycznie z katalogu dyscyplin aplikacji.
+2914	Odznaka, np. Oficjalne
+2915	Wyjaśnienie
+2916	Usuń pytanie
+2917	Dodaj pytanie
+2918	Wstęp (opcjonalnie)
+2919	Wybierz obraz JPG, PNG, WEBP lub GIF.
+2920	Nie udało się odczytać pliku.
+2921	Obraz został przesłany.
+2922	Opis obrazu (tekst alternatywny)
+2923	Prześlij obraz
+2924	JPG, PNG, WEBP lub GIF, maks. 2 MB. Obrazy są zapisywane w bazie danych i można je wybrać w sekcjach.
+2925	Brak obrazów.
+2926	Usuń {0}
+2927	Usunąć „{0}”? Sekcje, które używają obrazu, przestaną go pokazywać.
+2928	Usunąć „
+2929	”? Sekcje, które używają obrazu, przestaną go pokazywać.
+2930	Obraz został usunięty.
+2931	Ładowanie meczu …
+2933	Wpisz powód korekty.
+2934	← Turniej
+2935	← Panel sterowania
+2936	Zatwierdzony wynik
+2937	Wynik wstępny
+2938	Prywatny
+2939	Tablica na żywo ↗
+2940	Kopiuj link OBS
+2941	Możesz śledzić mecz, ale nie rejestrować zdarzeń.
+2942	Wynik jest wstępny. Zatwierdź go po sprawdzeniu – wtedy liczy się jako ostateczny w tabeli.
+2943	Zatwierdź wynik
+2944	Pokaż historię wyniku
+2945	Usunąć mecz na stałe?
+2946	Usuń mecz
+2947	Brak zmian.
+2948	Anuluj zdarzenie
+2949	Zdarzenie nie jest usuwane – zostaje oznaczone jako anulowane, a wynik jest przeliczany. Korekta jest zapisywana z twoim imieniem.
+2950	Powód

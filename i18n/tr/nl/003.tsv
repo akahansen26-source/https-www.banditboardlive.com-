@@ -1,0 +1,329 @@
+701	Actielogboek exporteren
+702	Alle acties worden permanent opgeslagen en nooit automatisch verwijderd.
+703	Nog geen toernooien. Wedstrijden krijgen automatisch de naam van het tabblad Toernooien en kunnen achteraf worden aangepast.
+704	Stand – spelers
+705	Stand – teams
+706	Geschiedenis & uitslagen
+708	Zoek speler, team of toernooi
+709	Alle toernooien
+710	Alle tafels
+711	Alle
+712	Altijd
+713	Vandaag
+714	Gisteren
+715	Week
+716	Maand
+717	Datums kiezen
+718	Filters resetten
+719	Nr.
+720	Speler / team
+721	Stoten / beurten
+722	· best of {0} legs{1} · uitslag in {2}
+723	· uitslag in
+724	· uitspelen
+725	· gecorrigeerd door {0} {1}
+726	· gecorrigeerd door
+727	Wedstrijduitslag bewerken
+728	Punten –
+729	Wedstrijduitslag gewijzigd
+730	De uitslag is gecorrigeerd
+731	Herhaling ·
+732	Opgeslagen:
+733	Wacht even en probeer opnieuw
+734	Gedownload:
+735	Het bestand kon hier niet worden opgeslagen
+737	Gewonnen
+738	Ja
+739	Wedstrijd (datum)
+740	Puntwijziging
+741	Oude score
+742	Nieuwe score
+743	Tijdstip
+744	Geregistreerd door
+745	Ongedaan maken
+746	Fouten (foutstoten)
+747	Puntengeschiedenis
+748	Zoeken:
+749	– geschiedenis & uitslagen
+750	Afgedrukt
+751	Afdrukken is hier niet toegestaan
+752	Geschiedenis als PDF geëxporteerd
+753	Logo's
+754	Achtergronden
+755	Clublogo
+756	Sponsorbalk
+757	Balkachtergrond
+758	De mediabibliotheek met logo's, sponsors en balken wordt van BanditBoard geladen. Wordt hij nog niet getoond, herlaad dan de pagina.
+759	Niets gekozen
+760	Systeemlogo – BanditBoard Live
+761	Wordt bovenaan getoond, op tv/groot scherm, bij inloggen en op mobiel. Staat in de map
+762	(of .svg/.webp). Het logo wordt precies zo getoond als het bestand is – zonder bijsnijden of kleurwijziging.
+763	Map op de computer openen
+764	Nieuwe sport
+765	Kies clublogo, balk en sponsors uit de bibliotheek. De keuze wordt op jullie account opgeslagen en geldt ook op tv en telefoon. Eigen sponsorlogo's kun je ook toevoegen onder Instellingen.
+766	De bestanden staan in de map
+767	Systeemlogo vervangen
+768	Tekst uit Instellingen
+769	Keuze wissen
+770	Lege map – voeg afbeeldingen toe of zet ze in
+771	Nog geen sporten in de map.
+772	is geen afbeelding
+773	Afbeelding vervangen
+774	Afbeelding toegevoegd
+775	De afbeelding is vervangen
+776	Afbeeldingen toegevoegd
+777	Beurten
+778	totaal
+779	Nog geen beurten.
+780	→ tegenst.
+781	Nog geen punten geregistreerd.
+782	is vergrendeld – de punten kunnen niet worden gewijzigd
+783	Geen punten om ongedaan te maken
+784	Punten ongedaan gemaakt
+785	{0} voor {1} ({2} → {3})
+786	voor
+787	Ongedaan {0} – {1} heeft {2}
+788	Huidige score
+789	Typ punten, bijv. 6 of -6
+790	Typ punten – min gaat naar de tegenstanders
+791	Handmatig
+792	· alleen hele getallen
+793	Laatste punten ongedaan maken
+794	Punten aanpassen
+795	🔒 Vergrendeld als nr.
+796	– punten kunnen niet worden gewijzigd
+797	· te gaan
+798	Positieve punten
+799	– de punten gaan naar de tegenstanders
+800	trekt af ·
+801	geeft punten
+802	Puntenmotor – punten aanpassen
+803	Kies welke knoppen in het Puntenbord worden getoond (en als vaste getallen in Skomager). Tik om aan/uit te zetten.
+804	Minknoppen
+805	Nieuwe waarde, bijv. 18 of -20
+806	Knop toevoegen
+807	Standaard herstellen
+810	onder 0
+811	rest 1
+812	geen double
+816	(darts 501, best of {0} legs{1})
+817	(darts 501, best of
+818	, best of
+819	Beurt geregistreerd
+820	{0}{1} · rest {2}
+821	· rest
+822	Bust –
+823	staat nog steeds op
+827	wint de wedstrijd
+828	🎯 NINE-DARTER! {0} wint de leg
+829	wint de leg
+830	{0} wint leg {1} met {2} pijlen
+831	wint leg
+832	Maximaal 180 in één beurt
+833	kan niet met 3 pijlen worden gegooid
+834	{0} kan niet met 3 pijlen worden uitgegooid – controleer het getal
+835	kan niet met 3 pijlen worden uitgegooid – controleer het getal
+836	Checkout op
+837	De laatste pijl moet in een double of bull. Hoeveel pijlen zijn er gebruikt?
+838	Nee – bust
+839	Darts – invoer
+840	Zet de invoermanieren aan die jullie aan het bord willen gebruiken. Staan beide aan, dan kun je tijdens de wedstrijd wisselen.
+841	Per pijl
+842	Single/Double/Triple + getal voor elke pijl – geeft checkout-hulp pijl voor pijl
+843	Typ de som van de 3 pijlen, bijv. 140
+844	Snelknoppen
+845	T20, T19, D20, Bull … en 180, 140, 100 …
+846	Bogey –
+847	kan niet met 3 pijlen worden uitgegooid
+848	Geen checkout met
+849	Laatste
+850	Pijlen
+851	Begint deze leg
+852	● start
+853	Deze beurt:
+854	· set
+856	Pijl
+858	Beurt afsluiten
+859	Geen punten
+860	Invoer
+861	Deze beurt
+862	501 · eerst naar
+863	Rest
+867	Komt later
+869	Best of 3
+870	Best of 5
+871	Geen
+872	Nu actief
+873	Actief team
+874	Actieve speler
+875	▶ Beurt starten
+876	⏮ Vorige
+877	⏩ Volgende beurt
+878	· speler {0} van {1}
+879	(vergrendeld)
+880	Rond eerst de pijlen van de lopende beurt af of verwijder ze
+881	Operator
+882	Wedstrijd hervat
+883	▶ De wedstrijd gaat verder
+884	De wedstrijd is al bezig
+885	Nieuwe wedstrijd gestart via remote
+886	Zelfde spelers
+887	Zet de eerste wedstrijd klaar op de hoofdcomputer
+888	Afstandsbediening
+889	Verbinden met BanditBoard Live …
+890	De afstandsbediening vereist dat de telefoon op hetzelfde netwerk zit als de hoofdcomputer en dat de pagina via het adres van de server is geopend.
+891	Bijv. OP-4827
+892	Remote-code
+893	Verbinden
+894	Zonder code kun je toch meekijken:
+895	tv-weergave openen
+896	De afstandsbediening is gesloten op de hoofdcomputer.
+897	De code werkt niet (meer). Vraag de beheerder om een nieuwe code.
+898	Typ de code die op de hoofdcomputer staat onder Instellingen → Afstandsbediening.
+899	Geen actieve wedstrijd
+900	Start een nieuwe wedstrijd met de laatste instelling, of zet een wedstrijd klaar op de hoofdcomputer.
+901	Zet de eerste wedstrijd klaar op de hoofdcomputer.
+902	▶ Wedstrijd starten
+903	· de wedstrijd is voorbij
+904	🟢 Actieve speler
+905	⏭ Volgende speler
+906	Wedstrijdbediening
+907	▶ Nieuwe wedstrijd
+908	🔄 Nieuwe ronde
+909	🏁 Wedstrijd beëindigen
+910	De afstandsbediening vereist de BanditBoard Live-server. Start die met
+911	Start BanditBoard Live
+912	, dan kunnen telefoons en tablets het bord bedienen.
+913	Open
+914	op telefoon/tablet en typ de code – of scan de QR-code. De hoofdcomputer is altijd admin. Apparaten zonder code kunnen alleen kijken.
+915	Nieuwe codes maken
+916	Nieuwe codes melden alle remote-apparaten af.
+917	Verbonden apparaten (
+918	Actief
+919	🔒 Afstandsbediening sluiten
+920	🟢 Afstandsbediening activeren
+921	Kan alles wijzigen
+922	Punten, speler en beurt
+923	Kan alleen kijken
+924	· sinds
+925	Hoofdcomputer
+926	Geen geldig xlsx-bestand
+927	De browser kan xlsx niet lezen – sla het bestand op als CSV
+932	Het bestand heeft geen werkblad
+935	volledige naam
+936	volledige naam
+937	Het bestand is leeg
+938	Verkeerde kolommen: geen naamkolom gevonden. Gevonden kolommen: {0}. Verwacht bijv.: Nr, Voornaam, Achternaam, Team.
+939	Verkeerde kolommen: geen naamkolom gevonden. Gevonden kolommen:
+940	(geen)
+941	Geen teamkolom – de spelers worden zonder team geïmporteerd.
+942	Ontbrekende naam
+943	Ongeldig nummer
+944	Ontbrekend team
+945	Spelernummer
+946	Speler-ID
+947	{0} krijgt {1} speler{2} – een team moet 2–8 hebben
+948	krijgt
+949	– een team moet 2–8 hebben
+950	{0} lege rijen worden overgeslagen.
+951	lege rijen worden overgeslagen.
+952	Oude .xls-bestanden worden niet ondersteund – sla op als .xlsx of CSV
+953	JSON moet een lijst van spelers zijn
+954	Spelers importeren
+955	Kies een bestand met de deelnemerslijst:
+957	Nr, Voornaam, Achternaam, Team
+958	(optioneel: Club, Sponsor, ID, PIN).
+959	📂 Bestand kiezen
+960	Excel-sjabloon downloaden
+961	CSV-sjabloon downloaden
+962	Importeren
+963	Ander bestand kiezen
+964	· {0} nieuw, {1} worden bijgewerkt (zelfde ID)
+965	nieuw,
+966	rij
+967	bevat fouten – corrigeer het bestand en kies het opnieuw. Er wordt niets geïmporteerd voordat alle fouten zijn opgelost.
+968	(regel
+969	↻ Wordt bijgewerkt
+970	Spelers geïmporteerd
+971	{0} spelers, {1} teams uit {2}
+972	spelers,
+973	teams uit
+974	spelers geïmporteerd
+975	nieuw)
+976	Nr
+978	Team 1
+982	Team 2
+985	bezig
+986	Het bestand is geen BanditBoard-toernooi
+987	Toernooi geopend
+988	{0} (opgeslagen {1})
+989	(opgeslagen
+990	Het toernooi "
+991	" is geopend
+992	Toernooiprofiel
+993	Sla het hele toernooi op – spelers, teams, ID's, punten, rondes, tafel, actieve speler/team en wedstrijdstatus – en ga later verder.
+994	💾 Toernooi opslaan
+995	📂 Openen uit bestand
+996	Opgeslagen op de computer
+997	spelers ·
+998	teams · wedstrijd:
+999	Nog geen opgeslagen toernooien.
+1000	⏸ De wedstrijd is gepauzeerd – tik op ▶ Doorgaan
+1001	De panelen staan in de standaardpositie
+1002	Verborgen module
+1003	Verborgen. Zet het weer aan onder Aanpassen.
+1004	3 keer rood achter elkaar zonder kegels is een fout – tik op Beurt voorbij
+1005	Grens instellen
+1006	Spelers op of boven de grens
+1007	worden direct vergrendeld
+1008	heeft gewonnen
+1009	Typ een getal na de min, bijv. −6
+1010	Typ eerst een getal
+1011	Typ een naam
+1012	Groot scherm en overlay zijn bijgewerkt
+1013	De wedstrijd nu beëindigen? De meeste punten winnen.
+1014	Beëindigen en winnaar bepalen
+1015	De wedstrijd zonder winnaar beëindigen?
+1016	Wedstrijd beëindigen
+1017	Wedstrijd afgebroken
+1018	heeft nu de tafel
+1019	{0} verwijderen?
+1020	Speler verwijderd
+1021	Speler verwijderd
+1022	Scoreboard-ontwerp gekozen
+1023	Sponsorbord gekozen
+1024	(kopie)
+1025	Het ontwerp "{0}" verwijderen?
+1026	Het ontwerp "
+1027	Ontwerp verwijderd
+1028	Geef het ontwerp een naam
+1029	Ontwerp bewerkt
+1030	Ontwerp aangemaakt
+1031	Het ontwerp is opgeslagen
+1032	Het sponsorbord "{0}" verwijderen?
+1033	Het sponsorbord "
+1034	Sponsorbord verwijderd
+1035	Geef het sponsorbord een naam
+1036	Sponsorbord bewerkt
+1037	Sponsorbord aangemaakt
+1038	sponsors)
+1039	Het sponsorbord is opgeslagen
+1040	Er zijn nog geen eigen ontwerpen of sponsorborden
+1041	Maximaal 4 teams per wedstrijd
+1042	Rond de wedstrijd op de tafel af voordat je hem verwijdert
+1043	De wedstrijd {0} verwijderen?
+1044	Wedstrijd verwijderen
+1047	Vul minstens één score in
+1048	Uitslag ingevoerd
+1049	De uitslag is opgeslagen
+1050	Uitslag verwijderd
+1051	Plaats vergrendeld
+1052	Gebruik de link als browserbron in Streamlabs OBS (1920×1080), of scan de QR-code met tv/tablet. Het overzicht wordt live bijgewerkt.
+1053	Sponsorlogo verwijderd
+1054	Het hele bord resetten? Alle punten, fouten en beurten gaan terug naar het begin (
+1055	Bord resetten
+1056	Tafel toegevoegd
+1057	is aangemaakt
+1058	Rond eerst de wedstrijd op de tafel af
+1059	{0} verwijderen?
+1060	Tafel verwijderen

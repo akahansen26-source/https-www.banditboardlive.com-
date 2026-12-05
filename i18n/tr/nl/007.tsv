@@ -1,0 +1,340 @@
+2181	Rack {0} voor {1}{2}
+2184	bal bij de break
+2185	tegenstander maakte een verliesfout
+2186	Fout – {0}{1}{2}
+2187	Fout –
+2188	3 fouten op rij
+2189	Rack {0} · eerst naar {1}
+2190	· eerst naar
+2191	Fout {0}
+2192	Fout
+2193	{0} fouten op rij
+2194	fouten op rij
+2201	Niemand heeft het vereiste aantal racks bereikt.
+2202	Rack gewonnen
+2203	Manier
+2204	Gewoon
+2205	Beslissende bal bij de break
+2206	Tegenstander verloor door een fout
+2207	Soort fout
+2208	Heeft de break
+2209	Geldige stoot (fouten op rij resetten)
+2210	Rood
+2211	Geel
+2212	Groen
+2213	Bruin
+2214	Blauw
+2215	Roze
+2216	Zwart
+2217	Frame {0} voor {1} ({2}{3})
+2219	Gelijk – zwart wordt opnieuw geplaatst
+2220	Fout – {0} ({1} voor {2})
+2221	Frame {0} · best of {1}
+2222	· best of
+2227	Hoogste break {0}
+2228	Hoogste break
+2229	Rode over: {0} · punten op tafel: {1}
+2230	Rode over:
+2231	· punten op tafel:
+2232	Volgende: rood
+2233	Volgende: een kleur
+2234	Volgende: {0}
+2235	Volgende:
+2236	Snookers nodig
+2237	Kies bal.
+2238	Er moet op een rode worden gespeeld.
+2239	Na een rode moet op een kleur worden gespeeld.
+2240	Nu moet {0} worden gepot.
+2241	Nu moet
+2242	worden gepot.
+2243	Er zijn geen rode meer over.
+2244	Een fout geeft {0}–7 punten.
+2245	Een fout geeft
+2246	–7 punten.
+2247	Niemand heeft het vereiste aantal frames gewonnen.
+2248	Ballen
+2249	Fout en wissel
+2250	Strafpunten (4–7)
+2251	Een rode verdween bij de fout
+2252	Geen bal – wissel van speler
+2253	Geeft frame op
+2254	Frame toekennen
+2255	Gebruikt als het frame buiten de normale volgorde wordt beslist
+2256	Ronde {0}
+2257	elke tegenstander
+2258	{0}: {1} antwoorden ({2}{3})
+2259	antwoorden (
+2260	Correctie {0}: {1}{2}{3}
+2261	Correctie
+2262	Eerst naar {0}
+2263	Eerst naar
+2264	Bezig
+2265	{0} gebeurtenis(sen) wachten op goedkeuring
+2266	gebeurtenis(sen) wachten op goedkeuring
+2267	Gedeelde eerste plaats
+2268	Beslist op punten
+2269	Kies speler of team.
+2270	De gebeurtenis bestaat niet in de regelset.
+2271	"{0}" kan maar één keer worden geregistreerd.
+2272	" kan maar één keer worden geregistreerd.
+2273	Typ een heel getal, bijv. -6 of 5.
+2274	Het getal is te groot.
+2275	Er is geen wachtende gebeurtenis om goed te keuren.
+2276	voor tegenst.
+2277	Goed antwoord
+2278	Antwoorden
+2279	Bonuspunten
+2280	Fout antwoord
+2281	Volgende ronde
+2282	Rondes
+2283	Score corrigeren (±)
+2284	Getal (bijv. -6 of 5)
+2285	Goedkeuren: {0}
+2286	Goedkeuren:
+2287	Ter goedkeuring
+2288	Afwijzen: {0}
+2289	Afwijzen:
+2290	Leg {0} voor {1} ({2})
+2292	Set {0} voor {1}
+2298	laagste rest na
+2299	Set {0} · leg {1}
+2302	Set {0} · legs {1}
+2306	Gem. {0}
+2307	Gem.
+2308	Laatste {0}
+2309	Laatste
+2310	Gooit: {0}
+2311	Gooit:
+2314	kan niet met drie pijlen worden uitgegooid
+2316	{0} is aan de beurt.
+2317	Aan de beurt is
+2318	is aan de beurt.
+2319	Een worp met drie pijlen geeft 0–180.
+2320	kan niet met drie pijlen worden gegooid.
+2321	Het aantal pijlen moet 1, 2 of 3 zijn.
+2322	kan niet worden gegooid met
+2323	kan niet met double-out worden uitgegooid.
+2324	Worp registreren
+2325	Score (0–180)
+2326	Aantal pijlen
+2327	Uitgegooid op een double (bij checkout)
+2328	Begint in leg
+2329	Leg {0} voor {1}
+2330	{0} wordt niet gebruikt bij Cricket.
+2331	wordt niet gebruikt bij Cricket.
+2332	Ongeldig aantal markeringen.
+2333	Te veel markeringen op {0}.
+2334	Te veel markeringen op
+2335	Maximaal drie pijlen per beurt.
+2336	Beurt registreren
+2337	Bull (markeringen)
+2338	{0} (markeringen)
+2339	(markeringen)
+2340	Matchplay · hole {0}
+2341	Matchplay · hole
+2343	{0} slagen · {1}/{2} holes{3}
+2344	slagen ·
+2345	· {0} strafslagen
+2346	Gelijk (all square)
+2347	Meeste Stableford-punten
+2348	Minste slagen
+2349	Hole moet 1–{0} zijn.
+2350	Hole moet zijn 1–
+2351	Slagen moeten 1–20 zijn.
+2352	Strafslagen moeten 0–10 zijn.
+2353	Hole {0} is al geregistreerd voor {1}. Annuleer eerst de oude registratie.
+2354	Hole
+2355	is al geregistreerd voor
+2356	Hole registreren
+2357	Scorekaart
+2358	Slagen (zonder strafslagen)
+2359	Strafslagen
+2360	Tijdstraf (sec.)
+2362	Strafronde
+2363	Plaatsstraf
+2364	Toegevoegde rondetijd (sec.)
+2365	Strafpunten (ranglijst)
+2368	{0}: ronde {1} – {2}
+2369	: ronde
+2370	{0} gefinisht: {1}
+2371	gefinisht:
+2372	{0}: eindtijd {1}
+2373	: eindtijd
+2374	uitgevallen (DNF)
+2375	niet gestart (DNS)
+2376	gediskwalificeerd (DSQ)
+2377	status gereset
+2378	Valse start – {0}{1}
+2379	Valse start –
+2380	· gediskwalificeerd
+2381	· waarschuwing
+2382	Straf {0}: {1}{2} – {3}{4}
+2383	voorgesteld
+2384	Straf {0}: {1} – {2}
+2385	Race
+2386	Racetijd
+2387	+{0} rondes
+2388	Beste ronde {0}
+2389	Beste ronde
+2390	Tijdstraf +{0} s
+2391	Tijdstraf +
+2392	Plaatsstraf {0}
+2393	Snelste ronde: {0} {1}
+2394	Snelste ronde:
+2395	{0} straf(fen) wachten op goedkeuring
+2396	straf(fen) wachten op goedkeuring
+2397	Tijdwaarneming: handmatige invoer
+2398	Klassement
+2399	Typ een geldige rondetijd.
+2400	{0} is {1}.
+2401	{0} heeft al alle {1} rondes gereden.
+2402	heeft al alle rondes gereden
+2403	Typ een geldige eindtijd.
+2404	Start eerst de race – de finish gebruikt de raceklok.
+2405	Kies type straf.
+2406	Typ een strafwaarde groter dan 0.
+2407	Typ de reden voor de straf.
+2408	De straf bestaat niet.
+2409	Ongeldige status.
+2410	Rondetijd
+2411	Tijden
+2412	Tijd
+2413	Nu gefinisht (raceklok)
+2414	Eindtijd invoeren
+2415	Eindtijd
+2417	Status
+2418	Uitgevallen (DNF)
+2419	Niet gestart (DNS)
+2420	Gediskwalificeerd (DSQ)
+2421	Status resetten
+2422	Waarde (sec./plaatsen/punten)
+2423	Valse start
+2425	Strafbeslissingen
+2426	Uitgezeten: {0}
+2427	Uitgezeten:
+2428	Annuleren: {0}
+2429	Annuleren:
+2430	Uitslag: {0}{1}
+2431	Uitslag:
+2432	{0}+{1} · zet {2}
+2433	· zet
+2434	Wit
+2435	{0} heeft de tijd overschreden (vlag). Registreer de uitslag.
+2436	heeft de tijd overschreden (vlag). Registreer de uitslag.
+2437	Remise
+2438	Winst
+2439	De partij is beslist.
+2440	Kies 1-0, 0-1 of ½-½.
+2441	De schaakklok staat uit.
+2442	Het is niet de klok van die speler die loopt.
+2443	Wit wint (1-0)
+2444	Manier (mat, opgegeven, tijd …)
+2445	Remise (½-½)
+2446	Zwart wint (0-1)
+2447	Klok indrukken (zet gedaan)
+2448	Schaakklok
+2451	Strafpunten {0} – {1}{2}
+2452	Strafpunten
+2453	{0} · best of {1}
+2454	Rondes {0}
+2457	Kies de winnaar van de map.
+2458	De serie is beslist.
+2459	Niemand heeft nog {0} maps gewonnen.
+2460	Niemand heeft nog gewonnen
+2461	maps.
+2462	Map/ronde gewonnen
+2463	Score (winnaar)
+2464	Score (verliezer)
+2465	Time-out – {0}
+2466	Time-out –
+2467	Set {0} voor {1} ({2}-{3})
+2468	Wedstrijd
+2469	Serveerder: {0}
+2470	Serveerder:
+2471	{0}setpunt voor {1}
+2472	setpunt voor
+2473	Beslissende set –
+2474	{0}-{1} in sets
+2475	in sets
+2476	Kies wie de rally won.
+2477	De wedstrijd is beslist – er kunnen geen punten meer worden gegeven.
+2478	De wedstrijd is gepauzeerd.
+2479	Time-outs staan uit.
+2480	{0} heeft zijn time-outs in deze set gebruikt.
+2481	heeft zijn time-outs in deze set gebruikt.
+2482	De wedstrijd is nog niet beslist. Gebruik Afbreken of Walkover voor een bijzondere beslissing.
+2483	Serveerder
+2484	Service
+2485	Time-out
+2486	🟨 Gele kaart{0} – {1}{2}
+2487	🟨 Gele kaart
+2488	(teamofficial)
+2489	2e gele kaart
+2491	rode kaart
+2492	🟥 Rode kaart – {0}{1}
+2493	🟥 Rode kaart –
+2494	(het team)
+2495	Rode kaart – het team speelt met één speler minder
+2496	Rode kaart (kan na 20 min worden vervangen)
+2497	⏱ {0} minuten tijdstraf – {1}
+2498	minuten tijdstraf –
+2499	{0}e tijdstraf
+2500	🟥 {0}e tijdstraf leidt tot diskwalificatie – {1}
+2501	Dubbele kleine straf
+2502	Matchstraf
+2503	(team niet in ondertal)
+2506	Persoonlijke fout
+2507	Technische fout
+2508	Onsportieve fout
+2509	Diskwalificerende fout
+2510	diskwalificerende fout
+2511	2 technische/onsportieve fouten
+2512	🚫 {0} mag niet verder spelen ({1})
+2513	mag niet verder spelen (
+2514	Wissel {0}: {1} eruit, {2} erin
+2515	Wissel
+2516	eruit,
+2517	Blessuretijd: +{0} min
+2518	Blessuretijd: +
+2519	mist
+2520	Blessuretijd +{0}
+2521	Blessuretijd +
+2522	{0}: {1} – {2} ({3}:{4} over)
+2523	over)
+2524	Teamfouten {0}: {1}{2}
+2525	Teamfouten
+2526	– vrije worpen (bonus)
+2527	Na {0}
+2528	Na
+2529	Reguliere speeltijd
+2530	Gelijkspel – de wedstrijd moet worden beslist. Start {0}.
+2531	Gelijkspel – de wedstrijd moet worden beslist. Start
+2532	Gelijkspel – de wedstrijd wordt beslist met {0}.
+2533	Gelijkspel – de wedstrijd wordt beslist met
+2534	Kies team.
+2535	De wedstrijd is niet bezig.
+2536	{0} staat uit in de regelset.
+2537	staat uit in de regelset.
+2538	{0} is uit de wedstrijd ({1}) en kan niet scoren.
+2539	is uit de wedstrijd (
+2540	) en kan niet scoren.
+2541	zit een tijdstraf uit en kan niet scoren.
+2542	Kaarten staan uit in de regelset.
+2543	is al uit de wedstrijd.
+2544	Wissels staan uit.
+2545	Het team heeft alle {0} wissels gebruikt.
+2546	Het team heeft alle wissels gebruikt
+2547	{0} is van het veld gestuurd en mag niet terugkomen.
+2548	is van het veld gestuurd en mag niet terugkomen.
+2549	Het team heeft geen time-outs meer.
+2550	{0} staat uit.
+2551	staat uit.
+2552	Speel eerst {0}.
+2553	eerst.
+2554	De strafschoppenserie begint pas als de speeltijd voorbij is.
+2555	De wedstrijd is niet gelijk.
+2556	De wedstrijd kan niet in gelijkspel eindigen. Speel {0}.
+2557	De wedstrijd kan niet in gelijkspel eindigen. Speel
+2558	De wedstrijd kan niet in gelijkspel eindigen. Beslis hem met {0}.
+2559	De wedstrijd kan niet in gelijkspel eindigen. Beslis hem met
+2560	De wedstrijd kan volgens de regelset niet in gelijkspel eindigen.

@@ -1,0 +1,350 @@
+1421	Powszechna praktyka w ligach i klubach, np. 3-1-0 punktów za zwycięstwo, remis i porażkę. Nie jest to oficjalna zasada gry.
+1422	Wasze własne
+1423	Skomager i własne dyscypliny nie mają wspólnych zasad. Sami decydujecie o zdarzeniach, punktach bonusowych i ujemnych.
+1424	Miejsce
+1425	Przy równej liczbie punktów turniej ustala kolejność, np. punkty → bezpośredni mecz → bilans bramek.
+1426	Wypożyczenie
+1427	Wypożycz tablicę pubowi lub klubowi
+1428	Gość
+1429	Nowe konta zaczynają jako gość i widzą turniej, ranking i historię.
+1430	Rola
+1431	W panelu admina wyszukujesz ich i nadajesz rolę, np. użytkownik lub administrator tablicy.
+1432	Własna tablica
+1433	Logują się własnym kontem i używają tylko własnej tablicy.
+1434	Pytania
+1435	Warto wiedzieć
+1436	Czy zasady są oficjalne?
+1437	Każda zasada jest oznaczona jako oficjalna, powszechny standard lub funkcja BanditBoard. Wartości domyślne wynikają z podanego źródła zasad, ale federacje i turnieje mogą mieć własne wydania — zawsze sprawdzaj obowiązujące wydanie i dostosuj zasady przed meczem.
+1438	Czy możemy używać własnych zasad pubowych?
+1439	Tak. Skomager i „Własna dyscyplina” nie mają wspólnych oficjalnych zasad — sami tworzycie zdarzenia, punkty bonusowe i ujemne. Przykłady takie jak „kręgiel” i „faul” to tylko propozycje do zmiany.
+1440	Czy musimy coś instalować?
+1441	Nie. BanditBoard Live działa w przeglądarce na telefonie, tablecie, komputerze i TV. Na telefonie stronę można dodać do ekranu głównego jako aplikację.
+1442	Czy pub może wypożyczyć tablicę?
+1443	Tak. Administrator tworzy pub lub klub z e-mailem i osobą kontaktową i nadaje rolę. Logują się i używają tylko własnej tablicy.
+1444	Edycja strony wymaga zalogowania prawdziwym kontem administratora.
+1446	Czeka na zatwierdzenie
+1447	Zatwierdzony
+1448	Odrzucony
+1449	Tymczasowo wyłączony
+1450	Wyłączony
+1451	Użytkownik
+1452	Administrator tablicy
+1453	Zarządzaj tablicą
+1454	Administrator-menedżer
+1455	Zarządzaj ustawieniami
+1456	Wynajem
+1457	Tylko widok publiczny. Bez tablicy.
+1458	Własna tablica i własne funkcje. Bez administracji.
+1459	Prowadzenie tablicy na żywo: punkty, gracze, timer, mecze i pilot.
+1460	Wszystko, co administrator tablicy, plus turnieje, gracze i import.
+1461	Użytkownicy, puby, ustawienia i tablica. Bez innych menedżerów.
+1462	Pełny dostęp, także do innych administratorów i menedżerów.
+1463	Wynik musi zostać zatwierdzony
+1464	Mecz jest oznaczony jako wstępny, dopóki dyrektor turnieju nie zatwierdzi wyniku.
+1465	Włącz automatyczny ranking
+1466	Włącz aktualizacje na żywo
+1467	Strona na żywo pobiera nowe zdarzenia automatycznie.
+1468	Wyświetlanie na dużym ekranie
+1469	Prosty
+1470	Szczegółowy widok TV
+1471	Pokaż dziennik zdarzeń na tablicy
+1472	Włącz nakładkę OBS
+1473	Styl nakładki
+1474	Pasek wyniku u góry
+1475	Ramka w rogu
+1476	Pełna tablica (1920×1080)
+1477	Pokaż zegar/fazę w nakładce
+1478	Punkty za zwycięstwo
+1479	Punkty za remis
+1480	Punkty za porażkę
+1481	Kolejność przy równej liczbie punktów
+1482	Punkty → bilans bramek → strzelone bramki → mecze bezpośrednie
+1483	Punkty → mecze bezpośrednie → bilans bramek → strzelone bramki
+1484	Punkty → liczba zwycięstw → bilans bramek → strzelone
+1486	Punkty → zwycięstwa → stosunek setów → stosunek punktów → mecze bezpośrednie
+1488	Punkty → mecze bezpośrednie → stosunek setów
+1489	Punkty → różnica legów/frame'ów → wygrane → mecze bezpośrednie
+1491	Punkty → mecze bezpośrednie → różnica
+1493	Punkty → Buchholz → Sonneborn-Berger → zwycięstwa
+1495	Punkty → Sonneborn-Berger → Buchholz → mecze bezpośrednie
+1497	Punkty → mecze bezpośrednie → zwycięstwa
+1499	Punkty → zwycięstwa → miejsca na podium → najlepszy wynik
+1501	Punkty → najlepszy pojedynczy wynik
+1502	Włącz zegar meczowy
+1503	Bez zegara meczowego zdarzenia są rejestrowane bez minuty, a kar czasowych nie da się odliczać.
+1504	Liczba: {0}
+1505	Liczba
+1506	Długość na {0} (minuty)
+1507	Długość na
+1508	(minuty)
+1509	Długość przerwy
+1510	Zegar liczy
+1511	W górę (0 → koniec)
+1512	W dół (pozostały czas)
+1513	Włącz doliczony czas
+1514	Włącz dogrywkę
+1515	Bez dogrywki remisowe mecze pucharowe trzeba rozstrzygnąć w inny sposób.
+1516	Liczba części dogrywki
+1517	Długość części dogrywki
+1518	Włącz rzuty karne
+1519	Mecz może zakończyć się remisem
+1520	Jeśli remis nie jest dozwolony, dogrywka lub rzuty karne muszą być włączone.
+1521	Mecz można zakończyć przed czasem
+1522	Mecz ma sędziego/osobę odpowiedzialną
+1523	Bramka
+1524	Bramka z rzutu karnego
+1525	Bramka samobójcza
+1526	samobój
+1527	Przyznano rzut karny
+1528	Rzut karny niewykorzystany
+1529	Rzut karny obroniony
+1530	Rzut karny powtórzony
+1531	Rzut wolny
+1532	Rzut wolny pośredni
+1533	Rzut rożny
+1534	Rzut od bramki
+1535	Wrzut z autu
+1536	Dogrywka
+1537	Rzuty karne
+1539	2025/26 (sprawdź najnowsze wydanie)
+1540	Zasady gry są zgodne z IFAB. Punkty ligowe (3-1-0) i rozstrzyganie remisów to zasady turnieju, nie IFAB.
+1541	Kręgiel (przykład)
+1542	Przykład – zmień nazwę i wartość na własne zasady
+1543	Faul (przykład)
+1544	Przykład punktów ujemnych: punkty trafiają do przeciwników
+1545	Piłka nożna
+1546	Gry z piłką i sporty drużynowe
+1547	bramki
+1548	Bramki, zegar meczowy, połowy, doliczony czas, kartki, rzuty karne i seria rzutów karnych.
+1549	11-osobowa · 2 × 45 min
+1550	7-osobowa · 2 × 25 min
+1551	5-osobowa · 2 × 20 min
+1552	Turniej lokalny · 2 × 20 min
+1553	Puchar · dogrywka + karne
+1554	Graczy w drużynie na boisku
+1555	Włącz zmiany
+1556	IFAB zezwala w wielu rozgrywkach na maksymalnie pięć – decyduje turniej.
+1557	Włącz żółte i czerwone kartki
+1558	Druga żółta kartka oznacza wykluczenie
+1559	Kartki dla trenera/osoby funkcyjnej
+1560	Włącz rzuty karne
+1561	Pokazuj rzuty wolne, rożne, wrzuty itp.
+1562	Niepotrzebne w prostym turnieju.
+1563	Futsal
+1564	Piłka halowa: 2 × 20 min efektywnego czasu, lotne zmiany, przerwy na żądanie.
+1566	sprawdź najnowsze wydanie
+1567	Przerwy na żądanie na drużynę
+1568	Pokazuj rzuty wolne, rożne itp.
+1569	Piłka ręczna
+1570	Bramki, 2 × 30 min, przerwy na żądanie, 2-minutowe kary, czerwone kartki i rzuty karne z 7 metrów.
+1572	Liczba przerw i dogrywka zależą od zasad turnieju.
+1573	Bramka z 7 metrów
+1574	Przyznano rzut z 7 metrów
+1575	Rzut z 7 metrów niewykorzystany
+1576	Włącz zmiany (dziennik)
+1577	Zmiany w piłce ręcznej są dowolne – włącz, aby je rejestrować.
+1578	Przerwy drużynowe na drużynę w meczu
+1579	Włącz ostrzeżenia i czerwone kartki
+1580	Długość kary
+1581	Liczba kar prowadząca do dyskwalifikacji
+1582	Koszykówka
+1583	Rzuty za 1, 2 i 3 punkty, 4 kwarty, dogrywka, faule osobiste i drużynowe, rzuty wolne i przerwy.
+1585	2024 (sprawdź najnowsze wydanie)
+1586	NBA stosuje inne długości kwart i limity fauli – ustaw zasady odpowiednio.
+1587	Rzut wolny (1)
+1588	Rzut wolny niecelny
+1589	Dogrywka
+1590	Punkty za rzut wolny
+1591	Punkty za kosz z wnętrza linii 3 punktów
+1592	Punkty za rzut za 3
+1593	Przerwy na połowę (2. połowa)
+1594	FIBA: 2 w pierwszej połowie, 3 w drugiej, 1 na dogrywkę.
+1595	Faule osobiste, po których gracz musi opuścić boisko
+1596	Faule drużynowe na kwartę przed rzutami wolnymi (bonus)
+1597	Hokej na lodzie
+1598	3 × 20 min, mniejsze/większe kary i gra w przewadze, dogrywka i rzuty karne.
+1600	System punktowy 3-2-1-0 to zasada turnieju (standard IIHF).
+1601	Przyznano rzut karny
+1602	Seria rzutów karnych
+1603	Graczy na lodzie (z bramkarzem)
+1604	Mniejsza kara
+1605	Większa kara
+1606	Kara za niesportowe zachowanie
+1607	Specjalne punkty po dogrywce/karnych
+1608	Punkty za zwycięstwo po dogrywce/karnych
+1609	Punkty za porażkę po dogrywce/karnych
+1610	Rugby (union)
+1611	Przyłożenie, podwyższenie, kopnięcie karne i drop gol, sin bin, czerwone kartki i punkty bonusowe.
+1614	Punkty bonusowe (4 przyłożenia / porażka maks. 7 punktami) to zasada turnieju.
+1615	Przyłożenie (try)
+1616	Podwyższenie
+1617	Kopnięcie karne
+1618	Drop gol
+1619	Przyłożenie karne
+1622	Graczy w drużynie
+1623	Punkty za przyłożenie
+1624	Punkty za podwyższenie
+1625	Punkty za kopnięcie karne
+1626	Punkty za drop gola
+1627	Punkty za przyłożenie karne
+1628	Wykluczenie za żółtą kartkę (sin bin)
+1629	Gracza z czerwoną kartką można zastąpić po 20 min (zasada testowa)
+1630	Stosowane w niektórych turniejach – sprawdźcie swoje zasady.
+1631	Pokaż młyn i aut
+1632	Punkt bonusowy za wiele przyłożeń
+1633	Liczba przyłożeń do punktu bonusowego
+1634	Punkt bonusowy za niską porażkę
+1635	Siatkówka
+1636	sety
+1637	Rally point do 25, decydujący set do 15, do 3 wygranych, przerwy i zagrywka.
+1639	2025–2028 (sprawdź najnowsze wydanie)
+1640	Do 3 wygranych setów
+1641	Do 2 wygranych setów (lokalnie)
+1642	Punkty do wygrania seta
+1643	Set wygrywa się co najmniej
+1644	Sety do wygrania meczu
+1645	Liczba setów decyduje, kiedy mecz się kończy.
+1646	Punkty w decydującym secie
+1647	Przerwy na drużynę na set
+1648	Zagrywka przechodzi na zdobywcę akcji
+1649	Pokaż informacje o zagrywce
+1650	Punkty według wyniku setów (3-2 daje 2-1)
+1651	Punkty za zwycięstwo 3-2
+1652	Punkty za porażkę 2-3
+1653	Siatkówka plażowa
+1654	2 na 2, sety do 21, decydujący set do 15, do 2 wygranych.
+1656	Tenis
+1657	Sporty rakietowe
+1658	15-30-40, przewaga lub no-ad, gemy, sety, tie-break i decydujący set. Singiel lub debel.
+1659	Decydujący set bywa różny: zwykły tie-break, super tie-break do 10 lub set z przewagą – wybierz według turnieju.
+1660	Do 2 wygranych setów
+1661	Super tie-break w 3. secie
+1662	Konkurencja
+1663	Singiel
+1664	Debel
+1665	Gemy do wygrania seta
+1666	No-ad (decydujący punkt przy 40-40)
+1667	Włącz tie-break
+1668	Tie-break przy
+1669	Punkty w tie-breaku
+1670	Decydujący set
+1671	Zwykły set z tie-breakiem
+1672	Super tie-break
+1673	Set z przewagą (bez tie-breaka)
+1674	Punkty w super tie-breaku
+1675	Padel
+1676	Debel, liczenie tenisowe, tie-break i opcjonalny golden point.
+1678	Golden point przy 40-40
+1679	Set z przewagą
+1680	Badminton
+1681	Rally point do 21, wygrana dwoma, limit 30, do 2 wygranych. Singiel i debel.
+1682	Mikst
+1683	Limit punktów
+1684	Tenis stołowy
+1685	Sety do 11, wygrana dwoma, zmiana serwisu co 2 punkty, do 3 lub 4 wygranych.
+1686	Zmiana serwisu po liczbie punktów
+1687	Przerwy na drużynę w meczu
+1688	Squash
+1689	Punkt za każdą akcję do 11, wygrana dwoma, do 3 wygranych gemów.
+1691	Punkty do wygrania gema
+1692	Gem wygrywa się co najmniej
+1693	Gemy do wygrania meczu
+1694	Dart (301 / 501)
+1695	Dart, bilard i gry pubowe
+1696	Pozostałe punkty, bust, double-in/-out, podpowiedź checkoutu, legi i sety.
+1699	Liczbę legów/setów i zasadę zamknięcia ustala turniej.
+1701	701 (drużyny)
+1702	501 straight-out (pub)
+1703	Wynik początkowy
+1704	Start (in)
+1705	Zamknięcie (out)
+1706	Double-out (bull liczy się jako podwójne)
+1707	Master-out (podwójne lub potrójne)
+1709	Zasada zamknięcia decyduje, czy checkout jest ważny.
+1710	Legi do wygrania (set lub mecz)
+1711	Graj w setach
+1712	Sety do wygrania meczu
+1713	Naprzemienny rozpoczynający w każdym legu
+1714	Przy maksymalnej liczbie rund wygrywa najniższa reszta.
+1715	Sprawdzaj kolejność rzutów
+1716	Pokaż propozycje checkoutu
+1717	Dart – Cricket
+1718	Zamknij 15–20 i bull, punktuj na otwartych polach. Standard lub no-score.
+1719	Cricket (wariant gry)
+1720	zasady lokalne się różnią
+1721	Cricket nie jest standardową konkurencją turniejową – zasady ustala się lokalnie.
+1722	Wariant
+1723	Standard (z punktami)
+1724	No-score (tylko zamykanie)
+1725	Legi do wygrania
+1726	Pool – 8-ball
+1727	Racki, pierwszy do N, zasada rozbicia, faule i ball in hand.
+1729	Zasady pubowe (blackball/angielski 8-ball) się różnią – ustaw zestaw zasad.
+1730	Racki do wygrania (race to)
+1731	Decyduje, kiedy mecz się kończy.
+1732	Kto rozbija
+1733	Na zmianę
+1734	Zwycięzca racka
+1735	Przegrany racka
+1736	Ball in hand po faulu
+1737	Trzy faule z rzędu przegrywają racka
+1738	Pool – 9-ball
+1739	Racki, pierwszy do N, trzy faule z rzędu, golden break.
+1740	Pool – 10-ball
+1741	Call shot, racki, pierwszy do N.
+1742	Snooker
+1743	Punkty za bile, właściwa kolejność, faule 4–7, breaki i frame'y.
+1744	15 czerwonych
+1745	Snooker z 6 czerwonymi
+1746	10 czerwonych
+1747	Liczba czerwonych
+1748	Frame'y do wygrania
+1749	Minimalne punkty karne za faul
+1750	Sprawdzaj kolejność bil
+1751	Czarna jest ponownie ustawiana przy remisie
+1753	Wasze własne zasady punktowe: kręgle, bile, kombinacje, punkty bonusowe i ujemne.
+1754	Zasady lokalne
+1755	Brak oficjalnego źródła zasad
+1756	Skomager nie ma wspólnych oficjalnych zasad. Zdarzenia (np. kręgle i faule) tworzycie sami i nie mieszają się one z poolem.
+1757	Zwycięzca
+1758	Najwyższy wynik
+1759	Najniższy wynik
+1760	Zezwól na ujemny wynik
+1761	Przy punktach ujemnych wykonawca też traci punkty
+1762	Wył.: tylko przeciwnicy dostają punkty. Wł.: wykonawcy dodatkowo się odejmuje.
+1763	Zakończ automatycznie po osiągnięciu celu
+1764	Punkty rankingowe według miejsca
+1765	Quiz
+1766	Sporty umysłowe i e-sport
+1767	Drużyny, rundy, punkty za odpowiedź, punkty bonusowe i ujemne, ranking łączny.
+1768	Typ
+1769	Liczba rund
+1770	Punkty za poprawną odpowiedź
+1771	Użyj limitu czasu (zegar)
+1772	Zakończ automatycznie po ostatniej rundzie
+1773	Własna dyscyplina
+1774	Niestandardowa
+1775	Zbuduj zestaw zasad od zera z własnymi punktami, karami i limitami czasu.
+1776	Wasz własny zestaw zasad
+1777	Przy punktach dla przeciwnika wykonawca też traci punkty
+1778	Użyj zegara meczowego
+1779	Kręgle
+1780	Kręgle i golf
+1781	10 ramek, strike i spare z bonusem, 10. ramka, serie, handicap i wynik drużynowy.
+1784	Liczba serii
+1785	Włącz handicap
+1786	Handicap na serię podaje się dla każdego uczestnika.
+1787	Pokaż wyniki drużynowe
+1788	Golf
+1789	Stroke play, Stableford i match play, par na dołek, handicap z indeksem dołków i uderzenia karne.
+1790	2023 (sprawdź najnowsze wydanie)
+1791	Wpisz par i indeks dołków pola.
+1792	Stroke play
+1793	Stableford
+1794	Match play
+1795	Forma gry
+1796	Match play (2 graczy)
+1797	Forma gry decyduje o całym obliczaniu wyniku.
+1798	Liczba dołków
+1799	Par na dołek
+1800	Dostosuj do karty wyników pola.

@@ -1,0 +1,350 @@
+1801	Tasoituslisä
+1802	Vaikeusjärjestys per reikä
+1803	Muuta kentän vaikeusjärjestyksen mukaiseksi.
+1804	Moottoriurheilu ja kilpa-ajo
+1805	Moottoriurheilu ja kestävyys
+1806	Kierrosajat, sijoitukset, aikarangaistukset, drive-through, stop-and-go, DSQ ja pistetaulukko.
+1808	International Sporting Code ja lajin säännöt
+1809	Pistetaulukko on muokattava esimerkki – ei yleinen virallinen pistejärjestelmä.
+1810	Ratakilpailu
+1811	Karting
+1812	Ralli (aika per erikoiskoe)
+1817	Ralli
+1818	Muu
+1819	Kilpailun enimmäisaika
+1820	Ajan näyttö
+1821	Tuhannesosat
+1822	Sadasosat
+1823	Kymmenesosat
+1824	Rangaistukset on tuomarin/ylläpitäjän hyväksyttävä
+1825	Suorittamaton drive-through/stop-and-go antaa (s)
+1826	Sama aika antaa jaetun sijoituksen
+1827	Päätä automaattisesti, kun kaikki ovat maalissa/keskeyttäneet
+1828	Pisteet sijoituksen mukaan (esimerkki)
+1829	Esimerkki – muuta sarjanne mukaiseksi.
+1830	Pisteet nopeimmasta kierroksesta
+1831	Pisteet paalupaikasta
+1832	Pyöräily
+1833	Maantie, rata, MTB, BMX, cyclocross ja aika-ajo: ajat, kierrokset, rangaistukset ja DSQ.
+1835	Maantie
+1836	Rata
+1837	Maastopyöräily
+1838	Cyclocross
+1839	Aika-ajo
+1840	Rangaistukset on hyväksyttävä
+1841	Pisteet sijoituksen mukaan
+1842	Yleisurheilu – juoksu
+1843	Yleisurheilu ja uinti
+1844	Pika-, keski- ja pitkät matkat, viesti, aidat ja maraton: radat, loppuajat, varaslähtö, DSQ.
+1846	Pikamatka (100–400 m)
+1847	Keskimatka
+1848	Pitkä matka/maraton
+1849	Viesti
+1850	Aitajuoksu
+1851	Pikamatka
+1852	Pitkä matka
+1853	Maraton
+1854	Varaslähtö johtaa hylkäykseen
+1855	Pois: ensimmäisestä varaslähdöstä varoitus, toisesta DSQ.
+1856	Ratajako
+1857	Yleisurheilu – hypyt ja heitot
+1858	Pituus, kolmiloikka, kuula, kiekko, keihäs, moukari – korkeus ja seiväs – sekä moniottelu.
+1859	Moniottelu: pisteet syötetään World Athleticsin virallisista pistetaulukoista.
+1860	Pituus-/heittolaji
+1861	Korkeushyppy / seiväshyppy
+1862	Moniottelu
+1863	Lajityyppi
+1864	Pituus/heitto (paras yritys)
+1865	Korkeus/seiväs (rima)
+1866	Moniottelu (pisteet)
+1867	Lajityyppi määrää tuloslaskennan.
+1868	Yritysten määrä
+1869	Mittayksikkö
+1870	Metri
+1871	Uinti
+1872	Matkat, uintitavat, viestit, erät, finaalit, radat, ajat ja hylkäys.
+1875	Uintitapa
+1876	Vapaa
+1877	Selkä
+1878	Rinta
+1879	Perhonen
+1880	Sekauinti
+1881	Matka (m)
+1882	Hylkäykset on hyväksyttävä
+1883	Päätä automaattisesti, kun kaikki ovat maalissa
+1884	Shakki
+1885	Valkea/musta, 1-0, ½-½, 0-1, aikakontrolli valinnaisella shakkikellolla, Buchholz ja Sonneborn-Berger.
+1886	Klassinen 90+30
+1887	Pikashakki 15+10
+1888	Salamashakki 3+2
+1889	Miettimisaika
+1890	Lisäys per siirto
+1891	Käytä shakkikelloa BanditBoardissa
+1892	E-urheilu
+1893	Pelit, joukkueet, paras N kartasta/kierroksesta, rangaistuspisteet, hylkäys ja turnauskaavio.
+1894	Turnauksen järjestäjä
+1895	Pelin/turnauksen säännöt
+1896	E-urheilun säännöt vaihtelevat pelistä toiseen – säädä ne turnauskohtaisesti.
+1897	Peli
+1898	Paras (kartoista/kierroksista)
+1899	Pisteytys
+1900	Tuomarit per erä (10-point must)
+1901	Erän pituus
+1902	Tauko erien välillä
+1903	Tuomarien määrä
+1904	10-point must (erän voittaja saa 10)
+1905	Enimmäispisteet per erä
+1906	Vähimmäispisteet per erä
+1907	Kirjaa knockdownit
+1908	TKO / tuomarin keskeytys
+1909	Tekninen päätös
+1910	Ottelu keskeytetty (ei päätöstä)
+1911	Tuomarien päätös (manuaalinen)
+1912	Tekniset pisteet
+1913	Otteluaika per erä
+1914	Kamppailulajit
+1915	tarkista uusin painos ja valitse säännöt (amatööri/ammattilainen)
+1916	Nyrkkeily
+1917	Erät, tuomarikortit (10-point must), knockdownit, varoitukset, pistevähennykset, KO/TKO ja päätös.
+1918	IBA / ammattilaisliitot
+1919	Lajin säännöt
+1920	Amatööri- ja ammattinyrkkeilyssä on eri eräluvut ja säännöt.
+1921	Luovutus kulmassa (RTD)
+1922	Amatööri 3 × 3 min
+1923	Ammattilainen 12 × 3 min
+1924	3 tai 5 erää à 5 min, tuomarikortit, KO, TKO, submission ja päätös.
+1927	5 × 5 min (mestaruusottelu)
+1928	Kickboksing
+1929	Erät, tuomarikortit, knockdownit, varoitukset ja päätökset.
+1937	Päätös
+1938	Ottelu keskeytetty
+1939	Shido, joka johtaa hansoku-makeen
+1940	Rangaistus antaa pisteitä vastustajalle
+1941	Tasapisteissä
+1943	Vähiten rangaistuksia
+1944	Tasapeli
+1945	Karate (kumite)
+1946	Yuko, waza-ari, ippon, piste-ero ja varoitukset.
+1949	Varoitus (kategoria)
+1950	Piste-ero
+1951	Hansoku (hylkäys)
+1952	Tuomarien päätös (hantei)
+1953	Pisteet yukosta
+1954	Pisteet waza-arista
+1955	Pisteet ipponista
+1956	Tasapeli / tuomarien päätös
+1957	Jatka ensimmäiseen pisteeseen
+1959	Pisteet lyönneistä ja potkuista (vartalo/pää, kiertopotku), gam-jeom ja piste-ero.
+1962	World Taekwondo käyttää nykyisin paras kolmesta -eriä. Valitse 1 erä per ottelu tai ratkaise käsin.
+1963	Lyönti
+1964	Potku vartaloon
+1965	Potku päähän
+1966	Kiertopotku vartaloon
+1967	Kiertopotku päähän
+1969	Tuomarin keskeytys (RSC)
+1970	Pisteet lyönnistä
+1971	Pisteet potkusta vartaloon
+1972	Pisteet potkusta päähän
+1973	Pisteet kiertopotkusta vartaloon
+1974	Pisteet kiertopotkusta päähän
+1975	Gam-jeom antaa pisteitä vastustajalle
+1976	Pisteet per gam-jeom
+1978	Paini
+1979	1, 2, 4 ja 5 pisteen suoritukset, passiivisuus, tekninen ylivoima ja selätys.
+1981	Vapaapainilla ja kreikkalais-roomalaisella on eri raja tekniselle ylivoimalle.
+1982	1 piste
+1983	2 pistettä
+1984	4 pistettä
+1985	5 pistettä
+1986	Selätys (pin)
+1987	Passiivisuus/varoitus
+1988	Selätys
+1989	Tekninen ylivoima
+1990	Pisteet/kriteerit
+1991	Vapaapaini
+1992	Kreikkalais-roomalainen
+1993	Tekninen ylivoima piste-erolla
+1994	Varoitus antaa pisteitä vastustajalle
+1995	Pisteet per varoitus
+1996	Kriteerit (viimeinen piste, suurin suoritus)
+1997	Ottelun kulku
+1998	Avaa ottelu uudelleen
+1999	Vain virheen sattuessa – toiminto kirjataan lokiin
+2000	Aloita ottelu
+2001	Aloita {0}. {1}
+2002	Aloita
+2003	Pysäytä kello
+2004	Jatka kelloa
+2005	Lopeta {0}. {1}
+2006	Loppu
+2007	Päätä ottelu
+2008	Erityispäätökset
+2009	Syy
+2010	Keskeytä ottelu
+2011	Siirrä ottelua
+2012	Ottelu ei ole päättynyt.
+2013	Ottelu on päättynyt. Avaa se ensin uudelleen, jos siinä on virhe.
+2014	Aloita ottelu ensin.
+2015	Ottelu on jo alkanut.
+2016	Kello on jo käynnissä.
+2017	Kello on jo pysähdyksissä.
+2018	Päätä nykyinen jakso ensin.
+2019	Mikään jakso ei ole käynnissä.
+2020	Valitse voittaja.
+2021	Valitse, kuka hylätään.
+2022	Keskeytetty ottelu
+2023	Siirretty ottelu
+2024	Ei alkanut
+2025	Tauko
+2026	{0} · tauko
+2027	· tauko
+2028	{0}: arvon on oltava kyllä/ei.
+2029	: arvon on oltava kyllä/ei.
+2030	{0}: valitse jokin vaihtoehdoista.
+2031	: valitse jokin vaihtoehdoista.
+2032	{0}: on oltava tekstiä (enintään 200 merkkiä).
+2033	: on oltava tekstiä (enintään 200 merkkiä).
+2034	{0}: saa sisältää vain numeroita.
+2035	: saa sisältää vain numeroita.
+2036	{0}: liian monta riviä.
+2037	: liian monta riviä.
+2038	{0}: on oltava luku.
+2039	: on oltava luku.
+2040	{0}: on oltava kokonaisluku.
+2041	: on oltava kokonaisluku.
+2042	{0}: on oltava vähintään {1}.
+2043	: on oltava vähintään
+2044	{0}: saa olla enintään {1}.
+2045	: saa olla enintään
+2046	Tasapeli ei ole sallittu, mutta jatkoaika tai rangaistuspotkukilpailu ei ole päällä – tasapeliin päättynyttä ottelua ei voi ratkaista.
+2047	Lisäaika vaatii otteluajan.
+2048	Reikäpeli vaatii tasan kaksi pelaajaa per ottelu.
+2049	reikä(ä).
+2050	Tapahtumia ei vielä ole. Lisää pistesääntönne ennen kuin sääntöjä käytetään.
+2051	Tapahtumalta puuttuu nimi.
+2052	Tapahtuma ”{0}” on kahdesti.
+2053	Tapahtuma ”
+2054	” on kahdesti.
+2055	”{0}”: pistearvon on oltava 0–10000.
+2056	”: pistearvon on oltava 0–10000.
+2057	Pistetaulukko antaa enemmän pisteitä alemmalle sijoitukselle kuin ylemmälle.
+2058	Tuntematon laji: {0}
+2059	Tuntematon laji:
+2060	Tuntematon osallistuja.
+2061	Rima: {0} {1}
+2062	Rima:
+2063	{0}: yritys {1} – {2}
+2064	: yritys
+2065	hylätty (X)
+2066	Korkeus {0} {1}
+2067	Korkeus
+2068	Enintään {0} yritystä
+2069	Enintään
+2070	yritystä
+2071	Paras tulos
+2072	Valitse osallistuja.
+2073	Moniottelu kirjataan lajeittain.
+2074	Aseta riman korkeus ensin.
+2075	{0} on ulkona kolmen peräkkäisen epäonnistumisen jälkeen.
+2076	on ulkona kolmen peräkkäisen epäonnistumisen jälkeen.
+2077	{0} on jo ylittänyt {1}.
+2078	on jo ylittänyt
+2079	{0} on käyttänyt kaikki {1} yritystä.
+2080	on käyttänyt kaikki
+2081	yritystä.
+2082	Kirjoita tulos yksikössä {0} (esim. 6.45).
+2083	Kirjoita tulos yksikössä
+2084	(esim. 6.45).
+2085	Kirjoita korkeus.
+2086	Rimaa voi vain nostaa.
+2087	Pisteiden on oltava kokonaisluku (0–2000) virallisesta pistetaulukosta.
+2088	Hyväksytty yritys
+2089	Yritys
+2090	Tulos ({0})
+2091	Tulos (
+2092	Hylätty yritys (X)
+2093	Aseta riman korkeus
+2094	Rima
+2095	Korkeus (m)
+2096	Ylitetty (O)
+2097	Epäonnistunut (X)
+2098	Kirjaa laji
+2099	Lajit
+2100	Tulos
+2101	Pisteet (virallisesta taulukosta)
+2102	1 sarja
+2105	Sarja {0}/{1}
+2106	Sarja
+2107	Joukkue {0}: {1}
+2108	Joukkue
+2109	Kaatuneet keilat yhteensä
+2110	Valitse pelaaja.
+2111	on pelannut kaikki sarjat.
+2112	Paikko edellyttää, että ensimmäisellä heitolla kaatui keiloja.
+2113	Kaatuneiden keilojen määrän on oltava 0–10.
+2114	Pystyssä on vain {0} keilaa.
+2115	Pystyssä on vain
+2116	Heitto
+2117	Kaatuneet keilat (0–10)
+2118	Kaato (X)
+2119	Paikko (/)
+2120	Kouru (0)
+2121	Erä {0}, tuomari {1}: {2} {3} – {4} {5}
+2122	Erä
+2123	, tuomari
+2124	Knockdown – {0} matossa
+2125	Knockdown –
+2126	matossa
+2127	Varoitus – {0}{1}
+2128	Varoitus –
+2129	Pistevähennys {0} – {1}
+2130	Pistevähennys
+2131	Rangaistus
+2132	{0} häviää rangaistuksilla ({1})
+2133	häviää rangaistuksilla (
+2134	Ottelu keskeytetty: {0}{1}
+2135	Ottelu keskeytetty:
+2136	– voittaja {0}
+2137	– voittaja
+2138	Tasapeli (yksimielinen)
+2139	Tasapeli (split)
+2140	Yksimielinen tuomariston päätös
+2141	Enemmistöpäätös
+2142	Split-päätös
+2143	Ennen ottelua
+2144	Golden score / lisä
+2145	Erä {0}/{1}
+2147	Var. {0}
+2148	Var.
+2149	Voitto piste-erolla
+2150	Hylkäys (rangaistukset)
+2151	Voitto pisteillä
+2152	Voitto vähemmillä rangaistuksilla
+2153	Ottelu on ratkennut.
+2154	Erän on oltava 1–{0}.
+2155	Erän on oltava 1–
+2156	Tuomarin on oltava 1–{0}.
+2157	Tuomarin on oltava 1–
+2158	Pisteiden per erä on oltava {0}–{1}.
+2159	Pisteiden per erä on oltava
+2160	10-point must: erän voittajalla on oltava {0}.
+2161	10-point must: erän voittajalla on oltava
+2162	Tuomari {0} on jo pisteyttänyt erän {1}. Mitätöi se ensin.
+2163	Tuomari
+2164	on jo pisteyttänyt erän
+2165	Valitse urheilija.
+2166	Tuomarin {0} pisteet erästä {1} puuttuvat.
+2167	Puuttuu tuomarin
+2168	pisteet erästä
+2169	Tasapeli – jatka golden scorella, kunnes urheilija saa pisteen.
+2170	Valitse päätös.
+2171	Tuomarien pisteet erästä
+2172	Tuomarikortti
+2173	Tuomari nro
+2174	Pisteet {0}
+2175	Pisteet
+2176	Knockdown (matossa)
+2177	Tapahtumat
+2178	Varoitus
+2179	Rangaistukset
+2180	Ratkaise ottelu

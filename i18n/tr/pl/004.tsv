@@ -1,0 +1,325 @@
+1061	Usunięto stół
+1062	TV – stół
+1063	Zeskanuj telewizorem, tabletem lub telefonem, aby pokazać tablicę na żywo dla stołu. OBS: użyj #overlay/
+1064	jako źródła przeglądarki.
+1065	Wpisz kod
+1066	Łączenie …
+1067	Wstrzymano mecz
+1068	Rozpoczęto nową rundę
+1069	Runda {0} – zaczyna {1}
+1070	🔄 Runda
+1071	Wrócono do poprzedniego gracza
+1072	Utworzono nowe kody pilota
+1073	Włączono pilota
+1074	Zamknięto pilota
+1075	Nowe kody – urządzenia zdalne muszą zalogować się ponownie
+1076	🟢 Pilot jest aktywny
+1077	🔒 Pilot jest zamknięty
+1078	Pilot –
+1079	Zeskanuj, aby sterować tablicą jako {0}. Kod to {1}.
+1080	Zeskanuj, aby sterować tablicą jako
+1081	Zapisz turniej
+1082	Pobierz jako plik
+1083	Zapisz na komputerze
+1084	Zapisano jako
+1085	Zapisano turniej
+1086	Zapisano turniej jako plik
+1087	Otworzyć turniej? Bieżący turniej zostanie zastąpiony – najpierw go zapisz, jeśli chcesz go zachować.
+1088	Otwórz turniej
+1089	Nie udało się otworzyć
+1090	Usunąć zapisany turniej z komputera?
+1091	Usunięto zapisany turniej
+1092	Drużyna jest zablokowana
+1093	Ręcznie ustawiono aktywnego gracza
+1094	{0} ({1}, gracz {2})
+1095	, gracz
+1096	ma kolejkę
+1097	Przełączono na następnego gracza w drużynie
+1098	Ręcznie przejście do następnej kolejki
+1099	Co najmniej jeden sposób wprowadzania musi być włączony
+1100	Zmieniono wprowadzanie dart
+1101	na lotkę {0}, suma {1}, szybkie przyciski {2}, domyślnie {3}
+1102	na lotkę
+1103	, suma
+1104	, szybkie przyciski
+1105	, domyślnie
+1106	Zmieniono domyślne wprowadzanie dart
+1107	Wpisz wynik kolejki
+1108	Wybrano aktywną drużynę
+1109	Nieprawidłowa liczba – wpisz liczbę całkowitą, np. 6 lub -6
+1110	Zmieniono przyciski punktów
+1111	Wpisz liczbę od -999 do 999 (nie 0)
+1112	Dodano przycisk punktów
+1113	został dodany
+1114	Usunięto przycisk punktów
+1115	Zresetowano przyciski punktów
+1116	Domyślnie ±2–16
+1117	Zmieniono wybór mediów
+1118	Wyczyszczono wybór mediów
+1119	Usunąć {0} z folderu?
+1120	z folderu?
+1121	Usuń plik
+1122	Usunięto obraz
+1123	Nie udało się usunąć
+1124	Nie udało się otworzyć folderu
+1125	Folder jest otwarty na komputerze
+1126	Np. padel
+1127	Tworzy folder z podfolderami logo, sponsorzy, paski i tła.
+1128	Utwórz
+1129	Utworzono dyscyplinę w folderze mediów
+1130	Nie udało się utworzyć folderu
+1131	Usunięto drużynę
+1132	Maksymalnie 4 drużyny w jednym meczu
+1133	Zablokowano dostęp administratora
+1134	Zablokowane – tryb sędziego punktowego
+1135	Zalogowano jako administrator
+1136	Odblokowano administratora
+1137	Błędny PIN
+1138	Gracze skanują kod, znajdują siebie lub rejestrują się w BanditBoard Live i zapisują się na turniej.
+1139	Zeskanuj przeglądarką smart TV, tabletem lub telefonem, aby otworzyć tablicę na żywo.
+1140	Zapisano gracza
+1141	Wypisano gracza
+1142	Najpierw zakończ trwający mecz
+1143	Wpisz PIN
+1144	Pokazano stary mecz na dużym ekranie
+1145	Zatrzymano powtórkę na dużym ekranie
+1146	Teraz pokazywane na dużym ekranie
+1147	Duży ekran znowu pokazuje bieżący mecz
+1148	Wyeksportowano historię do Excela
+1149	Usunięto mecz z historii
+1150	Usunąć wszystkie mecze z historii?
+1151	Usuń wszystkie mecze
+1152	Usunięto wszystkie mecze z historii
+1153	Wyeksportowano historię jako CSV
+1154	Zmieniono ustawienie
+1155	Usunąć wszystkich graczy, drużyny, mecze i ustawienia?
+1156	Usunięto wszystkie dane
+1157	Dziennik zdarzeń zostaje zachowany
+1161	Nie udało się odczytać obrazu
+1162	Zmieniono nazwę stołu
+1163	Dodano logo sponsora
+1164	Dodano logo do
+1165	Nie udało się odczytać obrazu
+1166	Nie udało się odczytać pliku
+1167	Zmieniono datę/godzinę/miejsce
+1168	Wyświetlanie w OBS
+1169	Tekst timera
+1170	Zmieniono rundę
+1171	Zmieniono wyświetlany stół
+1172	Zmieniono zasady turnieju
+1173	Zmieniono widok
+1174	Zmieniono klawisz
+1175	Nie udało się odczytać pliku:
+1176	Otworzyć „{0}”? Bieżący turniej zostanie zastąpiony.
+1177	Otworzyć „
+1178	”? Bieżący turniej zostanie zastąpiony.
+1179	Nie udało się odczytać pliku
+1180	Użyj png, svg, webp lub jpg
+1181	Zamieniono logo systemu
+1182	Logo systemu zostało zaktualizowane na wszystkich ekranach
+1183	Nie udało się zapisać logo
+1185	Tablica odpoczywa – zaktualizuje się przy następnej zmianie
+1186	💤 Tablica odpoczywa (brak aktywności od 30 min). Kliknij tutaj lub gdziekolwiek, aby kontynuować.
+1187	Nowa wersja tablicy – aktualizacja …
+1189	Twoja rola to gość lub nie ma dostępu do tablicy.
+1190	Pilot, TV i nakładka wymagają administratora tablicy.
+1191	Otwieranie tablicy…
+1192	Link gracza jest nieprawidłowy. Pobierz nowy w Koncie albo przez QR na tablicy.
+1193	Link OBS jest nieprawidłowy. Pobierz nowy w Koncie.
+1194	Dostęp jest zamknięty
+1195	Administrator musi zatwierdzić konto, zanim będzie można otworzyć tablicę.
+1196	Skontaktuj się z BanditBoard, jeśli tablica ma zostać ponownie otwarta.
+1197	Przywrócono niezakończony mecz
+1198	Czekaj…
+1200	dyscyplin w katalogu.
+1201	Zobacz wszystkie dyscypliny i zasady
+1202	Strona nie istnieje
+1203	Mogła zostać przeniesiona lub jeszcze nie została opublikowana.
+1204	Na stronę główną
+1210	Moja tablica
+1211	Sport
+1212	Wyniki
+1213	Na żywo
+1214	Turniej
+1215	Aplikacja
+1216	Moje konto
+1217	Pilot
+1218	Pomoc
+1219	Admin
+1220	Edytuj stronę
+1221	Kontakt
+1222	Zaloguj się
+1223	Wylogowywanie…
+1224	Wyloguj się
+1225	BanditBoard Live, strona główna
+1227	Menu główne
+1228	Załóż konto
+1230	Menu
+1231	Zamknij menu
+1232	Strony
+1233	Twoje konto
+1234	Konto
+1235	Tablica wyników na żywo dla bilardu, darta i turniejów. Ta sama tablica na telefonie, TV i dużym ekranie.
+1236	Strona główna
+1237	Dyscypliny i zasady
+1238	Moja pomoc
+1239	Obserwuj nas
+1240	{0} dodaje się w panelu admina
+1241	dodaje się w panelu admina
+1242	Kontakt i media społecznościowe ustawia się w panelu administratora.
+1243	● NA ŻYWO
+1244	Wybierz …
+1245	Nazwa lub numer
+1246	np. 1:23.456 lub 10.52
+1247	Wypełnij „{0}”.
+1248	Wypełnij „
+1249	„{0}” musi być liczbą całkowitą.
+1250	” musi być liczbą całkowitą.
+1251	„{0}” musi być liczbą.
+1252	” musi być liczbą.
+1253	Wpisz czas np. jako 1:23.456 lub 10.52.
+1254	Znajdź uczestnika …
+1255	Zarejestruj
+1256	Anuluj
+1257	Początek meczu
+1258	Zegar wstrzymany
+1259	Zegar wznowiony
+1260	Koniec części
+1261	Nowa część
+1262	Mecz zakończony
+1263	Walkower
+1264	Dyskwalifikacja
+1265	Przerwany
+1266	Przełożony
+1267	Wznowiony
+1268	Poprawiono zegar
+1269	Brak zdarzeń.
+1271	Anulowano:
+1272	Anuluj
+1287	Konto czeka na zatwierdzenie.
+1288	Konto zostało odrzucone.
+1289	Konto jest tymczasowo wyłączone.
+1290	Dostęp jest zamknięty.
+1291	Nie znaleziono użytkownika.
+1292	Mój klub
+1293	Nie udało się utworzyć profilu.
+1294	Nie udało się zapisać profilu.
+1295	Tylko administrator może to zrobić.
+1296	Hasło musi mieć 8–40 znaków: litery, cyfry i myślnik.
+1297	Użytkownik z tym adresem e-mail już istnieje.
+1301	Utworzono użytkownika
+1302	Nieznana rola.
+1303	Nie możesz tu zmienić własnej roli.
+1304	Tylko administrator-menedżer może zmienić tę rolę.
+1305	Musi być co najmniej jeden administrator.
+1306	Zmieniono rolę
+1307	Jesteś jedynym administratorem. Przekaż rolę komuś innemu, zanim usuniesz siebie.
+1308	Konto nie ma hasła.
+1309	Hasło jest nieprawidłowe.
+1312	Tylko administrator może edytować administratora.
+1313	Nie możesz zamknąć własnego dostępu.
+1314	Tylko administrator może zablokować administratora.
+1315	Nieznany status.
+1316	Nie możesz zmienić własnego zatwierdzenia.
+1317	Tylko administrator może zmienić status administratora.
+1318	Zmieniono status konta
+1319	Tylko administrator tablicy może pokazać tablicę publicznie.
+1320	Gracz
+1321	Punkty ujemne
+1322	Faule
+1323	Klub
+1324	Stół finałowy
+1325	Transmisja
+1326	Stół 1
+1327	Stół
+1328	Tylko administrator może zmienić hasło administratora.
+1329	Użytkownik nie ma hasła. Utwórz nowego użytkownika z e-mailem.
+1330	Nie udało się zapisać hasła.
+1331	Nie możesz tu usunąć własnego konta.
+1332	Usunięto użytkownika
+1333	Tylko osoba zarządzająca ustawieniami może to zrobić.
+1334	Zmieniono ustawienia
+1335	Stopka i media społecznościowe
+1336	Nie masz uprawnień do tablicy.
+1337	Tablica jest za duża, aby ją zapisać.
+1338	Zmieniono wynik
+1339	Z {0}. Na {1}.
+1340	Z
+1341	Tylko administrator tablicy może utworzyć link OBS.
+1342	Wieczór klubowy
+1343	Link jest nieprawidłowy.
+1344	Nie udało się odczytać tablicy.
+1345	Wpisz co najmniej swoje imię.
+1346	Błędny PIN.
+1347	Zarejestrował się samodzielnie
+1348	Edytował własny profil
+1349	Gracz zarejestrował się przez link
+1350	Gracz zaktualizował profil przez link
+1351	Strona: zapisano stronę
+1352	Strona: usunięto stronę
+1353	Obraz może mieć maksymalnie 2 MB.
+1354	Strona: przesłano obraz
+1355	{0} ({1} KB)
+1357	Strona: usunięto obraz
+1358	Musisz być zalogowany prawdziwym kontem.
+1359	Twoje konto nie jest zatwierdzone.
+1360	Nie masz dostępu do edycji strony.
+1362	Strona z tym adresem już istnieje.
+1363	Strona już nie istnieje.
+1364	Nieznana strona.
+1365	Nie udało się odczytać pliku. Wybierz obraz.
+1366	Plik jest pusty.
+1367	Dozwolone są tylko JPG, PNG, WEBP i GIF (SVG i inne pliki są odrzucane).
+1368	Nieznany obraz.
+1369	Baner górny
+1370	Sekcja tekstowa
+1371	Obraz
+1372	Punkty / karty
+1373	Kroki (1-2-3)
+1374	Dyscypliny (lista automatyczna)
+1375	Zasady / etykiety
+1376	Wezwanie z przyciskiem
+1377	Pytania i odpowiedzi
+1378	Strona może mieć maksymalnie {0} sekcji.
+1379	Strona może mieć maksymalnie
+1380	Strona musi mieć tytuł.
+1381	Adres może zawierać tylko a-z, 0-9 i myślniki i nie może być jednym z adresów aplikacji.
+1382	Tablica wyników na żywo
+1383	Tablica wyników dla klubu, pubu i dużego ekranu
+1384	BanditBoard Live śledzi punkty, zasady i turnieje w ponad 35 dyscyplinach — od bilardu i darta po gry zespołowe i sporty walki. Prowadź mecz z telefonu i pokazuj go na TV, w OBS i na żywo w sieci.
+1385	Jak to działa
+1386	Od ustawienia do dużego ekranu w kilka minut
+1387	Załóż konto
+1388	Nowe konta widzą transmisje, wyniki i turnieje. Administrator daje dostęp do tablicy.
+1389	Wybierz dyscyplinę i zasady
+1390	Wybierz dyscyplinę i wariant, dostosuj zasady i rozpocznij mecz lub turniej.
+1391	Pokaż to na ekranie
+1392	Steruj tablicą z telefonu, pokazuj ją na TV lub w OBS i pozwól widzom oglądać na żywo.
+1393	Funkcje
+1394	Co potrafi tablica
+1395	Ponad 35 dyscyplin
+1396	Od poola, snookera i darta po piłkę nożną, tenis, sporty walki i bieganie. Każda dyscyplina ma własne zasady i własne liczenie punktów.
+1397	Wiele stołów i boisk
+1398	Każdy stół ma własny mecz. Przegląd pokazuje drużyny, rundy, punkty i miejsca.
+1399	TV i nakładka OBS
+1400	Widok na duży ekran i nakładka dla OBS/Streamlabs: pasek wyniku, ramka w rogu lub pełna tablica w 1920×1080.
+1401	Zegar i faza
+1402	Zegar liczący w górę lub w dół, data, godzina i miejsce — na TV i w nakładce.
+1403	Gracze i drużyny
+1404	Kartoteka graczy, drużyn i kapitanów, import z Excela lub CSV, ranking i historia.
+1405	Turnieje i ranking
+1406	Liga, grupy i system pucharowy z automatyczną tabelą i wybieraną kolejnością przy równej liczbie punktów.
+1407	Zatwierdzone wyniki
+1408	Wyniki można oznaczyć jako wstępne, dopóki dyrektor turnieju ich nie zatwierdzi.
+1409	To samo konto wszędzie
+1410	Zaloguj się na telefonie i na TV. Tablica jest zapisywana na koncie i idzie z tobą.
+1411	Wszystko jest zapisywane
+1412	Historia meczów, historia punktów i turnieje, abyście mogli kontynuować tam, gdzie skończyliście.
+1413	Dyscypliny
+1414	Dyscypliny z własnymi zasadami
+1415	Zasady w skrócie
+1416	Zasady podążają za dyscypliną — i za wami
+1417	Każda dyscyplina ma standardowy zestaw zasad, według którego liczy tablica: punkty, sety, legi, frame'y, czas lub miejsca. Przed meczem można dostosować zasady i wybrać warianty — np. piłkę 11-, 7- lub 5-osobową albo system pucharowy z dogrywką i rzutami karnymi.
+1418	Oficjalne
+1419	Wartość wynika z podanego oficjalnego źródła zasad. Federacje aktualizują zasady — zawsze sprawdzaj najnowsze wydanie.
+1420	Standard
