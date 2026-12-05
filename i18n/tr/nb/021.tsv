@@ -1,0 +1,97 @@
+3863	Reservekode
+3864	Slå på totrinnsinnlogging
+3865	Lås opp administrasjonen
+3866	Du har {0} reservekoder igjen. Lag nye under Administrasjon → Sikkerhet.
+3867	Du har
+3868	reservekoder igjen. Lag nye under Administrasjon → Sikkerhet.
+3869	Koden kunne ikke bekreftes.
+3870	Åpne autentiseringsappen din (f.eks. Google Authenticator eller Microsoft Authenticator), og tast den 6-sifrede koden for
+3871	. Du er låst opp i 12 timer på denne enheten.
+3872	Sjekker…
+3873	Bruk koden fra appen i stedet
+3874	Har du ikke telefonen? Bruk en reservekode
+3875	Oppsettet kunne ikke starte.
+3876	Koden stemmer ikke.
+3877	Skann en ny QR-kode med den nye telefonen. Den gamle virker til den nye er bekreftet.
+3878	Administrasjonen er beskyttet med totrinnsinnlogging. I tillegg til passordet taster du en kode fra telefonen – så kan ikke den som har stjålet passordet, komme inn.
+3879	Last ned en gratis autentiseringsapp på telefonen, f.eks.
+3880	Skann QR-koden, tast den første koden, og oppbevar reservekodene dine et trygt sted.
+3881	Starter…
+3882	Start oppsett
+3883	Skann koden med appen. På telefonen kan du i stedet trykke «Åpne i app».
+3884	QR-kode til autentiseringsappen
+3885	Åpne i app
+3886	Eller skriv inn nøkkelen manuelt:
+3887	Tast den 6-sifrede koden fra appen
+3888	Lagre reservekodene dine
+3889	Mister du telefonen, kan du komme inn med en av disse kodene. Hver kode virker én gang. De vises bare nå.
+3890	Skriv ut
+3891	Jeg har lagret reservekodene et trygt sted
+3892	Bekreftet
+3893	Bekreft med koden din
+3894	Takk. Trykk på knappen igjen for å fullføre endringen. Du trenger ikke taste koden igjen de neste 15 minuttene.
+3895	Endringer av roller, kontoer, betaling og rabatter krever en kode fra autentiseringsappen innen de siste 15 minuttene.
+3896	Brukere og steder
+3897	Ukjent enhet
+3898	Bekreft med koden fra autentiseringsappen for å fortsette.
+3899	Bare administratorer har totrinnsinnlogging her.
+3900	For mange feil koder. Vent 15 minutter, og prøv igjen.
+3901	Start oppsettet på nytt.
+3902	Koden stemmer ikke. Sjekk at klokken på telefonen går riktig, og tast den nyeste koden.
+3903	Ny telefon for totrinnsinnlogging
+3904	Totrinnsinnlogging slått på
+3905	Logg inn igjen, og prøv en gang til.
+3906	Totrinnsinnlogging er ikke satt opp ennå.
+3907	Koden stemmer ikke. Tast den nyeste koden fra appen.
+3908	Den koden er allerede brukt. Vent på den neste.
+3909	Administrasjonen låst opp
+3910	Låst opp med reservekode
+3911	Alle andre enheter logget ut
+3912	Administrasjonen låst
+3913	Nye reservekoder laget
+3914	Bare en administrator-manager kan tilbakestille andres totrinnsinnlogging.
+3915	Bruk «Bytt telefon» for din egen konto.
+3916	Totrinnsinnlogging tilbakestilt for en annen
+3917	Administrasjonen er låst.
+3918	Administrasjon er bare for administratorer.
+3919	Godkjenn nye kontoer, gi roller, opprett puber og klubber.
+3920	{0} venter på godkjenning
+3921	venter på godkjenning
+3922	Priser, Revolut, Testpilot, gratis Pro og rabattkoder.
+3923	{0} med Pro
+3924	med Pro
+3925	Forsiden, de faste sidene, egne sider, bilder og video.
+3926	Svar på henvendelser fra puber, klubber og spillere.
+3927	{0} åpne saker
+3928	åpne saker
+3929	Ingen åpne saker
+3930	Du er logget inn som
+3931	Sikkerhet
+3932	Totrinnsinnlogging er slått på. Denne enheten er låst opp til
+3933	Totrinnsinnlogging er ikke satt opp.
+3934	Den nye telefonen er klar.
+3935	Lås administrasjonen nå
+3936	Logge ut alle de andre enhetene dine (telefoner, nettbrett, andre datamaskiner)? Denne enheten forblir innlogget.
+3937	Alle andre enheter har mistet admin-tilgangen og blir logget helt ut innen 5 minutter.
+3938	Logg ut alle andre enheter
+3939	Lage nye reservekoder? De gamle slutter å virke.
+3940	Nye reservekoder
+3941	Bytt telefon
+3942	Enheter som er låst opp akkurat nå
+3943	· utløper
+3944	Administratorer og totrinnsinnlogging
+3945	På
+3946	Ikke satt opp
+3947	Tilbakestille totrinnsinnlogging for {0}? Bruk det bare hvis personen har mistet telefonen sin. Personen må sette det opp igjen ved neste innlogging.
+3948	Tilbakestille totrinnsinnlogging for
+3949	? Bruk det bare hvis personen har mistet telefonen sin. Personen må sette det opp igjen ved neste innlogging.
+3950	Totrinnsinnlogging er tilbakestilt for {0}.
+3951	Totrinnsinnlogging er tilbakestilt for
+3952	Mister en administrator telefonen og reservekodene sine, kan du tilbakestille totrinnsinnloggingen her. Er du selv låst ute, kan totrinnsinnlogging slås av midlertidig ved å sette
+3953	i Vercel.
+3954	Bekreft
+3955	kode tastet
+3956	denne enheten
+3957	reservekoder igjen.
+3958	Sikkerhetslogg
+3959	6-sifret kode

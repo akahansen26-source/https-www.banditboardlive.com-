@@ -3860,3 +3860,100 @@ Forhåndsvis
 Intet at vise endnu.
 Video (valgfri)
 Markér tekst og tryk på en knap. Tom linje = nyt afsnit.
+Reservekode
+Slå totrinslogin til
+Lås administrationen op
+Du har {0} reservekoder tilbage. Lav nye under Administration → Sikkerhed.
+Du har
+reservekoder tilbage. Lav nye under Administration → Sikkerhed.
+Koden kunne ikke bekræftes.
+Åbn din godkendelses-app (fx Google Authenticator eller Microsoft Authenticator), og tast den 6-cifrede kode for
+. Du er låst op i 12 timer på denne enhed.
+Tjekker…
+Brug koden fra appen i stedet
+Har du ikke telefonen? Brug en reservekode
+Opsætningen kunne ikke starte.
+Koden passer ikke.
+Scan en ny QR-kode med den nye telefon. Den gamle virker, indtil den nye er bekræftet.
+Administrationen er beskyttet med totrinslogin. Ud over din adgangskode skal du taste en kode fra din telefon – så kan en, der har stjålet adgangskoden, ikke komme ind.
+Hent en gratis godkendelses-app på telefonen, fx
+Scan QR-koden, tast den første kode, og gem dine reservekoder et sikkert sted.
+Starter…
+Start opsætning
+Scan koden med appen. På telefonen kan du i stedet trykke “Åbn i app”.
+QR-kode til godkendelses-appen
+Åbn i app
+Eller skriv nøglen ind manuelt:
+Tast den 6-cifrede kode fra appen
+Gem dine reservekoder
+Mister du telefonen, kan du komme ind med en af disse koder. Hver kode virker én gang. De vises kun nu.
+Print
+Jeg har gemt reservekoderne et sikkert sted
+Bekræftet
+Bekræft med din kode
+Tak. Tryk på knappen igen for at gennemføre ændringen. Du behøver ikke taste koden igen de næste 15 minutter.
+Ændringer af roller, konti, betaling og rabatter kræver en kode fra din godkendelses-app inden for de sidste 15 minutter.
+Brugere og steder
+Ukendt enhed
+Bekræft med koden fra din godkendelses-app for at fortsætte.
+Kun administratorer har totrinslogin her.
+For mange forkerte koder. Vent 15 minutter, og prøv igen.
+Start opsætningen forfra.
+Koden passer ikke. Tjek at telefonens ur er rigtigt, og tast den nyeste kode.
+Ny telefon til totrinslogin
+Totrinslogin slået til
+Log ind igen, og prøv en gang til.
+Totrinslogin er ikke sat op endnu.
+Koden passer ikke. Tast den nyeste kode fra appen.
+Den kode er allerede brugt. Vent på den næste.
+Administration låst op
+Låst op med reservekode
+Alle andre enheder logget ud
+Administration låst
+Nye reservekoder lavet
+Kun en administrator-manager kan nulstille andres totrinslogin.
+Brug “Skift telefon” til din egen konto.
+Totrinslogin nulstillet for en anden
+Administrationen er låst.
+Administration er kun for administratorer.
+Godkend nye konti, giv roller, opret pubber og klubber.
+{0} venter på godkendelse
+venter på godkendelse
+Priser, Revolut, Testpilot, gratis Pro og rabatkoder.
+{0} med Pro
+med Pro
+Forsiden, de faste sider, egne sider, billeder og video.
+Besvar henvendelser fra pubber, klubber og spillere.
+{0} åbne sager
+åbne sager
+Ingen åbne sager
+Du er logget ind som
+Sikkerhed
+Totrinslogin er slået til. Denne enhed er låst op til
+Totrinslogin er ikke sat op.
+Den nye telefon er klar.
+Lås administrationen nu
+Log alle dine andre enheder ud (telefoner, tablets, andre computere)? Denne enhed forbliver logget ind.
+Alle andre enheder har mistet admin-adgangen og bliver logget helt ud inden for 5 minutter.
+Log alle andre enheder ud
+Lav nye reservekoder? De gamle holder op med at virke.
+Nye reservekoder
+Skift telefon
+Enheder, der er låst op lige nu
+· udløber
+Administratorer og totrinslogin
+Slået til
+Ikke sat op
+Nulstil totrinslogin for {0}? Brug det kun, hvis personen har mistet sin telefon. Personen skal sætte det op igen ved næste login.
+Nulstil totrinslogin for
+? Brug det kun, hvis personen har mistet sin telefon. Personen skal sætte det op igen ved næste login.
+Totrinslogin er nulstillet for {0}.
+Totrinslogin er nulstillet for
+Mister en administrator sin telefon og sine reservekoder, kan du nulstille totrinslogin her. Er du selv låst ude, kan totrinslogin slås midlertidigt fra ved at sætte
+i Vercel.
+Bekræft
+kode tastet
+denne enhed
+reservekoder tilbage.
+Sikkerhedslog
+6-cifret kode

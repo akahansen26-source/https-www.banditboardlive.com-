@@ -31,7 +31,17 @@ export const authMiddleware = createMiddleware({ type: "function" })
     // cookie, so forward it to the server. Null when deployed (cookie auth), so
     // this is a no-op there.
     const { getBearerToken } = await import("./client");
-    return next({ sendContext: { bearerToken: getBearerToken() ?? undefined } });
+    try {
+      return await next({ sendContext: { bearerToken: getBearerToken() ?? undefined } });
+    } catch (error) {
+      // Farlige admin-handlinger kræver en frisk kode: vis kode-dialogen og giv en pæn besked.
+      const message = error instanceof Error ? error.message : "";
+      if (message.startsWith("ADMIN_REAUTH:") && typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("admin-reauth"));
+        throw new Error(message.replace("ADMIN_REAUTH:", "").trim());
+      }
+      throw error;
+    }
   })
   .server(async ({ next, context }) => {
     // ONLY import `*.server` modules here. This file is dual client/server

@@ -1,3 +1,4 @@
+import type { AdminLock } from "@/lib/admin-security-shared";
 import { randomBytes } from "node:crypto";
 import { hashPassword, verifyPassword } from "better-auth/crypto";
 import { getSql } from "@/lib/db";
@@ -45,6 +46,9 @@ export type Profile = {
   plan: string;
   /** Hvor adgangen kommer fra: revolut, prepaid, manual, trial (Testpilot) eller demo. */
   planSource: string;
+  /** Kun for den indloggede selv: rollen uden låsen, og om administrationen er låst op. */
+  fullRole?: UserRole;
+  adminLock?: AdminLock;
 };
 
 export type SiteSettings = {
@@ -151,7 +155,12 @@ const PROFILE_SELECT = `
 export async function readProfile(userId: string): Promise<Profile | null> {
   const sql = await getSql();
   const rows = await sql.query<ProfileRow>(`${PROFILE_SELECT} where p.user_id = $1`, [userId]);
-  return rows[0] ? mapProfile(rows[0]) : null;
+  if (!rows[0]) return null;
+  const profile = mapProfile(rows[0]);
+  // Administrationsrettigheder virker kun i en session, der er låst op med totrinslogin.
+  const { applyAdminLock } = await import("./admin-security.server");
+  const lock = await applyAdminLock(profile.userId, profile.role);
+  return { ...profile, role: lock.role, fullRole: lock.fullRole, adminLock: lock.adminLock };
 }
 
 export async function ensureProfile(userId: string): Promise<Profile> {
@@ -257,6 +266,7 @@ export async function createVenueAccount(
     accessCode: string;
   },
 ): Promise<{ profile: Profile; accessCode: string }> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const actor = await requireStaff(adminId);
   const code = input.accessCode || makeAccessCode(input.venueName);
   if (!isValidCode(code)) throw new Error("Adgangskoden skal være 8–40 tegn: bogstaver, tal og bindestreg.");
@@ -298,6 +308,7 @@ export async function setUserRole(
   userId: string,
   role: UserRole,
 ): Promise<Profile> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const admin = await requireAdmin(adminId);
   if (!normalizeRole(role) || role !== normalizeRole(role)) throw new Error("Ukendt rolle.");
   const target = await readProfile(userId);
@@ -402,6 +413,7 @@ export async function updateVenue(
 }
 
 export async function setVenueActive(adminId: string, userId: string, active: boolean): Promise<Profile> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const actor = await requireStaff(adminId);
   if (userId === actor.userId && !active) throw new Error("Du kan ikke lukke din egen adgang.");
   const current = await readProfile(userId);
@@ -417,6 +429,7 @@ export async function setVenueActive(adminId: string, userId: string, active: bo
 }
 
 export async function setAccountStatus(adminId: string, userId: string, status: AccountStatus): Promise<Profile> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const actor = await requireStaff(adminId);
   if (!["pending", "approved", "rejected", "suspended", "disabled"].includes(status)) {
     throw new Error("Ukendt status.");
@@ -645,6 +658,7 @@ function buildPublicMatches(rows: { venue_name: string; state: string | null; up
 }
 
 export async function regenerateAccessCode(adminId: string, userId: string, custom?: string): Promise<Profile> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const actor = await requireStaff(adminId);
   const current = await readProfile(userId);
   if (!current) throw new Error("Brugeren blev ikke fundet.");
@@ -668,6 +682,7 @@ export async function regenerateAccessCode(adminId: string, userId: string, cust
 }
 
 export async function removeVenue(adminId: string, userId: string): Promise<{ ok: true }> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(adminId);
   const admin = await requireAdmin(adminId);
   if (userId === admin.userId) throw new Error("Du kan ikke slette din egen konto her.");
   const sql = await getSql();

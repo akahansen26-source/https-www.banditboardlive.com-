@@ -1,0 +1,97 @@
+3863	Varakoodi
+3864	Ota kaksivaiheinen kirjautuminen käyttöön
+3865	Avaa hallinnan lukitus
+3866	Sinulla on {0} varakoodia jäljellä. Luo uusia kohdassa Hallinta → Turvallisuus.
+3867	Sinulla on
+3868	varakoodia jäljellä. Luo uusia kohdassa Hallinta → Turvallisuus.
+3869	Koodia ei voitu vahvistaa.
+3870	Avaa todennussovellus (esim. Google Authenticator tai Microsoft Authenticator) ja syötä 6-numeroinen koodi palvelulle
+3871	. Lukitus pysyy auki 12 tuntia tällä laitteella.
+3872	Tarkistetaan…
+3873	Käytä mieluummin sovelluksen koodia
+3874	Eikö puhelin ole mukana? Käytä varakoodia
+3875	Käyttöönottoa ei voitu aloittaa.
+3876	Koodi ei täsmää.
+3877	Skannaa uusi QR-koodi uudella puhelimella. Vanha toimii, kunnes uusi on vahvistettu.
+3878	Hallinta on suojattu kaksivaiheisella kirjautumisella. Salasanan lisäksi syötät koodin puhelimesta – näin salasanan varastanut ei pääse sisään.
+3879	Lataa puhelimeen ilmainen todennussovellus, esim.
+3880	Skannaa QR-koodi, syötä ensimmäinen koodi ja säilytä varakoodit turvallisessa paikassa.
+3881	Aloitetaan…
+3882	Aloita käyttöönotto
+3883	Skannaa koodi sovelluksella. Puhelimella voit sen sijaan napauttaa ”Avaa sovelluksessa”.
+3884	QR-koodi todennussovellukselle
+3885	Avaa sovelluksessa
+3886	Tai syötä avain käsin:
+3887	Syötä sovelluksen 6-numeroinen koodi
+3888	Tallenna varakoodisi
+3889	Jos kadotat puhelimen, pääset sisään jollakin näistä koodeista. Jokainen koodi toimii kerran. Ne näytetään vain nyt.
+3890	Tulosta
+3891	Olen tallentanut varakoodit turvalliseen paikkaan
+3892	Vahvistettu
+3893	Vahvista koodillasi
+3894	Kiitos. Paina painiketta uudelleen viimeistelläksesi muutoksen. Koodia ei tarvitse syöttää uudelleen seuraavan 15 minuutin aikana.
+3895	Roolien, tilien, maksujen ja alennusten muutokset vaativat todennussovelluksen koodin viimeisen 15 minuutin ajalta.
+3896	Käyttäjät ja paikat
+3897	Tuntematon laite
+3898	Jatka vahvistamalla todennussovelluksen koodilla.
+3899	Vain ylläpitäjillä on täällä kaksivaiheinen kirjautuminen.
+3900	Liian monta väärää koodia. Odota 15 minuuttia ja yritä uudelleen.
+3901	Aloita käyttöönotto alusta.
+3902	Koodi ei täsmää. Tarkista, että puhelimen kello on oikeassa, ja syötä uusin koodi.
+3903	Uusi puhelin kaksivaiheiseen kirjautumiseen
+3904	Kaksivaiheinen kirjautuminen otettu käyttöön
+3905	Kirjaudu uudelleen ja yritä vielä kerran.
+3906	Kaksivaiheista kirjautumista ei ole vielä otettu käyttöön.
+3907	Koodi ei täsmää. Syötä sovelluksen uusin koodi.
+3908	Koodi on jo käytetty. Odota seuraavaa.
+3909	Hallinnan lukitus avattu
+3910	Avattu varakoodilla
+3911	Kaikki muut laitteet kirjattu ulos
+3912	Hallinta lukittu
+3913	Uudet varakoodit luotu
+3914	Vain ylläpitäjäpäällikkö voi nollata muiden kaksivaiheisen kirjautumisen.
+3915	Käytä omalle tilillesi ”Vaihda puhelin”.
+3916	Kaksivaiheinen kirjautuminen nollattu toiselta
+3917	Hallinta on lukittu.
+3918	Hallinta on vain ylläpitäjille.
+3919	Hyväksy uudet tilit, anna rooleja, luo pubeja ja seuroja.
+3920	{0} odottaa hyväksyntää
+3921	odottaa hyväksyntää
+3922	Hinnat, Revolut, Testipilotti, ilmainen Pro ja alennuskoodit.
+3923	{0} Pro-käyttäjää
+3924	Pro-käyttäjää
+3925	Etusivu, kiinteät sivut, omat sivut, kuvat ja video.
+3926	Vastaa pubien, seurojen ja pelaajien yhteydenottoihin.
+3927	{0} avointa tapausta
+3928	avointa tapausta
+3929	Ei avoimia tapauksia
+3930	Olet kirjautunut roolilla
+3931	Turvallisuus
+3932	Kaksivaiheinen kirjautuminen on käytössä. Tämän laitteen lukitus on auki asti
+3933	Kaksivaiheista kirjautumista ei ole otettu käyttöön.
+3934	Uusi puhelin on valmis.
+3935	Lukitse hallinta nyt
+3936	Kirjataanko kaikki muut laitteesi ulos (puhelimet, tabletit, muut tietokoneet)? Tämä laite pysyy kirjautuneena.
+3937	Kaikki muut laitteet ovat menettäneet ylläpito-oikeudet ja kirjataan kokonaan ulos 5 minuutin kuluessa.
+3938	Kirjaa kaikki muut laitteet ulos
+3939	Luodaanko uudet varakoodit? Vanhat lakkaavat toimimasta.
+3940	Uudet varakoodit
+3941	Vaihda puhelin
+3942	Juuri nyt avatut laitteet
+3943	· vanhenee
+3944	Ylläpitäjät ja kaksivaiheinen kirjautuminen
+3945	Käytössä
+3946	Ei otettu käyttöön
+3947	Nollataanko käyttäjän {0} kaksivaiheinen kirjautuminen? Käytä vain, jos henkilö on kadottanut puhelimensa. Hänen on otettava se uudelleen käyttöön seuraavalla kirjautumisella.
+3948	Nollaa kaksivaiheinen kirjautuminen käyttäjältä
+3949	? Käytä vain, jos henkilö on kadottanut puhelimensa. Hänen on otettava se uudelleen käyttöön seuraavalla kirjautumisella.
+3950	Kaksivaiheinen kirjautuminen on nollattu käyttäjältä {0}.
+3951	Kaksivaiheinen kirjautuminen on nollattu käyttäjältä
+3952	Jos ylläpitäjä kadottaa puhelimensa ja varakoodinsa, voit nollata hänen kaksivaiheisen kirjautumisensa täällä. Jos olet itse lukittu ulos, kaksivaiheisen kirjautumisen voi poistaa tilapäisesti asettamalla
+3953	Vercelissä.
+3954	Vahvista
+3955	koodi syötetty
+3956	tämä laite
+3957	varakoodia jäljellä.
+3958	Turvallisuusloki
+3959	6-numeroinen koodi

@@ -14,6 +14,8 @@ import { getNavPages } from "@/lib/cms/api";
 import type { NavPage } from "@/lib/cms/schema";
 import { LanguagePicker, useStartI18n } from "@/components/language-picker";
 import { getBillingPublic } from "@/lib/billing";
+import { AdminGate, ReauthDialog } from "@/components/admin-lock";
+import { ADMIN_PATHS, isAdminRoleName, type AdminLock } from "@/lib/admin-security-shared";
 
 const emptySettings: PublicSettings = {
   socials: [],
@@ -23,7 +25,7 @@ const emptySettings: PublicSettings = {
 };
 
 /** Huskes mellem sideskift, så menuen ikke blinker, mens rolle og indstillinger hentes igen. */
-const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; status: string; billingOn: boolean | null } = { nav: null, settings: null, userId: null, role: null, status: "approved", billingOn: null };
+const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; fullRole: UserRole | null; lock: AdminLock | null; status: string; billingOn: boolean | null } = { nav: null, settings: null, userId: null, role: null, fullRole: null, lock: null, status: "approved", billingOn: null };
 
 type NavItem = { to?: string; href?: string; label: string; search?: Record<string, string> };
 
@@ -33,6 +35,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const [signingOut, setSigningOut] = useState(false);
   const [role, setRole] = useState<UserRole | null>(cache.role);
   const [accountStatus, setAccountStatus] = useState(cache.status);
+  const [fullRole, setFullRole] = useState<UserRole | null>(cache.fullRole);
+  const [adminLock, setAdminLock] = useState<AdminLock | null>(cache.lock);
   const [open, setOpen] = useState(false);
   const gate = typeof document !== "undefined" && hasGateSessionMarker();
   const pathname = useRouterState({ select: (st) => st.location.pathname });
@@ -65,15 +69,17 @@ export function SiteShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (isPending) return;
     if (!user) {
-      cache.userId = null; cache.role = null; cache.status = "approved";
-      setRole(null); setAccountStatus("approved");
+      cache.userId = null; cache.role = null; cache.status = "approved"; cache.fullRole = null; cache.lock = null;
+      setRole(null); setAccountStatus("approved"); setFullRole(null); setAdminLock(null);
       return;
     }
-    if (cache.userId !== user.id) { cache.userId = user.id; cache.role = null; }
+    if (cache.userId !== user.id) { cache.userId = user.id; cache.role = null; cache.fullRole = null; cache.lock = null; }
     getMe()
       .then((profile) => {
         cache.role = profile.role; cache.status = profile.accountStatus;
+        cache.fullRole = profile.fullRole ?? profile.role; cache.lock = profile.adminLock ?? "none";
         setRole(profile.role); setAccountStatus(profile.accountStatus);
+        setFullRole(cache.fullRole); setAdminLock(cache.lock);
       })
       .catch(() => setRole((r) => r ?? "gaest"));
   }, [user, isPending]);
@@ -106,6 +112,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const tel = settings.contactPhone.replace(/[^\d+]/g, "");
 
   const approved = accountStatus === "approved";
+  const isAdmin = Boolean(knownUser && isAdminRoleName(fullRole));
+  const onAdminPath = ADMIN_PATHS.some((p) => pathname === p || pathname.startsWith(p + "/"));
+  const gateLock = onAdminPath && knownUser && (adminLock === "setup" || adminLock === "locked") ? adminLock : null;
+  const checking = onAdminPath && knownUser && adminLock === null;
   const board = knownUser && role && canOpenBoard(role) && approved ? { href: "/board.html", label: canRunLiveBoard(role) ? "Scoreboard" : "Min tavle" } : null;
   const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
   const extra: NavItem[] = knownUser
@@ -113,10 +123,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
         { to: "/konto", label: "Min konto" },
         ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/abonnement", label: "Abonnement", search: { betaling: "", demo: "" } }] : []),
         ...(role && canRunLiveBoard(role) && approved ? [{ href: "/board.html#remote", label: "Remote" }] : []),
-        ...(role && hasPermission(role, "MANAGE_SUPPORT") ? [{ to: "/support-center", label: "Support" }] : []),
-        ...(role && hasPermission(role, "MANAGE_USERS") ? [{ to: "/admin", label: "Admin" }] : []),
-        ...(role && hasPermission(role, "MANAGE_SETTINGS") ? [{ to: "/betaling", label: "Betaling" }] : []),
-        ...(role && hasPermission(role, "MANAGE_CONTENT") && approved ? [{ to: "/indhold", label: "Rediger hjemmeside" }] : []),
+        // Alt administrativt er samlet ét sted (og låst bag totrinslogin).
+        ...(isAdmin ? [{ to: "/administration", label: "Administration" }] : []),
       ]
     : [{ to: "/kontakt", label: "Kontakt" }, { to: "/login", label: "Log ind", search: { next: "/konto" } }];
   const linkCls = (active: boolean) => `inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold ${active ? "bg-surface-2 text-fg" : "text-muted hover:text-fg"}`;
@@ -177,7 +185,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </>
         ) : null}
       </header>
-      <main className="flex-1">{children}</main>
+      <main className="flex-1">
+        {onAdminPath && isAdmin && !gateLock ? <AdminNav pathname={pathname} role={role} /> : null}
+        {gateLock ? <AdminGate lock={gateLock} /> : checking ? <p className="mx-auto max-w-6xl px-4 py-16 text-muted">Tjekker adgang…</p> : children}
+      </main>
+      {isAdmin ? <ReauthDialog /> : null}
       <footer className="relative border-t border-line bg-surface-2">
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent" />
         <div className="mx-auto max-w-6xl px-4">
@@ -262,5 +274,30 @@ export function SiteShell({ children }: { children: ReactNode }) {
         </div>
       </footer>
     </div>
+  );
+}
+
+/** Faneblade øverst på alle administrationssider. */
+function AdminNav({ pathname, role }: { pathname: string; role: UserRole | null }) {
+  const tabs = [
+    { to: "/administration", label: "Oversigt", show: true },
+    { to: "/admin", label: "Brugere og steder", show: Boolean(role && (hasPermission(role, "MANAGE_USERS") || hasPermission(role, "MANAGE_PUBS"))) },
+    { to: "/betaling", label: "Betaling", show: Boolean(role && hasPermission(role, "MANAGE_SETTINGS")) },
+    { to: "/indhold", label: "Hjemmeside", show: Boolean(role && hasPermission(role, "MANAGE_CONTENT")) },
+    { to: "/support-center", label: "Support", show: Boolean(role && hasPermission(role, "MANAGE_SUPPORT")) },
+  ].filter((t) => t.show);
+  return (
+    <nav aria-label="Administration" className="border-b border-line bg-surface/60">
+      <div className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 py-2">
+        {tabs.map((t) => {
+          const active = pathname === t.to;
+          return (
+            <Link key={t.to} to={t.to} aria-current={active ? "page" : undefined} className={`inline-flex min-h-11 shrink-0 items-center rounded-xl px-3 text-sm font-semibold ${active ? "bg-primary text-primary-fg" : "text-muted hover:text-fg"}`}>
+              {t.label}
+            </Link>
+          );
+        })}
+      </div>
+    </nav>
   );
 }
