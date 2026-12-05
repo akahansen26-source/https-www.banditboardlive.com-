@@ -3644,3 +3644,36 @@ Apple Pay, Google Pay eller kort · ingen automatisk fornyelse
 I alt
 inkl. 25 % moms.
 Sikker betaling via Revolut. Rettighederne låses op, så snart betalingen er gået igennem.
+Kampe spillet i dag
+Kampe denne uge
+Kampe i alt
+Spillere i kartotekerne
+Pubber, klubber og steder
+Sprog på siden
+Live fra BanditBoard lige nu
+bord spiller lige nu
+borde spiller lige nu
+Ring
+Live-tal (automatisk)
+Steder med BanditBoard (logoer)
+Opfordring med knapper
+Referencer
+Steder med BanditBoard
+Hvilket udstyr skal vi bruge?
+Ingen særlig hardware – en opdateret browser er det vigtigste. Tablet: iPad fra 2017 eller nyere med iPadOS 16.4+, eller Android 8+ med nyeste Chrome og mindst 3 GB RAM; 10 tommer eller større er bedst ved bordet. Telefon: iPhone 8 eller nyere (iOS 16.4+) eller Android 8+ med Chrome. Computer: Windows, Mac eller Chromebook med nyeste Chrome, Edge, Safari eller Firefox og 4 GB RAM. TV og storskærm: en HDMI-boks eller -stick med Chrome (fx Google TV/Android TV) eller en computer koblet til skærmen – almindelig 60 Hz er rigeligt. Internet: almindeligt wi-fi; tavlen bruger meget lidt data.
+Klar til at løfte spiloplevelsen?
+Skriv til os for en snak om den rette løsning til jeres pub, klub eller turnering.
+Skriv til os
+Knaptekst (hovedknap)
+Knap 2 – tekst (valgfri)
+Knap 2 – link
+Knap 3 – tekst (valgfri)
+Knap 3 – link
+Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes i admin)
+Tallene hentes automatisk og opdateres hvert minut: kampe i dag, denne uge og i alt, spillere, steder, turneringer, sportsgrene og sprog.
+Upload logoerne under fanen Billeder. Vis kun steder, der har sagt ja til det. Sektionen skjules, indtil der er mindst ét logo.
+Navn, fx Café Højden
+Vælg logo
+Link (valgfrit)
+Fjern sted
+Tilføj sted

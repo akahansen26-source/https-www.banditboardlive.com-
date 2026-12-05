@@ -46,7 +46,9 @@ function emptyBlock(type: BlockType): Block {
     case "steps": return { id, type, eyebrow: "", heading: "", text: "", items: [{ title: "", text: "" }] };
     case "sports": return { id, type, eyebrow: "Sportsgrene", heading: "Sportsgrene med egne regler", text: "" };
     case "rules": return { id, type, eyebrow: "", heading: "", text: "", items: [{ tag: "", text: "" }] };
-    case "cta": return { id, type, heading: "", text: "", label: "", href: "/" };
+    case "cta": return { id, type, heading: "Klar til at løfte spiloplevelsen?", text: "", label: "Skriv til os", href: "/support", label2: "", href2: "", label3: "", href3: "", phoneButton: true };
+    case "stats": return { id, type, eyebrow: "Live fra BanditBoard lige nu", heading: "" };
+    case "venues": return { id, type, eyebrow: "Referencer", heading: "Steder med BanditBoard", text: "", items: [] };
     case "faq": return { id, type, eyebrow: "", heading: "Spørgsmål og svar", items: [{ q: "", a: "" }] };
   }
 }
@@ -356,8 +358,42 @@ function BlockFields({ block, media, onChange }: { block: Block; media: MediaInf
         <div className="grid gap-3 sm:grid-cols-2">
           <L label="Overskrift"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
           <L label="Tekst"><input className={input} value={block.text} maxLength={400} onChange={(e) => onChange({ ...block, text: e.target.value })} /></L>
-          <L label="Knaptekst"><input className={input} value={block.label} maxLength={40} onChange={(e) => onChange({ ...block, label: e.target.value })} /></L>
-          <L label="Knaplink" hint="Fx /kontakt, https://… eller mailto:…"><input className={input} value={block.href} maxLength={500} onChange={(e) => onChange({ ...block, href: e.target.value })} /></L>
+          <L label="Knaptekst (hovedknap)"><input className={input} value={block.label} maxLength={40} onChange={(e) => onChange({ ...block, label: e.target.value })} /></L>
+          <L label="Knaplink" hint="Fx /support, https://…, mailto:… eller tel:…"><input className={input} value={block.href} maxLength={500} onChange={(e) => onChange({ ...block, href: e.target.value })} /></L>
+          <L label="Knap 2 – tekst (valgfri)"><input className={input} value={block.label2} maxLength={40} onChange={(e) => onChange({ ...block, label2: e.target.value })} /></L>
+          <L label="Knap 2 – link"><input className={input} value={block.href2} maxLength={500} onChange={(e) => onChange({ ...block, href2: e.target.value })} /></L>
+          <L label="Knap 3 – tekst (valgfri)"><input className={input} value={block.label3} maxLength={40} onChange={(e) => onChange({ ...block, label3: e.target.value })} /></L>
+          <L label="Knap 3 – link"><input className={input} value={block.href3} maxLength={500} onChange={(e) => onChange({ ...block, href3: e.target.value })} /></L>
+          <label className="flex items-center gap-2 text-sm sm:col-span-2"><input type="checkbox" checked={block.phoneButton} onChange={(e) => onChange({ ...block, phoneButton: e.target.checked })} />Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes i admin)</label>
+        </div>
+      );
+    case "stats":
+      return (
+        <div className="grid gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <L label="Lille overskrift"><input className={input} value={block.eyebrow} maxLength={60} onChange={(e) => onChange({ ...block, eyebrow: e.target.value })} /></L>
+            <L label="Overskrift (valgfri)"><input className={input} value={block.heading} maxLength={140} onChange={(e) => onChange({ ...block, heading: e.target.value })} /></L>
+          </div>
+          <p className="text-sm text-muted">Tallene hentes automatisk og opdateres hvert minut: kampe i dag, denne uge og i alt, spillere, steder, turneringer, sportsgrene og sprog.</p>
+        </div>
+      );
+    case "venues":
+      return (
+        <div className="grid gap-3">
+          <HeadFields block={block} onChange={onChange} />
+          <p className="text-sm text-muted">Upload logoerne under fanen Billeder. Vis kun steder, der har sagt ja til det. Sektionen skjules, indtil der er mindst ét logo.</p>
+          {block.items.map((item, i) => (
+            <div key={i} className="grid gap-2 rounded-xl bg-surface-2 p-3 sm:grid-cols-[1fr_1fr_1fr_auto]">
+              <input className={input} placeholder="Navn, fx Café Højden" value={item.name} maxLength={80} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, name: e.target.value } : x)) })} />
+              <select className={input} value={item.imageId} aria-label="Logo" onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, imageId: e.target.value, name: x.name || media.find((m) => m.id === e.target.value)?.alt || "" } : x)) })}>
+                <option value="">Vælg logo</option>
+                {media.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
+              </select>
+              <input className={input} placeholder="Link (valgfrit)" value={item.href} maxLength={500} onChange={(e) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, href: e.target.value } : x)) })} />
+              <button type="button" className={iconBtn} onClick={() => onChange({ ...block, items: block.items.filter((_, j) => j !== i) })} aria-label="Fjern sted"><Trash2 className="size-4" /></button>
+            </div>
+          ))}
+          {block.items.length < 60 ? <button type="button" className={`${btnGhost} justify-self-start`} onClick={() => onChange({ ...block, items: [...block.items, { name: "", imageId: "", href: "" }] })}><Plus className="size-4" />Tilføj sted</button> : null}
         </div>
       );
     case "faq":
