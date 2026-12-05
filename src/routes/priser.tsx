@@ -4,7 +4,7 @@ import { Check } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { BillingNotice } from "@/components/billing-notice";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { getBillingPublic, getMySubscription, startCheckout } from "@/lib/billing";
+import { getBillingPublic, getMySubscription, previewCoupon, startCheckout } from "@/lib/billing";
 import {
   PERIODS,
   PERIOD_EVERY,
@@ -18,26 +18,38 @@ import {
 } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/priser")({
-  validateSearch: (search: Record<string, unknown>) => ({
+  validateSearch: (search: Record<string, unknown>): { betaling: string; kode?: string } => ({
     betaling: search.betaling === "annulleret" ? "annulleret" : "",
+    kode: typeof search.kode === "string" ? search.kode.toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 32) || undefined : undefined,
   }),
   component: PricesPage,
 });
 
 function PricesPage() {
-  const { betaling } = Route.useSearch();
+  const { betaling, kode } = Route.useSearch();
   const { user, isPending } = useCurrentUserState();
   const [info, setInfo] = useState<BillingPublic | null>(null);
   const [mine, setMine] = useState<MySubscription | null>(null);
   const [period, setPeriod] = useState<Period>("year");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [codeInput, setCodeInput] = useState("");
+  const [coupon, setCoupon] = useState<{ code: string; percent: number; duration: "once" | "forever" } | null>(null);
+  const [codeMsg, setCodeMsg] = useState("");
 
   useEffect(() => {
     if (isPending) return;
     getBillingPublic().then(setInfo).catch(() => setInfo(null));
     if (user) getMySubscription().then(setMine).catch(() => setMine(null));
   }, [user, isPending]);
+
+  // Et link som /priser?kode=JULE10 udfylder og tjekker koden automatisk.
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  useEffect(() => {
+    if (!kode || !info?.visible) return;
+    setCodeInput(kode);
+    void applyCode(kode);
+  }, [kode, info?.visible, user]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!info) {
     return (
@@ -63,12 +75,24 @@ function PricesPage() {
   const pm = chosen ? perMonth(info.prices, "pro", chosen) : null;
   const vatNote = info.vat ? "ekskl. moms" : "inkl. moms";
 
+  async function applyCode(raw: string) {
+    const code = raw.trim().toUpperCase();
+    setCodeMsg("");
+    if (!code) { setCoupon(null); return; }
+    try {
+      setCoupon(await previewCoupon({ data: { code } }));
+    } catch (err) {
+      setCoupon(null);
+      setCodeMsg(err instanceof Error ? err.message : "Rabatkoden kan ikke bruges.");
+    }
+  }
+
   async function buy(method: "card" | "prepaid") {
     if (!chosen) return;
     setBusy(true);
     setError("");
     try {
-      const res = await startCheckout({ data: { period: chosen, method } });
+      const res = await startCheckout({ data: { period: chosen, method, coupon: coupon?.code ?? "" } });
       window.location.assign(res.url);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Betalingen kunne ikke startes.");
@@ -87,6 +111,19 @@ function PricesPage() {
         </p>
         {betaling === "annulleret" ? (
           <p className="mt-4 rounded-xl border border-line bg-surface px-4 py-3 text-sm">Betalingen blev afbrudt. Der er ikke trukket noget.</p>
+        ) : null}
+        {info.publicCoupon && coupon?.code !== info.publicCoupon.code ? (
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-card border-2 border-dashed border-primary bg-surface px-5 py-4">
+            <p>
+              <span className="font-display text-2xl text-primary">{info.publicCoupon.percent} % rabat</span>{" "}
+              <span className="text-sm text-muted">
+                med koden <b className="font-mono text-fg" data-no-i18n="">{info.publicCoupon.code}</b>
+                {info.publicCoupon.duration === "forever" ? " – på alle betalinger" : " – på første betaling"}
+                {info.publicCoupon.validUntil ? ` · gælder til ${new Date(info.publicCoupon.validUntil).toLocaleDateString("da-DK", { day: "numeric", month: "long" })}` : ""}
+              </span>
+            </p>
+            <button type="button" className="min-h-11 rounded-xl bg-primary px-4 font-semibold text-primary-fg" onClick={() => { setCodeInput(info.publicCoupon!.code); void applyCode(info.publicCoupon!.code); }}>Brug koden</button>
+          </div>
         ) : null}
 
         <div role="radiogroup" aria-label="Betalingsperiode" className="mt-8 inline-flex flex-wrap gap-1 rounded-xl border border-line bg-surface p-1">
@@ -130,11 +167,26 @@ function PricesPage() {
             </div>
             {price && chosen ? (
               <>
-                <p className="mt-2 font-display text-5xl">{kr(price.amountOre)}</p>
-                <p className="mt-1 text-sm text-muted">
-                  {PERIOD_EVERY[chosen]} · {vatNote}
-                  {chosen !== "month" && pm ? ` · svarer til ${kr(Math.round(pm.monthly))} pr. måned` : ""}
-                </p>
+                {coupon ? (
+                  <>
+                    <p className="mt-2 flex flex-wrap items-baseline gap-3">
+                      <span className="font-display text-5xl">{kr(Math.max(100, Math.round((price.amountOre * (100 - coupon.percent)) / 100)))}</span>
+                      <s className="text-xl text-muted">{kr(price.amountOre)}</s>
+                      <span className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-fg">−{coupon.percent} %</span>
+                    </p>
+                    <p className="mt-1 text-sm text-muted">
+                      {PERIOD_EVERY[chosen]} · {vatNote} · {coupon.duration === "forever" ? "rabatten gælder alle betalinger" : "rabatten gælder første betaling"}
+                    </p>
+                  </>
+                ) : (
+                  <>
+                    <p className="mt-2 font-display text-5xl">{kr(price.amountOre)}</p>
+                    <p className="mt-1 text-sm text-muted">
+                      {PERIOD_EVERY[chosen]} · {vatNote}
+                      {chosen !== "month" && pm ? ` · svarer til ${kr(Math.round(pm.monthly))} pr. måned` : ""}
+                    </p>
+                  </>
+                )}
               </>
             ) : null}
             {info.trialDays > 0 ? <p className="mt-2 text-sm text-primary">{info.trialDays} dages gratis prøveperiode</p> : null}
@@ -143,6 +195,17 @@ function PricesPage() {
                 <li key={f} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />{f}</li>
               ))}
             </ul>
+            {user && !(mine?.autoRenew) ? (
+              <form className="mt-5 flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); void applyCode(codeInput); }}>
+                <label className="sr-only" htmlFor="rabatkode">Rabatkode</label>
+                <input id="rabatkode" className="min-h-11 flex-1 rounded-xl border border-line bg-bg px-3 font-mono uppercase" placeholder="Rabatkode" value={codeInput} maxLength={32}
+                  onChange={(e) => { setCodeInput(e.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, "")); setCodeMsg(""); }} />
+                <button type="submit" className="min-h-11 rounded-xl border border-line px-4 text-sm font-semibold">{coupon ? "Skift kode" : "Brug kode"}</button>
+                {coupon ? <button type="button" className="min-h-11 px-2 text-sm text-muted underline" onClick={() => { setCoupon(null); setCodeInput(""); }}>Fjern</button> : null}
+                {coupon ? <p role="status" className="basis-full text-sm text-primary">Koden {coupon.code} giver {coupon.percent} % rabat.</p> : null}
+                {codeMsg ? <p role="alert" className="basis-full text-sm text-red-400">{codeMsg}</p> : null}
+              </form>
+            ) : null}
             {error ? <p role="alert" className="mt-4 text-sm text-red-400">{error}</p> : null}
             {!user ? (
               <div className="mt-6 flex flex-wrap gap-2">
@@ -168,7 +231,7 @@ function PricesPage() {
                 </button>
               </div>
             )}
-            {price && info.vat ? <p className="mt-3 text-xs text-muted">I alt {kr(Math.round(price.amountOre * 1.25))} inkl. 25 % moms.</p> : null}
+            {price && info.vat ? <p className="mt-3 text-xs text-muted">I alt {kr(Math.round((coupon ? Math.max(100, Math.round((price.amountOre * (100 - coupon.percent)) / 100)) : price.amountOre) * 1.25))} inkl. 25 % moms.</p> : null}
             <p className="mt-1 text-xs text-muted">Sikker betaling via Revolut. Rettighederne låses op, så snart betalingen er gået igennem.</p>
           </section>
         </div>

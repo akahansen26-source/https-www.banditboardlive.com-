@@ -70,6 +70,25 @@ export type ProviderKind = "none" | "sandbox" | "live";
 /** card = abonnement med automatisk fornyelse; prepaid = betal for perioden (Apple Pay, Google Pay eller kort). */
 export type PayMethod = "card" | "prepaid";
 
+/** Rabatkode. duration: "once" = kun første betaling, "forever" = alle betalinger. */
+export type Coupon = {
+  code: string;
+  percent: number;
+  duration: "once" | "forever";
+  maxUses: number | null;
+  uses: number;
+  validUntil: string;
+  active: boolean;
+  isPublic: boolean;
+  note: string;
+  createdAt: string;
+};
+
+export const COUPON_PERCENTS = [5, 10, 15, 20, 25, 50] as const;
+
+/** Antal dage for en Testpilot-periode. */
+export const TRIAL_DAYS = [7, 14, 30] as const;
+
 export type PriceRow = { plan: PaidPlan; period: Period; amountOre: number; active: boolean };
 
 export type BillingPublic = {
@@ -85,6 +104,8 @@ export type BillingPublic = {
   vat: boolean;
   trialDays: number;
   prices: PriceRow[];
+  /** Offentlig rabatkode, der vises på prissiden, mens den er aktiv. */
+  publicCoupon: Pick<Coupon, "code" | "percent" | "duration" | "validUntil"> | null;
 };
 
 export type MySubscription = {
@@ -92,7 +113,7 @@ export type MySubscription = {
   period: Period | null;
   status: string;
   statusLabel: string;
-  source: "revolut" | "prepaid" | "demo" | "manual" | "";
+  source: "revolut" | "prepaid" | "demo" | "manual" | "trial" | "";
   livemode: boolean;
   amountOre: number;
   currentPeriodEnd: string;

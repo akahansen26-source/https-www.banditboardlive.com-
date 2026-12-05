@@ -15,6 +15,7 @@ import {
   isPeriod,
   type BillingMode,
   type BillingPublic,
+  type Coupon,
   type MySubscription,
   type PaidPlan,
   type PayMethod,
@@ -142,22 +143,96 @@ async function revolut(path: string, init: { method?: string; body?: unknown; id
 
 const CYCLE: Record<Period, string> = { month: "P1M", quarter: "P3M", halfyear: "P6M", year: "P1Y" };
 
-/** Revolut-plan for en periode og pris. Ny plan oprettes, når prisen ændres. */
-async function ensureVariation(period: Period, amountGross: number) {
-  const tag = `${providerKind()}:${revolutKey().slice(-6)}:${period}:${amountGross}`;
-  const row = (await readPrices()).find((p) => p.period === period);
-  if (row?.variationId && row.variationKey === tag) return row.variationId;
+/**
+ * Revolut-plan for en periode og pris. Planer genbruges (cache i revolut_variations) og oprettes,
+ * når prisen ændres. Med rabat kun på første betaling får planen to faser: rabat ×1, derefter fuld pris.
+ */
+async function ensureVariation(period: Period, amountGross: number, firstGross?: number) {
+  const first = firstGross !== undefined && firstGross !== amountGross ? firstGross : undefined;
+  const tag = `${providerKind()}:${revolutKey().slice(-6)}:${period}:${amountGross}${first !== undefined ? `:first${first}` : ""}`;
+  const sql = await getSql();
+  const cached = await sql<{ variation_id: string }>`select variation_id from revolut_variations where tag = ${tag}`;
+  if (cached[0]?.variation_id) return cached[0].variation_id;
+  const phases = first !== undefined
+    ? [
+        { ordinal: 1, cycle_duration: CYCLE[period], cycle_count: 1, amount: first, currency: "DKK" },
+        { ordinal: 2, cycle_duration: CYCLE[period], amount: amountGross, currency: "DKK" },
+      ]
+    : [{ ordinal: 1, cycle_duration: CYCLE[period], amount: amountGross, currency: "DKK" }];
   const plan = await revolut("/subscription-plans", {
-    body: {
-      name: `BanditBoard Live ${PLAN_LABEL.pro} – ${PERIOD_LABEL[period]}`,
-      variations: [{ phases: [{ ordinal: 1, cycle_duration: CYCLE[period], amount: amountGross, currency: "DKK" }] }],
-    },
+    body: { name: `BanditBoard Live ${PLAN_LABEL.pro} – ${PERIOD_LABEL[period]}`, variations: [{ phases }] },
   });
   const id = String(plan.variations?.[0]?.id ?? "");
   if (!id) throw new Error("Revolut returnerede ingen plan.");
-  const sql = await getSql();
-  await sql`update billing_prices set revolut_variation_id = ${id}, revolut_variation_key = ${tag} where plan = 'pro' and period = ${period}`;
+  await sql`insert into revolut_variations (tag, variation_id) values (${tag}, ${id}) on conflict (tag) do update set variation_id = ${id}`;
   return id;
+}
+
+/* ---------- rabatkoder ---------- */
+
+type CouponRow = {
+  code: string; percent: number; duration: string; max_uses: number | null; uses: number;
+  valid_until: string | Date | null; active: boolean; is_public: boolean; note: string; created_at: string | Date;
+};
+
+export function normalizeCode(code: unknown) {
+  return String(code ?? "").toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 32);
+}
+
+/** Tjek en rabatkode for en bestemt konto. Kaster en forståelig fejl, hvis den ikke kan bruges. */
+async function checkCoupon(rawCode: string, userId: string | null): Promise<Coupon> {
+  const code = normalizeCode(rawCode);
+  if (!code) throw new Error("Skriv en rabatkode.");
+  const sql = await getSql();
+  const rows = await sql<CouponRow>`select * from billing_coupons where code = ${code}`;
+  const c = rows[0];
+  if (!c || !c.active) throw new Error("Rabatkoden findes ikke eller er ikke aktiv.");
+  if (c.valid_until && new Date(c.valid_until).getTime() < Date.now()) throw new Error("Rabatkoden er udløbet.");
+  if (c.max_uses !== null && c.uses >= c.max_uses) throw new Error("Rabatkoden er brugt op.");
+  if (userId) {
+    const used = await sql<{ id: number }>`select id from billing_coupon_uses where code = ${code} and user_id = ${userId}`;
+    if (used[0]) throw new Error("Du har allerede brugt denne rabatkode.");
+  }
+  return toCoupon(c);
+}
+
+function toCoupon(c: CouponRow): Coupon {
+  return {
+    code: c.code,
+    percent: Number(c.percent),
+    duration: c.duration === "forever" ? "forever" : "once",
+    maxUses: c.max_uses === null ? null : Number(c.max_uses),
+    uses: Number(c.uses),
+    validUntil: iso(c.valid_until),
+    active: Boolean(c.active),
+    isPublic: Boolean(c.is_public),
+    note: c.note ?? "",
+    createdAt: iso(c.created_at),
+  };
+}
+
+function discounted(amountOre: number, percent: number) {
+  return Math.max(100, Math.round((amountOre * (100 - percent)) / 100));
+}
+
+/** Registrér at koden er brugt (kun én gang pr. konto) – kaldes, når betalingen er gennemført. */
+async function redeemCoupon(code: string, userId: string, ref: string) {
+  if (!code) return;
+  const sql = await getSql();
+  const rows = await sql<{ id: number }>`
+    insert into billing_coupon_uses (code, user_id, ref) values (${code}, ${userId}, ${ref})
+    on conflict (code, user_id) do nothing returning id
+  `;
+  if (rows[0]) {
+    await sql`update billing_coupons set uses = uses + 1 where code = ${code}`;
+    await logEvent(userId, "coupon_used", code);
+  }
+}
+
+/** Prøv en rabatkode på prissiden: returnerer procent og varighed. */
+export async function previewCoupon(userId: string | null, code: string): Promise<Pick<Coupon, "code" | "percent" | "duration">> {
+  const c = await checkCoupon(code, userId);
+  return { code: c.code, percent: c.percent, duration: c.duration };
 }
 
 /* ---------- abonnementer ---------- */
@@ -213,7 +288,7 @@ function toMine(row: SubRow | null, pending: boolean): MySubscription {
   };
   if (!row) return empty;
   const access = hasAccess(row);
-  const source = (["revolut", "prepaid", "demo", "manual"].includes(row.source) ? row.source : "") as MySubscription["source"];
+  const source = (["revolut", "prepaid", "demo", "manual", "trial"].includes(row.source) ? row.source : "") as MySubscription["source"];
   return {
     plan: access ? "pro" : "basis",
     period: isPeriod(row.period) ? row.period : null,
@@ -268,8 +343,8 @@ const REVOLUT_STATE: Record<string, string> = {
 async function syncRevolutSubscription(subscriptionId: string): Promise<string | null> {
   const sql = await getSql();
   const sub = await revolut(`/subscriptions/${encodeURIComponent(subscriptionId)}`);
-  const owner = await sql<{ user_id: string; cancel_at_period_end: boolean }>`
-    select user_id, cancel_at_period_end from subscriptions where provider_subscription_id = ${subscriptionId}
+  const owner = await sql<{ user_id: string; cancel_at_period_end: boolean; coupon: string }>`
+    select user_id, cancel_at_period_end, coupon from subscriptions where provider_subscription_id = ${subscriptionId}
   `;
   const userId = owner[0]?.user_id || String(sub.external_reference || "");
   if (!userId) return null;
@@ -291,14 +366,15 @@ async function syncRevolutSubscription(subscriptionId: string): Promise<string |
       cancel_at_period_end = ${cancelAtEnd}, livemode = ${providerKind() === "live"}, updated_at = now()
     where user_id = ${userId} and provider_subscription_id = ${subscriptionId}
   `;
+  if ((status === "active" || status === "trialing") && owner[0]?.coupon) await redeemCoupon(owner[0].coupon, userId, subscriptionId);
   return userId;
 }
 
 /** En gennemført forudbetaling forlænger Pro med perioden – kun én gang pr. ordre. */
 async function applyPrepaidOrder(orderId: string, state: string): Promise<string | null> {
   const sql = await getSql();
-  const rows = await sql<{ user_id: string; period: string; amount_ore: number; applied: boolean }>`
-    select user_id, period, amount_ore, applied from billing_orders where order_id = ${orderId}
+  const rows = await sql<{ user_id: string; period: string; amount_ore: number; applied: boolean; coupon: string }>`
+    select user_id, period, amount_ore, applied, coupon from billing_orders where order_id = ${orderId}
   `;
   const order = rows[0];
   if (!order) return null;
@@ -326,6 +402,7 @@ async function applyPrepaidOrder(orderId: string, state: string): Promise<string
       cancel_at_period_end = false, provider_subscription_id = '', updated_at = now()
   `;
   await logEvent(order.user_id, "prepaid_paid", `${period} til ${end.toISOString().slice(0, 10)}`);
+  await redeemCoupon(order.coupon, order.user_id, orderId);
   return order.user_id;
 }
 
@@ -364,7 +441,20 @@ export async function billingPublic(userId: string | null): Promise<BillingPubli
     vat: settings.vat,
     trialDays: settings.trialDays,
     prices: visible ? publicPrices(await readPrices()).filter((p) => p.active) : [],
+    publicCoupon: visible ? await readPublicCoupon() : null,
   };
+}
+
+/** Den nyeste offentlige, aktive kode, der stadig kan bruges – vises på prissiden. */
+async function readPublicCoupon(): Promise<Pick<Coupon, "code" | "percent" | "duration" | "validUntil"> | null> {
+  const sql = await getSql();
+  const rows = await sql<CouponRow>`
+    select * from billing_coupons where active = true and is_public = true
+      and (valid_until is null or valid_until > now()) and (max_uses is null or uses < max_uses)
+    order by created_at desc limit 1
+  `;
+  const c = rows[0];
+  return c ? { code: c.code, percent: Number(c.percent), duration: c.duration === "forever" ? "forever" : "once", validUntil: iso(c.valid_until) } : null;
 }
 
 export async function mySubscription(userId: string): Promise<MySubscription> {
@@ -400,10 +490,14 @@ async function ensureCustomer(userId: string, profile: Profile, current: SubRow 
   return customerId;
 }
 
-export async function startCheckout(userId: string, period: Period, method: PayMethod): Promise<{ url: string }> {
+export async function startCheckout(userId: string, period: Period, method: PayMethod, couponCode = ""): Promise<{ url: string }> {
   const { profile, settings, admin } = await guard(userId);
   const price = (await readPrices()).find((p) => p.period === period && p.active);
   if (!price) throw new Error("Den betalingsperiode findes ikke.");
+  const coupon = couponCode ? await checkCoupon(couponCode, userId) : null;
+  // Pris efter rabat (ekskl. moms). "once" gælder kun første betaling; forudbetaling er altid én betaling.
+  const firstNet = coupon ? discounted(price.amountOre, coupon.percent) : price.amountOre;
+  const everyNet = coupon && coupon.duration === "forever" ? firstNet : price.amountOre;
   const current = await readSub(userId);
   if (hasAccess(current) && current?.source === "revolut" && !current.cancel_at_period_end) {
     throw new Error("Du har allerede et abonnement, der fornyes automatisk.");
@@ -415,15 +509,16 @@ export async function startCheckout(userId: string, period: Period, method: PayM
   const kind = providerKind();
   if (kind === "none") {
     if (!admin) throw new Error("Betaling er ikke sat op endnu.");
-    return { url: `/abonnement?demo=${period}` };
+    return { url: `/abonnement?demo=${period}${coupon ? `&kode=${encodeURIComponent(coupon.code)}` : ""}` };
   }
   // Sikkerhed: rigtige nøgler bruges aldrig, mens betaling er skjult.
   if (kind === "live" && settings.mode !== "on") {
     throw new Error("Betaling er slået fra. Med rigtige Revolut-nøgler kan der kun betales, når betaling er slået til.");
   }
 
-  const amountGross = gross(price.amountOre, settings.vat);
-  const customerId = await ensureCustomer(userId, profile, current, period, price.amountOre);
+  const amountGross = gross(everyNet, settings.vat);
+  const firstGross = gross(firstNet, settings.vat);
+  const customerId = await ensureCustomer(userId, profile, current, period, everyNet);
   const back = `${requestOrigin()}/abonnement?betaling=ok`;
   const sql = await getSql();
 
@@ -432,7 +527,7 @@ export async function startCheckout(userId: string, period: Period, method: PayM
     if (current?.source === "revolut" && current.status === "incomplete" && current.provider_subscription_id) {
       await revolut(`/subscriptions/${encodeURIComponent(current.provider_subscription_id)}/cancel`, { method: "POST" }).catch(() => undefined);
     }
-    const variationId = await ensureVariation(period, amountGross);
+    const variationId = await ensureVariation(period, amountGross, firstGross);
     const sub = await revolut("/subscriptions", {
       idempotent: true,
       body: {
@@ -444,31 +539,32 @@ export async function startCheckout(userId: string, period: Period, method: PayM
       },
     });
     await sql`
-      update subscriptions set provider_subscription_id = ${String(sub.id)}, period = ${period}, amount_ore = ${price.amountOre},
-        status = 'incomplete', source = 'revolut', cancel_at_period_end = false, livemode = ${kind === "live"}, updated_at = now()
+      update subscriptions set provider_subscription_id = ${String(sub.id)}, period = ${period}, amount_ore = ${everyNet},
+        status = 'incomplete', source = 'revolut', cancel_at_period_end = false, livemode = ${kind === "live"},
+        coupon = ${coupon?.code ?? ""}, updated_at = now()
       where user_id = ${userId}
     `;
     const setup = sub.setup_order_id ? await revolut(`/orders/${encodeURIComponent(sub.setup_order_id)}`) : null;
     if (!setup?.checkout_url) throw new Error("Revolut returnerede ingen betalingsside.");
-    await logEvent(userId, "checkout_started", `kort ${period} ${amountGross} ${kind}`);
+    await logEvent(userId, "checkout_started", `kort ${period} ${firstGross}${firstGross !== amountGross ? `→${amountGross}` : ""} ${kind}${coupon ? ` ${coupon.code}` : ""}`);
     return { url: String(setup.checkout_url) };
   }
 
   const order = await revolut("/orders", {
     body: {
-      amount: amountGross,
+      amount: firstGross,
       currency: "DKK",
       description: `BanditBoard Live ${PLAN_LABEL.pro} – ${PERIOD_LABEL[period]}`,
       customer: { id: customerId },
       redirect_url: back,
-      metadata: { user_id: userId, period, kind: "prepaid" },
+      metadata: { user_id: userId, period, kind: "prepaid", coupon: coupon?.code ?? "" },
     },
   });
   await sql`
-    insert into billing_orders (order_id, user_id, period, amount_ore, gross_ore, state, livemode)
-    values (${String(order.id)}, ${userId}, ${period}, ${price.amountOre}, ${amountGross}, ${String(order.state ?? "pending")}, ${kind === "live"})
+    insert into billing_orders (order_id, user_id, period, amount_ore, gross_ore, state, livemode, coupon)
+    values (${String(order.id)}, ${userId}, ${period}, ${firstNet}, ${firstGross}, ${String(order.state ?? "pending")}, ${kind === "live"}, ${coupon?.code ?? ""})
   `;
-  await logEvent(userId, "checkout_started", `periode ${period} ${amountGross} ${kind}`);
+  await logEvent(userId, "checkout_started", `periode ${period} ${firstGross} ${kind}${coupon ? ` ${coupon.code}` : ""}`);
   return { url: String(order.checkout_url) };
 }
 
@@ -481,11 +577,13 @@ export async function confirmCheckout(userId: string): Promise<MySubscription> {
 }
 
 /** Testbetaling uden Revolut – kun for administratorer, så flowet kan klikkes igennem før Revolut er sat op. */
-export async function demoActivate(userId: string, period: Period): Promise<MySubscription> {
+export async function demoActivate(userId: string, period: Period, couponCode = ""): Promise<MySubscription> {
   const { admin } = await guard(userId);
   if (!admin || providerKind() !== "none") throw new Error("Testbetaling uden Revolut er kun for administratorer, før Revolut er sat op.");
-  const price = (await readPrices()).find((p) => p.period === period);
-  if (!price) throw new Error("Den betalingsperiode findes ikke.");
+  const base = (await readPrices()).find((p) => p.period === period);
+  if (!base) throw new Error("Den betalingsperiode findes ikke.");
+  const coupon = couponCode ? await checkCoupon(couponCode, userId) : null;
+  const price = { ...base, amountOre: coupon ? discounted(base.amountOre, coupon.percent) : base.amountOre };
   const end = new Date();
   end.setMonth(end.getMonth() + PERIOD_MONTHS[period]);
   const sql = await getSql();
@@ -495,7 +593,8 @@ export async function demoActivate(userId: string, period: Period): Promise<MySu
     on conflict (user_id) do update set plan = 'pro', period = ${period}, status = 'active', source = 'demo',
       amount_ore = ${price.amountOre}, current_period_end = ${end.toISOString()}, cancel_at_period_end = false, updated_at = now()
   `;
-  await logEvent(userId, "demo_activated", period);
+  await logEvent(userId, "demo_activated", `${period}${coupon ? ` ${coupon.code}` : ""}`);
+  if (coupon) await redeemCoupon(coupon.code, userId, "demo");
   return mySubscription(userId);
 }
 
@@ -604,6 +703,7 @@ export type BillingStats = {
   autoRenew: number;
   prepaid: number;
   manual: number;
+  trial: number;
   demo: number;
   trialing: number;
   pastDue: number;
@@ -630,6 +730,7 @@ export type BillingAdmin = {
   accounts: BillingAccountRow[];
   stats: BillingStats;
   events: { kind: string; detail: string; venueName: string; createdAt: string }[];
+  coupons: Coupon[];
 };
 
 async function requireAdmin(userId: string) {
@@ -705,6 +806,7 @@ export async function billingAdmin(userId: string): Promise<BillingAdmin> {
     autoRenew: paying.filter((a) => a.source === "revolut" && !a.cancelAtPeriodEnd).length,
     prepaid: paying.filter((a) => a.source === "prepaid").length,
     manual: pros.filter((a) => a.source === "manual").length,
+    trial: pros.filter((a) => a.source === "trial").length,
     demo: pros.filter((a) => a.source === "demo").length,
     trialing: pros.filter((a) => a.status === "trialing").length,
     pastDue: pros.filter((a) => a.status === "past_due").length,
@@ -718,9 +820,12 @@ export async function billingAdmin(userId: string): Promise<BillingAdmin> {
     staff: accounts.length - customers.length,
   };
 
+  const coupons = await sql<CouponRow>`select * from billing_coupons order by created_at desc limit 200`;
+
   return {
     accounts,
     stats,
+    coupons: coupons.map(toCoupon),
     mode: settings.mode,
     vat: settings.vat,
     trialDays: settings.trialDays,
@@ -788,25 +893,88 @@ export async function syncNow(userId: string): Promise<BillingAdmin> {
   return billingAdmin(userId);
 }
 
-/** Giv eller fjern Pro manuelt (fx gratis til en samarbejdspartner). */
-export async function grantManual(userId: string, targetUserId: string, months: number): Promise<BillingAdmin> {
+/**
+ * Giv eller fjern gratis adgang: Pro (manual) eller Testpilot (trial) i et antal dage.
+ * Rettighederne følger med automatisk og udløber af sig selv.
+ */
+export async function grantAccess(userId: string, targetUserId: string, days: number, kind: "manual" | "trial"): Promise<BillingAdmin> {
   const profile = await requireAdmin(userId);
   const sql = await getSql();
   const current = await readSub(targetUserId);
   if (current && PAID_SOURCES.includes(current.source) && hasAccess(current)) throw new Error("Kontoen betaler allerede via Revolut.");
-  if (months <= 0) {
-    await sql`update subscriptions set status = 'canceled', current_period_end = now(), updated_at = now() where user_id = ${targetUserId} and source in ('manual', 'demo')`;
+  if (days <= 0) {
+    await sql`update subscriptions set status = 'canceled', current_period_end = now(), updated_at = now() where user_id = ${targetUserId} and source in ('manual', 'trial', 'demo')`;
   } else {
-    const end = new Date();
-    end.setMonth(end.getMonth() + months);
+    const end = new Date(Date.now() + days * 86400000);
     await sql`
       insert into subscriptions (user_id, plan, period, status, source, amount_ore, current_period_end, updated_at)
-      values (${targetUserId}, 'pro', 'month', 'active', 'manual', 0, ${end.toISOString()}, now())
-      on conflict (user_id) do update set plan = 'pro', status = 'active', source = 'manual', amount_ore = 0,
+      values (${targetUserId}, 'pro', 'month', 'active', ${kind}, 0, ${end.toISOString()}, now())
+      on conflict (user_id) do update set plan = 'pro', status = 'active', source = ${kind}, amount_ore = 0,
         current_period_end = ${end.toISOString()}, cancel_at_period_end = false, updated_at = now()
     `;
   }
-  await logEvent(targetUserId, months > 0 ? "manual_granted" : "manual_removed", `${months} mdr. af ${profile.venueName || profile.email}`);
+  const who = profile.venueName || profile.email;
+  await logEvent(targetUserId, days > 0 ? (kind === "trial" ? "trial_granted" : "manual_granted") : "manual_removed", days > 0 ? `${days} dage af ${who}` : `af ${who}`);
+  return billingAdmin(userId);
+}
+
+/* ---------- rabatkoder (administration) ---------- */
+
+const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+function generateCode(percent: number) {
+  let tail = "";
+  for (let i = 0; i < 5; i++) tail += CODE_ALPHABET[Math.floor(Math.random() * CODE_ALPHABET.length)];
+  return `BANDIT${percent}-${tail}`;
+}
+
+export async function createCoupon(
+  userId: string,
+  input: { code: string; percent: number; duration: "once" | "forever"; maxUses: number | null; validUntil: string; isPublic: boolean; note: string },
+): Promise<BillingAdmin> {
+  const profile = await requireAdmin(userId);
+  if (!Number.isInteger(input.percent) || input.percent < 1 || input.percent > 90) throw new Error("Rabatten skal være mellem 1 og 90 %. Brug “Giv Pro gratis” til 100 %.");
+  const sql = await getSql();
+  let code = normalizeCode(input.code);
+  if (code && code.length < 4) throw new Error("Koden skal være mindst 4 tegn (A–Z, 0–9 og bindestreg).");
+  if (!code) {
+    for (let i = 0; i < 5 && !code; i++) {
+      const candidate = generateCode(input.percent);
+      const exists = await sql<{ code: string }>`select code from billing_coupons where code = ${candidate}`;
+      if (!exists[0]) code = candidate;
+    }
+  } else {
+    const exists = await sql<{ code: string }>`select code from billing_coupons where code = ${code}`;
+    if (exists[0]) throw new Error("Den kode findes allerede.");
+  }
+  const until = input.validUntil ? new Date(`${input.validUntil}T23:59:59`) : null;
+  if (until && Number.isNaN(until.getTime())) throw new Error("Datoen ser forkert ud.");
+  await sql`
+    insert into billing_coupons (code, percent, duration, max_uses, valid_until, is_public, note, created_by)
+    values (${code}, ${input.percent}, ${input.duration}, ${input.maxUses}, ${until ? until.toISOString() : null}, ${input.isPublic}, ${input.note}, ${profile.userId})
+  `;
+  await writeAudit({
+    actorId: profile.userId, actorName: profile.venueName || profile.email, actorRole: profile.role,
+    action: "Oprettede rabatkode", detail: `${code} ${input.percent}%`,
+  }).catch(() => undefined);
+  return billingAdmin(userId);
+}
+
+export async function updateCoupon(userId: string, code: string, patch: { active?: boolean; isPublic?: boolean; remove?: boolean }): Promise<BillingAdmin> {
+  await requireAdmin(userId);
+  const sql = await getSql();
+  const c = normalizeCode(code);
+  if (patch.remove) {
+    const used = await sql<{ uses: number }>`select uses from billing_coupons where code = ${c}`;
+    if (Number(used[0]?.uses ?? 0) > 0) {
+      await sql`update billing_coupons set active = false, is_public = false where code = ${c}`;
+    } else {
+      await sql`delete from billing_coupons where code = ${c}`;
+    }
+  } else {
+    if (patch.active !== undefined) await sql`update billing_coupons set active = ${patch.active} where code = ${c}`;
+    if (patch.isPublic !== undefined) await sql`update billing_coupons set is_public = ${patch.isPublic} where code = ${c}`;
+  }
   return billingAdmin(userId);
 }
 

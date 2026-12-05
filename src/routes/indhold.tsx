@@ -42,6 +42,7 @@ function emptyBlock(type: BlockType): Block {
     case "hero": return { id, type, eyebrow: "", heading: "Overskrift", text: "", imageId: "", ctaLabel: "", ctaHref: "", accountButtons: false };
     case "text": return { id, type, heading: "", body: "" };
     case "image": return { id, type, imageId: "", alt: "", caption: "" };
+    case "slideshow": return { id, type, eyebrow: "", heading: "BanditBoard Live i aktion", text: "", visible: false, seconds: 6, items: [] };
     case "features": return { id, type, eyebrow: "", heading: "", text: "", items: [{ title: "", text: "" }] };
     case "steps": return { id, type, eyebrow: "", heading: "", text: "", items: [{ title: "", text: "" }] };
     case "sports": return { id, type, eyebrow: "Sportsgrene", heading: "Sportsgrene med egne regler", text: "" };
@@ -317,6 +318,61 @@ function BlockFields({ block, media, onChange }: { block: Block; media: MediaInf
           <div className="sm:col-span-2"><L label="Billedtekst (valgfri)"><input className={input} value={block.caption} maxLength={300} onChange={(e) => onChange({ ...block, caption: e.target.value })} /></L></div>
         </div>
       );
+    case "slideshow": {
+      const setItem = (i: number, patch: Partial<(typeof block.items)[number]>) => onChange({ ...block, items: block.items.map((x, j) => (j === i ? { ...x, ...patch } : x)) });
+      const move = (i: number, d: number) => {
+        const items = [...block.items];
+        const j = i + d;
+        if (j < 0 || j >= items.length) return;
+        [items[i], items[j]] = [items[j], items[i]];
+        onChange({ ...block, items });
+      };
+      const ready = block.items.filter((x) => x.imageId || x.videoUrl).length;
+      return (
+        <div className="grid gap-3">
+          <label className={`flex items-center gap-3 rounded-xl border px-4 py-3 text-sm ${block.visible ? "border-primary" : "border-line"}`}>
+            <input type="checkbox" className="size-5" checked={block.visible} onChange={(e) => onChange({ ...block, visible: e.target.checked })} />
+            <span><b>{block.visible ? "Diashowet er tændt" : "Diashowet er slukket"}</b> – {block.visible ? (ready ? "det vises på siden." : "men vises først, når der er mindst ét billede eller én video.") : "det vises ikke på siden, før du tænder det."}</span>
+          </label>
+          <HeadFields block={block} onChange={onChange} />
+          <L label="Sekunder pr. billede" hint="Skifter automatisk mellem billeder. Videoer skifter ikke af sig selv.">
+            <input type="number" className={`${input} max-w-32`} min={3} max={30} value={block.seconds} onChange={(e) => onChange({ ...block, seconds: Math.max(3, Math.min(30, Number(e.target.value) || 6)) })} />
+          </L>
+          {block.items.map((item, i) => (
+            <div key={i} className="grid gap-2 rounded-xl bg-surface-2 p-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-display text-lg text-muted">{i + 1}</span>
+                <select className={`${input} w-auto`} aria-label="Type" value={item.kind} onChange={(e) => setItem(i, { kind: e.target.value === "video" ? "video" : "image" })}>
+                  <option value="image">Billede</option>
+                  <option value="video">Video</option>
+                </select>
+                <span className="flex-1" />
+                <button type="button" className={iconBtn} disabled={i === 0} onClick={() => move(i, -1)} aria-label="Flyt op"><ArrowUp className="size-4" /></button>
+                <button type="button" className={iconBtn} disabled={i === block.items.length - 1} onClick={() => move(i, 1)} aria-label="Flyt ned"><ArrowDown className="size-4" /></button>
+                <button type="button" className={iconBtn} onClick={() => onChange({ ...block, items: block.items.filter((_, j) => j !== i) })} aria-label="Fjern"><Trash2 className="size-4" /></button>
+              </div>
+              {item.kind === "image" ? (
+                <select className={input} aria-label="Billede" value={item.imageId} onChange={(e) => setItem(i, { imageId: e.target.value, caption: item.caption || media.find((m) => m.id === e.target.value)?.alt || "" })}>
+                  <option value="">Vælg billede (upload under fanen Billeder)</option>
+                  {media.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
+                </select>
+              ) : (
+                <L label="Videolink" hint="YouTube-link (fx https://youtu.be/…) eller et https-link til en .mp4/.webm-fil.">
+                  <input className={input} value={item.videoUrl} maxLength={500} placeholder="https://www.youtube.com/watch?v=…" onChange={(e) => setItem(i, { videoUrl: e.target.value })} />
+                </L>
+              )}
+              <input className={input} placeholder="Tekst under billedet (valgfri)" value={item.caption} maxLength={200} onChange={(e) => setItem(i, { caption: e.target.value })} />
+            </div>
+          ))}
+          {block.items.length < 30 ? (
+            <div className="flex flex-wrap gap-2">
+              <button type="button" className={btnGhost} onClick={() => onChange({ ...block, items: [...block.items, { kind: "image", imageId: "", videoUrl: "", caption: "" }] })}><Plus className="size-4" />Tilføj billede</button>
+              <button type="button" className={btnGhost} onClick={() => onChange({ ...block, items: [...block.items, { kind: "video", imageId: "", videoUrl: "", caption: "" }] })}><Plus className="size-4" />Tilføj video</button>
+            </div>
+          ) : null}
+        </div>
+      );
+    }
     case "features":
     case "steps":
       return (

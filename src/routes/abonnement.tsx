@@ -12,7 +12,8 @@ export const Route = createFileRoute("/abonnement")({
   validateSearch: (search: Record<string, unknown>) => ({
     betaling: search.betaling === "ok" ? "ok" : "",
     demo: isPeriod(search.demo) ? search.demo : "",
-  }),
+    kode: typeof search.kode === "string" ? search.kode.toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 32) || undefined : undefined,
+  }) as { betaling: string; demo: string; kode?: string },
   component: SubscriptionPage,
 });
 
@@ -62,7 +63,7 @@ function SubscriptionPage() {
     setBusy(true);
     setError("");
     try {
-      const next = await activateDemo({ data: { period: search.demo } });
+      const next = await activateDemo({ data: { period: search.demo, coupon: search.kode ?? "" } });
       setSub(next);
       setDone(true);
       await navigate({ to: "/abonnement", search: { betaling: "", demo: "" }, replace: true });
@@ -102,6 +103,7 @@ function SubscriptionPage() {
               Her ville kunden blive sendt videre til Revoluts betalingsside. Revolut er ikke sat op endnu, så du kan gennemføre en testbetaling uden kort. Der trækkes ingen penge.
             </p>
             <p className="mt-4 font-display text-4xl">{kr(demoPrice.amountOre)} <span className="text-lg text-muted">· Pro · {PERIOD_LABEL[demoPrice.period]}</span></p>
+            {search.kode ? <p className="mt-1 text-sm text-primary">Rabatkoden {search.kode} trækkes fra, når testbetalingen gennemføres.</p> : null}
             <div className="mt-5 flex flex-wrap gap-2">
               <button type="button" disabled={busy} onClick={demo} className="min-h-12 rounded-xl bg-primary px-5 font-display text-2xl text-primary-fg disabled:opacity-60">
                 {busy ? "Gennemfører…" : "Gennemfør testbetaling"}
@@ -145,6 +147,7 @@ function SubscriptionPage() {
                     {sub.source === "prepaid" ? "Betalt for perioden – fornyes ikke automatisk" : null}
                     {sub.source === "demo" ? "Testbetaling uden Revolut" : null}
                     {sub.source === "manual" ? "Givet af BanditBoard Live" : null}
+                    {sub.source === "trial" ? "Testpilot – gratis prøveperiode" : null}
                     {(sub.source === "revolut" || sub.source === "prepaid") && !sub.livemode ? " (test)" : null}
                   </dd>
                 </div>
@@ -160,10 +163,16 @@ function SubscriptionPage() {
                 <li key={f} className={`flex gap-2 ${sub.hasAccess ? "" : "text-muted"}`}><Check className={`mt-0.5 size-4 shrink-0 ${sub.hasAccess ? "text-primary" : "opacity-40"}`} aria-hidden />{f}</li>
               ))}
             </ul>
+            {sub.hasAccess && sub.source === "trial" ? (
+              <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Du er Testpilot og har alle Pro-funktioner gratis til {date(sub.currentPeriodEnd)}. Vil du fortsætte bagefter, kan du købe Pro under priser.</p>
+            ) : null}
             {sub.hasAccess && sub.source === "prepaid" && sub.currentPeriodEnd && new Date(sub.currentPeriodEnd).getTime() - Date.now() < 14 * 86400000 ? (
               <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Din periode udløber snart. Forlæng den, så du ikke mister adgangen.</p>
             ) : null}
             <div className="mt-6 flex flex-wrap gap-2">
+              {sub.hasAccess && sub.source === "trial" ? (
+                <Link to="/priser" search={{ betaling: "" }} className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Se priser</Link>
+              ) : null}
               {sub.hasAccess && sub.source === "prepaid" ? (
                 <Link to="/priser" search={{ betaling: "" }} className="inline-flex min-h-12 items-center rounded-xl bg-primary px-5 font-display text-xl text-primary-fg">Forlæng perioden</Link>
               ) : null}
