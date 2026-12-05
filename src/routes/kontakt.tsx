@@ -3,7 +3,9 @@ import { useEffect, useState, type FormEvent } from "react";
 import { SiteShell } from "@/components/site-shell";
 import { Field, inputClass } from "@/components/auth-card";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { getMe } from "@/lib/venues";
+import { getMe, getSiteSettings, type PublicSettings } from "@/lib/venues";
+import { Building2, Clock, Mail, MapPin, Phone, User } from "lucide-react";
+import { companyCityLine, hasCompanyInfo } from "@/lib/company";
 import { SUPPORT_CATEGORIES } from "@/lib/support-shared";
 import { sendSupportMessage, supportBoardHints } from "@/lib/support";
 
@@ -20,6 +22,32 @@ function readUpload(file: File) {
     reader.onload = () => resolve({ name: file.name, type: file.type, data: String(reader.result || "") });
     reader.readAsDataURL(file);
   });
+}
+
+function CompanyCard() {
+  const [settings, setSettings] = useState<PublicSettings | null>(null);
+  useEffect(() => {
+    getSiteSettings().then(setSettings).catch(() => undefined);
+  }, []);
+  if (!settings) return null;
+  const c = settings.company;
+  if (!hasCompanyInfo(c) && !settings.contactEmail && !settings.contactPhone) return null;
+  const tel = settings.contactPhone.replace(/[^\d+]/g, "");
+  const address = [c.address, companyCityLine(c), c.country].filter(Boolean).join(", ");
+  const row = "flex items-start gap-3";
+  const icon = "mt-0.5 size-4 shrink-0 text-primary";
+  return (
+    <section aria-label="Firmaoplysninger" className="mt-8 grid gap-3 rounded-card border border-line bg-surface p-6 text-sm sm:grid-cols-2">
+      {c.name ? <p className={`${row} sm:col-span-2`}><Building2 className={icon} aria-hidden="true" /><b className="text-base">{c.name}</b></p> : null}
+      {c.contactName ? <p className={row}><User className={icon} aria-hidden="true" />{c.contactName}</p> : null}
+      {address ? <p className={row}><MapPin className={icon} aria-hidden="true" />{address}</p> : null}
+      {settings.contactEmail ? <a href={`mailto:${settings.contactEmail}`} className={`${row} hover:text-primary`}><Mail className={icon} aria-hidden="true" />{settings.contactEmail}</a> : null}
+      {settings.contactPhone ? <a href={tel ? `tel:${tel}` : undefined} className={`${row} hover:text-primary`}><Phone className={icon} aria-hidden="true" />{settings.contactPhone}</a> : null}
+      {c.hours ? <p className={row}><Clock className={icon} aria-hidden="true" />{c.hours}</p> : null}
+      {c.cvr || c.ean ? <p className="text-muted">{[c.cvr ? `CVR: ${c.cvr}` : "", c.ean ? `EAN: ${c.ean}` : ""].filter(Boolean).join(" · ")}</p> : null}
+      {c.note ? <p className="text-muted sm:col-span-2">{c.note}</p> : null}
+    </section>
+  );
 }
 
 function ContactPage() {
@@ -76,6 +104,7 @@ function ContactPage() {
         <p className="font-display text-lg tracking-widest text-primary">SUPPORT</p>
         <h1 className="mt-1 font-display text-5xl">Kontakt BanditBoard Live</h1>
         <p className="mt-3 text-muted">Har du spørgsmål, problemer eller forslag? Send os en besked, så vender vi tilbage hurtigst muligt.</p>
+        <CompanyCard />
         {done ? (
           <div className="mt-8 rounded-card border border-line bg-surface p-6">
             <h2 className="font-display text-3xl">Tak for din besked. Din henvendelse er modtaget.</h2>

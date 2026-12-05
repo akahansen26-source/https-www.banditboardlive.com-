@@ -22,6 +22,7 @@ import {
   type VenueDraft,
 } from "@/lib/venues";
 import { MAX_SOCIALS, SOCIAL_PLATFORMS, type SocialPlatform } from "@/lib/socials";
+import { COMPANY_FIELDS, EMPTY_COMPANY } from "@/lib/company";
 import { ACCOUNT_STATUS_LABEL, ASSIGNABLE_ROLES, ROLE_BLURB, ROLE_LABEL, canAssignRoles, canEditSiteSettings, canManageVenues, canOpenAdmin, hasPermission } from "@/lib/roles";
 
 export const Route = createFileRoute("/admin")({ component: AdminPage });
@@ -46,6 +47,7 @@ function AdminPage() {
   const [created, setCreated] = useState<{ name: string; email: string; code: string } | null>(null);
   const [settings, setSettings] = useState<PublicSettings>({
     socials: [],
+    company: EMPTY_COMPANY,
     contactEmail: "",
     contactPhone: "",
   });
@@ -415,7 +417,7 @@ function AdminPage() {
               .catch((err: Error) => setError(err.message));
           }}
         >
-          <h2 className="font-display text-3xl">Bund og sociale medier</h2>
+          <h2 className="font-display text-3xl">Bund, firma og sociale medier</h2>
           <p className="text-sm text-muted">Tilføj de kanaler, I bruger – fx Facebook-gruppe, Discord, TikTok, Twitch eller Kick. https:// tilføjes automatisk. De vises nederst på siden i den rækkefølge, de står her.</p>
           <ul className="grid gap-2">
             {settings.socials.map((link, i) => (
@@ -467,6 +469,22 @@ function AdminPage() {
             <Field label="Mail i bunden">
               <input className={inputClass} value={settings.contactEmail} onChange={(e) => setSettings({ ...settings, contactEmail: e.target.value })} />
             </Field>
+          </div>
+          <h3 className="mt-2 font-display text-2xl">Firmaoplysninger</h3>
+          <p className="text-sm text-muted">Udfyld det, I har – resten kan tilføjes senere. Det, der er udfyldt, vises nederst på alle sider og på Kontakt-siden.</p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {COMPANY_FIELDS.map((f) => (
+              <Field key={f.key} label={f.label}>
+                <input
+                  className={inputClass}
+                  value={settings.company[f.key]}
+                  maxLength={f.max}
+                  placeholder={f.placeholder}
+                  inputMode={f.key === "cvr" || f.key === "ean" || f.key === "postalCode" ? "numeric" : undefined}
+                  onChange={(e) => setSettings({ ...settings, company: { ...settings.company, [f.key]: e.target.value } })}
+                />
+              </Field>
+            ))}
           </div>
           <button type="submit" className="min-h-12 rounded-xl bg-surface-2 font-display text-2xl">
             Gem bunden

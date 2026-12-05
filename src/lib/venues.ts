@@ -1,5 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { MAX_SOCIALS, isSocialPlatform, type SocialLink } from "@/lib/socials";
+import { parseCompany, validateCompany, type CompanyInfo } from "@/lib/company";
 import { authMiddleware } from "@/lib/auth/middleware";
 import { ASSIGNABLE_ROLES, type AccountStatus, type UserRole } from "@/lib/roles";
 
@@ -28,6 +29,7 @@ export type PublicProfile = {
 
 export type PublicSettings = {
   socials: SocialLink[];
+  company: CompanyInfo;
   contactEmail: string;
   contactPhone: string;
 };
@@ -242,6 +244,7 @@ export const saveSiteSettings = createServerFn({ method: "POST" })
       return m;
     })(),
     contactPhone: clip(input?.contactPhone, 40),
+    company: validateCompany(parseCompany(input?.company)),
   }))
   .handler(async ({ context, data }) => {
     const { writeSettings } = await import("./board-store.server");

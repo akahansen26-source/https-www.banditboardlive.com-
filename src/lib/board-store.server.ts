@@ -18,6 +18,7 @@ import { externalizeImages } from "@/lib/blob.server";
 import { cacheGet, cacheSet } from "@/lib/cache.server";
 import { PLAN_ROLE, UPGRADEABLE_ROLES } from "@/lib/billing-shared";
 import { parseSocials, type SocialLink } from "@/lib/socials";
+import { parseCompany, type CompanyInfo } from "@/lib/company";
 
 export type { UserRole };
 
@@ -46,6 +47,7 @@ export type Profile = {
 
 export type SiteSettings = {
   socials: SocialLink[];
+  company: CompanyInfo;
   contactEmail: string;
   contactPhone: string;
 };
@@ -680,12 +682,14 @@ export async function readSettings(): Promise<SiteSettings> {
   const sql = await getSql();
   const rows = await sql<{
     socials: string;
+    company: string;
     contact_email: string;
     contact_phone: string;
-  }>`select socials, contact_email, contact_phone from site_settings where id = 1`;
+  }>`select socials, company, contact_email, contact_phone from site_settings where id = 1`;
   const row = rows[0];
   return {
     socials: parseSocials(row?.socials ?? "[]"),
+    company: parseCompany(row?.company ?? "{}"),
     contactEmail: row?.contact_email ?? "",
     contactPhone: row?.contact_phone ?? "",
   };
@@ -695,10 +699,11 @@ export async function writeSettings(adminId: string, input: SiteSettings): Promi
   const actor = await requireRole(adminId, canEditSiteSettings, "Kun den, der administrerer indstillinger, kan gøre det.");
   const sql = await getSql();
   await sql`
-    insert into site_settings (id, socials, contact_email, contact_phone)
-    values (1, ${JSON.stringify(input.socials)}, ${input.contactEmail}, ${input.contactPhone})
+    insert into site_settings (id, socials, company, contact_email, contact_phone)
+    values (1, ${JSON.stringify(input.socials)}, ${JSON.stringify(input.company)}, ${input.contactEmail}, ${input.contactPhone})
     on conflict (id) do update set
       socials = excluded.socials,
+      company = excluded.company,
       contact_email = excluded.contact_email,
       contact_phone = excluded.contact_phone
   `;
