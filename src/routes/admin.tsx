@@ -21,6 +21,7 @@ import {
   type PublicSettings,
   type VenueDraft,
 } from "@/lib/venues";
+import { MAX_SOCIALS, SOCIAL_PLATFORMS, type SocialPlatform } from "@/lib/socials";
 import { ACCOUNT_STATUS_LABEL, ASSIGNABLE_ROLES, ROLE_BLURB, ROLE_LABEL, canAssignRoles, canEditSiteSettings, canManageVenues, canOpenAdmin, hasPermission } from "@/lib/roles";
 
 export const Route = createFileRoute("/admin")({ component: AdminPage });
@@ -44,9 +45,7 @@ function AdminPage() {
   const [draft, setDraft] = useState<VenueDraft>(blank);
   const [created, setCreated] = useState<{ name: string; email: string; code: string } | null>(null);
   const [settings, setSettings] = useState<PublicSettings>({
-    facebook: "",
-    instagram: "",
-    youtube: "",
+    socials: [],
     contactEmail: "",
     contactPhone: "",
   });
@@ -417,16 +416,50 @@ function AdminPage() {
           }}
         >
           <h2 className="font-display text-3xl">Bund og sociale medier</h2>
-          <p className="text-sm text-muted">Indsæt links til jeres sider – https:// tilføjes automatisk. Ikonerne vises altid nederst — de bliver klikbare, når der står et link.</p>
-          <Field label="Facebook">
-            <input className={inputClass} value={settings.facebook} onChange={(e) => setSettings({ ...settings, facebook: e.target.value })} placeholder="https://facebook.com/…" />
-          </Field>
-          <Field label="Instagram">
-            <input className={inputClass} value={settings.instagram} onChange={(e) => setSettings({ ...settings, instagram: e.target.value })} placeholder="https://instagram.com/…" />
-          </Field>
-          <Field label="YouTube">
-            <input className={inputClass} value={settings.youtube} onChange={(e) => setSettings({ ...settings, youtube: e.target.value })} placeholder="https://youtube.com/…" />
-          </Field>
+          <p className="text-sm text-muted">Tilføj de kanaler, I bruger – fx Facebook-gruppe, Discord, TikTok, Twitch eller Kick. https:// tilføjes automatisk. De vises nederst på siden i den rækkefølge, de står her.</p>
+          <ul className="grid gap-2">
+            {settings.socials.map((link, i) => (
+              <li key={i} className="grid gap-2 rounded-xl bg-surface-2 p-3 sm:grid-cols-[11rem_1fr_11rem_auto] sm:items-center">
+                <select
+                  className={inputClass}
+                  aria-label="Kanal"
+                  value={link.platform}
+                  onChange={(e) => setSettings({ ...settings, socials: settings.socials.map((x, j) => (j === i ? { ...x, platform: e.target.value as SocialPlatform } : x)) })}
+                >
+                  {SOCIAL_PLATFORMS.map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
+                </select>
+                <input
+                  className={inputClass}
+                  aria-label="Link"
+                  value={link.url}
+                  placeholder={SOCIAL_PLATFORMS.find((p) => p.id === link.platform)?.hint}
+                  onChange={(e) => setSettings({ ...settings, socials: settings.socials.map((x, j) => (j === i ? { ...x, url: e.target.value } : x)) })}
+                />
+                <input
+                  className={inputClass}
+                  aria-label="Navn (valgfrit)"
+                  value={link.label}
+                  maxLength={40}
+                  placeholder="Navn (valgfrit)"
+                  onChange={(e) => setSettings({ ...settings, socials: settings.socials.map((x, j) => (j === i ? { ...x, label: e.target.value } : x)) })}
+                />
+                <div className="flex gap-1">
+                  <button type="button" className="grid size-11 place-items-center rounded-xl border border-line disabled:opacity-40" aria-label="Flyt op" disabled={i === 0}
+                    onClick={() => { const next = [...settings.socials]; [next[i - 1], next[i]] = [next[i], next[i - 1]]; setSettings({ ...settings, socials: next }); }}>↑</button>
+                  <button type="button" className="grid size-11 place-items-center rounded-xl border border-line disabled:opacity-40" aria-label="Flyt ned" disabled={i === settings.socials.length - 1}
+                    onClick={() => { const next = [...settings.socials]; [next[i + 1], next[i]] = [next[i], next[i + 1]]; setSettings({ ...settings, socials: next }); }}>↓</button>
+                  <button type="button" className="grid size-11 place-items-center rounded-xl border border-line text-red-300" aria-label="Fjern"
+                    onClick={() => setSettings({ ...settings, socials: settings.socials.filter((_, j) => j !== i) })}>✕</button>
+                </div>
+              </li>
+            ))}
+          </ul>
+          {settings.socials.length < MAX_SOCIALS ? (
+            <button type="button" className="min-h-11 justify-self-start rounded-xl border border-line px-4 text-sm font-semibold"
+              onClick={() => setSettings({ ...settings, socials: [...settings.socials, { platform: "facebook", url: "", label: "" }] })}>
+              + Tilføj kanal
+            </button>
+          ) : null}
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Telefon i bunden">
               <input className={inputClass} value={settings.contactPhone} onChange={(e) => setSettings({ ...settings, contactPhone: e.target.value })} />

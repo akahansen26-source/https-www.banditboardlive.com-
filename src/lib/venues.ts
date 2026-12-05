@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { MAX_SOCIALS, isSocialPlatform, type SocialLink } from "@/lib/socials";
 import { authMiddleware } from "@/lib/auth/middleware";
 import { ASSIGNABLE_ROLES, type AccountStatus, type UserRole } from "@/lib/roles";
 
@@ -26,9 +27,7 @@ export type PublicProfile = {
 };
 
 export type PublicSettings = {
-  facebook: string;
-  instagram: string;
-  youtube: string;
+  socials: SocialLink[];
   contactEmail: string;
   contactPhone: string;
 };
@@ -75,7 +74,7 @@ function safeUrl(value: unknown): string {
   if (!url) return "";
   url = url.replace(/^http:\/\//i, "https://");
   if (!/^https:\/\//i.test(url)) url = `https://${url.replace(/^\/+/, "")}`;
-  if (!/^https:\/\/[^\s/.]+(\.[^\s/.]+)+(\/[^\s]*)?$/i.test(url)) throw new Error(`"${clip(value, 60)}" ligner ikke et link. Skriv fx facebook.com/jeresside`);
+  if (!/^https:\/\/[^\s/.]+(\.[^\s/.]+)+(\/[^\s]*)?$/i.test(url)) throw new Error(`"${clip(value, 60)}" ligner ikke et link. Skriv fx facebook.com/jeresside eller discord.gg/…`);
   return url;
 }
 
@@ -232,9 +231,11 @@ export const deleteVenueAccount = createServerFn({ method: "POST" })
 export const saveSiteSettings = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
   .validator((input: PublicSettings) => ({
-    facebook: safeUrl(input?.facebook),
-    instagram: safeUrl(input?.instagram),
-    youtube: safeUrl(input?.youtube),
+    socials: (Array.isArray(input?.socials) ? input.socials : []).slice(0, MAX_SOCIALS).flatMap((x) => {
+      if (!isSocialPlatform(x?.platform)) return [];
+      const url = safeUrl(x?.url);
+      return url ? [{ platform: x.platform, url, label: clip(x?.label, 40) }] : [];
+    }),
     contactEmail: (() => {
       const m = clip(input?.contactEmail, 160);
       if (m && !EMAIL.test(m)) throw new Error("Mailadressen ser forkert ud.");
