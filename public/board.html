@@ -2103,7 +2103,19 @@ saveFile(`banditboard-handlingslog-${stamp()}.csv`,new Blob(['\ufeff'+csv],{type
 /* ---------- adgang ---------- */
 let adminOk=false;const isAdmin=()=>myRole==='admin'&&(!S.settings.adminPin||adminOk);
 const ADMIN_ACTS=new Set(['lkpick','lknewd','lkeditd','lkcopyd','lkdeld','lksaved','lknewb','lkeditb','lkcopyb','lkdelb','lksaveb','lkbstyle','lkexpall','mnew','mdel','mprog','mprogdo','mres','mressave','mresclr','mplace','mplacedo','mteam','tmset','tmsetdo','tmquick','newp','editp','newt','editt','import','impdo','tsave','tload','tdel','tlist','rset','badd','bdel','hdel','hedit','hclear','reset','lim','limset','demo','unsign','dosign']);
-function askPin(){if(myRole!=='admin'){openModal(`<h2>${myRole==='operator'?'Operatør-adgang':'Kun visning'}</h2><p class="mut">${myRole==='operator'?'Denne enhed kan styre point, spiller og tur. Spillere, hold og indstillinger ændres på hovedcomputeren eller med en admin-kode.':'Denne enhed kan kun vise tavlen. Brug en remote-kode for at styre.'}</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">OK</button></div>`);return}openModal(`<div class="loginbrand">${brandMark('login')}</div><h2>Kun for administrator</h2><p class="mut">Skriv admin-PIN for at ændre spillere, hold, grænser og indstillinger.</p><div class="row" style="margin-top:14px"><input id="pinval" type="password" inputmode="numeric" maxlength="8" style="flex:1" autocomplete="off" aria-label="Admin-PIN"><button class="btn pri" data-act="pinok">Lås op</button></div><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button></div>`);setTimeout(()=>{const i=$('#pinval');if(i)i.focus()},50)}
+function askPin(){if(myRole!=='admin'){openModal(`<h2>${myRole==='operator'?'Operatør-adgang':'Kun visning'}</h2><p class="mut">${myRole==='operator'?'Denne enhed kan styre point, spiller og tur. Spillere, hold og indstillinger ændres på hovedcomputeren eller med en admin-kode.':'Denne enhed kan kun vise tavlen. Brug en remote-kode for at styre.'}</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">OK</button></div>`);return}openModal(`<div class="loginbrand">${brandMark('login')}</div><h2>Kun for administrator</h2><p class="mut">Skriv admin-PIN for at ændre spillere, hold, grænser og indstillinger.</p><div class="row" style="margin-top:14px"><input id="pinval" type="password" inputmode="numeric" maxlength="8" style="flex:1" autocomplete="off" aria-label="Admin-PIN"><button class="btn pri" data-act="pinok">Lås op</button></div><div class="mact"><button class="btn ghost" data-act="pinforgot">Glemt PIN?</button><span class="sp"></span><button class="btn" data-act="close">Annuller</button></div>`);setTimeout(()=>{const i=$('#pinval');if(i)i.focus()},50)}
+/* Glemt admin-PIN: kontoens ejer bekræfter med et nyt login (højst 10 min. gammelt), så fjernes PIN'en. */
+async function pinForgot(auto){if(myRole!=='admin')return toast('Kun kontoens ejer kan nulstille PIN');
+ let r=null;try{r=await fetch('/api/board/pin-reset',{headers:bbHeaders(),cache:'no-store'}).then(x=>x.ok?x.json():null)}catch(e){}
+ if(r&&r.fresh){openModal(`<h2>Fjern admin-PIN?</h2><p class="mut">Du er lige logget ind${r.email?` som <b>${esc(r.email)}</b>`:''}. Når PIN'en er fjernet, kan du sætte en ny under Indstillinger → Generelt.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinclear">Fjern PIN</button></div>`);return}
+ if(auto)toast('Log ind igen for at nulstille PIN');
+ openModal(`<h2>Glemt admin-PIN?</h2><p class="mut">For at være sikker på, at det er dig, skal du logge ind på din konto igen. Bagefter kommer du tilbage hertil, og PIN'en kan fjernes.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinrelogin">Log ind igen</button></div>`)}
+async function pinRelogin(){try{await fetch('/api/auth/sign-out',{method:'POST',headers:Object.assign({'content-type':'application/json'},bbHeaders()),body:'{}',credentials:'include'})}catch(e){}
+ try{sessionStorage.removeItem('grok-auth.bearer-token')}catch(e){}
+ location.href='/login?next='+encodeURIComponent('/board.html?nulstilpin=1')}
+function pinClear(){S.settings.adminPin='';adminOk=true;closeModal();logA('Fjernede admin-PIN efter nyt login');save();render();toast('Admin-PIN er fjernet')}
+(function(){try{const u=new URL(location.href);if(!u.searchParams.has('nulstilpin'))return;u.searchParams.delete('nulstilpin');history.replaceState(null,'',u.pathname+u.search+u.hash);
+ let n=0;const t=setInterval(()=>{n++;if((window.S||typeof S!=='undefined')&&document.querySelector('#root')&&document.querySelector('#root').children.length){clearInterval(t);pinForgot(true)}else if(n>40)clearInterval(t)},500)}catch(e){}})();
 
 /* ---------- QR og telefon ---------- */
 function baseURL(){return (srv&&srv.urls&&srv.urls[0])||location.href.split('#')[0]}
@@ -2859,7 +2871,7 @@ case 'rk':rk[el.dataset.k]=v;render();break;
 case 'hview':hview=v;render();break;
 case 'acsv':exportAudit();break;
 case 'role':if(adminOk){adminOk=false;logA('Låste admin-adgang');render();toast('Låst – scorekeeper-tilstand')}else askPin();break;
-case 'pinok':{const i=$('#pinval');if(i&&i.value===S.settings.adminPin){adminOk=true;closeModal();logA('Loggede ind som administrator');render();toast('Admin låst op')}else toast('Forkert PIN');break}
+case 'pinforgot':pinForgot();break;case 'pinrelogin':pinRelogin();break;case 'pinclear':pinClear();break;case 'pinok':{const i=$('#pinval');if(i&&i.value===S.settings.adminPin){adminOk=true;closeModal();logA('Loggede ind som administrator');render();toast('Admin låst op')}else toast('Forkert PIN');break}
 case 'qrme':playerJoinUrl().then(url=>showQR(url,'QR til spillerne','Spillerne scanner koden, finder sig selv eller opretter sig på BanditBoard Live, og tilmelder sig turneringen.'));break;
 case 'qrtv':showQR(baseURL()+'#tv','QR til TV-visning','Scan med en smart-TV-browser, tablet eller telefon for at åbne live-tavlen.');break;
 case 'dosign':if(!S.signups.includes(v)){S.signups.push(v);logA('Tilmeldte spiller',fullName(P(v))+' til '+S.settings.tourName);save();render()}break;
@@ -3002,7 +3014,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-06-settings';
+const BOARD_BUILD='2026-12-06-pinreset';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
