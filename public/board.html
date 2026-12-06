@@ -101,7 +101,7 @@ h1{font-size:40px}h2{font-size:26px}h3{font-size:19px}
 .seg button.on{background:var(--a1);color:var(--on-a1)}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-weight:600;font-size:14px}
 .chip b{font:800 20px var(--disp);color:var(--text)}
-input[type=text],input:not([type]),input[type=number],textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+input[type=text],input:not([type]),input[type=number],input[type=password],input[type=email],input[type=url],input[type=tel],textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
 textarea{min-height:130px;resize:vertical}
 input[type=number]{width:110px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
@@ -289,6 +289,38 @@ body.arrange .mod:before{content:attr(data-label);position:absolute;z-index:4;to
 
 /* settings */
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:16px}
+.slay{display:grid;grid-template-columns:280px minmax(0,1fr);gap:22px;align-items:start;margin-top:12px}
+.snav{position:sticky;top:12px;display:grid;gap:10px}
+.snav ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.snav button{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 12px;border:1px solid transparent;border-radius:14px;background:none;color:var(--text);text-align:left;cursor:pointer}
+.snav button:hover{background:var(--panel)}
+.snav button.on{background:var(--panel);border-color:var(--a1);box-shadow:inset 3px 0 0 var(--a1)}
+.snav button.dim{opacity:.4}
+.snav .sic{font-size:22px;width:28px;text-align:center;flex:none}
+.snav .stx{display:grid;min-width:0}
+.snav .stx b{font-weight:700}
+.snav .stx small{color:var(--muted);font-size:12px;line-height:1.3}
+.snav .scnt{margin-left:auto;min-width:22px;text-align:center;border-radius:99px;background:var(--a1);color:var(--on-a1);font-size:12px;font-weight:800}
+.snav .scnt:empty{display:none}
+.ssearch{position:relative;display:block}
+.ssearch svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.ssearch input{width:100%;min-height:46px;padding:8px 12px 8px 38px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sbody{display:grid;gap:16px;min-width:0}
+.shead h2{margin:0;font-size:28px}
+.shead p{margin:4px 0 0}
+.sres{margin:0;font-weight:700}
+.sitem[hidden]{display:none}
+@media (max-width:900px){
+ .slay{grid-template-columns:1fr;gap:14px}
+ .snav{position:static}
+ .snav ul{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px;scroll-snap-type:x mandatory}
+ .snav li{flex:none;scroll-snap-align:start}
+ .snav button{min-height:48px;border:1px solid var(--line);background:var(--panel);padding:6px 14px;white-space:nowrap}
+ .snav button.on{box-shadow:none;background:var(--a1);color:var(--on-a1);border-color:var(--a1)}
+ .snav .stx small{display:none}
+ .snav .sic{font-size:18px;width:auto}
+}
 .fld{display:flex;flex-direction:column;gap:6px;margin-top:12px}
 .fld>span{color:var(--muted);font-weight:600;font-size:14px}
 .url{display:block;margin-top:6px;padding:10px 12px;border-radius:10px;background:var(--deep);border:1px solid var(--line);font-size:13px;word-break:break-all;user-select:all}
@@ -1303,38 +1335,66 @@ return `<div class="phead"><h1>Turneringer</h1><button class="btn" data-act="qrm
 ${tourCard()}
 <section class="card"><h2>🏆 Turneringsoversigt</h2><p class="mut">Kampprogram, borde 1–10, runder (ottendedels- til finale), timer og live stilling med skæve, score, point og placering.</p><div class="row" style="margin-top:12px"><button class="btn pri" data-act="tab" data-v="matrix">Åbn turneringsoversigten</button><button class="btn" data-act="win" data-v="turnering">Vis på storskærm</button></div></section></div>`}
 
+/* Indstillinger: delt i kategorier med menu i siden og søgning (én kategori ad gangen). */
+const SCATS=[
+ ['generelt','⚙️','Generelt','Sted, sprog, lys/mørk, PIN og hvem der sidder ved tavlen'],
+ ['design','🎨','Design','Farvetema, skrift, scoreboard-design, sponsorboard og hvad der vises'],
+ ['spil','🎯','Spil og point','Pointknapper, pointmotor og dart-indtastning'],
+ ['tid','⏱','Tid og turnering','Timer, dato, starttid og sted for turneringen'],
+ ['skaerme','📺','Skærme og livestream','Borde, TV, OBS-overlay, sponsorbånd og remote control'],
+ ['data','🌐','Netværk og data','Forbindelse, QR-koder, live-data og sletning af data']];
+let stab=(()=>{const v=lsGet('bb.stab');return SCATS.some(c=>c[0]===v)?v:'generelt'})();
+function filterSettings(q){q=String(q||'').trim().toLowerCase();const items=[...document.querySelectorAll('.sitem')];let hits=0;
+ for(const el of items){const show=q?el.textContent.toLowerCase().includes(q):el.dataset.scat===stab;el.hidden=!show;if(show)hits++}
+ const h=$('#shead');if(h)h.hidden=!!q;const r=$('#sres');if(r){r.hidden=!q;r.textContent=q?(hits?`${hits} ${hits===1?'sektion':'sektioner'} matcher “${q}”`:`Intet matcher “${q}”`):''}
+ for(const b of document.querySelectorAll('.snav [data-act="stab"]')){const k=b.dataset.v;const n=q?items.filter(el=>el.dataset.scat===k&&!el.hidden).length:0;b.classList.toggle('dim',!!q&&!n);const c=b.querySelector('.scnt');if(c)c.textContent=q&&n?String(n):''}}
 function viewSettings(){const st=S.settings,seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button class="${st[k]===v?'on':''}" data-act="sset" data-k="${k}" data-v="${v}">${l}</button>`).join('')}</div>`;
 const base=baseURL();
-return `<h1>Indstillinger</h1><div class="sgrid">
-<section class="card"><h2>Udseende</h2>
-<div class="fldrow"><span>Farvetema</span>${seg('scheme',[['bandit','Arena Live'],['navy','Navy'],['ocean','Ocean'],['ember','Ember'],['neon','Neon']])}</div>
-<div class="fldrow"><span>Sprog</span><span data-no-i18n>${langSelect('fld')}</span></div><div class="fldrow"><span>Lys/mørk</span>${seg('mode',[['dark','Mørk'],['light','Lys']])}</div>
-<div class="fldrow"><span>Tavle-font</span>${seg('font',[['classic','Klassisk'],['modern','Moderne']])}</div>
+const item=(cat,html)=>`<div class="sitem" data-scat="${cat}"${cat===stab?'':' hidden'}>${html}</div>`;
+const cur=SCATS.find(c=>c[0]===stab)||SCATS[0];
+const general=`<section class="card"><h2>Stedet og visningen</h2>
 <label class="fld"><span>Sted</span><input data-set="venue" value="${esc(st.venue)}"></label>
-</section>
-${lookCard()}
-<section class="card"><h2>Livestream (OBS / Streamlabs)</h2>
+<div class="fldrow"><span>Sprog</span><span data-no-i18n>${langSelect('fld')}</span></div>
+<div class="fldrow"><span>Lys/mørk</span>${seg('mode',[['dark','Mørk'],['light','Lys']])}</div>
+</section>`;
+const colors=`<section class="card"><h2>Farver og skrift</h2>
+<div class="fldrow"><span>Farvetema</span>${seg('scheme',[['bandit','Arena Live'],['navy','Navy'],['ocean','Ocean'],['ember','Ember'],['neon','Neon']])}</div>
+<div class="fldrow"><span>Tavle-font</span>${seg('font',[['classic','Klassisk'],['modern','Moderne']])}</div>
+</section>`;
+const vis=`<section class="card"><h2>Visning pr. modul</h2><p class="mut">Slå elementer til og fra i Klassisk, 2-spiller, Moderne og TV. Findes også som ⚙ Tilpas på Spil-fanen.</p>${visMatrix()}</section>`;
+return `<div class="shdr"><h1>Indstillinger</h1></div>
+<div class="slay">
+<nav class="snav" aria-label="Kategorier i indstillinger">
+<label class="ssearch"><span class="sr">Søg i indstillinger</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="ssearch" placeholder="Søg, fx PIN, overlay, timer …" autocomplete="off"></label>
+<ul>${SCATS.map(([k,i,t,d])=>`<li><button type="button" class="${k===stab?'on':''}" data-act="stab" data-v="${k}"${k===stab?' aria-current="true"':''}><span class="sic" aria-hidden="true">${i}</span><span class="stx"><b>${t}</b><small>${d}</small></span><span class="scnt"></span></button></li>`).join('')}</ul>
+</nav>
+<div class="sbody">
+<div id="shead" class="shead"><h2><span aria-hidden="true">${cur[1]}</span> ${cur[2]}</h2><p class="mut">${cur[3]}</p></div>
+<p id="sres" class="sres" role="status" hidden></p>
+${item('generelt',general)}
+${item('generelt',`<section class="card"><h2>Brugere og adgang</h2>
+<label class="fld"><span>Hvem sidder ved computeren – bruges i handlingsloggen</span><input data-set="operator" value="${esc(st.operator)}" placeholder="Fx Martin"></label>
+<label class="fld"><span>Admin-PIN – tom betyder ingen lås</span><input type="password" data-set="adminPin" value="${esc(st.adminPin)}" inputmode="numeric" maxlength="8" autocomplete="off"></label>
+<p class="mut" style="margin-top:10px">Med en PIN kan en scorekeeper kun registrere point og skæver. Spillere, hold, grænser, sletning og indstillinger kræver PIN.</p></section>`)}
+${item('design',colors)}
+${item('design',lookCard())}
+${item('design',vis)}
+${item('spil',pointSettingsCard())}
+${item('spil',dartInputCard())}
+${item('tid',evCard())}
+${item('skaerme',tablesCard())}
+${item('skaerme',`<section class="card"><h2>Livestream (OBS / Streamlabs)</h2>
 <label class="fld"><span>Titel i midten</span><input data-set="ovTitle" value="${esc(st.ovTitle)}"></label>
 <label class="fld"><span>Undertitel</span><input data-set="ovSub" value="${esc(st.ovSub)}"></label>
 <label class="fld"><span>Sponsorer – én pr. linje, højst seks</span><textarea data-set="sponsors">${esc((st.sponsors||[]).join('\n'))}</textarea></label>${sponsorList()}
 <div class="row" style="margin-top:14px"><button class="btn" data-act="win" data-v="overlay">Åbn overlay</button><button class="btn" data-act="win" data-v="overlay-green">Åbn med grøn baggrund</button><button class="btn" data-act="win" data-v="tv">Åbn storskærm</button></div>
 ${net==='live'?'':'<p class="warn">Linkene herunder virker kun på denne enhed. Andre enheder (TV, tablets, telefoner, OBS på en anden pc) skal bruge adresserne fra BanditBoard Live-serveren – start den med BanditBoard-Live.zip.</p>'}<p class="mut" style="margin-top:12px">Overlay-link til browserkilde:</p><code class="url">${esc(base)}#overlay</code>
-<p class="mut" style="margin-top:8px">Storskærm-link:</p><code class="url">${esc(base)}#tv</code></section>
-${evCard()}
-${tablesCard()}
-<section class="card"><h2>Visning pr. modul</h2><p class="mut">Slå elementer til og fra i Klassisk, 2-spiller, Moderne og TV. Findes også som ⚙ Tilpas på Spil-fanen.</p>${visMatrix()}</section>
-${remoteCard()}
-${pointSettingsCard()}
-${dartInputCard()}
-<section class="card"><h2>Brugere og adgang</h2>
-<label class="fld"><span>Hvem sidder ved computeren – bruges i handlingsloggen</span><input data-set="operator" value="${esc(st.operator)}" placeholder="Fx Martin"></label>
-<label class="fld"><span>Admin-PIN – tom betyder ingen lås</span><input type="password" data-set="adminPin" value="${esc(st.adminPin)}" inputmode="numeric" maxlength="8" autocomplete="off"></label>
-<p class="mut" style="margin-top:10px">Med en PIN kan en scorekeeper kun registrere point og skæver. Spillere, hold, grænser, sletning og indstillinger kræver PIN.</p></section>
-<section class="card"><h2>Netværk og live</h2>${net==='live'?`<p style="color:var(--ok);font-weight:700">Forbundet til BanditBoard Live-serveren – alle enheder opdateres live.</p><p class="mut" style="margin-top:8px">Brug den første adresse på telefoner, tablets og TV. Virker den ikke, så prøv de andre, eller åbn adressen + <b>test</b> for at tjekke forbindelsen.</p>${(srv&&srv.urls||[]).filter(u=>!/localhost/.test(u)).map((u,i)=>`<code class="url">${i?'':'★ '}${esc(u)}</code>`).join('')||'<p class="warn">Computeren er ikke på et netværk – andre enheder kan ikke forbinde.</p>'}<p class="mut" style="margin-top:8px">Live data (JSON) til OBS og andre systemer:</p><code class="url">${esc(base)}api/live</code>`:(hosted?`<p style="font-weight:700">🌐 Online-version (statisk hosting, fx Cloudflare Pages)</p><p class="mut" style="margin-top:6px">Alt gemmes i denne browser. TV og OBS-overlay virker i andre faner/vinduer i <b>samme</b> browser. Remote fra telefon, OBS på en anden computer og mediemappen kræver den lokale BanditBoard Live-server (se README). Tip: i OBS kan du bruge <b>Vinduesoptagelse</b> af et browser-vindue med <b>#overlay/1</b>.</p>`:`<p class="mut">Kører lokalt i denne browser${net==='offline'?' – forbindelsen til serveren er tabt':''}. Start BanditBoard Live-serveren (se README) for live-opdatering mellem computer, tablets, telefoner og TV.</p>`)}
-<div class="row" style="margin-top:12px"><button class="btn" data-act="qrtv">QR til TV-visning</button><button class="btn" data-act="qrme">QR til spillerne</button></div></section>
-<section class="card"><h2>Data</h2><p class="mut">Alt gemmes lokalt i denne browser${net==='live'?' og på serveren':''}. Handlingsloggen slettes aldrig automatisk – heller ikke af knappen herunder.</p><div class="row" style="margin-top:14px"><button class="btn ghost danger" data-act="reset">Slet alle data</button></div></section>
-</div>`}
-
+<p class="mut" style="margin-top:8px">Storskærm-link:</p><code class="url">${esc(base)}#tv</code></section>`)}
+${item('skaerme',remoteCard())}
+${item('data',`<section class="card"><h2>Netværk og live</h2>${net==='live'?`<p style="color:var(--ok);font-weight:700">Forbundet til BanditBoard Live-serveren – alle enheder opdateres live.</p><p class="mut" style="margin-top:8px">Brug den første adresse på telefoner, tablets og TV. Virker den ikke, så prøv de andre, eller åbn adressen + <b>test</b> for at tjekke forbindelsen.</p>${(srv&&srv.urls||[]).filter(u=>!/localhost/.test(u)).map((u,i)=>`<code class="url">${i?'':'★ '}${esc(u)}</code>`).join('')||'<p class="warn">Computeren er ikke på et netværk – andre enheder kan ikke forbinde.</p>'}<p class="mut" style="margin-top:8px">Live data (JSON) til OBS og andre systemer:</p><code class="url">${esc(base)}api/live</code>`:(hosted?`<p style="font-weight:700">🌐 Online-version (statisk hosting, fx Cloudflare Pages)</p><p class="mut" style="margin-top:6px">Alt gemmes i denne browser. TV og OBS-overlay virker i andre faner/vinduer i <b>samme</b> browser. Remote fra telefon, OBS på en anden computer og mediemappen kræver den lokale BanditBoard Live-server (se README). Tip: i OBS kan du bruge <b>Vinduesoptagelse</b> af et browser-vindue med <b>#overlay/1</b>.</p>`:`<p class="mut">Kører lokalt i denne browser${net==='offline'?' – forbindelsen til serveren er tabt':''}. Start BanditBoard Live-serveren (se README) for live-opdatering mellem computer, tablets, telefoner og TV.</p>`)}
+<div class="row" style="margin-top:12px"><button class="btn" data-act="qrtv">QR til TV-visning</button><button class="btn" data-act="qrme">QR til spillerne</button></div></section>`)}
+${item('data',`<section class="card"><h2>Data</h2><p class="mut">Alt gemmes lokalt i denne browser${net==='live'?' og på serveren':''}. Handlingsloggen slettes aldrig automatisk – heller ikke af knappen herunder.</p><div class="row" style="margin-top:14px"><button class="btn ghost danger" data-act="reset">Slet alle data</button></div></section>`)}
+</div></div>`}
 /* ---------- sponsorlogoer: navn → logo (upload i appen, eller fil i medier/<sport>/sponsorer med samme navn) ---------- */
 const normName=s=>String(s||'').toLowerCase().replace(/\.(png|jpe?g|webp|svg|gif)$/,'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9æøå]+/g,'');
 function sponLogo(name){const n=normName(name);if(!n)return null;const L=S.settings.sponsorLogos||{};if(L[n])return L[n];
@@ -2785,7 +2845,7 @@ case 'mdel':ask(`Slet ${v.split('/').pop()} fra mappen?`,'Slet fil',async()=>{tr
 case 'mopen':fetch('/api/medier/open',{method:'POST'}).then(async r=>{if(!r.ok){const j=await r.json().catch(()=>({}));toast(j.error||'Kunne ikke åbne mappen')}else toast('Mappen er åbnet på computeren')}).catch(()=>toast('Kunne ikke åbne mappen'));break;
 case 'mnew':openModal(`<h2>Ny sportsgren</h2><p class="mut">Opretter en mappe med undermapperne logoer, sponsorer, bånd og baggrunde.</p><div class="row" style="margin-top:14px"><input id="mnewname" placeholder="Fx padel" style="flex:1" autocomplete="off"><button class="btn pri" data-act="mnewok">Opret</button></div><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button></div>`);break;
 case 'mnewok':{const n=($('#mnewname').value||'').trim();if(!n)return toast('Skriv et navn');fetch('/api/medier/mkdir?sport='+encodeURIComponent(n),{method:'POST'}).then(r=>r.json()).then(async j=>{closeModal();logA('Oprettede sportsgren i mediemappen',j.name);msport=j.name;medier=await (await fetch('/api/medier')).json();render()}).catch(()=>toast('Kunne ikke oprette mappen'));break}
-case 'ptab':ptab=v;render();break;
+case 'ptab':ptab=v;render();break;case 'stab':stab=v;lsSet('bb.stab',v);render();{const b=document.querySelector('.sbody');if(b&&b.getBoundingClientRect().top<0)b.scrollIntoView({block:'start'})}break;
 case 'newt':editTeam();break;
 case 'editt':editTeam(v);break;
 case 'tpick':if(editing){keepTeamName();const i=editing.pids.indexOf(v);if(i>=0)editing.pids.splice(i,1);else editing.pids.push(v);teamModal()}break;
@@ -2859,6 +2919,7 @@ document.addEventListener('keydown',e=>{const inMenu=e.target.closest&&e.target.
  if(e.key==='Enter'||e.key===' ')e.stopPropagation()},true);
 document.addEventListener('click',e=>{if(e.target.id==='modal')return closeModal();const b=e.target.closest('[data-act]');if(!b||b.disabled)return;act(b.dataset.act,b.dataset.v,b)});
 document.addEventListener('input',e=>{const t=e.target;
+if(t.id==='ssearch'){filterSettings(t.value);return}
 if(t.dataset&&t.dataset.dz&&dEdit){const k=t.dataset.dz;if(k.startsWith('c.'))dEdit.c[k.slice(2)]=t.value;else dEdit[k]=t.value;if(k!=='name')refreshDPrev();return}
 if(t.dataset&&t.dataset.bz&&bEdit){const k=t.dataset.bz;bEdit[k]=k==='names'?t.value.split('\n').map(x=>x.trim()).filter(Boolean):t.value;refreshBPrev();return}
 if(t.dataset&&t.dataset.edit&&S.game){const s=side(S.game,t.dataset.edit),d=parseEdit(t.value,s?s.score:0),em=$(`[data-edp="${t.dataset.edit}"]`);t.classList.remove('err');if(em)em.textContent=d===null||!s?'':isNaN(d)?'?':'→ '+(S.game.dir==='down'?Math.max(0,s.score+d):s.score+d);return}
@@ -2941,7 +3002,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-05-cdn';
+const BOARD_BUILD='2026-12-06-settings';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
