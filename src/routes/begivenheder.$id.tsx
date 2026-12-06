@@ -9,6 +9,7 @@ import { DateBadge, downloadIcs, fmtDate, googleCalendarUrl, isLiveNow, whenText
 import { deleteEvent, getEvent, registerForEvent, unregisterFromEvent, updateEventRegistration } from "@/lib/events";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { youtubeId } from "@/lib/cms/schema";
+import { embedUrl, streamFromUrl } from "@/lib/live-shared";
 import { STREAM_PLATFORMS, type EventDetail } from "@/lib/events-shared";
 import { socialLabel, type SocialPlatform } from "@/lib/socials";
 
@@ -39,6 +40,8 @@ function EventPage() {
   const { user } = useCurrentUserState();
   const [e, setE] = useState<EventDetail | null>(initial);
   const [error, setError] = useState("");
+  const [host, setHost] = useState("");
+  useEffect(() => setHost(window.location.hostname), []);
   const load = useCallback(() => getEvent({ data: { id } }).then((x) => { setE(x); setError(""); }).catch((err: Error) => setError(err.message)), [id]);
   useEffect(() => { void load(); }, [load, user?.id]);
 
@@ -61,7 +64,10 @@ function EventPage() {
   const live = isLiveNow(e);
   const yt = e.streams.map((s) => youtubeId(s.url)).find(Boolean);
   // Videoen vises fra 2 timer før start (og bagefter som genudsendelse); før det kun knapper.
-  const showPlayer = Boolean(yt) && Date.now() > Date.parse(e.startsAt) - 2 * 3600_000;
+  // Twitch og Kick kan også vises direkte på siden (YouTube vises som før).
+  const other = !yt ? e.streams.map((s) => streamFromUrl(s.url)).find((x) => x && x.platform !== "youtube" && x.handle) ?? null : null;
+  const otherSrc = other && host ? embedUrl(other, host) : "";
+  const showPlayer = Boolean(yt || otherSrc) && Date.now() > Date.parse(e.startsAt) - 2 * 3600_000;
   const mapUrl = e.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([e.location, e.address].filter(Boolean).join(", "))}` : "";
   const share = async () => {
     const url = window.location.href.split("?")[0];
@@ -118,7 +124,12 @@ function EventPage() {
           <section className="grid gap-3" aria-labelledby="stream">
             <h2 id="stream" className="flex items-center gap-2 font-display text-3xl"><Radio className="size-6 text-red-400" aria-hidden="true" />Livestream</h2>
             {!showPlayer ? <p className="text-muted">Streamen kan ses her fra {fmtDate(e.startsAt, { day: "numeric", month: "long" })} kl. {fmtDate(e.startsAt, { hour: "2-digit", minute: "2-digit" })}.</p> : null}
-            {showPlayer ? <MediaFrame videoUrl={`https://www.youtube.com/watch?v=${yt}`} title={`Livestream: ${e.title}`} className="shadow-xl" /> : null}
+            {showPlayer && yt ? <MediaFrame videoUrl={`https://www.youtube.com/watch?v=${yt}`} title={`Livestream: ${e.title}`} className="shadow-xl" /> : null}
+            {showPlayer && !yt && otherSrc ? (
+              <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-xl">
+                <iframe src={otherSrc} title={`Livestream: ${e.title}`} className="absolute inset-0 size-full" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
+              </div>
+            ) : null}
             <div className="flex flex-wrap gap-2">
               {e.streams.map((s, i) => (
                 <a key={i} href={s.url} target="_blank" rel="noreferrer" className={btnGhost}>

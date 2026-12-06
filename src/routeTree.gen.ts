@@ -34,6 +34,7 @@ import { Route as BegivenhederIdRouteImport } from './routes/begivenheder.$id'
 import { Route as BegivenhederNyRouteImport } from './routes/begivenheder.ny'
 import { Route as KampIdRouteImport } from './routes/kamp.$id'
 import { Route as KampNyRouteImport } from './routes/kamp.ny'
+import { Route as LiveKanalerRouteImport } from './routes/live_.kanaler'
 import { Route as SideSlugRouteImport } from './routes/side.$slug'
 import { Route as SportIndexRouteImport } from './routes/sport.index'
 import { Route as SportSportIdRouteImport } from './routes/sport.$sportId'
@@ -46,6 +47,8 @@ import { Route as ApiBoardDesignsRouteImport } from './routes/api/board/designs'
 import { Route as ApiBoardPinResetRouteImport } from './routes/api/board/pin-reset'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
+import { Route as ApiLiveIndexRouteImport } from './routes/api/live/index'
+import { Route as ApiLiveRefreshRouteImport } from './routes/api/live/refresh'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
 import { Route as TavleDemoSportIdRouteImport } from './routes/tavle.demo.$sportId'
 
@@ -174,6 +177,11 @@ const KampNyRoute = KampNyRouteImport.update({
   path: '/kamp/ny',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LiveKanalerRoute = LiveKanalerRouteImport.update({
+  id: '/live_/kanaler',
+  path: '/live/kanaler',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SideSlugRoute = SideSlugRouteImport.update({
   id: '/side/$slug',
   path: '/side/$slug',
@@ -234,6 +242,16 @@ const ApiBoardStateRoute = ApiBoardStateRouteImport.update({
   path: '/api/board/state',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiLiveIndexRoute = ApiLiveIndexRouteImport.update({
+  id: '/api/live/',
+  path: '/api/live/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiLiveRefreshRoute = ApiLiveRefreshRouteImport.update({
+  id: '/api/live/refresh',
+  path: '/api/live/refresh',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiMediaIdRoute = ApiMediaIdRouteImport.update({
   id: '/api/media/$id',
   path: '/api/media/$id',
@@ -269,6 +287,7 @@ export interface FileRoutesByFullPath {
   '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
+  '/live/kanaler': typeof LiveKanalerRoute
   '/side/$slug': typeof SideSlugRoute
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
@@ -283,8 +302,10 @@ export interface FileRoutesByFullPath {
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
+  '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
+  '/api/live/': typeof ApiLiveIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -310,6 +331,7 @@ export interface FileRoutesByTo {
   '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
+  '/live/kanaler': typeof LiveKanalerRoute
   '/side/$slug': typeof SideSlugRoute
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
@@ -324,8 +346,10 @@ export interface FileRoutesByTo {
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
+  '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
+  '/api/live': typeof ApiLiveIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -352,6 +376,7 @@ export interface FileRoutesById {
   '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
+  '/live_/kanaler': typeof LiveKanalerRoute
   '/side/$slug': typeof SideSlugRoute
   '/sport/$sportId': typeof SportSportIdRoute
   '/tavle/$id': typeof TavleIdRoute
@@ -366,8 +391,10 @@ export interface FileRoutesById {
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
+  '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
+  '/api/live/': typeof ApiLiveIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -395,6 +422,7 @@ export interface FileRouteTypes {
     | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
+    | '/live/kanaler'
     | '/side/$slug'
     | '/sport/$sportId'
     | '/tavle/$id'
@@ -409,8 +437,10 @@ export interface FileRouteTypes {
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
+    | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
+    | '/api/live/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -436,6 +466,7 @@ export interface FileRouteTypes {
     | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
+    | '/live/kanaler'
     | '/side/$slug'
     | '/sport/$sportId'
     | '/tavle/$id'
@@ -450,8 +481,10 @@ export interface FileRouteTypes {
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
+    | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
+    | '/api/live'
   id:
     | '__root__'
     | '/'
@@ -477,6 +510,7 @@ export interface FileRouteTypes {
     | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
+    | '/live_/kanaler'
     | '/side/$slug'
     | '/sport/$sportId'
     | '/tavle/$id'
@@ -491,8 +525,10 @@ export interface FileRouteTypes {
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
+    | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
+    | '/api/live/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -519,6 +555,7 @@ export interface RootRouteChildren {
   BegivenhederNyRoute: typeof BegivenhederNyRoute
   KampIdRoute: typeof KampIdRoute
   KampNyRoute: typeof KampNyRoute
+  LiveKanalerRoute: typeof LiveKanalerRoute
   SideSlugRoute: typeof SideSlugRoute
   SportSportIdRoute: typeof SportSportIdRoute
   TavleIdRoute: typeof TavleIdRoute
@@ -533,8 +570,10 @@ export interface RootRouteChildren {
   ApiBoardPinResetRoute: typeof ApiBoardPinResetRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
+  ApiLiveRefreshRoute: typeof ApiLiveRefreshRoute
   ApiMediaIdRoute: typeof ApiMediaIdRoute
   TavleDemoSportIdRoute: typeof TavleDemoSportIdRoute
+  ApiLiveIndexRoute: typeof ApiLiveIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -714,6 +753,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KampNyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/live_/kanaler': {
+      id: '/live_/kanaler'
+      path: '/live/kanaler'
+      fullPath: '/live/kanaler'
+      preLoaderRoute: typeof LiveKanalerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/side/$slug': {
       id: '/side/$slug'
       path: '/side/$slug'
@@ -798,6 +844,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiBoardStateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/live/': {
+      id: '/api/live/'
+      path: '/api/live'
+      fullPath: '/api/live/'
+      preLoaderRoute: typeof ApiLiveIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/live/refresh': {
+      id: '/api/live/refresh'
+      path: '/api/live/refresh'
+      fullPath: '/api/live/refresh'
+      preLoaderRoute: typeof ApiLiveRefreshRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/media/$id': {
       id: '/api/media/$id'
       path: '/api/media/$id'
@@ -839,6 +899,7 @@ const rootRouteChildren: RootRouteChildren = {
   BegivenhederNyRoute: BegivenhederNyRoute,
   KampIdRoute: KampIdRoute,
   KampNyRoute: KampNyRoute,
+  LiveKanalerRoute: LiveKanalerRoute,
   SideSlugRoute: SideSlugRoute,
   SportSportIdRoute: SportSportIdRoute,
   TavleIdRoute: TavleIdRoute,
@@ -853,8 +914,10 @@ const rootRouteChildren: RootRouteChildren = {
   ApiBoardPinResetRoute: ApiBoardPinResetRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,
+  ApiLiveRefreshRoute: ApiLiveRefreshRoute,
   ApiMediaIdRoute: ApiMediaIdRoute,
   TavleDemoSportIdRoute: TavleDemoSportIdRoute,
+  ApiLiveIndexRoute: ApiLiveIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

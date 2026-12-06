@@ -4388,3 +4388,89 @@ Sportens originale design bruges nu på OBS
 Valgte scoreboard-design til OBS
 – kopi
 Billedet er for stort – prøv et mindre
+Livestreams fra klubber og pubber – og hvem der spiller lige nu. Alt opdateres af sig selv.
+{0} t {1} min
+Luk afspilleren
+Livestreams
+Klubber og pubber, der sender live på YouTube, Twitch og Kick – samlet ét sted.
++ Tilføj jeres kanal
+Filtrer livestreams
+🌍 Alle lande
+Region
+Alle regioner
+Lyden er slået fra fra start – tryk på lydikonet i den stream, du vil høre. Du kan se op til
+på én gang.
+Livestreams kunne ikke hentes lige nu. Prøv igen om lidt.
+Vises ovenfor
+Begivenhed
+Ingen sender lige nu
+Ingen kanaler endnu
+Når en klub går live, dukker streamen op her af sig selv.
+Sender jeres klub eller pub live fra OBS eller Streamlabs til YouTube, Twitch eller Kick? Tilføj kanalen, så kan alle se med her.
+Kommer snart
+Kanaler, der ikke sender lige nu (
+Åbn kanalen
+▶ Se her
+Danmark
+Norge
+Sverige
+Tyskland
+Finland
+Holland
+Polen
+Island
+Færøerne
+Grønland
+Storbritannien
+Andet land
+Kun Pro-konti kan tilføje livestream-kanaler.
+Linket blev ikke genkendt. Indsæt linket til jeres kanal på YouTube, Twitch eller Kick (fx youtube.com/@klubnavn eller twitch.tv/klubnavn).
+Den kanal har I allerede tilføjet.
+Den kanal er allerede tilføjet af en anden konto. Kontakt os, hvis det er jeres.
+Kanalen findes ikke.
+Højst {0} kanaler pr. konto.
+Rettede livestream-kanal
+Tilføjede livestream-kanal
+Slettede livestream-kanal
+Kun administratorer kan skjule kanaler.
+Skjulte livestream-kanal
+Viste livestream-kanal igen
+Tavler lige nu
+Livestream-kanaler · BanditBoard Live
+Kanalen er gemt.
+Kanalen er tilføjet. Den vises på Live-siden, når I sender.
+← Live
+Jeres livestream-kanaler
+Ret kanal
+Tilføj kanal
+Link til kanalen
+Kanal:
+Det er et link til en enkelt video. Indsæt linket til selve kanalen i stedet (fx youtube.com/@klubnavn).
+Linket blev ikke genkendt endnu.
+Navn, der vises
+Klub eller pub (valgfri)
+Region eller by
+Jeres kanaler
+I har ikke tilføjet nogen kanaler endnu.
+Markeringen er slået fra.
+Kanalen vises som live i de næste 6 timer.
+Fjern kanalen {0}?
+Fjern kanalen
+Kanalen er fjernet.
+Sådan virker det:
+Live-siden tjekker selv hvert par minutter, om jeres kanal sender. Bliver I ikke vist med det samme, kan I trykke
+“Vi sender nu”
+– så vises I som live i 6 timer. Tip: læg jeres scoreboard fra BanditBoard ind som
+i OBS eller Streamlabs, så seerne kan følge stillingen i streamen.
+Alle kanaler (administrator)
+Skjul en kanal, hvis den viser noget, der ikke hører hjemme på siden. Ejeren kan stadig se den her.
+Kanalen vises igen.
+Kanalen er skjult.
+Vis igen
+Slet kanalen {0}?
+Kanalen er slettet.
+(markeret)
+Sender ikke lige nu
+Skjult af administrator
+■ Stop markering
+● Vi sender nu
