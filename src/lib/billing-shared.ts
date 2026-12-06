@@ -28,13 +28,15 @@ export const PLAN_LABEL: Record<Plan, string> = { basis: "Basis", pro: "Pro" };
 /** Forslag til indhold – kan rettes her. */
 export const PLAN_FEATURES: Record<Plan, string[]> = {
   basis: [
-    "Offentlig live-side og resultater",
+    "Følg med live og se resultater",
+    "Se begivenheder og tilmeld dig",
     "Sportsgrene og regler",
-    "Konto til pubben eller klubben",
+    "Intet eget scoreboard – det kræver Pro",
   ],
   pro: [
-    "Kør scoreboardet selv – point, spillere, timer og remote",
-    "Opret turneringer og arrangementer",
+    "Jeres eget scoreboard – point, spillere, timer og remote",
+    "Eget design, farver, tastatur og knapper på tavlen",
+    "Opret turneringer og begivenheder",
     "Ranking, historik og eksport",
     "TV, storskærm og OBS-overlay",
     "Sponsorboard med egne logoer",

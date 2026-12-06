@@ -105,7 +105,7 @@ function SignupPage() {
     <SiteShell>
       <AuthCard
         title="Opret bruger"
-        lede="Kontoen starter som gæst og afventer godkendelse. Indtil da kan du se den offentlige live-side."
+        lede="Med en gratis konto kan du følge med live, se resultater og tilmelde dig begivenheder. Vil I have jeres eget scoreboard, kræver det Pro."
         footer={
           <>
             Har du allerede en konto? <SwitchLink to="/login">Log ind</SwitchLink>
