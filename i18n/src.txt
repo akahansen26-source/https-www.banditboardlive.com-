@@ -4125,3 +4125,24 @@ Arrangør
 af
 kr.
 Indskud {0} kr.
+Generelt
+Sted, sprog, lys/mørk, PIN og hvem der sidder ved tavlen
+Design
+Farvetema, skrift, scoreboard-design, sponsorboard og hvad der vises
+Spil og point
+Pointknapper, pointmotor og dart-indtastning
+Tid og turnering
+Timer, dato, starttid og sted for turneringen
+Skærme og livestream
+Borde, TV, OBS-overlay, sponsorbånd og remote control
+Netværk og data
+Forbindelse, QR-koder, live-data og sletning af data
+Stedet og visningen
+Farver og skrift
+Kategorier i indstillinger
+Søg, fx PIN, overlay, timer …
+Søg i indstillinger
+{0} {1} matcher “{2}”
+sektion
+sektioner
+Intet matcher “{0}”
