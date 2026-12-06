@@ -4254,3 +4254,70 @@ Aftalen fornyes automatisk – se abonnement
 Visa eller Mastercard · fornyes automatisk
 Forlæng med en periode
 Aftalen giver samme adgang som Pro. Prisen gælder kun jeres konto.
+Scoreboard-design
+Hver sportsgren har sit eget originale design. Vælg et andet her, hvis I vil.
+Sportens eget design
+Scoreboard-design · BanditBoard Live
+SLUT
+Omgang 12 af 20
+Runde 2
+Runde 3
+Runde 4
+Runde 9
+2. halvleg
+4. sæt
+3. sæt
+Race til 7
+Parti 2
+Fuld tavle 1920×1080
+– originalt scoreboard til OBS / Streamlabs / TV
+Forhåndsvisning
+Designet bruges automatisk på kampens OBS-link (kampens side →
+OBS / storskærm
+). Vil I hellere have et andet design eller en anden stil, vælges det under
+Sport →
+→ regler → OBS
+. I OBS/Streamlabs: tilføj en
+Browserkilde
+med linket – baggrunden er gennemsigtig.
+Vælg sportsgren i menuen – hver sportsgren har sit eget originale scoreboard. Billard, dart og fodbold kan også bruge tavlens egne designs og jeres egne uploadede designs.
+Kamp-scoreboard til
+(Sport → kamp)
+Se i fuld størrelse ↗
+Fodbold – stadion
+Futsal – hal
+Håndbold – hal
+Basketball – parket
+Ishockey – is
+Rugby – græs
+Volleyball – hal
+Beachvolley – sand
+Tennis – grus
+Padel – blå bane
+Badminton – hal
+Bordtennis – bord
+Squash – glasbane
+Dart – skive
+Dart – cricket
+Pool – grøn filt
+Pool 9-ball – blå filt
+Pool 10-ball – rød filt
+Snooker – klassisk
+Skomager – pub
+Bowling – baner
+Golf – fairway
+Motorsport – målflag
+Cykling – landevej
+Atletik – løbebane
+Svømning – bassin
+Skak – bræt
+E-sport – neon
+Quiz – show
+Boksning – ring
+MMA – oktagon
+Kickboxing – ring
+Judo – tatami
+Karate – tatami
+Taekwondo – måtte
+Brydning – måtte
+BanditBoard – standard

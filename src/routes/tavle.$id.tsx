@@ -4,6 +4,8 @@ import { fetchMatch, type MatchView } from "@/lib/sports/api";
 import { sportById } from "@/lib/sports/engine";
 import { ClockView, ScoreView } from "@/components/sports/match-ui";
 import { markActive, pollAllowed } from "@/lib/idle";
+import { FitStage, SportScoreboard, type ObsStyle } from "@/components/sports/sport-scoreboard";
+import { resolveTheme } from "@/lib/sports/themes";
 import { useStartI18n } from "@/components/language-picker";
 
 type Search = { obs?: number; k?: string };
@@ -42,26 +44,11 @@ function LiveBoard() {
   const s = m.summary;
 
   if (obs) {
-    const compact = m.rules.obsStyle === "compact";
-    const lines = s.scores.slice(0, sport.shape === "field" ? 8 : 2);
-    return (
-      <div className="p-4 font-display text-white" style={{ background: "transparent" }}>
-        <div className="inline-grid gap-1 rounded-xl bg-black/80 px-4 py-2 shadow-lg">
-          {!compact ? <p className="text-xs uppercase tracking-widest text-white/70">{sport.name}{m.round ? ` · ${m.round}` : ""} · {s.phase}</p> : null}
-          {sport.shape !== "field" && lines.length === 2 ? (
-            <div className="flex items-center gap-4 text-3xl">
-              <span className="max-w-[14ch] truncate">{lines[0].name}</span>
-              <span className="rounded bg-white px-3 tabular-nums text-black">{lines[0].main}–{lines[1].main}</span>
-              <span className="max-w-[14ch] truncate">{lines[1].name}</span>
-              {m.rules.obsClock !== false && s.clock ? <span className="text-xl text-white/80"><ClockView s={s} /></span> : null}
-            </div>
-          ) : (
-            <div className="grid gap-0.5 text-xl">{lines.map((l, i) => <p key={l.id} className="flex gap-3"><span className="w-6 text-white/60">{l.place ?? i + 1}</span><span className="mr-auto truncate">{l.name}</span><span className="tabular-nums">{l.main}</span></p>)}</div>
-          )}
-          {lines.some((l) => l.sub) && !compact && sport.shape !== "field" ? <p className="text-sm text-white/70">{lines.map((l) => l.sub).filter(Boolean).join("  ·  ")}</p> : null}
-        </div>
-      </div>
-    );
+    // Originalt scoreboard for sportsgrenen (eller det design, regelsættet har valgt).
+    const style: ObsStyle = m.rules.obsStyle === "box" || m.rules.obsStyle === "compact" ? "box" : m.rules.obsStyle === "full" ? "full" : "bar";
+    const theme = resolveTheme(m.sportId, m.rules.obsTheme);
+    const board = <SportScoreboard theme={theme} s={s} shape={sport.shape} sportName={sport.name} title={m.title} round={m.round} style={style} showClock={m.rules.obsClock !== false} />;
+    return style === "full" ? <FitStage>{board}</FitStage> : <div style={{ padding: 16, background: "transparent" }}>{board}</div>;
   }
 
   return (

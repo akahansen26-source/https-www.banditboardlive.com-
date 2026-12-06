@@ -46,6 +46,7 @@ import { Route as ApiBoardPinResetRouteImport } from './routes/api/board/pin-res
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
+import { Route as TavleDemoSportIdRouteImport } from './routes/tavle.demo.$sportId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -232,6 +233,11 @@ const ApiMediaIdRoute = ApiMediaIdRouteImport.update({
   path: '/api/media/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TavleDemoSportIdRoute = TavleDemoSportIdRouteImport.update({
+  id: '/tavle/demo/$sportId',
+  path: '/tavle/demo/$sportId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -271,6 +277,7 @@ export interface FileRoutesByFullPath {
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
+  '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -310,6 +317,7 @@ export interface FileRoutesByTo {
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
+  '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -350,6 +358,7 @@ export interface FileRoutesById {
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
+  '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -391,6 +400,7 @@ export interface FileRouteTypes {
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
+    | '/tavle/demo/$sportId'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -430,6 +440,7 @@ export interface FileRouteTypes {
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
+    | '/tavle/demo/$sportId'
   id:
     | '__root__'
     | '/'
@@ -469,6 +480,7 @@ export interface FileRouteTypes {
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
+    | '/tavle/demo/$sportId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -509,6 +521,7 @@ export interface RootRouteChildren {
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
   ApiMediaIdRoute: typeof ApiMediaIdRoute
+  TavleDemoSportIdRoute: typeof TavleDemoSportIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -772,6 +785,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiMediaIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tavle/demo/$sportId': {
+      id: '/tavle/demo/$sportId'
+      path: '/tavle/demo/$sportId'
+      fullPath: '/tavle/demo/$sportId'
+      preLoaderRoute: typeof TavleDemoSportIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -813,6 +833,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,
   ApiMediaIdRoute: ApiMediaIdRoute,
+  TavleDemoSportIdRoute: TavleDemoSportIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
