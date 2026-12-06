@@ -42,6 +42,7 @@ import { Route as TurneringerIdRouteImport } from './routes/turneringer.$id'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 import { Route as ApiBillingSyncRouteImport } from './routes/api/billing/sync'
 import { Route as ApiBillingWebhookRouteImport } from './routes/api/billing/webhook'
+import { Route as ApiBoardDesignsRouteImport } from './routes/api/board/designs'
 import { Route as ApiBoardPinResetRouteImport } from './routes/api/board/pin-reset'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
@@ -213,6 +214,11 @@ const ApiBillingWebhookRoute = ApiBillingWebhookRouteImport.update({
   path: '/api/billing/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBoardDesignsRoute = ApiBoardDesignsRouteImport.update({
+  id: '/api/board/designs',
+  path: '/api/board/designs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiBoardPinResetRoute = ApiBoardPinResetRouteImport.update({
   id: '/api/board/pin-reset',
   path: '/api/board/pin-reset',
@@ -273,6 +279,7 @@ export interface FileRoutesByFullPath {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -313,6 +320,7 @@ export interface FileRoutesByTo {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -354,6 +362,7 @@ export interface FileRoutesById {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
@@ -396,6 +405,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/designs'
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
@@ -436,6 +446,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/designs'
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
@@ -476,6 +487,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/designs'
     | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
@@ -517,6 +529,7 @@ export interface RootRouteChildren {
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiBillingSyncRoute: typeof ApiBillingSyncRoute
   ApiBillingWebhookRoute: typeof ApiBillingWebhookRoute
+  ApiBoardDesignsRoute: typeof ApiBoardDesignsRoute
   ApiBoardPinResetRoute: typeof ApiBoardPinResetRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
@@ -757,6 +770,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiBillingWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/board/designs': {
+      id: '/api/board/designs'
+      path: '/api/board/designs'
+      fullPath: '/api/board/designs'
+      preLoaderRoute: typeof ApiBoardDesignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/board/pin-reset': {
       id: '/api/board/pin-reset'
       path: '/api/board/pin-reset'
@@ -829,6 +849,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiBillingSyncRoute: ApiBillingSyncRoute,
   ApiBillingWebhookRoute: ApiBillingWebhookRoute,
+  ApiBoardDesignsRoute: ApiBoardDesignsRoute,
   ApiBoardPinResetRoute: ApiBoardPinResetRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,

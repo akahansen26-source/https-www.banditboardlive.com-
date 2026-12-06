@@ -1,0 +1,81 @@
+4324	Jokaisella lajilla on oma alkuperäinen ulkoasunsa. Jos olette tehneet oman ulkoasun taululla (Asetukset → Ulkoasu), sitä käytetään automaattisesti. Valitse halutessanne toinen tästä.
+4325	Kuvan on oltava PNG, JPG, WebP tai GIF.
+4326	Kuva on liian suuri. Käytä pienempää kuvaa.
+4327	Oma ulkoasu
+4328	Omat ulkoasut vaativat Pro-tilauksen.
+4329	Ulkoasua ei löydy.
+4330	Muokkasi omaa tulostaulun ulkoasua
+4331	Enintään {0} ulkoasua lajia kohden. Poista ensin vanha.
+4332	Loi oman tulostaulun ulkoasun
+4333	Poisti oman tulostaulun ulkoasun
+4334	Oma ulkoasunne – muuten lajin oma
+4335	Kirjaudu sisään käyttääksesi omia ulkoasuja.
+4336	Ulkoasua ei voitu tallentaa. Yritä uudelleen.
+4337	Ulkoasu on liian suuri. Käytä pienempiä kuvia.
+4338	Virheellinen ulkoasu.
+4339	Omat ulkoasunne lajille
+4340	Tehkää oma seuran väreillä, logolla ja taustakuvalla – tai ladatkaa ulkoasutiedosto (.json). Merkittyä ulkoasua käytetään automaattisesti otteluidenne OBS-linkissä.
+4341	Nurmikenttä
+4342	Rugbykenttä
+4343	Puulattia
+4344	Halli
+4345	Jää
+4346	Hiekka
+4347	Kenttä viivoilla (murska)
+4348	Nurmi
+4349	Kenttä viivoilla
+4350	Veka
+4351	Snookerveka
+4352	Tikkataulu
+4353	Keilaradat
+4354	Väylä
+4355	Ruutulippu
+1835	Maantie
+4356	Juoksurata
+4357	Uintiradat
+3656	Kehä
+4358	Tatami
+4359	Shakkilauta
+4360	Neonruudukko
+4361	Show-valot
+4362	Hillitty (BanditBoard)
+383	Tausta ylä
+384	Tausta keski
+385	Tausta ala
+4363	Reuna / väri 1
+4364	Väri 2
+390	Nimet
+4365	Pistekenttä
+4366	Pisteluku
+4367	Jokin meni pieleen – yritä uudelleen.
+4368	Haetaan ulkoasujanne…
+4369	– alkuperäinen
+4370	· logo
+4371	· kuva
+4372	✓ Käytössä OBS:ssä
+4373	Kopioi ja muokkaa
+4374	Kuvio
+4375	Kuvake
+4376	Taustakuva
+4377	Logo korvaa keskellä olevan kuvakkeen. Läpinäkyvätaustainen logo (PNG) näyttää parhaalta. Kuvat pienennetään automaattisesti.
+4378	Vaihda kuva
+4379	Valitse kuva
+233	Vaihda logo
+3676	Valitse logo
+4380	Lataa ulkoasutiedosto (.json)
+4381	Tiedosto ei ole kelvollinen ulkoasutiedosto
+4382	Tiedosto ei ole tulostaulun ulkoasu
+4383	Tuotu ulkoasu
+4384	Ulkoasu on ladattu
+1031	Ulkoasu on tallennettu
+4385	Ulkoasu on poistettu
+1028	Anna ulkoasulle nimi
+4386	Ulkoasunne on nyt käytössä OBS:ssä
+4387	Lajin alkuperäinen ulkoasu on nyt käytössä OBS:ssä
+4388	Valitsi tulostaulun ulkoasun OBS:lle
+4389	– kopio
+4390	Kuva on liian suuri – kokeile pienempää
+1161	Kuvaa ei voitu lukea
+448	Muokkaa ulkoasua
+449	Uusi ulkoasu
+447	Tallenna ulkoasu

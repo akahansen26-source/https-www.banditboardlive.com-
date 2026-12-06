@@ -1,0 +1,81 @@
+4324	Every sport has its own original design. If you have made your own design on the board (Settings → Design), it is used automatically. Pick another one here if you like.
+4325	The image must be PNG, JPG, WebP or GIF.
+4326	The image is too large. Use a smaller image.
+4327	Own design
+4328	Your own designs require Pro.
+4329	The design does not exist.
+4330	Edited own scoreboard design
+4331	At most {0} designs per sport. Delete an old one first.
+4332	Created own scoreboard design
+4333	Deleted own scoreboard design
+4334	Your own design – otherwise the sport's own
+4335	Log in to use your own designs.
+4336	The design could not be saved. Try again.
+4337	The design is too large. Use smaller images.
+4338	Invalid design.
+4339	Your own designs for
+4340	Make your own with the club's colours, logo and background image – or upload a design file (.json). The marked design is used automatically on your matches' OBS link.
+4341	Grass pitch
+4342	Rugby pitch
+4343	Wooden floor
+4344	Hall
+4345	Ice
+4346	Sand
+4347	Court with lines (clay)
+4348	Grass
+4349	Court with lines
+4350	Cloth
+4351	Snooker cloth
+4352	Dartboard
+4353	Bowling lanes
+4354	Fairway
+4355	Chequered flag
+1835	Road
+4356	Running track
+4357	Swimming lanes
+3656	Ring
+4358	Tatami
+4359	Chessboard
+4360	Neon grid
+4361	Show lights
+4362	Subtle (BanditBoard)
+383	Background top
+384	Background middle
+385	Background bottom
+4363	Border / colour 1
+4364	Colour 2
+390	Names
+4365	Score box
+4366	Score digits
+4367	Something went wrong – try again.
+4368	Loading your designs…
+4369	– original
+4370	· logo
+4371	· image
+4372	✓ Used on OBS
+4373	Copy and customise
+4374	Pattern
+4375	Icon
+4376	Background image
+4377	The logo replaces the icon in the middle. A logo with a transparent background (PNG) looks best. Images are made smaller automatically.
+4378	Change image
+4379	Choose image
+233	Change logo
+3676	Choose logo
+4380	Upload design file (.json)
+4381	The file is not a valid design file
+4382	The file is not a scoreboard design
+4383	Imported design
+4384	The design has been uploaded
+1031	The design has been saved
+4385	The design has been deleted
+1028	Give the design a name
+4386	Your design is now used on OBS
+4387	The sport's original design is now used on OBS
+4388	Chose scoreboard design for OBS
+4389	– copy
+4390	The image is too large – try a smaller one
+1161	The image could not be read
+448	Edit design
+449	New design
+447	Save design
