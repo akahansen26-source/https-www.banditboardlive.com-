@@ -5,6 +5,9 @@ import { addSportTournamentRound, deleteSportTournament, getSportTournament } fr
 import { sportById } from "@/lib/sports/engine";
 import { Badge, btnGhost, btnPrimary } from "@/components/sports/match-ui";
 import { pollAllowed } from "@/lib/idle";
+import { listEvents } from "@/lib/events";
+import type { EventSummary } from "@/lib/events-shared";
+import { whenText } from "@/components/events-ui";
 
 export const Route = createFileRoute("/turneringer/$id")({ component: TournamentPage });
 
@@ -19,6 +22,8 @@ function TournamentPage() {
   const navigate = useNavigate();
   const [t, setT] = useState<T | null>(null);
   const [err, setErr] = useState("");
+  const [events, setEvents] = useState<EventSummary[]>([]);
+  useEffect(() => { listEvents({ data: { tournamentId: id } }).then(setEvents).catch(() => undefined); }, [id]);
   const load = useCallback(() => getSportTournament({ data: { id } }).then(setT).catch((e: Error) => setErr(e.message)), [id]);
   useEffect(() => {
     void load();
@@ -51,6 +56,16 @@ function TournamentPage() {
           </div>
         </header>
         {err ? <p className="text-danger">{err}</p> : null}
+        {events.length || t.can.owner ? (
+          <div className="flex flex-wrap items-center gap-2">
+            {events.map((ev) => (
+              <Link key={ev.id} to="/begivenheder/$id" params={{ id: ev.id }} className="rounded-xl border border-primary/50 bg-primary/10 px-4 py-2 text-sm hover:border-primary">
+                <b>📅 {ev.title}</b> <span className="text-muted">· {whenText(ev)}</span>
+              </Link>
+            ))}
+            {t.can.owner ? <Link to="/begivenheder/ny" search={{ turnering: t.id }} className={btnGhost}>{events.length ? "+ Endnu en begivenhed" : "📅 Lav en begivenhed for turneringen"}</Link> : null}
+          </div>
+        ) : null}
 
         {showStandings ? t.standings.map((g) => (
           <section key={g.group || "all"} className="grid gap-2">

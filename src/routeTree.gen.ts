@@ -29,6 +29,9 @@ import { Route as AdministrationIndexRouteImport } from './routes/administration
 import { Route as AdministrationBundRouteImport } from './routes/administration.bund'
 import { Route as AdministrationLogRouteImport } from './routes/administration.log'
 import { Route as ApiSportsRouteImport } from './routes/api/sports'
+import { Route as BegivenhederIndexRouteImport } from './routes/begivenheder.index'
+import { Route as BegivenhederIdRouteImport } from './routes/begivenheder.$id'
+import { Route as BegivenhederNyRouteImport } from './routes/begivenheder.ny'
 import { Route as KampIdRouteImport } from './routes/kamp.$id'
 import { Route as KampNyRouteImport } from './routes/kamp.ny'
 import { Route as SideSlugRouteImport } from './routes/side.$slug'
@@ -143,6 +146,21 @@ const ApiSportsRoute = ApiSportsRouteImport.update({
   path: '/api/sports',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BegivenhederIndexRoute = BegivenhederIndexRouteImport.update({
+  id: '/begivenheder/',
+  path: '/begivenheder/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BegivenhederIdRoute = BegivenhederIdRouteImport.update({
+  id: '/begivenheder/$id',
+  path: '/begivenheder/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BegivenhederNyRoute = BegivenhederNyRouteImport.update({
+  id: '/begivenheder/ny',
+  path: '/begivenheder/ny',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KampIdRoute = KampIdRouteImport.update({
   id: '/kamp/$id',
   path: '/kamp/$id',
@@ -229,6 +247,8 @@ export interface FileRoutesByFullPath {
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
+  '/begivenheder/$id': typeof BegivenhederIdRoute
+  '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/side/$slug': typeof SideSlugRoute
@@ -236,6 +256,7 @@ export interface FileRoutesByFullPath {
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration/': typeof AdministrationIndexRoute
+  '/begivenheder/': typeof BegivenhederIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -264,6 +285,8 @@ export interface FileRoutesByTo {
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
+  '/begivenheder/$id': typeof BegivenhederIdRoute
+  '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/side/$slug': typeof SideSlugRoute
@@ -271,6 +294,7 @@ export interface FileRoutesByTo {
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration': typeof AdministrationIndexRoute
+  '/begivenheder': typeof BegivenhederIndexRoute
   '/sport': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -300,6 +324,8 @@ export interface FileRoutesById {
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/sports': typeof ApiSportsRoute
+  '/begivenheder/$id': typeof BegivenhederIdRoute
+  '/begivenheder/ny': typeof BegivenhederNyRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/side/$slug': typeof SideSlugRoute
@@ -307,6 +333,7 @@ export interface FileRoutesById {
   '/tavle/$id': typeof TavleIdRoute
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration/': typeof AdministrationIndexRoute
+  '/begivenheder/': typeof BegivenhederIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -337,6 +364,8 @@ export interface FileRouteTypes {
     | '/administration/bund'
     | '/administration/log'
     | '/api/sports'
+    | '/begivenheder/$id'
+    | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/side/$slug'
@@ -344,6 +373,7 @@ export interface FileRouteTypes {
     | '/tavle/$id'
     | '/turneringer/$id'
     | '/administration/'
+    | '/begivenheder/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -372,6 +402,8 @@ export interface FileRouteTypes {
     | '/administration/bund'
     | '/administration/log'
     | '/api/sports'
+    | '/begivenheder/$id'
+    | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/side/$slug'
@@ -379,6 +411,7 @@ export interface FileRouteTypes {
     | '/tavle/$id'
     | '/turneringer/$id'
     | '/administration'
+    | '/begivenheder'
     | '/sport'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -407,6 +440,8 @@ export interface FileRouteTypes {
     | '/administration/bund'
     | '/administration/log'
     | '/api/sports'
+    | '/begivenheder/$id'
+    | '/begivenheder/ny'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/side/$slug'
@@ -414,6 +449,7 @@ export interface FileRouteTypes {
     | '/tavle/$id'
     | '/turneringer/$id'
     | '/administration/'
+    | '/begivenheder/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -443,6 +479,8 @@ export interface RootRouteChildren {
   AdministrationBundRoute: typeof AdministrationBundRoute
   AdministrationLogRoute: typeof AdministrationLogRoute
   ApiSportsRoute: typeof ApiSportsRoute
+  BegivenhederIdRoute: typeof BegivenhederIdRoute
+  BegivenhederNyRoute: typeof BegivenhederNyRoute
   KampIdRoute: typeof KampIdRoute
   KampNyRoute: typeof KampNyRoute
   SideSlugRoute: typeof SideSlugRoute
@@ -450,6 +488,7 @@ export interface RootRouteChildren {
   TavleIdRoute: typeof TavleIdRoute
   TurneringerIdRoute: typeof TurneringerIdRoute
   AdministrationIndexRoute: typeof AdministrationIndexRoute
+  BegivenhederIndexRoute: typeof BegivenhederIndexRoute
   SportIndexRoute: typeof SportIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiBillingSyncRoute: typeof ApiBillingSyncRoute
@@ -601,6 +640,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiSportsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/begivenheder/': {
+      id: '/begivenheder/'
+      path: '/begivenheder'
+      fullPath: '/begivenheder/'
+      preLoaderRoute: typeof BegivenhederIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/begivenheder/$id': {
+      id: '/begivenheder/$id'
+      path: '/begivenheder/$id'
+      fullPath: '/begivenheder/$id'
+      preLoaderRoute: typeof BegivenhederIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/begivenheder/ny': {
+      id: '/begivenheder/ny'
+      path: '/begivenheder/ny'
+      fullPath: '/begivenheder/ny'
+      preLoaderRoute: typeof BegivenhederNyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kamp/$id': {
       id: '/kamp/$id'
       path: '/kamp/$id'
@@ -715,6 +775,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdministrationBundRoute: AdministrationBundRoute,
   AdministrationLogRoute: AdministrationLogRoute,
   ApiSportsRoute: ApiSportsRoute,
+  BegivenhederIdRoute: BegivenhederIdRoute,
+  BegivenhederNyRoute: BegivenhederNyRoute,
   KampIdRoute: KampIdRoute,
   KampNyRoute: KampNyRoute,
   SideSlugRoute: SideSlugRoute,
@@ -722,6 +784,7 @@ const rootRouteChildren: RootRouteChildren = {
   TavleIdRoute: TavleIdRoute,
   TurneringerIdRoute: TurneringerIdRoute,
   AdministrationIndexRoute: AdministrationIndexRoute,
+  BegivenhederIndexRoute: BegivenhederIndexRoute,
   SportIndexRoute: SportIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiBillingSyncRoute: ApiBillingSyncRoute,

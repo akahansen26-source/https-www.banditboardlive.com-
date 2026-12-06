@@ -1,7 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Mail, Pause, Phone, Play } from "lucide-react";
-import { mediaUrl, safeHref, youtubeId, type Block, type CtaBlock, type SlideshowBlock, type StatsBlock, type VenuesBlock } from "@/lib/cms/schema";
+import { EventCard } from "@/components/events-ui";
+import { listEvents } from "@/lib/events";
+import type { EventSummary } from "@/lib/events-shared";
+import { mediaUrl, safeHref, youtubeId, type Block, type EventsBlock, type CtaBlock, type SlideshowBlock, type StatsBlock, type VenuesBlock } from "@/lib/cms/schema";
 import { SPORTS, SPORT_GROUPS } from "@/lib/sports/catalog";
 import { getSiteStats } from "@/lib/site-stats";
 import type { SiteStats } from "@/lib/site-stats-shared";
@@ -172,6 +175,8 @@ function CmsBlock({ block, extras, tinted }: { block: Block; extras: Extras; tin
     case "pagetop":
     case "pagecontent":
       return null;
+    case "events":
+      return <EventsSection block={block} />;
     case "mediatext": {
       const media = <MediaFrame imageId={block.imageId} videoUrl={block.videoUrl} alt={block.alt} title={block.heading || "Video"} />;
       const hasMedia = Boolean(block.imageId || block.videoUrl);
@@ -454,6 +459,33 @@ function StatsSection({ block }: { block: StatsBlock }) {
             {Array.from({ length: 8 }).map((_, i) => <div key={i} className="mx-auto h-20 w-32 animate-pulse rounded-xl bg-surface-2" />)}
           </div>
         )}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Kommende begivenheder ---------- */
+
+function EventsSection({ block }: { block: EventsBlock }) {
+  const [events, setEvents] = useState<EventSummary[] | null>(null);
+  useEffect(() => {
+    listEvents({ data: { from: new Date().toISOString() } })
+      .then((x) => setEvents(x.filter((e) => e.status !== "draft").slice(0, block.count)))
+      .catch(() => setEvents([]));
+  }, [block.count]);
+  // Ingen kommende begivenheder: sektionen skjules helt.
+  if (!events?.length) return null;
+  return (
+    <section className="border-b border-line">
+      <div className="mx-auto max-w-6xl px-5 py-14">
+        <div className="flex flex-wrap items-end gap-3">
+          <div className="mr-auto">
+            {block.eyebrow ? <p className={eyebrowCls}>{block.eyebrow}</p> : null}
+            {block.heading ? <h2 className={`${block.eyebrow ? "mt-3 " : ""}${titleCls}`}>{block.heading}</h2> : null}
+          </div>
+          <SmartLink href="/begivenheder" className="font-semibold text-primary underline underline-offset-4">Se alle begivenheder</SmartLink>
+        </div>
+        <div className="mt-8 grid gap-3">{events.map((e) => <EventCard key={e.id} e={e} />)}</div>
       </div>
     </section>
   );

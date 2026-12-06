@@ -3973,3 +3973,155 @@ Ingen hændelser
 matcher søgningen
 Vis ældre
 Vis “Ring …”-knap med telefonnummeret fra sidefoden (sættes under Administration → Bund og sociale medier)
+Se alle begivenheder
+Tekst på knappen (valgfri)
+Tekst (valgfri)
+Fjern link
+Facebook-begivenhed
+Din rolle kan ikke oprette begivenheder. Det kræver, at du må oprette turneringer (fx som pub eller klub med scoreboard).
+Hvad og hvornår
+Navn på begivenheden
+Fx Juleturnering i 8-ball
+Starter
+Slutter (valgfri)
+Ingen turnering
+Udgivet – alle kan se den
+Kladde – kun du kan se den
+Aflyst
+Fx Café Højden
+Gade 1, 5000 Odense
+Fortæl om begivenheden
+Program, præmier, regler, mad og drikke …
+Sociale medier
+Tilmelding og krav
+Tilmelding
+Tilmelding her på siden
+Tilmelding et andet sted (link)
+Ingen tilmelding – bare mød op
+Link til tilmelding
+Antal pladser (valgfri)
+Tilmeldingsfrist (valgfri)
+Indskud / pris i kr. (valgfri)
+Betalingslink (valgfri)
+Sådan betaler man (valgfri)
+Fx Betales ved fremmøde eller på MobilePay 12345 senest 20. december
+Krav til deltagere (valgfri)
+Fx Min. 18 år · Egen kø · Mød op 30 min. før
+Gem kladde
+Opret begivenhed
+Gem som kladde
+AFLYST
+KLADDE
+Tilmelding via link
+Indskud
+lør
+søn
+Forrige måned
+Næste måned
+Begivenheder
+Kommende begivenheder
+LinkedIn Live
+Facebook Live
+TikTok Live
+Giv begivenheden et navn.
+Slut-tidspunktet ligger før starten.
+Skriv linket til tilmeldingen (https://…).
+Antal pladser skal være et tal fra 1 – eller tomt for ubegrænset.
+Indskuddet ser forkert ud.
+Begivenheden er aflyst.
+Tilmeldingsfristen er overskredet.
+Begivenheden er gået i gang.
+Der er ikke flere pladser.
+Begivenheden findes ikke.
+Din rolle kan ikke oprette begivenheder. Det kræver adgang til at oprette turneringer.
+Kun arrangøren kan rette begivenheden.
+Du kan kun koble din egen turnering på.
+Der er ikke tilmelding her på siden.
+Ukendt tilmelding.
+Begivenhed · BanditBoard Live
+Begivenheden findes ikke
+← Tilbage til begivenheden
+Ret begivenhed
+← Alle begivenheder
+LIVE NU
+KLADDE – kun du kan se den
+Arrangør:
+Du er tilmeldt
+Føj til kalender
+iPhone, Outlook og andre (.ics)
+Google Kalender
+Del
+Slet "{0}"? Tilmeldingerne slettes også. Vil du bare aflyse, så ret status til "Aflyst" i stedet.
+"? Tilmeldingerne slettes også. Vil du bare aflyse, så ret status til "Aflyst" i stedet.
+Streamen kan ses her fra
+Livestream: {0}
+Livestream:
+Turneringen
+Se stilling, kampprogram og resultater
+Praktisk
+Tilmeldt
+Ledige pladser
+Frist
+Ingen – bare mød op
+Betal her
+Krav til deltagere
+Tilmeld dig her
+. Arrangøren markerer, når betalingen er modtaget.
+Afmeld dig begivenheden?
+Du er afmeldt.
+Tilmeldingen er lukket.
+Log ind for at tilmelde dig
+Du er tilmeldt!
+Dit navn (som det skal stå i turneringen)
+Telefon eller mail (kun til arrangøren)
+Telefon eller mail
+Besked til arrangøren (valgfri)
+Tilmelder…
+Tilmeld mig ({0} kr.)
+Tilmeld mig (
+Betalt
+Navnene er kopieret – sæt dem ind som deltagere, når du opretter turneringen.
+Kopiér navne
+Kun du som arrangør kan se listen og kontaktoplysningerne.
+Fjern {0} fra tilmeldingen?
+Ingen tilmeldte endnu.
+Begivenheder · BanditBoard Live
+Turneringer og events i billard, dart og andre sportsgrene – med tilmelding, livestream og kalender.
+KALENDER
+Turneringer og events – med tilmelding, livestream og alt det praktiske.
+Liste
+Kalender
+Henter begivenheder …
+Dine kladder
+Der er ingen kommende begivenheder lige nu.
+Opret den første!
+Skjul tidligere begivenheder
+Vis tidligere begivenheder
+Ingen tidligere begivenheder det seneste år.
+Opret begivenhed · BanditBoard Live
+BEGIVENHEDER
+Dato, sted, beskrivelse, livestream, sociale medier og tilmelding – alt på én side, som du kan dele.
+Antal begivenheder
++ Endnu en begivenhed
+📅 Lav en begivenhed for turneringen
+Tilføj livestream
+Tilføj link
+tilmeldt
+ledige pladser
+man
+tir
+ons
+tor
+fre
+mere
+Kobl begivenheden til en af dine turneringer, så stilling og kampe vises.
+Tom = ubegrænset.
+0 = gratis.
+Fx jeres MobilePay Box eller Revolut-link.
+Skal begivenheden streames? YouTube-links vises direkte på siden; de andre som knapper.
+Fx begivenheden på Facebook, et opslag på Instagram eller jeres Discord.
+Sektionen skjules, når der ingen kommende begivenheder er.
+Arrangør
+af
+kr.
+Indskud {0} kr.
