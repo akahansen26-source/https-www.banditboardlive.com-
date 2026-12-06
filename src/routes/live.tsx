@@ -4,6 +4,7 @@ import { SiteShell } from "@/components/site-shell";
 import { FixedSections, FixedTop } from "@/components/cms-blocks";
 import { loadFixedPage } from "@/lib/cms/fixed";
 import { markActive, pollAllowed } from "@/lib/idle";
+import { LiveStreams } from "@/components/live-streams";
 
 export const Route = createFileRoute("/live")({ loader: () => loadFixedPage("live"), component: LivePage });
 
@@ -189,8 +190,10 @@ function LivePage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <FixedTop page={fixed} eyebrow="OFFENTLIG" heading="Live" text="Her kan alle se, hvem der spiller. Navn, foto, klub og score opdateres af sig selv." />
+        <FixedTop page={fixed} eyebrow="OFFENTLIG" heading="Live" text="Livestreams fra klubber og pubber – og hvem der spiller lige nu. Alt opdateres af sig selv." />
         <FixedSections page={fixed} where="over" />
+        <LiveStreams />
+        <h2 className="mt-12 font-display text-4xl">Tavler lige nu</h2>
         {offline ? (
           <p className="mt-4 rounded-xl border border-danger/40 bg-surface px-4 py-3 text-sm text-danger">
             Forbindelsen er mistet. Tallene kan være forældede.{seenAt ? ` Sidst opdateret: ${seenAt}.` : ""}
