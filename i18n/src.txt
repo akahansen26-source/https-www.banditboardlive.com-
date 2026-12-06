@@ -4321,3 +4321,70 @@ Karate – tatami
 Taekwondo – måtte
 Brydning – måtte
 BanditBoard – standard
+Hver sportsgren har sit eget originale design. Har I lavet jeres eget design på tavlen (Indstillinger → Design), bruges det automatisk. Vælg et andet her, hvis I vil.
+Billedet skal være PNG, JPG, WebP eller GIF.
+Billedet er for stort. Brug et mindre billede.
+Eget design
+Egne designs kræver Pro.
+Designet findes ikke.
+Rettede eget scoreboard-design
+Højst {0} designs pr. sportsgren. Slet et gammelt først.
+Lavede eget scoreboard-design
+Slettede eget scoreboard-design
+Jeres eget design – ellers sportens eget
+Log ind for at bruge egne designs.
+Designet kunne ikke gemmes. Prøv igen.
+Designet er for stort. Brug mindre billeder.
+Ugyldigt design.
+Jeres egne designs til
+Lav jeres eget med klubbens farver, logo og baggrundsbillede – eller upload en designfil (.json). Det markerede design bruges automatisk på jeres kampes OBS-link.
+Græsbane
+Rugbybane
+Trægulv
+Hal
+Is
+Sand
+Bane med linjer (grus)
+Græs
+Bane med linjer
+Filt
+Snooker-filt
+Dartskive
+Bowlingbaner
+Fairway
+Målflag
+Løbebane
+Svømmebaner
+Tatami
+Skakbræt
+Neon-gitter
+Show-lys
+Diskret (BanditBoard)
+Kant / farve 1
+Farve 2
+Pointfelt
+Pointtal
+Det gik galt – prøv igen.
+Henter jeres designs…
+– original
+· logo
+· billede
+✓ Bruges på OBS
+Kopiér og tilpas
+Mønster
+Ikon
+Baggrundsbillede
+Logoet erstatter ikonet i midten. Et logo med gennemsigtig baggrund (PNG) ser bedst ud. Billeder bliver gjort mindre automatisk.
+Skift billede
+Vælg billede
+Upload designfil (.json)
+Filen er ikke en gyldig designfil
+Filen er ikke et scoreboard-design
+Importeret design
+Designet er uploadet
+Designet er slettet
+Jeres design bruges nu på OBS
+Sportens originale design bruges nu på OBS
+Valgte scoreboard-design til OBS
+– kopi
+Billedet er for stort – prøv et mindre

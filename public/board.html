@@ -1673,12 +1673,16 @@ function lookSportSelect(sel){if(!sportsCat){loadSports();return `<select data-l
  const groups=[];sportsCat.forEach(x=>{if(!x||!x.id)return;let g=groups.find(y=>y[0]===x.group);if(!g)groups.push(g=[x.group,[]]);g[1].push(x)});
  return `<select data-lksport aria-label="Sportsgren">${groups.map(([g,xs])=>`<optgroup label="${esc(g)}">${xs.map(x=>`<option value="${esc(x.id)}" ${x.id===sel?'selected':''}>${x.emoji||''} ${esc(x.name)}</option>`).join('')}</optgroup>`).join('')}</select>`}
 function sportOverlayHTML(id){const x=(sportsCat||[]).find(y=>y.id===id);if(!x)return '';
- const field=FIELD_FAM.includes(x.family),src=`/tavle/demo/${encodeURIComponent(id)}?stil=${lookStil}&bg=dark`;
+ const L=ownD[id],def=Array.isArray(L)?L.find(d=>d.isDefault):null;
+ const field=FIELD_FAM.includes(x.family),src=`/tavle/demo/${encodeURIComponent(id)}?stil=${lookStil}&bg=dark${def?'&design='+encodeURIComponent(def.id):''}`;
  const h=lookStil==='full'?'aspect-ratio:16/9':`height:${field?(lookStil==='box'?300:420):(lookStil==='box'?110:150)}px`;
  return `<h3>${x.emoji||''} ${esc(x.name)} – originalt scoreboard til OBS / Streamlabs / TV</h3>
 <div class="seg" style="margin:6px 0 10px">${OV_STIL.map(([k,l])=>`<button class="${k===lookStil?'on':''}" data-act="lkstil" data-v="${k}">${l}</button>`).join('')}</div>
 <iframe class="sbprev" title="Forhåndsvisning" src="${src}" style="width:100%;${h};border:0;border-radius:12px;background:#0b0f17" loading="lazy"></iframe>
 <div class="row" style="margin-top:10px"><a class="btn" href="/tavle/demo/${encodeURIComponent(id)}?stil=full" target="_blank" rel="noopener">Se i fuld størrelse ↗</a>${x.href?`<a class="btn pri" href="${esc(x.href)}">Opret ${esc(x.name.toLowerCase())}-kamp</a>`:''}</div>
+<h3 style="margin-top:16px">Jeres egne designs til ${esc(x.name.toLowerCase())}</h3>
+<p class="mut">Lav jeres eget med klubbens farver, logo og baggrundsbillede – eller upload en designfil (.json). Det markerede design bruges automatisk på jeres kampes OBS-link.</p>
+${ownDesignsHTML(id)}
 <p class="mut" style="margin-top:8px">Designet bruges automatisk på kampens OBS-link (kampens side → <b>OBS / storskærm</b>). Vil I hellere have et andet design eller en anden stil, vælges det under <b>Sport → ${esc(x.name)} → regler → OBS</b>. I OBS/Streamlabs: tilføj en <b>Browserkilde</b> med linket – baggrunden er gennemsigtig.</p>`}
 const CAT_LBL={billard:'Billard',dart:'Dart',fodbold:'Fodbold',faelles:'Fælles'};
 const TPL_LBL={classic:'Klassisk bånd',felt:'Grøn filt (billard)',arena:'Arena (stadion)',steam:'Kobber (dart)',feltdart:'Grøn filt (dart)',champ:'Championship – stor skærm',neon:'Neon Arena – stor skærm'};
@@ -1752,7 +1756,45 @@ function cleanDesign(j){if(!j||typeof j!=='object')return null;const tpl=TPL_LBL
 function cleanBoard(j){if(!j||typeof j!=='object')return null;const names=(Array.isArray(j.names)?j.names:Array.isArray(j.sponsors)?j.sponsors:[]).map(x=>String(x).trim().slice(0,60)).filter(Boolean).slice(0,40);
  return {name:String(j.name||'Uden navn').slice(0,60),cat:CAT_LBL[j.cat]?j.cat:'faelles',style:BOARD_STYLES.some(([k])=>k===j.style)?j.style:'band',names,title:String(j.title||'').slice(0,40),sub:String(j.sub||'').slice(0,50)}}
 /* ---------- indstillinger ---------- */
-function lookCard(){const st=S.settings;lookTab=lookTab||lookCat();const sel=lookSport||({billard:'pool8',dart:'dart',fodbold:'fodbold'})[lookTab]||'pool8';
+/* ---- Egne scoreboard-designs pr. sportsgren (gemmes på kontoen) ---- */
+const PAT_LBL={pitch:'Græsbane',rugby:'Rugbybane',wood:'Trægulv',hall:'Hal',ice:'Is',sand:'Sand',clay:'Bane med linjer (grus)',grass:'Græs',padel:'Bane med linjer',felt:'Filt',snooker:'Snooker-filt',dartboard:'Dartskive',lanes:'Bowlingbaner',fairway:'Fairway',checker:'Målflag',road:'Landevej',track:'Løbebane',water:'Svømmebaner',ring:'Ring',tatami:'Tatami',chess:'Skakbræt',neon:'Neon-gitter',quiz:'Show-lys',brand:'Diskret (BanditBoard)'};
+const SDCOL=[['bg0','Baggrund top'],['bg1','Baggrund midt'],['bg2','Baggrund bund'],['accent','Kant / farve 1'],['accent2','Farve 2'],['text','Navne'],['scoreBg','Pointfelt'],['scoreText','Pointtal']];
+let ownD={},sdEdit=null,lookCur=null;
+const sdApi=(q,o)=>fetch('/api/board/designs'+(q||''),Object.assign({headers:Object.assign({'content-type':'application/json'},bbHeaders()),credentials:'include',cache:'no-store'},o||{})).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Det gik galt – prøv igen.');return j});
+function sdLoad(id,force){if(ownD[id]&&!force)return;if(!ownD[id])ownD[id]='loading';sdApi('?sport='+encodeURIComponent(id)).then(l=>{ownD[id]=Array.isArray(l)?l:[];render()}).catch(e=>{ownD[id]={error:e.message};render()})}
+const sdSport=id=>(sportsCat||[]).find(y=>y.id===id);
+const sdSw=t=>[t.bg&&t.bg[0],t.accent,t.accent2,t.scoreBg].filter(Boolean);
+function ownDesignsHTML(id){const x=sdSport(id),L=ownD[id];if(!L)sdLoad(id);
+ if(!L||L==='loading')return '<p class="mut">Henter jeres designs…</p>';
+ if(L.error)return `<p class="mut">${esc(L.error)}</p>`;
+ const def=L.find(d=>d.isDefault),th=x&&x.theme||{};
+ const item=(d,own)=>{const on=own?d.isDefault:!def;return `<div class="lkitem ${on?'on':''}"><button class="lkpick" data-act="sdpick" data-v="${own?esc(d.id):''}"><span class="lksw">${sdSw(d).map(c=>`<i style="background:${esc(c)}"></i>`).join('')}</span><b>${own?esc(d.name):esc(x?x.name:'')+' – original'}</b><small class="lktpl">${own?`${esc(PAT_LBL[d.pattern]||'')}${d.logo?' · logo':''}${d.bgImage?' · billede':''}`:'BanditBoard'}</small>${on?'<em>✓ Bruges på OBS</em>':''}</button>
+ <div class="lkact">${own?`<button class="btn sm ghost" data-act="sdedit" data-v="${esc(d.id)}">Rediger</button><button class="btn sm ghost" data-act="sdcopy" data-v="${esc(d.id)}">Kopiér</button><button class="btn sm ghost" data-act="sdexp" data-v="${esc(d.id)}" title="Gem som fil">⤓</button><button class="btn sm ghost danger" data-act="sddel" data-v="${esc(d.id)}" aria-label="Slet">✕</button>`:`<button class="btn sm ghost" data-act="sdcopy" data-v="">Kopiér og tilpas</button>`}</div></div>`};
+ return `<div class="lkgrid">${item(th,false)}${L.map(d=>item(d,true)).join('')}<button class="lkadd" data-act="sdnew">+ Nyt design</button></div>
+<div class="row" style="margin-top:10px"><label class="btn">📥 Upload designfil (.json)<input type="file" accept=".json,application/json" data-sdfile="${esc(id)}" hidden></label></div>`}
+function sdFrom(d,sportId,name,keepId){return {id:keepId?d.id:null,sportId,name:name!=null?name:(d.name||''),bg:(d.bg||['#14407f','#0b2656','#071a3c']).slice(0,3),accent:d.accent,accent2:d.accent2,text:d.text,scoreBg:d.scoreBg,scoreText:d.scoreText,pattern:d.pattern,icon:d.icon,bgImage:d.bgImage||'',logo:d.logo||''}}
+function sdTheme(){const e=sdEdit;return {id:'preview',name:e.name,pattern:e.pattern,bg:e.bg,accent:e.accent,accent2:e.accent2,text:e.text,sub:String(e.text).toLowerCase()==='#ffffff'?'rgba(255,255,255,.75)':'rgba(17,24,39,.7)',scoreBg:e.scoreBg,scoreText:e.scoreText,icon:e.icon||'🏆',bgImage:e.bgImage||undefined,logo:e.logo||undefined}}
+function sdPush(){const f=$('#sdprev');if(f&&f.contentWindow&&sdEdit)f.contentWindow.postMessage({type:'bb-design',theme:sdTheme()},location.origin)}
+addEventListener('message',e=>{if(e.origin===location.origin&&e.data&&e.data.type==='bb-design-ready')sdPush()});
+function sdModal(){const e=sdEdit,x=sdSport(e.sportId)||{name:''},v=k=>/^bg\d$/.test(k)?e.bg[+k[2]]:e[k];
+ openModal(`<h2>${e.id?'Rediger design':'Nyt design'} – ${esc(x.name)}</h2>
+<div class="fldrow"><span>Navn</span><input data-sz="name" value="${esc(e.name)}" placeholder="Fx Klubfarver" maxlength="60"></div>
+<div class="fldrow"><span>Mønster</span><select data-sz="pattern">${Object.entries(PAT_LBL).map(([k,l])=>`<option value="${k}" ${e.pattern===k?'selected':''}>${l}</option>`).join('')}</select></div>
+<div class="fldrow"><span>Ikon</span><input data-sz="icon" value="${esc(e.icon||'')}" maxlength="8" style="max-width:7em"></div>
+<div class="dcols">${SDCOL.map(([k,l])=>`<label><input type="color" data-sz="${k}" value="${esc(v(k))}"><span>${l}</span></label>`).join('')}</div>
+<div class="fldrow"><span>Baggrundsbillede</span><label class="btn sm">📷 ${e.bgImage?'Skift billede':'Vælg billede'}<input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-sdimg="bgImage" hidden></label>${e.bgImage?'<button class="btn sm ghost" data-act="sdrmimg" data-v="bgImage">Fjern</button>':''}</div>
+<div class="fldrow"><span>Logo</span><label class="btn sm">🛡️ ${e.logo?'Skift logo':'Vælg logo'}<input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-sdimg="logo" hidden></label>${e.logo?'<button class="btn sm ghost" data-act="sdrmimg" data-v="logo">Fjern</button>':''}</div>
+<p class="mut">Logoet erstatter ikonet i midten. Et logo med gennemsigtig baggrund (PNG) ser bedst ud. Billeder bliver gjort mindre automatisk.</p>
+<iframe id="sdprev" title="Forhåndsvisning" src="/tavle/demo/${encodeURIComponent(e.sportId)}?stil=bar&bg=dark&live=1" style="width:100%;height:112px;border:0;border-radius:12px;background:#0b0f17"></iframe>
+<div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annullér</button><button class="btn pri" data-act="sdsave">Gem design</button></div>`)}
+function sdResize(file,maxW,maxH,alpha){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,maxW/im.width,maxH/im.height),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+ let d=alpha?c.toDataURL('image/png'):c.toDataURL('image/jpeg',.82);if(alpha&&d.length>240000)d=c.toDataURL('image/webp',.9);if(!alpha&&d.length>880000)d=c.toDataURL('image/jpeg',.6);
+ if(d.length>(alpha?250000:900000))no(new Error('big'));else ok(d)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('read'))};im.src=u})}
+function sdSave(obj,msg){return sdApi('',{method:'POST',body:JSON.stringify(obj)}).then(d=>{toast(msg);logA(obj.id?'Rettede eget scoreboard-design':'Lavede eget scoreboard-design',`${(sdSport(obj.sportId)||{}).name||obj.sportId}: ${d.name}`);sdLoad(obj.sportId,true);return d})}
+function sdImport(sportId,text){let j;try{j=JSON.parse(text)}catch(e){toast('Filen er ikke en gyldig designfil');return}
+ const d=j&&j.design&&typeof j.design==='object'?j.design:j;if(!d||typeof d!=='object'||!d.accent){toast('Filen er ikke et scoreboard-design');return}
+ sdSave(Object.assign(sdFrom(d,sportId,d.name||'Importeret design'),{id:null}),'Designet er uploadet').catch(e=>toast(e.message))}
+function lookCard(){const st=S.settings;lookTab=lookTab||lookCat();const sel=lookSport||({billard:'pool8',dart:'dart',fodbold:'fodbold'})[lookTab]||'pool8';lookCur=sel;
  if(BOARD_SPORT[sel])lookTab=BOARD_SPORT[sel];const own=!!BOARD_SPORT[sel];const cat=lookTab,d=activeDesign(cat),b=activeBoard(cat);
  const ds=allDesigns().filter(x=>x.cat===cat||x.cat==='faelles'),bs=allBoards().filter(x=>x.cat===cat||x.cat==='faelles');
  const tag=x=>`<small class="lktag">${CAT_LBL[x.cat]||x.cat} · ${x.src}</small>`;
@@ -1768,8 +1810,8 @@ ${own?'':sportOverlayHTML(sel)}${own?`<div class="dsprev" id="lkprev">${ovSample
  <div class="lkact">${x.own?`<button class="btn sm ghost" data-act="lkeditb" data-v="${x.id}">Rediger</button>`:`<button class="btn sm ghost" data-act="lkcopyb" data-v="${x.id}">Kopiér</button>`}<button class="btn sm ghost" data-act="lkexpb" data-v="${x.id}" title="Gem som fil">⤓</button>${x.own?`<button class="btn sm ghost danger" data-act="lkdelb" data-v="${x.id}" aria-label="Slet">✕</button>`:''}</div></div>`).join('')}
  <button class="lkadd" data-act="lknewb">+ Nyt sponsorboard</button></div>
 <details style="margin-top:12px"><summary>Kamp-scoreboard til ${esc(CAT_LBL[cat])} (Sport → kamp)</summary>${sportOverlayHTML(sel)}</details>`:''}
-<div class="row" style="margin-top:14px"><label class="btn">📥 Importér design/sponsorboard (.json)<input type="file" accept=".json,application/json" data-lookfile hidden></label><button class="btn" data-act="lkexpall">⤓ Eksportér alle egne</button><button class="btn" data-act="win" data-v="sponsor">Vis sponsorboard alene</button></div>
-<p class="mut" style="margin-top:10px">Flere designs: læg <b>.json</b>-filer i <b>public/medier/billard/designs</b>, <b>public/medier/dart/designs</b> eller <b>public/medier/fodbold/designs</b> (sponsorboards i <b>…/sponsorboards</b>) – de dukker op her automatisk. Sponsorboard alene til OBS: adressen + <b>#sponsor</b>. Logoer til sponsorerne uploades under Livestream nedenfor.</p></section>`}
+${own?`<div class="row" style="margin-top:14px"><label class="btn">📥 Importér design/sponsorboard (.json)<input type="file" accept=".json,application/json" data-lookfile hidden></label><button class="btn" data-act="lkexpall">⤓ Eksportér alle egne</button><button class="btn" data-act="win" data-v="sponsor">Vis sponsorboard alene</button></div>
+<p class="mut" style="margin-top:10px">Flere designs: læg <b>.json</b>-filer i <b>public/medier/billard/designs</b>, <b>public/medier/dart/designs</b> eller <b>public/medier/fodbold/designs</b> (sponsorboards i <b>…/sponsorboards</b>) – de dukker op her automatisk. Sponsorboard alene til OBS: adressen + <b>#sponsor</b>. Logoer til sponsorerne uploades under Livestream nedenfor.</p>`:''}</section>`}
 function designModal(){const d=dEdit,tpl=d.tpl||'classic';openModal(`<h2>${d.id?'Rediger design':'Nyt design'}</h2>
 <div class="fldrow"><span>Navn</span><input data-dz="name" value="${esc(d.name)}" placeholder="Fx Klubfarver"></div>
 <div class="fldrow"><span>Kategori</span><select data-dz="cat">${Object.entries(CAT_LBL).map(([k,l])=>`<option value="${k}" ${d.cat===k?'selected':''}>${l}</option>`).join('')}</select></div>
@@ -2775,6 +2817,13 @@ case 'bsel':switchTable(v);break;
 case 'vismod':visModal();break;
 case 'lktab':lookTab=v;lookSport=null;render();break;
 case 'lkstil':lookStil=v;render();break;
+case 'sdpick':{if(!isAdmin()){askPin();break}const sid=lookCur;if(!sid)break;sdApi('',{method:'PUT',body:JSON.stringify({sportId:sid,id:v||null})}).then(()=>{toast(v?'Jeres design bruges nu på OBS':'Sportens originale design bruges nu på OBS');logA('Valgte scoreboard-design til OBS',`${(sdSport(sid)||{}).name||sid}`);sdLoad(sid,true)}).catch(e=>toast(e.message));break}
+case 'sdnew':{if(!isAdmin()){askPin();break}const x=sdSport(lookCur);if(!x)break;sdEdit=sdFrom(x.theme,x.id,'');sdModal();break}
+case 'sdcopy':case 'sdedit':{if(!isAdmin()){askPin();break}const x=sdSport(lookCur);if(!x)break;const d=v?(ownD[x.id]||[]).find(y=>y.id===v):x.theme;if(!d)break;sdEdit=sdFrom(d,x.id,a==='sdedit'?d.name:(v?d.name+' – kopi':'Klubfarver'),a==='sdedit');sdModal();break}
+case 'sdrmimg':if(sdEdit){sdEdit[v]='';sdModal()}break;
+case 'sdsave':{if(!sdEdit)break;if(!isAdmin()){askPin();break}const e=Object.assign({},sdEdit);if(!e.name.trim()){toast('Giv designet et navn');break}sdSave(e,'Designet er gemt').then(()=>{sdEdit=null;closeModal()}).catch(er=>toast(er.message));break}
+case 'sdexp':{const x=sdSport(lookCur),d=x&&(ownD[x.id]||[]).find(y=>y.id===v);if(d)lookFile('scoreboard-'+x.id+'-'+d.name,{type:'banditboard-sport-design',version:1,sportId:x.id,design:sdFrom(d,x.id)});break}
+case 'sddel':{if(!isAdmin()){askPin();break}const x=sdSport(lookCur),d=x&&(ownD[x.id]||[]).find(y=>y.id===v);if(d)ask(`Slet designet "${d.name}"?`,'Slet',()=>{closeModal();sdApi('?id='+encodeURIComponent(v),{method:'DELETE'}).then(()=>{toast('Designet er slettet');logA('Slettede eget scoreboard-design',`${x.name}: ${d.name}`);sdLoad(x.id,true)}).catch(e=>toast(e.message))});break}
 case 'lkpick':{const st=S.settings,k=el.dataset.k;st.look=Object.assign({},st.look);st.look[lookTab]=Object.assign({},st.look[lookTab],{[k]:v});const x=(k==='design'?allDesigns():allBoards()).find(y=>y.id===v);logA(k==='design'?'Valgte scoreboard-design':'Valgte sponsorboard',`${CAT_LBL[lookTab]}: ${x?x.name:v}`);save();render();break}
 case 'lknewd':dEdit={id:null,name:'',cat:lookTab||'faelles',tpl:'classic',c:Object.assign({},DC_KOBBER,(activeDesign(lookTab).c)||{})};designModal();break;
 case 'lkcopyd':{const d=allDesigns().find(x=>x.id===v);if(!d)break;dEdit={id:null,name:d.name+' (kopi)',cat:d.cat,tpl:d.tpl||'classic',c:Object.assign({},DC_KOBBER,d.c||{})};designModal();break}
@@ -2951,6 +3000,7 @@ document.addEventListener('keydown',e=>{const inMenu=e.target.closest&&e.target.
 document.addEventListener('click',e=>{if(e.target.id==='modal')return closeModal();const b=e.target.closest('[data-act]');if(!b||b.disabled)return;act(b.dataset.act,b.dataset.v,b)});
 document.addEventListener('input',e=>{const t=e.target;
 if(t.id==='ssearch'){filterSettings(t.value);return}
+if(t.dataset&&t.dataset.sz&&sdEdit){const k=t.dataset.sz;if(/^bg\d$/.test(k))sdEdit.bg[+k[2]]=t.value;else sdEdit[k]=t.value;sdPush();return}
 if(t.dataset&&t.dataset.dz&&dEdit){const k=t.dataset.dz;if(k.startsWith('c.'))dEdit.c[k.slice(2)]=t.value;else dEdit[k]=t.value;if(k!=='name')refreshDPrev();return}
 if(t.dataset&&t.dataset.bz&&bEdit){const k=t.dataset.bz;bEdit[k]=k==='names'?t.value.split('\n').map(x=>x.trim()).filter(Boolean):t.value;refreshBPrev();return}
 if(t.dataset&&t.dataset.edit&&S.game){const s=side(S.game,t.dataset.edit),d=parseEdit(t.value,s?s.score:0),em=$(`[data-edp="${t.dataset.edit}"]`);t.classList.remove('err');if(em)em.textContent=d===null||!s?'':isNaN(d)?'?':'→ '+(S.game.dir==='down'?Math.max(0,s.score+d):s.score+d);return}
@@ -2971,6 +3021,9 @@ if(t.dataset&&t.dataset.dz&&dEdit){const k=t.dataset.dz;if(k==='tpl'||k==='cat')
 if(t.dataset&&t.dataset.bz&&bEdit){if(t.dataset.bz==='cat')bEdit.cat=t.value;return}
 if(t.dataset&&'lksport' in t.dataset){lookSport=t.value;if(BOARD_SPORT[t.value])lookTab=BOARD_SPORT[t.value];render();return}
 if(t.dataset&&'lookcat' in t.dataset){if(!isAdmin()){askPin();render();return}S.settings.lookCat=t.value;logA('Valgte kategori for OBS/TV',t.value);save();render();return}
+if(t.dataset&&t.dataset.sz&&sdEdit){const k=t.dataset.sz;if(/^bg\d$/.test(k))sdEdit.bg[+k[2]]=t.value;else sdEdit[k]=t.value;sdPush();return}
+if(t.dataset&&t.dataset.sdimg&&t.files&&t.files[0]&&sdEdit){const k=t.dataset.sdimg,lg=k==='logo';sdResize(t.files[0],lg?400:1920,lg?400:1080,lg).then(u=>{sdEdit[k]=u;sdModal()}).catch(e=>toast(e.message==='big'?'Billedet er for stort – prøv et mindre':'Billedet kunne ikke læses'));t.value='';return}
+if(t.dataset&&t.dataset.sdfile&&t.files&&t.files[0]){if(!isAdmin()){askPin();return}const sid=t.dataset.sdfile;t.files[0].text().then(x=>sdImport(sid,x)).catch(()=>toast('Kunne ikke læse filen'));t.value='';return}
 if(t.dataset&&'lookfile' in t.dataset&&t.files&&t.files[0]){if(!isAdmin()){askPin();return}const f=t.files[0];f.text().then(importLooks).catch(()=>toast('Kunne ikke læse filen'));t.value='';return}
 if(t.dataset&&t.dataset.ev){if(!isAdmin()){askPin();render();return}const e=EV();e[t.dataset.ev]=t.value;S.settings.event=e;logA('Ændrede dato/tid/sted',t.dataset.ev+': '+(t.value||'automatisk'));save();render();return}
 if(t.dataset&&t.dataset.evshow){if(!isAdmin()){askPin();render();return}const e=EV();e.show[t.dataset.evshow]=t.checked;S.settings.event=e;logA('Visning på OBS',t.dataset.evshow+(t.checked?' til':' fra'));save();render();return}
@@ -3034,7 +3087,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-06-sport';
+const BOARD_BUILD='2026-12-06-egne';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;

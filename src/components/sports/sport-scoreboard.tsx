@@ -43,7 +43,7 @@ export function SportScoreboard({ theme: t, s, shape, sportName, title, round, s
 
   const badge = (big = false) => (
     <div className={`sb-badge ${big ? "big" : ""}`}>
-      <span className="sb-ico" aria-hidden="true">{t.icon}</span>
+      {t.logo ? <img className="sb-logo" src={t.logo} alt="" /> : <span className="sb-ico" aria-hidden="true">{t.icon}</span>}
       {clock ? <b className="sb-clock">{clock}</b> : null}
       <span className="sb-phase">{s.status === "live" && s.phase ? s.phase : status}</span>
     </div>
@@ -56,7 +56,7 @@ export function SportScoreboard({ theme: t, s, shape, sportName, title, round, s
       <div className={`sb sb-${style} sb-field`} style={vars}>
         <SbStyles />
         <div className="sb-frame">
-          <div className="sb-head"><span aria-hidden="true">{t.icon}</span><b>{title || sportName}</b>{round ? <em>{round}</em> : null}{clock ? <strong>{clock}</strong> : null}<i>{status}</i></div>
+          <div className="sb-head">{t.logo ? <img className="sb-hlogo" src={t.logo} alt="" /> : <span aria-hidden="true">{t.icon}</span>}<b>{title || sportName}</b>{round ? <em>{round}</em> : null}{clock ? <strong>{clock}</strong> : null}<i>{status}</i></div>
           <ol className="sb-list">
             {rows.map((l, i) => (
               <li key={l.id} className={l.active ? "on" : ""}>
@@ -117,9 +117,13 @@ function SbStyles() {
 .sb-score b{font-size:46px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1}
 .sb-badge{display:grid;justify-items:center;align-content:center;gap:2px;min-width:130px;padding:6px 14px;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.45));color:#fff}
 .sb-ico{font-size:26px;line-height:1}
+.sb-logo{height:30px;max-width:110px;object-fit:contain}.sb-hlogo{height:30px;max-width:120px;object-fit:contain}
+.sb-box .sb-logo{height:22px}.sb-badge.big .sb-logo{height:110px;max-width:300px}.sb-full .sb-hlogo{height:60px;max-width:220px}
 .sb-clock{font-size:26px;font-variant-numeric:tabular-nums;line-height:1}
 .sb-phase{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sb-ac2)}
 .sb-info{padding:4px 16px;font-size:16px;background:rgba(0,0,0,.45);color:#fff;text-align:center}
+/* smal scorebar (forhåndsvisning, telefon) */
+@media (max-width:760px){.sb-bar .sb-name{font-size:18px}.sb-bar .sb-side{padding:8px 10px;gap:8px}.sb-bar .sb-score{min-width:52px;padding:0 8px}.sb-bar .sb-score b{font-size:30px}.sb-bar .sb-badge{min-width:84px;padding:4px 8px}.sb-bar .sb-clock{font-size:18px}.sb-bar .sb-ico{font-size:18px}.sb-bar .sb-logo{height:22px}.sb-bar .sb-phase{font-size:10px}.sb-bar .sb-sub{font-size:13px}.sb-bar .sb-dot{width:8px}}
 /* boks i hjørnet */
 .sb-box{display:inline-block}
 .sb-box .sb-row{grid-template-columns:auto auto auto auto auto}

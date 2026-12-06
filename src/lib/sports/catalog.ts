@@ -27,7 +27,7 @@ function common(): RuleDef[] {
     b("showFeed", "Vis hændelseslog på tavlen", true, "live", "custom", { when: { rule: "liveView", is: "detailed" } }),
     b("obsOverlay", "Aktiver OBS-overlay", true, "obs", "custom"),
     r("obsStyle", "Overlay-stil", "choice", "bar", "obs", "custom", { options: [{ value: "bar", label: "Scorebar i toppen" }, { value: "box", label: "Boks i hjørnet" }, { value: "full", label: "Fuld tavle (1920×1080)" }], when: { rule: "obsOverlay", is: true } }),
-    r("obsTheme", "Scoreboard-design", "choice", "auto", "obs", "custom", { options: THEME_OPTIONS, help: "Hver sportsgren har sit eget originale design. Vælg et andet her, hvis I vil.", when: { rule: "obsOverlay", is: true } }),
+    r("obsTheme", "Scoreboard-design", "choice", "auto", "obs", "custom", { options: THEME_OPTIONS, help: "Hver sportsgren har sit eget originale design. Har I lavet jeres eget design på tavlen (Indstillinger → Design), bruges det automatisk. Vælg et andet her, hvis I vil.", when: { rule: "obsOverlay", is: true } }),
     b("obsClock", "Vis ur/fase i overlay", true, "obs", "custom", { when: { rule: "obsOverlay", is: true } }),
   ];
 }

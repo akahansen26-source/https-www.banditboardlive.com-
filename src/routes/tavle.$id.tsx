@@ -5,7 +5,8 @@ import { sportById } from "@/lib/sports/engine";
 import { ClockView, ScoreView } from "@/components/sports/match-ui";
 import { markActive, pollAllowed } from "@/lib/idle";
 import { FitStage, SportScoreboard, type ObsStyle } from "@/components/sports/sport-scoreboard";
-import { resolveTheme } from "@/lib/sports/themes";
+import { resolveTheme, type SportTheme } from "@/lib/sports/themes";
+import { getMatchDesign } from "@/lib/sports/designs";
 import { useStartI18n } from "@/components/language-picker";
 
 type Search = { obs?: number; k?: string };
@@ -31,6 +32,16 @@ function LiveBoard() {
     const t = setInterval(() => { if (pollAllowed(gate, true)) void tick(); }, 2000);
     return () => { stop = true; clearInterval(t); };
   }, [id, k]);
+  // Klubbens eget design for sportsgrenen (hentes igen hvert minut, så et nyt valg slår igennem i OBS).
+  const [own, setOwn] = useState<SportTheme | null>(null);
+  useEffect(() => {
+    if (!obs) return;
+    let stop = false;
+    const load = () => getMatchDesign({ data: { id, key: k } }).then((d) => !stop && setOwn(d)).catch(() => {});
+    void load();
+    const t = setInterval(load, 60_000);
+    return () => { stop = true; clearInterval(t); };
+  }, [id, k, obs]);
   useEffect(() => {
     if (!obs) return;
     const prev = document.body.style.background;
@@ -46,7 +57,7 @@ function LiveBoard() {
   if (obs) {
     // Originalt scoreboard for sportsgrenen (eller det design, regelsættet har valgt).
     const style: ObsStyle = m.rules.obsStyle === "box" || m.rules.obsStyle === "compact" ? "box" : m.rules.obsStyle === "full" ? "full" : "bar";
-    const theme = resolveTheme(m.sportId, m.rules.obsTheme);
+    const theme = own ?? resolveTheme(m.sportId, m.rules.obsTheme);
     const board = <SportScoreboard theme={theme} s={s} shape={sport.shape} sportName={sport.name} title={m.title} round={m.round} style={style} showClock={m.rules.obsClock !== false} />;
     return style === "full" ? <FitStage>{board}</FitStage> : <div style={{ padding: 16, background: "transparent" }}>{board}</div>;
   }

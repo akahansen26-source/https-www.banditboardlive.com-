@@ -1,11 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { sportById } from "@/lib/sports/engine";
 import { FitStage, SportScoreboard, type ObsStyle } from "@/components/sports/sport-scoreboard";
-import { resolveTheme } from "@/lib/sports/themes";
+import { resolveTheme, themeForSport, type SportTheme } from "@/lib/sports/themes";
+import { getOwnDesign } from "@/lib/sports/designs";
 import type { ScoreLine, Summary } from "@/lib/sports/types";
 
-type Search = { stil?: ObsStyle; tema?: string; bg?: string };
+type Search = { stil?: ObsStyle; tema?: string; bg?: string; design?: string; live?: number };
 
 /** Forhåndsvisning af en sportsgrens originale scoreboard med eksempeldata (bruges i design-vælgeren). */
 export const Route = createFileRoute("/tavle/demo/$sportId")({
@@ -14,6 +15,8 @@ export const Route = createFileRoute("/tavle/demo/$sportId")({
     stil: s.stil === "box" || s.stil === "full" ? s.stil : "bar",
     tema: typeof s.tema === "string" ? s.tema.slice(0, 40) : undefined,
     bg: typeof s.bg === "string" ? s.bg.slice(0, 20) : undefined,
+    design: typeof s.design === "string" ? s.design.slice(0, 40) : undefined,
+    live: s.live ? 1 : undefined,
   }),
   component: DemoBoard,
 });
@@ -52,14 +55,31 @@ function sample(sportId: string): { s: Summary; title: string; round: string } {
 
 function DemoBoard() {
   const { sportId } = Route.useParams();
-  const { stil = "bar", tema, bg } = Route.useSearch();
+  const { stil = "bar", tema, bg, design, live } = Route.useSearch();
   const sport = sportById(sportId);
+  // Eget design: gemt (?design=id) eller live fra design-editoren på tavlen (?live=1 + postMessage).
+  const [own, setOwn] = useState<SportTheme | null>(null);
+  useEffect(() => {
+    if (!design) return;
+    void getOwnDesign({ data: { id: design } }).then((d) => d && setOwn(d)).catch(() => {});
+  }, [design]);
+  useEffect(() => {
+    if (!live) return;
+    const on = (e: MessageEvent) => {
+      if (e.origin !== window.location.origin) return;
+      const d = e.data as { type?: string; theme?: SportTheme } | null;
+      if (d && d.type === "bb-design" && d.theme && typeof d.theme === "object") setOwn({ ...themeForSport(sportId), ...d.theme });
+    };
+    window.addEventListener("message", on);
+    window.parent?.postMessage({ type: "bb-design-ready" }, window.location.origin);
+    return () => window.removeEventListener("message", on);
+  }, [live, sportId]);
   useEffect(() => {
     document.documentElement.style.background = bg === "dark" ? "#0b0f17" : "transparent";
     document.body.style.background = bg === "dark" ? "#0b0f17" : "transparent";
   }, [bg]);
   if (!sport) return <p style={{ padding: 20 }}>Ukendt sportsgren.</p>;
   const { s, title, round } = sample(sportId);
-  const board = <SportScoreboard theme={resolveTheme(sportId, tema)} s={s} shape={sport.shape} sportName={sport.name} title={title} round={round} style={stil} />;
+  const board = <SportScoreboard theme={own ?? resolveTheme(sportId, tema)} s={s} shape={sport.shape} sportName={sport.name} title={title} round={round} style={stil} />;
   return stil === "full" ? <FitStage>{board}</FitStage> : <div style={{ padding: 16 }}>{board}</div>;
 }

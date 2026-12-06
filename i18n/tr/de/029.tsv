@@ -1,0 +1,81 @@
+4324	Jede Sportart hat ihr eigenes Original-Design. Habt ihr auf der Tafel ein eigenes Design erstellt (Einstellungen → Design), wird es automatisch verwendet. Wählt hier ein anderes, wenn ihr wollt.
+4325	Das Bild muss PNG, JPG, WebP oder GIF sein.
+4326	Das Bild ist zu groß. Verwendet ein kleineres Bild.
+4327	Eigenes Design
+4328	Eigene Designs erfordern Pro.
+4329	Das Design existiert nicht.
+4330	Eigenes Scoreboard-Design bearbeitet
+4331	Höchstens {0} Designs pro Sportart. Löscht zuerst ein altes.
+4332	Eigenes Scoreboard-Design erstellt
+4333	Eigenes Scoreboard-Design gelöscht
+4334	Euer eigenes Design – sonst das der Sportart
+4335	Meldet euch an, um eigene Designs zu nutzen.
+4336	Das Design konnte nicht gespeichert werden. Versucht es erneut.
+4337	Das Design ist zu groß. Verwendet kleinere Bilder.
+4338	Ungültiges Design.
+4339	Eure eigenen Designs für
+4340	Erstellt euer eigenes mit Vereinsfarben, Logo und Hintergrundbild – oder ladet eine Designdatei (.json) hoch. Das markierte Design wird automatisch für den OBS-Link eurer Spiele verwendet.
+4341	Rasenplatz
+4342	Rugbyfeld
+4343	Holzboden
+4344	Halle
+4345	Eis
+4346	Sand
+4347	Platz mit Linien (Sand)
+4348	Rasen
+4349	Platz mit Linien
+4350	Tuch
+4351	Snookertuch
+4352	Dartscheibe
+4353	Bowlingbahnen
+4354	Fairway
+4355	Zielflagge
+1835	Straße
+4356	Laufbahn
+4357	Schwimmbahnen
+3656	Ring
+4358	Tatami
+4359	Schachbrett
+4360	Neon-Gitter
+4361	Showlicht
+4362	Dezent (BanditBoard)
+383	Hintergrund oben
+384	Hintergrund Mitte
+385	Hintergrund unten
+4363	Rand / Farbe 1
+4364	Farbe 2
+390	Namen
+4365	Punktefeld
+4366	Punktezahl
+4367	Etwas ist schiefgelaufen – versucht es erneut.
+4368	Lade eure Designs…
+4369	– Original
+4370	· Logo
+4371	· Bild
+4372	✓ Wird in OBS verwendet
+4373	Kopieren und anpassen
+4374	Muster
+4375	Symbol
+4376	Hintergrundbild
+4377	Das Logo ersetzt das Symbol in der Mitte. Ein Logo mit transparentem Hintergrund (PNG) sieht am besten aus. Bilder werden automatisch verkleinert.
+4378	Bild ändern
+4379	Bild wählen
+233	Logo ändern
+3676	Logo wählen
+4380	Designdatei hochladen (.json)
+4381	Die Datei ist keine gültige Designdatei
+4382	Die Datei ist kein Scoreboard-Design
+4383	Importiertes Design
+4384	Das Design wurde hochgeladen
+1031	Das Design wurde gespeichert
+4385	Das Design wurde gelöscht
+1028	Gebt dem Design einen Namen
+4386	Euer Design wird jetzt in OBS verwendet
+4387	Das Original-Design der Sportart wird jetzt in OBS verwendet
+4388	Scoreboard-Design für OBS gewählt
+4389	– Kopie
+4390	Das Bild ist zu groß – versucht ein kleineres
+1161	Das Bild konnte nicht gelesen werden
+448	Design bearbeiten
+449	Neues Design
+447	Design speichern

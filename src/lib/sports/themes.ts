@@ -25,6 +25,9 @@ export type SportTheme = {
   scoreText: string;
   /** Ikon i midten */
   icon: string;
+  /** Egne designs: baggrundsbillede og logo (data-URL) */
+  bgImage?: string;
+  logo?: string;
 };
 
 const T = (id: string, name: string, pattern: ThemePattern, bg: [string, string, string], accent: string, accent2: string, icon: string, x: Partial<SportTheme> = {}): SportTheme => ({
@@ -85,12 +88,16 @@ export function resolveTheme(sportId: string, choice: unknown): SportTheme {
   return themeForSport(sportId);
 }
 
-export const THEME_OPTIONS = [{ value: "auto", label: "Sportens eget design" }, ...THEMES.map((t) => ({ value: t.id, label: t.name }))];
+export const THEME_OPTIONS = [{ value: "auto", label: "Jeres eget design – ellers sportens eget" }, ...THEMES.map((t) => ({ value: t.id, label: t.name }))];
 
 /** CSS-baggrund for mønsteret (lag på lag af gradienter – ingen billeder). */
 export function patternCss(t: SportTheme): string {
   const [a, b, c] = t.bg;
   const base = `linear-gradient(180deg, ${a}, ${b} 55%, ${c})`;
+  if (t.bgImage && /^data:image\//.test(t.bgImage)) {
+    // Eget baggrundsbillede: let toning i farverne, så tekst og tal kan læses.
+    return `linear-gradient(180deg, ${a}66, ${c}99), url("${t.bgImage}") center/cover no-repeat, ${base}`;
+  }
   const line = "rgba(255,255,255,.28)";
   switch (t.pattern) {
     case "pitch":
