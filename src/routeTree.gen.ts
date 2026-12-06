@@ -42,6 +42,7 @@ import { Route as TurneringerIdRouteImport } from './routes/turneringer.$id'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 import { Route as ApiBillingSyncRouteImport } from './routes/api/billing/sync'
 import { Route as ApiBillingWebhookRouteImport } from './routes/api/billing/webhook'
+import { Route as ApiBoardPinResetRouteImport } from './routes/api/board/pin-reset'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
@@ -211,6 +212,11 @@ const ApiBillingWebhookRoute = ApiBillingWebhookRouteImport.update({
   path: '/api/billing/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBoardPinResetRoute = ApiBoardPinResetRouteImport.update({
+  id: '/api/board/pin-reset',
+  path: '/api/board/pin-reset',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiBoardSessionRoute = ApiBoardSessionRouteImport.update({
   id: '/api/board/session',
   path: '/api/board/session',
@@ -261,6 +267,7 @@ export interface FileRoutesByFullPath {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
@@ -299,6 +306,7 @@ export interface FileRoutesByTo {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
@@ -338,6 +346,7 @@ export interface FileRoutesById {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
+  '/api/board/pin-reset': typeof ApiBoardPinResetRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/media/$id': typeof ApiMediaIdRoute
@@ -378,6 +387,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
@@ -416,6 +426,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
@@ -454,6 +465,7 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/billing/sync'
     | '/api/billing/webhook'
+    | '/api/board/pin-reset'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/media/$id'
@@ -493,6 +505,7 @@ export interface RootRouteChildren {
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiBillingSyncRoute: typeof ApiBillingSyncRoute
   ApiBillingWebhookRoute: typeof ApiBillingWebhookRoute
+  ApiBoardPinResetRoute: typeof ApiBoardPinResetRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
   ApiMediaIdRoute: typeof ApiMediaIdRoute
@@ -731,6 +744,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiBillingWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/board/pin-reset': {
+      id: '/api/board/pin-reset'
+      path: '/api/board/pin-reset'
+      fullPath: '/api/board/pin-reset'
+      preLoaderRoute: typeof ApiBoardPinResetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/board/session': {
       id: '/api/board/session'
       path: '/api/board/session'
@@ -789,6 +809,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiBillingSyncRoute: ApiBillingSyncRoute,
   ApiBillingWebhookRoute: ApiBillingWebhookRoute,
+  ApiBoardPinResetRoute: ApiBoardPinResetRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,
   ApiMediaIdRoute: ApiMediaIdRoute,

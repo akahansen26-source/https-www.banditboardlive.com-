@@ -4146,3 +4146,15 @@ Søg i indstillinger
 sektion
 sektioner
 Intet matcher “{0}”
+Glemt PIN?
+Fjern admin-PIN?
+Du er lige logget ind
+ som 
+. Når PIN'en er fjernet, kan du sætte en ny under Indstillinger → Generelt.
+Fjern PIN
+Glemt admin-PIN?
+For at være sikker på, at det er dig, skal du logge ind på din konto igen. Bagefter kommer du tilbage hertil, og PIN'en kan fjernes.
+Log ind igen
+Admin-PIN er fjernet
+Log ind igen for at nulstille PIN
+Kun kontoens ejer kan nulstille PIN
