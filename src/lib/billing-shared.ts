@@ -108,6 +108,8 @@ export type BillingPublic = {
   prices: PriceRow[];
   /** Offentlig rabatkode, der vises på prissiden, mens den er aktiv. */
   publicCoupon: Pick<Coupon, "code" | "percent" | "duration" | "validUntil"> | null;
+  /** Den indloggede kontos klub-/pubaftale (særpris), hvis der er en. */
+  agreement: AgreementTerms | null;
 };
 
 export type MySubscription = {
@@ -115,7 +117,7 @@ export type MySubscription = {
   period: Period | null;
   status: string;
   statusLabel: string;
-  source: "revolut" | "prepaid" | "demo" | "manual" | "trial" | "";
+  source: "revolut" | "prepaid" | "demo" | "manual" | "trial" | "agreement" | "";
   livemode: boolean;
   amountOre: number;
   currentPeriodEnd: string;
@@ -127,6 +129,26 @@ export type MySubscription = {
   autoRenew: boolean;
   /** En betaling er startet, men endnu ikke bekræftet af Revolut. */
   pendingPayment: boolean;
+  /** Kontoens klub-/pubaftale (særpris), hvis der er en. */
+  agreement: AgreementTerms | null;
+};
+
+/** Klub- og pubaftaler: særpris og periode til én bestemt konto (samme rettigheder som Pro). */
+export const AGREEMENT_KINDS = ["klub", "pub"] as const;
+export type AgreementKind = (typeof AGREEMENT_KINDS)[number];
+export const AGREEMENT_LABEL: Record<AgreementKind, string> = { klub: "Klubaftale", pub: "Pubaftale" };
+export type AgreementPayment = "online" | "invoice";
+export const AGREEMENT_PAYMENT_LABEL: Record<AgreementPayment, string> = { online: "Betaler selv online (kort, Apple/Google Pay)", invoice: "Faktura / bankoverførsel" };
+export type AgreementTerms = { kind: AgreementKind; amountOre: number; period: Period; payment: AgreementPayment; note: string };
+export type AgreementRow = AgreementTerms & {
+  userId: string;
+  venueName: string;
+  email: string;
+  active: boolean;
+  createdAt: string;
+  /** Adgang til og med (fra abonnementet), eller "" hvis ingen aktiv adgang. */
+  accessUntil: string;
+  source: string;
 };
 
 export function isPeriod(value: unknown): value is Period {

@@ -27,6 +27,7 @@ export type PublicProfile = {
   plan?: string;
   /** revolut, prepaid, manual, trial (Testpilot) eller demo. */
   planSource?: string;
+  agreementKind?: string;
 };
 
 export type PublicSettings = {

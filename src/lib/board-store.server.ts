@@ -46,6 +46,8 @@ export type Profile = {
   plan: string;
   /** Hvor adgangen kommer fra: revolut, prepaid, manual, trial (Testpilot) eller demo. */
   planSource: string;
+  /** Aktiv klub-/pubaftale ("klub" | "pub") eller "". */
+  agreementKind: string;
   /** Kun for den indloggede selv: rollen uden låsen, og om administrationen er låst op. */
   fullRole?: UserRole;
   adminLock?: AdminLock;
@@ -77,6 +79,7 @@ type ProfileRow = {
   created_at: string | Date;
   sub_plan?: string | null;
   sub_source?: string | null;
+  agreement_kind?: string | null;
 };
 
 function asText(value: string | Date | null | undefined): string {
@@ -106,6 +109,7 @@ function mapProfile(row: ProfileRow): Profile {
     baseRole,
     plan,
     planSource: plan ? row.sub_source ?? "" : "",
+    agreementKind: row.agreement_kind ?? "",
     userId: row.user_id,
     email: row.email ?? "",
     accountName: row.account_name ?? "",
@@ -146,10 +150,12 @@ const ACTIVE_SUB_JOIN = `
 const PROFILE_SELECT = `
   select p.user_id, u.email, u.name as account_name, p.role, p.venue_name, p.contact_name,
          p.phone, p.address, p.postal_code, p.city, p.notes, p.access_code, p.active,
-         p.account_status, p.public_live, p.created_at::text as created_at, s.plan as sub_plan, s.source as sub_source
+         p.account_status, p.public_live, p.created_at::text as created_at, s.plan as sub_plan, s.source as sub_source,
+         ag.kind as agreement_kind
   from profiles p
   join "user" u on u.id = p.user_id
   ${ACTIVE_SUB_JOIN}
+  left join billing_agreements ag on ag.user_id = p.user_id and ag.active = true
 `;
 
 export async function readProfile(userId: string): Promise<Profile | null> {

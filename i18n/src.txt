@@ -4199,3 +4199,58 @@ Fjern tavle-PIN?
 Glemt tavle-PIN?
 Tavle-PIN er fjernet
 Sted, sprog, lys/mørk, tavle-PIN og hvem der sidder ved tavlen
+Aftale gemt
+Aftale: betaling registreret
+Aftale afsluttet
+Klubaftale
+Pubaftale
+Betaler selv online (kort, Apple/Google Pay)
+Faktura / bankoverførsel
+Jeres aftale betales på faktura. Kontakt os, hvis I hellere vil betale online.
+Vælg en periode.
+Prisen skal være mellem 1 og 100.000 kr.
+Kontoen findes ikke.
+Kontoen har ingen aktiv aftale.
+Kontoen betaler allerede online via Revolut.
+Aftale – betalt på faktura
+I har en
+– betales på faktura eller bankoverførsel. Adgangen forlænges, når betalingen er registreret.
+Betal nu
+PUBAFTALE
+KLUBAFTALE
+Klub-/pubaftale
+er til samarbejdspartnere. Klubber og pubber med en særpris får en aftale ovenfor. Adgangen låses op med det samme og udløber af sig selv.
+Søg kontoen frem først.
+Klub- og pubaftaler
+En særpris til én bestemt pub eller klub. Aftalen giver samme rettigheder som Pro. Betaler de
+, ser de kun deres egen pris og betaler selv. Betaler de på
+, trykker du “Registrér betaling”, når pengene er kommet – så forlænges adgangen med én periode.
+Pub eller klub
+Vælg en anden
+Pris i kr.
+Pr.
+Note (kun til jer, valgfri)
+Fx Aftalt med Jens – 2 borde, faktura hver 3. måned
+Gem aftale
+Pub / klub
+Aftale
+Adgang
+Faktura
+Har ikke betalt endnu
+Afventer betaling
+Registrér betaling for {0} ({1}) fra {2}? Adgangen forlænges med én periode.
+Betaling registreret for {0}.
+Registrér betaling
+Genåbn
+Afslut aftalen med {0}? Allerede betalt adgang løber perioden ud.
+Aftalen er afsluttet.
+Ingen aftaler endnu.
+Jeres aftale med BanditBoard Live
+Aftalen er aktiv – I har adgang til
+I betaler på
+faktura eller bankoverførsel
+. Adgangen forlænges, når betalingen er registreret. Spørgsmål?
+Aftalen fornyes automatisk – se abonnement
+Visa eller Mastercard · fornyes automatisk
+Forlæng med en periode
+Aftalen giver samme adgang som Pro. Prisen gælder kun jeres konto.
