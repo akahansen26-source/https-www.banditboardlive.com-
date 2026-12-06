@@ -1143,7 +1143,7 @@ function applyTheme(){const d=document.documentElement.dataset,st=S.settings;d.s
 
 /* ---------- views ---------- */
 function header(){const tabs=[['game','Spil'],['players','Kartotek'],['tour','Turneringer'],['matrix','Oversigt'],['rank','Rangliste'],['history','Historik'],['media','Medier'],['settings','Indstillinger']];
-return `<header class="top"><div class="brand"><a href="/konto" class="brandhome" title="Til kontoen">${brandMark('hdr')}</a>${clubLogo()?`<img class="clublogo" src="${clubLogo()}" alt="Klublogo">`:''}</div><div class="bbmenu"><button type="button" class="menubtn" id="bbmenubtn" data-act="menu" aria-haspopup="true" aria-expanded="${menuOpen}" aria-controls="bbmenulist"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span><span class="menucur">${esc((tabs.find(t=>t[0]===tab)||[,''])[1])}</span></button><nav id="bbmenulist" class="menulist" aria-label="Sider"${menuOpen?'':' hidden'}><ul><li><a class="nav navhome" href="/">${ic('home')}<span class="app-nav-label">Forside</span></a></li><li class="menusep" role="separator"></li>${tabs.map(([k,l])=>`<li><button type="button" class="nav ${tab===k?'on':''}" data-act="tab" data-v="${k}"${tab===k?' aria-current="page"':''}>${ic(k)}<span class="app-nav-label">${l}</span></button></li>`).join('')}<li class="menusep" role="separator"></li><li data-no-i18n>${langSelect('nav')}</li></ul></nav></div>${S.settings.adminPin?`<button class="rolechip ${adminOk?'on':''}" data-act="role">${adminOk?'Admin':'Scorekeeper'}</button>`:''}${net!=='lokal'?`<span class="net ${net}">${net==='live'?'Live':'Offline'}</span>`:''}<div class="venue">${esc(tableName())}</div></header>`}
+return `<header class="top"><div class="brand"><a href="/konto" class="brandhome" title="Til kontoen">${brandMark('hdr')}</a>${clubLogo()?`<img class="clublogo" src="${clubLogo()}" alt="Klublogo">`:''}</div><div class="bbmenu"><button type="button" class="menubtn" id="bbmenubtn" data-act="menu" aria-haspopup="true" aria-expanded="${menuOpen}" aria-controls="bbmenulist"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span><span class="menucur">${esc((tabs.find(t=>t[0]===tab)||[,''])[1])}</span></button><nav id="bbmenulist" class="menulist" aria-label="Sider"${menuOpen?'':' hidden'}><ul><li><a class="nav navhome" href="/">${ic('home')}<span class="app-nav-label">Forside</span></a></li><li class="menusep" role="separator"></li>${tabs.map(([k,l])=>`<li><button type="button" class="nav ${tab===k?'on':''}" data-act="tab" data-v="${k}"${tab===k?' aria-current="page"':''}>${ic(k)}<span class="app-nav-label">${l}</span></button></li>`).join('')}<li class="menusep" role="separator"></li><li data-no-i18n>${langSelect('nav')}</li></ul></nav></div>${S.settings.adminPin?`<button class="rolechip ${adminOk?'on':''}" data-act="role">${adminOk?'🔓 Ulåst':'🔒 Låst'}</button>`:''}${net!=='lokal'?`<span class="net ${net}">${net==='live'?'Live':'Offline'}</span>`:''}<div class="venue">${esc(tableName())}</div></header>`}
 
 /* Menu-knap med rulleliste i toppen. Åbn/luk ændrer kun DOM'en, så en kamp aldrig gen-tegnes. */
 function langSelect(cls){const I=window.bbI18n;if(!I)return'';return `<select class="langsel ${cls}" aria-label="Sprog / Language" onchange="bbI18n.setLang(this.value)">${I.langs.map(l=>`<option value="${l.code}"${l.code===I.lang?' selected':''}>${l.flag} ${l.name}</option>`).join('')}</select>`}
@@ -1337,7 +1337,7 @@ ${tourCard()}
 
 /* Indstillinger: delt i kategorier med menu i siden og søgning (én kategori ad gangen). */
 const SCATS=[
- ['generelt','⚙️','Generelt','Sted, sprog, lys/mørk, PIN og hvem der sidder ved tavlen'],
+ ['generelt','⚙️','Generelt','Sted, sprog, lys/mørk, tavle-PIN og hvem der sidder ved tavlen'],
  ['design','🎨','Design','Farvetema, skrift, scoreboard-design, sponsorboard og hvad der vises'],
  ['spil','🎯','Spil og point','Pointknapper, pointmotor og dart-indtastning'],
  ['tid','⏱','Tid og turnering','Timer, dato, starttid og sted for turneringen'],
@@ -1374,7 +1374,7 @@ return `<div class="shdr"><h1>Indstillinger</h1></div>
 ${item('generelt',general)}
 ${item('generelt',`<section class="card"><h2>Brugere og adgang</h2>
 <label class="fld"><span>Hvem sidder ved computeren – bruges i handlingsloggen</span><input data-set="operator" value="${esc(st.operator)}" placeholder="Fx Martin"></label>
-<label class="fld"><span>Admin-PIN – tom betyder ingen lås</span><input type="password" data-set="adminPin" value="${esc(st.adminPin)}" inputmode="numeric" maxlength="8" autocomplete="off"></label>
+<label class="fld"><span>Tavle-PIN – tom betyder ingen lås</span><input type="password" data-set="adminPin" value="${esc(st.adminPin)}" inputmode="numeric" maxlength="8" autocomplete="off"></label>
 <p class="mut" style="margin-top:10px">Med en PIN kan en scorekeeper kun registrere point og skæver. Spillere, hold, grænser, sletning og indstillinger kræver PIN.</p></section>`)}
 ${item('design',colors)}
 ${item('design',lookCard())}
@@ -2103,17 +2103,17 @@ saveFile(`banditboard-handlingslog-${stamp()}.csv`,new Blob(['\ufeff'+csv],{type
 /* ---------- adgang ---------- */
 let adminOk=false;const isAdmin=()=>myRole==='admin'&&(!S.settings.adminPin||adminOk);
 const ADMIN_ACTS=new Set(['lkpick','lknewd','lkeditd','lkcopyd','lkdeld','lksaved','lknewb','lkeditb','lkcopyb','lkdelb','lksaveb','lkbstyle','lkexpall','mnew','mdel','mprog','mprogdo','mres','mressave','mresclr','mplace','mplacedo','mteam','tmset','tmsetdo','tmquick','newp','editp','newt','editt','import','impdo','tsave','tload','tdel','tlist','rset','badd','bdel','hdel','hedit','hclear','reset','lim','limset','demo','unsign','dosign']);
-function askPin(){if(myRole!=='admin'){openModal(`<h2>${myRole==='operator'?'Operatør-adgang':'Kun visning'}</h2><p class="mut">${myRole==='operator'?'Denne enhed kan styre point, spiller og tur. Spillere, hold og indstillinger ændres på hovedcomputeren eller med en admin-kode.':'Denne enhed kan kun vise tavlen. Brug en remote-kode for at styre.'}</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">OK</button></div>`);return}openModal(`<div class="loginbrand">${brandMark('login')}</div><h2>Kun for administrator</h2><p class="mut">Skriv admin-PIN for at ændre spillere, hold, grænser og indstillinger.</p><div class="row" style="margin-top:14px"><input id="pinval" type="password" inputmode="numeric" maxlength="8" style="flex:1" autocomplete="off" aria-label="Admin-PIN"><button class="btn pri" data-act="pinok">Lås op</button></div><div class="mact"><button class="btn ghost" data-act="pinforgot">Glemt PIN?</button><span class="sp"></span><button class="btn" data-act="close">Annuller</button></div>`);setTimeout(()=>{const i=$('#pinval');if(i)i.focus()},50)}
+function askPin(){if(myRole!=='admin'){openModal(`<h2>${myRole==='operator'?'Operatør-adgang':'Kun visning'}</h2><p class="mut">${myRole==='operator'?'Denne enhed kan styre point, spiller og tur. Spillere, hold og indstillinger ændres på hovedcomputeren eller med en admin-kode.':'Denne enhed kan kun vise tavlen. Brug en remote-kode for at styre.'}</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">OK</button></div>`);return}openModal(`<div class="loginbrand">${brandMark('login')}</div><h2>Tavlen er låst</h2><p class="mut">Skriv tavle-PIN for at ændre spillere, hold, grænser og indstillinger.</p><div class="row" style="margin-top:14px"><input id="pinval" type="password" inputmode="numeric" maxlength="8" style="flex:1" autocomplete="off" aria-label="Tavle-PIN"><button class="btn pri" data-act="pinok">Lås op</button></div><div class="mact"><button class="btn ghost" data-act="pinforgot">Glemt PIN?</button><span class="sp"></span><button class="btn" data-act="close">Annuller</button></div>`);setTimeout(()=>{const i=$('#pinval');if(i)i.focus()},50)}
 /* Glemt admin-PIN: kontoens ejer bekræfter med et nyt login (højst 10 min. gammelt), så fjernes PIN'en. */
 async function pinForgot(auto){if(myRole!=='admin')return toast('Kun kontoens ejer kan nulstille PIN');
  let r=null;try{r=await fetch('/api/board/pin-reset',{headers:bbHeaders(),cache:'no-store'}).then(x=>x.ok?x.json():null)}catch(e){}
- if(r&&r.fresh){openModal(`<h2>Fjern admin-PIN?</h2><p class="mut">Du er lige logget ind${r.email?` som <b>${esc(r.email)}</b>`:''}. Når PIN'en er fjernet, kan du sætte en ny under Indstillinger → Generelt.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinclear">Fjern PIN</button></div>`);return}
+ if(r&&r.fresh){openModal(`<h2>Fjern tavle-PIN?</h2><p class="mut">Du er lige logget ind${r.email?` som <b>${esc(r.email)}</b>`:''}. Når PIN'en er fjernet, kan du sætte en ny under Indstillinger → Generelt.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinclear">Fjern PIN</button></div>`);return}
  if(auto)toast('Log ind igen for at nulstille PIN');
- openModal(`<h2>Glemt admin-PIN?</h2><p class="mut">For at være sikker på, at det er dig, skal du logge ind på din konto igen. Bagefter kommer du tilbage hertil, og PIN'en kan fjernes.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinrelogin">Log ind igen</button></div>`)}
+ openModal(`<h2>Glemt tavle-PIN?</h2><p class="mut">For at være sikker på, at det er dig, skal du logge ind på din konto igen. Bagefter kommer du tilbage hertil, og PIN'en kan fjernes.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="pinrelogin">Log ind igen</button></div>`)}
 async function pinRelogin(){try{await fetch('/api/auth/sign-out',{method:'POST',headers:Object.assign({'content-type':'application/json'},bbHeaders()),body:'{}',credentials:'include'})}catch(e){}
  try{sessionStorage.removeItem('grok-auth.bearer-token')}catch(e){}
  location.href='/login?next='+encodeURIComponent('/board.html?nulstilpin=1')}
-function pinClear(){S.settings.adminPin='';adminOk=true;closeModal();logA('Fjernede admin-PIN efter nyt login');save();render();toast('Admin-PIN er fjernet')}
+function pinClear(){S.settings.adminPin='';adminOk=true;closeModal();logA('Fjernede tavle-PIN efter nyt login');save();render();toast('Tavle-PIN er fjernet')}
 (function(){try{const u=new URL(location.href);if(!u.searchParams.has('nulstilpin'))return;u.searchParams.delete('nulstilpin');history.replaceState(null,'',u.pathname+u.search+u.hash);
  let n=0;const t=setInterval(()=>{n++;if((window.S||typeof S!=='undefined')&&document.querySelector('#root')&&document.querySelector('#root').children.length){clearInterval(t);pinForgot(true)}else if(n>40)clearInterval(t)},500)}catch(e){}})();
 
@@ -2871,7 +2871,7 @@ case 'rk':rk[el.dataset.k]=v;render();break;
 case 'hview':hview=v;render();break;
 case 'acsv':exportAudit();break;
 case 'role':if(adminOk){adminOk=false;logA('Låste admin-adgang');render();toast('Låst – scorekeeper-tilstand')}else askPin();break;
-case 'pinforgot':pinForgot();break;case 'pinrelogin':pinRelogin();break;case 'pinclear':pinClear();break;case 'pinok':{const i=$('#pinval');if(i&&i.value===S.settings.adminPin){adminOk=true;closeModal();logA('Loggede ind som administrator');render();toast('Admin låst op')}else toast('Forkert PIN');break}
+case 'pinforgot':pinForgot();break;case 'pinrelogin':pinRelogin();break;case 'pinclear':pinClear();break;case 'pinok':{const i=$('#pinval');if(i&&i.value===S.settings.adminPin){adminOk=true;closeModal();logA('Låste tavlen op med PIN');render();toast('Tavlen er låst op')}else toast('Forkert PIN');break}
 case 'qrme':playerJoinUrl().then(url=>showQR(url,'QR til spillerne','Spillerne scanner koden, finder sig selv eller opretter sig på BanditBoard Live, og tilmelder sig turneringen.'));break;
 case 'qrtv':showQR(baseURL()+'#tv','QR til TV-visning','Scan med en smart-TV-browser, tablet eller telefon for at åbne live-tavlen.');break;
 case 'dosign':if(!S.signups.includes(v)){S.signups.push(v);logA('Tilmeldte spiller',fullName(P(v))+' til '+S.settings.tourName);save();render()}break;
@@ -3014,7 +3014,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-06-pinreset';
+const BOARD_BUILD='2026-12-06-pro';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
@@ -3095,15 +3095,19 @@ function paintShell(){
   else if(MODE==='mig'||MODE.startsWith('profil/'))document.body.className='phone';
   else if(isRemoteMode()){document.body.className='remote';const rc=MODE.split('/')[1];if(rc){setRemoteCode(decodeURIComponent(rc).toUpperCase());history.replaceState(null,'','#remote')}}
 }
+function linkDenied(text){
+  return '<main style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px"><div><p style="letter-spacing:.18em;color:#EF4444;font-weight:800">LINKET VIRKER IKKE</p><h1>Linket er ikke gyldigt længere</h1><p class="mut">'+text+'</p><p style="margin-top:16px"><a href="/konto" style="color:#00D4FF">Til kontoen</a></p></div></main>';
+}
 function boardDenied(text){
-  return '<main style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px"><div><p style="letter-spacing:.18em;color:#EF4444;font-weight:800">ACCESS DENIED</p><h1>Du har ikke rettigheder til at tilgå scoreboardet.</h1><p class="mut">'+text+'</p><p style="margin-top:16px"><a href="/konto" style="color:#00D4FF">Til kontoen</a></p></div></main>';
+  // Gæst og gratis bruger: venlig side om Pro i stedet for "ingen adgang".
+  return '<main style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px"><div style="max-width:560px"><p style="letter-spacing:.18em;color:var(--a1,#FF6A13);font-weight:800">SCOREBOARD</p><h1>Scoreboardet er en del af Pro</h1><p class="mut" style="margin-top:8px">'+text+'</p><p class="mut" style="margin-top:8px">Med Pro får I jeres eget live scoreboard med design, sponsorboard, TV og OBS-overlay, remote, turneringer og begivenheder.</p><p style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn pri" href="/priser">Se priser</a><a class="btn" href="/begivenheder">Se begivenheder</a><a class="btn" href="/konto">Til kontoen</a></p></div></main>';
 }
 function boardBlockReason(){
   const p=window.__bbPerms;
   if(!Array.isArray(p)) return '';
   const live=p.indexOf('USE_SCOREBOARD')>=0;
   const own=live||p.indexOf('VIEW_OWN_BOARD')>=0;
-  if(!own) return 'Din rolle er gæst eller har ikke adgang til tavlen.';
+  if(!own) return 'Din konto er gratis og har ikke et scoreboard.';
   const display=MODE==='tv'||MODE.indexOf('overlay')===0||MODE==='sponsor'||MODE==='sponsor-green'||MODE==='turnering'||isRemoteMode();
   if(display && !live && p.indexOf('USE_REMOTE')<0) return 'Remote, TV og overlay kræver scoreboard-admin.';
   return '';
@@ -3140,7 +3144,7 @@ async function startApp(){
       setInterval(()=>{if(bbIdle())return;pullJoin().catch(()=>{})},3000);
       staticSite();
     }catch(e){
-      document.body.innerHTML=boardDenied('Spiller-linket er ugyldigt. Hent et nyt under Konto eller via QR i scoreboardet.');
+      document.body.innerHTML=linkDenied('Spiller-linket er ugyldigt. Hent et nyt under Konto eller via QR i scoreboardet.');
     }
     return;
   }
@@ -3167,13 +3171,15 @@ async function startApp(){
       const obsSlow={t:0};setInterval(()=>{if(bbIdle()&&!bbSlowOk(obsSlow))return;pullObs().catch(()=>{})},2000);
       staticSite();
     }catch(e){
-      document.body.innerHTML=boardDenied('OBS-linket er ugyldigt. Hent et nyt under Konto.');
+      document.body.innerHTML=linkDenied('OBS-linket er ugyldigt. Hent et nyt under Konto.');
     }
     return;
   }
   let me=null;
   try{const r=await fetch('/api/board/session',{headers:bbHeaders(),credentials:'include',cache:'no-store'}); if(r.ok) me=await r.json()}catch(e){}
   if(!me||!me.id){location.replace('/login?next='+encodeURIComponent(location.pathname+location.hash));return}
+  // Gæst og gratis bruger har intet scoreboard – vis Pro-siden (også selvom kontoen afventer godkendelse).
+  if(Array.isArray(me.permissions)&&me.permissions.indexOf('VIEW_OWN_BOARD')<0&&me.permissions.indexOf('USE_SCOREBOARD')<0){document.body.innerHTML=boardDenied('Din konto er gratis og har ikke et scoreboard.');return}
   if(me.active===false || (me.accountStatus && me.accountStatus!=='approved')){
     const wait=me.accountStatus==='pending';
     document.body.innerHTML='<main style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px"><div><img src="/branding/logo-nav.png" alt="BanditBoard Live" style="height:72px;width:auto;margin:0 auto 16px"><h1>'+(wait?'Afventer godkendelse':'Adgangen er lukket')+'</h1><p class="mut">'+(wait?'En administrator skal godkende kontoen, før scoreboardet kan åbnes.':'Kontakt BanditBoard, hvis scoreboardet skal åbnes igen.')+'</p><p style="margin-top:16px"><a href="/live" style="color:#00D4FF">Se live</a></p></div></main>';

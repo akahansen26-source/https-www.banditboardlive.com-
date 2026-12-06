@@ -369,10 +369,10 @@ export function defaultHomeBlocks(): Block[] {
       { tag: "Jeres egne", text: "Skomager og egne sportsgrene har ingen fælles regler. I bestemmer selv hændelser, bonus- og minuspoint." },
       { tag: "Placering", text: "Ved pointlighed vælger turneringen rækkefølgen, fx point → indbyrdes opgør → målscore." },
     ] },
-    { id: "home-lending", type: "steps", eyebrow: "Udlån", heading: "Lån tavlen ud til pub eller klub", text: "", items: [
-      { title: "Gæst", text: "Nye konti starter som gæst og kan se turnering, rangliste og historik." },
-      { title: "Rolle", text: "I admin søger du dem frem og giver dem en rolle, fx bruger eller scoreboard-admin." },
-      { title: "Egen tavle", text: "De logger ind med deres egen konto og bruger kun deres egen tavle." },
+    { id: "home-lending", type: "steps", eyebrow: "Kom i gang", heading: "Fra gratis konto til eget scoreboard", text: "", items: [
+      { title: "Gratis konto", text: "Alle kan oprette en gratis konto og følge med live, se resultater og tilmelde sig begivenheder." },
+      { title: "Pro", text: "Pubber og klubber med Pro får deres eget scoreboard – med design, sponsorer, TV, OBS-overlay og turneringer." },
+      { title: "Jeres tavle", text: "I logger ind med jeres egen konto og styrer kun jeres egen tavle. Personalet kan få en remote-kode til tablets ved bordet." },
     ] },
     { id: "home-venues", type: "venues", eyebrow: "Referencer", heading: "Steder med BanditBoard", text: "", items: [] },
     { id: "home-faq", type: "faq", eyebrow: "Spørgsmål", heading: "Godt at vide", items: [
@@ -380,7 +380,7 @@ export function defaultHomeBlocks(): Block[] {
       { q: "Kan vi bruge vores egne pubregler?", a: "Ja. Skomager og \"Egen sportsgren\" har ingen fælles officielle regler — I opretter selv hændelser, bonus- og minuspoint. Eksemplerne som \"kegle\" og \"skæv\" er kun forslag, der kan rettes." },
       { q: "Skal vi installere noget?", a: "Nej. BanditBoard Live kører i browseren på telefon, tablet, computer og TV. På telefonen kan siden lægges på hjemmeskærmen som en app." },
       { q: "Hvilket udstyr skal vi bruge?", a: "Ingen særlig hardware – en opdateret browser er det vigtigste. Tablet: iPad fra 2017 eller nyere med iPadOS 16.4+, eller Android 8+ med nyeste Chrome og mindst 3 GB RAM; 10 tommer eller større er bedst ved bordet. Telefon: iPhone 8 eller nyere (iOS 16.4+) eller Android 8+ med Chrome. Computer: Windows, Mac eller Chromebook med nyeste Chrome, Edge, Safari eller Firefox og 4 GB RAM. TV og storskærm: en HDMI-boks eller -stick med Chrome (fx Google TV/Android TV) eller en computer koblet til skærmen – almindelig 60 Hz er rigeligt. Internet: almindeligt wi-fi; tavlen bruger meget lidt data." },
-      { q: "Kan pubben låne tavlen?", a: "Ja. En administrator opretter pubben eller klubben med e-mail og kontaktperson og giver en rolle. De logger ind og bruger kun deres egen tavle." },
+      { q: "Hvad kan man med en gratis konto?", a: "Med en gratis konto kan du følge med live, se resultater og tilmelde dig begivenheder. Selve scoreboardet – med design, sponsorer, TV, OBS-overlay og turneringer – kræver Pro. Pubber og klubber med Pro bruger hver deres egen tavle." },
     ] },
     { id: "home-cta", type: "cta", heading: "Klar til at løfte spiloplevelsen?", text: "Skriv til os for en snak om den rette løsning til jeres pub, klub eller turnering.", label: "Skriv til os", href: "/support", label2: "Opret gratis bruger", href2: "/opret", label3: "Se live", href3: "/live", phoneButton: true },
   ];

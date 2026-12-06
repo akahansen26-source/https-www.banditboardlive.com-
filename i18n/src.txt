@@ -4158,3 +4158,44 @@ Log ind igen
 Admin-PIN er fjernet
 Log ind igen for at nulstille PIN
 Kun kontoens ejer kan nulstille PIN
+Kom i gang
+Fra gratis konto til eget scoreboard
+Gratis konto
+Alle kan oprette en gratis konto og følge med live, se resultater og tilmelde sig begivenheder.
+Pubber og klubber med Pro får deres eget scoreboard – med design, sponsorer, TV, OBS-overlay og turneringer.
+Jeres tavle
+I logger ind med jeres egen konto og styrer kun jeres egen tavle. Personalet kan få en remote-kode til tablets ved bordet.
+Hvad kan man med en gratis konto?
+Med en gratis konto kan du følge med live, se resultater og tilmelde dig begivenheder. Selve scoreboardet – med design, sponsorer, TV, OBS-overlay og turneringer – kræver Pro. Pubber og klubber med Pro bruger hver deres egen tavle.
+Følg med live og se resultater
+Se begivenheder og tilmeld dig
+Intet eget scoreboard – det kræver Pro
+Jeres eget scoreboard – point, spillere, timer og remote
+Eget design, farver, tastatur og knapper på tavlen
+Opret turneringer og begivenheder
+Med en gratis konto kan du følge med live, se resultater og tilmelde dig begivenheder. Vil I have jeres eget scoreboard, kræver det Pro.
+Med Pro kører du kampen og styrer den fra telefonen, mens storskærmen viser resultatet.
+Følg med live, se resultater og tilmeld dig begivenheder. Ingen scoreboard.
+Gratis konto: følg med live, se resultater og tilmeld dig begivenheder. Scoreboardet kræver Pro.
+Turneringer og events – tilmeld dig her.
+Se hvem der spiller lige nu.
+Stillinger og afsluttede kampe.
+Få dit eget scoreboard
+Scoreboard, design, turneringer og livestream-overlay er en del af Pro.
+Se begivenheder
+Scoreboardet er en del af Pro
+Din konto er gratis og har ikke et scoreboard.
+Med Pro får I jeres eget live scoreboard med design, sponsorboard, TV og OBS-overlay, remote, turneringer og begivenheder.
+Linket er ikke gyldigt længere
+LINKET VIRKER IKKE
+Tavlen er låst
+Skriv tavle-PIN for at ændre spillere, hold, grænser og indstillinger.
+Tavle-PIN
+Tavle-PIN – tom betyder ingen lås
+🔓 Ulåst
+🔒 Låst
+Tavlen er låst op
+Fjern tavle-PIN?
+Glemt tavle-PIN?
+Tavle-PIN er fjernet
+Sted, sprog, lys/mørk, tavle-PIN og hvem der sidder ved tavlen

@@ -78,8 +78,8 @@ export const ROLE_LABEL: Record<UserRole, string> = {
 };
 
 export const ROLE_BLURB: Record<(typeof ASSIGNABLE_ROLES)[number], string> = {
-  gaest: "Kun offentlig visning. Ingen scoreboard.",
-  bruger: "Egen tavle og egne funktioner. Ingen administration.",
+  gaest: "Følg med live, se resultater og tilmeld dig begivenheder. Ingen scoreboard.",
+  bruger: "Gratis konto: følg med live, se resultater og tilmeld dig begivenheder. Scoreboardet kræver Pro.",
   scoreboard_admin: "Køre live scoreboard: point, spillere, timer, kampe og remote.",
   administrer_scoreboard: "Alt scoreboard-admin kan, plus turneringer, spillere og import.",
   admin: "Brugere, pubber, indstillinger og scoreboard. Ikke andre managere.",
@@ -123,7 +123,8 @@ const ADMIN_PERMS: Permission[] = [
 
 const ROLE_PERMISSIONS: Record<UserRole, readonly Permission[]> = {
   gaest: ["VIEW_PUBLIC"],
-  bruger: ["VIEW_PUBLIC", "VIEW_OWN_BOARD"],
+  // Gratis bruger: følge med, tilmelde sig begivenheder og skrive til support. Tavlen kræver Pro.
+  bruger: ["VIEW_PUBLIC"],
   scoreboard_admin: SCOREBOARD_RUN,
   administrer_scoreboard: SCOREBOARD_SETUP,
   admin: ADMIN_PERMS,

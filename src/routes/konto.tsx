@@ -219,10 +219,10 @@ function AccountPage() {
         {profile && (!canOpenBoard(profile.role) || profile.accountStatus !== "approved") ? (
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              ["Turneringsplan", "Se programmet for aftenen.", "/turnering"],
-              ["Tilmeld dig", "Opret dig som spiller.", "/turnering"],
-              ["Rangliste", "Point og sejre.", "/turnering"],
-              ["Historik", "Tidligere kampe.", "/turnering"],
+              ["Begivenheder", "Turneringer og events – tilmeld dig her.", "/begivenheder"],
+              ["Live", "Se hvem der spiller lige nu.", "/live"],
+              ["Resultater", "Stillinger og afsluttede kampe.", "/resultater"],
+              ["Få dit eget scoreboard", "Scoreboard, design, turneringer og livestream-overlay er en del af Pro.", "/priser"],
             ].map(([title, text, href]) => (
               <a key={title} href={href} className="rounded-card border border-line bg-surface p-4 transition hover:border-primary">
                 <h2 className="font-display text-2xl">{title}</h2>

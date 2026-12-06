@@ -10,7 +10,7 @@ export const Route = createFileRoute("/app")({ loader: () => loadFixedPage("app"
 const canDo = [
   { icon: Trophy, title: "Live og turnering", text: "Se kampe, turneringsplan, rangliste og historik. Det samme som på hjemmesiden, samlet på telefonen." },
   { icon: Smartphone, title: "Samme konto", text: "Log ind én gang. Tavlen, spillerne og indstillingerne følger med på telefon, TV og computer." },
-  { icon: MonitorPlay, title: "Scoreboard og remote", text: "Har du adgang til tavlen, kan du køre kampen og styre den fra telefonen, mens storskærmen viser resultatet." },
+  { icon: MonitorPlay, title: "Scoreboard og remote", text: "Med Pro kører du kampen og styrer den fra telefonen, mens storskærmen viser resultatet." },
   { icon: Users, title: "Spillere", text: "Find dig selv, opret dig via klubbens link, og se din plads. En gæst kan se det offentlige, men ikke styre tavlen." },
   { icon: History, title: "Support", text: "Skriv til BanditBoard Live inde fra appen, og følg svaret på din sag." },
 ];

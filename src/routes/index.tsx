@@ -78,7 +78,7 @@ function AccountButtons() {
         {role && approved && canOpenBoard(normalizeRole(role)) ? (
           <a href="/board.html" className={btnPrimary}>{canRunLiveBoard(normalizeRole(role)) ? "Åbn scoreboard" : "Min tavle"}</a>
         ) : (
-          <Link to="/turnering" className={btnPrimary}>Se turnering</Link>
+          <Link to="/begivenheder" className={btnPrimary}>Se begivenheder</Link>
         )}
         <Link to="/live" className={btnGhost}>Se live</Link>
         <Link to="/konto" className={btnGhost}>Min konto</Link>
