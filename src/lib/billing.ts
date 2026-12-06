@@ -168,3 +168,25 @@ export const findBillingAccounts = createServerFn({ method: "GET" })
     const m = await import("./billing.server");
     return data.query.length < 2 ? [] : m.findAccounts(context.userId, data.query);
   });
+
+export const saveAgreement = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .validator((input: { targetUserId: string; kind: string; amountKr: number; period: string; payment: string; note?: string }) => ({
+    targetUserId: String(input?.targetUserId ?? "").slice(0, 80),
+    kind: String(input?.kind ?? "klub"),
+    amountKr: Number(input?.amountKr),
+    period: String(input?.period ?? ""),
+    payment: String(input?.payment ?? "invoice"),
+    note: String(input?.note ?? "").slice(0, 300),
+  }))
+  .handler(async ({ context, data }) => (await import("./billing.server")).saveAgreement(context.userId, data));
+
+export const registerAgreementPayment = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .validator((input: { targetUserId: string; periods?: number }) => ({ targetUserId: String(input?.targetUserId ?? "").slice(0, 80), periods: Number(input?.periods) || 1 }))
+  .handler(async ({ context, data }) => (await import("./billing.server")).registerAgreementPayment(context.userId, data.targetUserId, data.periods));
+
+export const endAgreement = createServerFn({ method: "POST" })
+  .middleware([authMiddleware])
+  .validator((input: { targetUserId: string }) => ({ targetUserId: String(input?.targetUserId ?? "").slice(0, 80) }))
+  .handler(async ({ context, data }) => (await import("./billing.server")).endAgreement(context.userId, data.targetUserId));

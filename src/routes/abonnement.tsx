@@ -5,7 +5,7 @@ import { SiteShell } from "@/components/site-shell";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { activateDemo, cancelSubscription, confirmCheckout, getBillingPublic, getMySubscription } from "@/lib/billing";
-import { PERIOD_LABEL, PLAN_FEATURES, isPeriod, kr, type BillingPublic, type MySubscription } from "@/lib/billing-shared";
+import { AGREEMENT_LABEL, PERIOD_EVERY, PERIOD_LABEL, PLAN_FEATURES, isPeriod, kr, type BillingPublic, type MySubscription } from "@/lib/billing-shared";
 import { BillingNotice } from "@/components/billing-notice";
 
 export const Route = createFileRoute("/abonnement")({
@@ -128,7 +128,7 @@ function SubscriptionPage() {
         {sub ? (
           <section className="mt-6 rounded-card border border-line bg-surface p-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="font-display text-4xl">{sub.hasAccess ? "Pro" : "Basis"}</h2>
+              <h2 className="font-display text-4xl">{sub.agreement ? AGREEMENT_LABEL[sub.agreement.kind] : sub.hasAccess ? "Pro" : "Basis"}</h2>
               {sub.statusLabel ? <span className="rounded-full border border-line px-3 py-1 text-xs">{sub.statusLabel}</span> : null}
             </div>
             {sub.hasAccess ? (
@@ -148,6 +148,7 @@ function SubscriptionPage() {
                     {sub.source === "demo" ? "Testbetaling uden Revolut" : null}
                     {sub.source === "manual" ? "Givet af BanditBoard Live" : null}
                     {sub.source === "trial" ? "Testpilot – gratis prøveperiode" : null}
+                    {sub.source === "agreement" ? "Aftale – betalt på faktura" : null}
                     {(sub.source === "revolut" || sub.source === "prepaid") && !sub.livemode ? " (test)" : null}
                   </dd>
                 </div>
@@ -155,6 +156,13 @@ function SubscriptionPage() {
             ) : (
               <p className="mt-2 text-sm text-muted">Du har ikke et betalt abonnement. Med Pro kan du selv køre scoreboardet og oprette turneringer og arrangementer.</p>
             )}
+            {sub.agreement ? (
+              <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">
+                I har en <b>{AGREEMENT_LABEL[sub.agreement.kind].toLowerCase()}</b>: {kr(sub.agreement.amountOre)} {PERIOD_EVERY[sub.agreement.period].toLowerCase()}
+                {sub.agreement.payment === "invoice" ? " – betales på faktura eller bankoverførsel. Adgangen forlænges, når betalingen er registreret." : " – betales online under priser."}
+                {!sub.hasAccess && sub.agreement.payment === "online" ? <> <Link to="/priser" search={{ betaling: "" }} className="font-semibold text-primary underline">Betal nu</Link></> : null}
+              </p>
+            ) : null}
             {sub.status === "past_due" ? (
               <p className="mt-4 rounded-xl border border-primary/50 px-4 py-3 text-sm">Den seneste betaling gik ikke igennem. Revolut prøver kortet igen. Sørg for, at der er dækning, eller skriv til os, hvis du vil skifte kort.</p>
             ) : null}

@@ -236,7 +236,7 @@ function AdminPage() {
                 <div className="text-right">
                   <p className="text-xs tracking-wide text-muted">
                     {ROLE_LABEL[venue.baseRole ?? venue.role]}
-                    {venue.plan ? (venue.planSource === "trial" ? " · TESTPILOT" : venue.planSource === "manual" ? " · PRO (gratis)" : " · PRO (betalt)") : ""}
+                    {venue.agreementKind ? ` · ${venue.agreementKind === "pub" ? "PUBAFTALE" : "KLUBAFTALE"}${venue.plan ? "" : " (ikke betalt)"}` : venue.plan ? (venue.planSource === "trial" ? " · TESTPILOT" : venue.planSource === "manual" ? " · PRO (gratis)" : " · PRO (betalt)") : ""}
                     {venue.accountStatus !== "approved" ? ` · ${ACCOUNT_STATUS_LABEL[venue.accountStatus]}` : ""}
                     {venue.role !== "admin" && venue.role !== "administrator_manager" && !venue.active ? " · LUKKET" : ""}
                   </p>

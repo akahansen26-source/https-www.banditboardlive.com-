@@ -12,7 +12,11 @@ import {
   PERIODS,
   PLAN_LABEL,
   STATUS_LABEL,
+  AGREEMENT_KINDS,
+  AGREEMENT_LABEL,
   isPeriod,
+  type AgreementRow,
+  type AgreementTerms,
   type BillingMode,
   type BillingPublic,
   type Coupon,
@@ -271,6 +275,35 @@ function hasAccess(row: Pick<SubRow, "status" | "current_period_end"> | null) {
   return new Date(row.current_period_end).getTime() > Date.now() - 3 * 24 * 3600 * 1000;
 }
 
+/* ---------- klub- og pubaftaler ---------- */
+
+type AgreementDb = { user_id: string; kind: string; amount_ore: number; period: string; payment: string; note: string; active: boolean; created_at: string | Date };
+
+function toTerms(r: AgreementDb): AgreementTerms {
+  return {
+    kind: (AGREEMENT_KINDS as readonly string[]).includes(r.kind) ? (r.kind as AgreementTerms["kind"]) : "klub",
+    amountOre: Number(r.amount_ore),
+    period: isPeriod(r.period) ? r.period : "month",
+    payment: r.payment === "online" ? "online" : "invoice",
+    note: r.note ?? "",
+  };
+}
+
+async function readAgreement(userId: string): Promise<AgreementTerms | null> {
+  const sql = await getSql();
+  const rows = await sql<AgreementDb>`select * from billing_agreements where user_id = ${userId} and active = true`;
+  return rows[0] ? toTerms(rows[0]) : null;
+}
+
+function addMonths(from: Date, months: number): Date {
+  const d = new Date(from);
+  const day = d.getDate();
+  d.setMonth(d.getMonth() + months);
+  // 31. jan + 1 md. → sidste dag i februar (ikke 3. marts)
+  if (d.getDate() < day) d.setDate(0);
+  return d;
+}
+
 async function pendingOrders(userId: string) {
   const sql = await getSql();
   return sql<{ order_id: string; period: string; created_at: string | Date }>`
@@ -281,14 +314,14 @@ async function pendingOrders(userId: string) {
   `;
 }
 
-function toMine(row: SubRow | null, pending: boolean): MySubscription {
+function toMine(row: SubRow | null, pending: boolean, agreement: AgreementTerms | null = null): MySubscription {
   const empty: MySubscription = {
     plan: "basis", period: null, status: "", statusLabel: "", source: "", livemode: false, amountOre: 0,
-    currentPeriodEnd: "", cancelAtPeriodEnd: false, hasAccess: false, canCancel: false, autoRenew: false, pendingPayment: pending,
+    currentPeriodEnd: "", cancelAtPeriodEnd: false, hasAccess: false, canCancel: false, autoRenew: false, pendingPayment: pending, agreement,
   };
   if (!row) return empty;
   const access = hasAccess(row);
-  const source = (["revolut", "prepaid", "demo", "manual", "trial"].includes(row.source) ? row.source : "") as MySubscription["source"];
+  const source = (["revolut", "prepaid", "demo", "manual", "trial", "agreement"].includes(row.source) ? row.source : "") as MySubscription["source"];
   return {
     plan: access ? "pro" : "basis",
     period: isPeriod(row.period) ? row.period : null,
@@ -303,6 +336,7 @@ function toMine(row: SubRow | null, pending: boolean): MySubscription {
     canCancel: access && !row.cancel_at_period_end && (source === "revolut" || source === "demo"),
     autoRenew: access && source === "revolut" && !row.cancel_at_period_end,
     pendingPayment: pending || (row.source === "revolut" && row.status === "incomplete"),
+    agreement,
   };
 }
 
@@ -431,8 +465,11 @@ export async function billingPublic(userId: string | null): Promise<BillingPubli
   const settings = await readSettings();
   const profile = userId ? await ensureProfile(userId).catch(() => null) : null;
   const admin = profile ? isBillingAdmin(profile) : false;
-  const visible = settings.mode === "on" || admin;
+  const agreement = userId ? await readAgreement(userId) : null;
+  // En kunde med en aftale kan altid se sin egen pris – også mens betaling er skjult for alle andre.
+  const visible = settings.mode === "on" || admin || Boolean(agreement);
   return {
+    agreement,
     visible,
     mode: settings.mode,
     previewOnly: visible && settings.mode !== "on",
@@ -462,13 +499,14 @@ export async function mySubscription(userId: string): Promise<MySubscription> {
   const stale = !row?.updated_at || Date.now() - new Date(row.updated_at).getTime() > 3600 * 1000;
   const pend = await pendingOrders(userId);
   if ((row?.source === "revolut" && stale) || pend.length) await syncUser(userId);
-  return toMine(await readSub(userId), (await pendingOrders(userId)).length > 0);
+  return toMine(await readSub(userId), (await pendingOrders(userId)).length > 0, await readAgreement(userId));
 }
 
-async function guard(userId: string) {
+async function guard(userId: string, hasAgreement = false) {
   const [profile, settings] = await Promise.all([ensureProfile(userId), readSettings()]);
   const admin = isBillingAdmin(profile);
-  if (settings.mode !== "on" && !admin) throw new Error("Betaling er ikke åbnet endnu.");
+  // En pub/klub med en aftale kan altid betale sin aftalte pris.
+  if (settings.mode !== "on" && !admin && !hasAgreement) throw new Error("Betaling er ikke åbnet endnu.");
   if (profile.accountStatus === "rejected" || profile.accountStatus === "disabled" || profile.accountStatus === "suspended") {
     throw new Error("Kontoen kan ikke købe abonnement. Kontakt os.");
   }
@@ -490,11 +528,17 @@ async function ensureCustomer(userId: string, profile: Profile, current: SubRow 
   return customerId;
 }
 
-export async function startCheckout(userId: string, period: Period, method: PayMethod, couponCode = ""): Promise<{ url: string }> {
-  const { profile, settings, admin } = await guard(userId);
-  const price = (await readPrices()).find((p) => p.period === period && p.active);
+export async function startCheckout(userId: string, chosenPeriod: Period, method: PayMethod, couponCode = ""): Promise<{ url: string }> {
+  // Klub-/pubaftale: den aftalte pris og periode gælder altid (ingen rabatkoder oven i).
+  const agreement = await readAgreement(userId);
+  const { profile, settings, admin } = await guard(userId, Boolean(agreement));
+  if (agreement?.payment === "invoice") throw new Error("Jeres aftale betales på faktura. Kontakt os, hvis I hellere vil betale online.");
+  const period: Period = agreement ? agreement.period : chosenPeriod;
+  const price = agreement
+    ? { period, amountOre: agreement.amountOre, active: true }
+    : (await readPrices()).find((p) => p.period === period && p.active);
   if (!price) throw new Error("Den betalingsperiode findes ikke.");
-  const coupon = couponCode ? await checkCoupon(couponCode, userId) : null;
+  const coupon = couponCode && !agreement ? await checkCoupon(couponCode, userId) : null;
   // Pris efter rabat (ekskl. moms). "once" gælder kun første betaling; forudbetaling er altid én betaling.
   const firstNet = coupon ? discounted(price.amountOre, coupon.percent) : price.amountOre;
   const everyNet = coupon && coupon.duration === "forever" ? firstNet : price.amountOre;
@@ -512,7 +556,7 @@ export async function startCheckout(userId: string, period: Period, method: PayM
     return { url: `/abonnement?demo=${period}${coupon ? `&kode=${encodeURIComponent(coupon.code)}` : ""}` };
   }
   // Sikkerhed: rigtige nøgler bruges aldrig, mens betaling er skjult.
-  if (kind === "live" && settings.mode !== "on") {
+  if (kind === "live" && settings.mode !== "on" && !agreement) {
     throw new Error("Betaling er slået fra. Med rigtige Revolut-nøgler kan der kun betales, når betaling er slået til.");
   }
 
@@ -731,6 +775,7 @@ export type BillingAdmin = {
   stats: BillingStats;
   events: { kind: string; detail: string; venueName: string; createdAt: string }[];
   coupons: Coupon[];
+  agreements: AgreementRow[];
 };
 
 async function requireAdmin(userId: string) {
@@ -821,8 +866,25 @@ export async function billingAdmin(userId: string): Promise<BillingAdmin> {
   };
 
   const coupons = await sql<CouponRow>`select * from billing_coupons order by created_at desc limit 200`;
+  const agRows = await sql<AgreementDb & { venue_name: string | null; email: string; status: string | null; current_period_end: string | Date | null; source: string | null }>`
+    select a.*, p.venue_name, u.email, s.status, s.current_period_end, s.source
+    from billing_agreements a join "user" u on u.id = a.user_id
+    left join profiles p on p.user_id = a.user_id left join subscriptions s on s.user_id = a.user_id
+    order by a.active desc, a.updated_at desc limit 500
+  `;
+  const agreements: AgreementRow[] = agRows.map((r) => ({
+    ...toTerms(r),
+    userId: r.user_id,
+    venueName: r.venue_name || "",
+    email: r.email,
+    active: Boolean(r.active),
+    createdAt: iso(r.created_at),
+    accessUntil: r.status && hasAccess({ status: r.status, current_period_end: r.current_period_end }) ? iso(r.current_period_end) : "",
+    source: r.source ?? "",
+  }));
 
   return {
+    agreements,
     accounts,
     stats,
     coupons: coupons.map(toCoupon),
@@ -906,7 +968,7 @@ export async function grantAccess(userId: string, targetUserId: string, days: nu
   const current = await readSub(targetUserId);
   if (current && PAID_SOURCES.includes(current.source) && hasAccess(current)) throw new Error("Kontoen betaler allerede via Revolut.");
   if (days <= 0) {
-    await sql`update subscriptions set status = 'canceled', current_period_end = now(), updated_at = now() where user_id = ${targetUserId} and source in ('manual', 'trial', 'demo')`;
+    await sql`update subscriptions set status = 'canceled', current_period_end = now(), updated_at = now() where user_id = ${targetUserId} and source in ('manual', 'trial', 'demo', 'agreement')`;
   } else {
     const end = new Date(Date.now() + days * 86400000);
     await sql`
@@ -990,4 +1052,67 @@ export async function findAccounts(userId: string, query: string) {
     select p.user_id, p.venue_name, u.email from profiles p join "user" u on u.id = p.user_id
     where lower(u.email) like ${q} or lower(p.venue_name) like ${q} order by p.venue_name limit 10
   `;
+}
+
+/* ---------- klub- og pubaftaler (administration) ---------- */
+
+export async function saveAgreement(
+  userId: string,
+  input: { targetUserId: string; kind: string; amountKr: number; period: string; payment: string; note: string },
+): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
+  const profile = await requireAdmin(userId);
+  const kind = (AGREEMENT_KINDS as readonly string[]).includes(input.kind) ? input.kind : "klub";
+  if (!isPeriod(input.period)) throw new Error("Vælg en periode.");
+  const amountOre = Math.round(Number(input.amountKr) * 100);
+  if (!Number.isFinite(amountOre) || amountOre < 100 || amountOre > 10_000_000) throw new Error("Prisen skal være mellem 1 og 100.000 kr.");
+  const payment = input.payment === "online" ? "online" : "invoice";
+  const sql = await getSql();
+  const target = await sql<{ id: string }>`select id from "user" where id = ${input.targetUserId}`;
+  if (!target[0]) throw new Error("Kontoen findes ikke.");
+  await sql`
+    insert into billing_agreements (user_id, kind, amount_ore, period, payment, note, active, created_by)
+    values (${input.targetUserId}, ${kind}, ${amountOre}, ${input.period}, ${payment}, ${String(input.note ?? "").slice(0, 300)}, true, ${userId})
+    on conflict (user_id) do update set kind = excluded.kind, amount_ore = excluded.amount_ore, period = excluded.period,
+      payment = excluded.payment, note = excluded.note, active = true, updated_at = now()
+  `;
+  const who = profile.venueName || profile.email;
+  await logEvent(input.targetUserId, "agreement_saved", `${AGREEMENT_LABEL[kind as AgreementTerms["kind"]]} ${amountOre / 100} kr./${PERIOD_LABEL[input.period]} · ${payment === "online" ? "online" : "faktura"} · af ${who}`);
+  return billingAdmin(userId);
+}
+
+/** Faktura/bank: registrér at en periode er betalt → adgangen forlænges med én (eller flere) perioder. */
+export async function registerAgreementPayment(userId: string, targetUserId: string, periods: number): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
+  const profile = await requireAdmin(userId);
+  const agreement = await readAgreement(targetUserId);
+  if (!agreement) throw new Error("Kontoen har ingen aktiv aftale.");
+  const n = Math.max(1, Math.min(24, Math.round(periods) || 1));
+  const current = await readSub(targetUserId);
+  if (current && PAID_SOURCES.includes(current.source) && hasAccess(current)) throw new Error("Kontoen betaler allerede online via Revolut.");
+  // Forlæng fra nuværende slutdato, hvis aftalen allerede kører – ellers fra i dag.
+  const base = current && current.source === "agreement" && current.current_period_end && new Date(current.current_period_end).getTime() > Date.now()
+    ? new Date(current.current_period_end)
+    : new Date();
+  const end = addMonths(base, PERIOD_MONTHS[agreement.period] * n);
+  const sql = await getSql();
+  await sql`
+    insert into subscriptions (user_id, plan, period, status, source, amount_ore, current_period_end, updated_at)
+    values (${targetUserId}, 'pro', ${agreement.period}, 'active', 'agreement', ${agreement.amountOre}, ${end.toISOString()}, now())
+    on conflict (user_id) do update set plan = 'pro', period = ${agreement.period}, status = 'active', source = 'agreement',
+      amount_ore = ${agreement.amountOre}, current_period_end = ${end.toISOString()}, cancel_at_period_end = false, updated_at = now()
+  `;
+  const who = profile.venueName || profile.email;
+  await logEvent(targetUserId, "agreement_paid", `${n} × ${PERIOD_LABEL[agreement.period]} (${(agreement.amountOre * n) / 100} kr.) · adgang til ${end.toISOString().slice(0, 10)} · af ${who}`);
+  return billingAdmin(userId);
+}
+
+/** Afslut aftalen. Betalt adgang løber perioden ud; vil man stoppe straks, gøres det under "Fjern adgang". */
+export async function endAgreement(userId: string, targetUserId: string): Promise<BillingAdmin> {
+  await (await import("./admin-security.server")).requireRecentAdminCode(userId);
+  const profile = await requireAdmin(userId);
+  const sql = await getSql();
+  await sql`update billing_agreements set active = false, updated_at = now() where user_id = ${targetUserId}`;
+  await logEvent(targetUserId, "agreement_ended", `af ${profile.venueName || profile.email}`);
+  return billingAdmin(userId);
 }

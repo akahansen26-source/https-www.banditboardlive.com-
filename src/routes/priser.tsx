@@ -17,6 +17,7 @@ import {
   type BillingPublic,
   type MySubscription,
   type Period,
+  AGREEMENT_LABEL,
 } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/priser")({
@@ -113,6 +114,14 @@ function PricesPage() {
         {betaling === "annulleret" ? (
           <p className="mt-4 rounded-xl border border-line bg-surface px-4 py-3 text-sm">Betalingen blev afbrudt. Der er ikke trukket noget.</p>
         ) : null}
+        {info.agreement ? (
+          <AgreementOffer info={info} mine={mine} busy={busy} error={error} onBuy={async (method) => {
+            setBusy(true); setError("");
+            try { const res = await startCheckout({ data: { period: info.agreement!.period, method, coupon: "" } }); window.location.assign(res.url); }
+            catch (err) { setError(err instanceof Error ? err.message : "Betalingen kunne ikke startes."); setBusy(false); }
+          }} />
+        ) : (
+        <>
         {info.publicCoupon && coupon?.code !== info.publicCoupon.code ? (
           <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-card border-2 border-dashed border-primary bg-surface px-5 py-4">
             <p>
@@ -236,8 +245,55 @@ function PricesPage() {
             <p className="mt-1 text-xs text-muted">Sikker betaling via Revolut. Rettighederne låses op, så snart betalingen er gået igennem.</p>
           </section>
         </div>
+        </>
+        )}
       </div>
     <FixedSections page={fixed} where="under" />
     </SiteShell>
+  );
+}
+
+/** Pub/klub med en særaftale: kun deres egen pris og periode. */
+function AgreementOffer({ info, mine, busy, error, onBuy }: {
+  info: Awaited<ReturnType<typeof getBillingPublic>>;
+  mine: Awaited<ReturnType<typeof getMySubscription>> | null;
+  busy: boolean;
+  error: string;
+  onBuy: (method: "card" | "prepaid") => void;
+}) {
+  const a = info.agreement!;
+  const label = AGREEMENT_LABEL[a.kind];
+  const until = mine?.hasAccess && mine.currentPeriodEnd ? new Date(mine.currentPeriodEnd).toLocaleDateString("da-DK", { day: "numeric", month: "long", year: "numeric" }) : "";
+  return (
+    <section className="mt-8 max-w-2xl rounded-card border-2 border-primary bg-surface p-6">
+      <p className="font-display text-lg tracking-widest text-primary">{label.toUpperCase()}</p>
+      <h2 className="font-display text-4xl">Jeres aftale med BanditBoard Live</h2>
+      <p className="mt-3 font-display text-5xl">{kr(a.amountOre)}</p>
+      <p className="mt-1 text-sm text-muted">{PERIOD_EVERY[a.period]} · {info.vat ? "ekskl. moms" : "inkl. moms"}{info.vat ? ` · i alt ${kr(Math.round(a.amountOre * 1.25))} inkl. 25 % moms` : ""}</p>
+      <ul className="mt-5 grid gap-2 text-sm">
+        {PLAN_FEATURES.pro.map((f) => <li key={f} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />{f}</li>)}
+      </ul>
+      {until ? <p className="mt-5 rounded-xl bg-emerald-400/10 px-4 py-3 text-sm text-emerald-300">Aftalen er aktiv – I har adgang til {until}.</p> : null}
+      {a.payment === "invoice" ? (
+        <p className="mt-5 rounded-xl border border-line px-4 py-3 text-sm">I betaler på <b>faktura eller bankoverførsel</b>. Adgangen forlænges, når betalingen er registreret. Spørgsmål? <Link to="/kontakt" className="text-primary underline">Kontakt os</Link>.</p>
+      ) : mine?.autoRenew ? (
+        <Link to="/abonnement" search={{ betaling: "", demo: "" }} className="mt-6 inline-flex min-h-12 items-center rounded-xl border border-primary px-5 font-semibold">Aftalen fornyes automatisk – se abonnement</Link>
+      ) : (
+        <div className="mt-6 grid gap-3">
+          {!mine?.hasAccess || mine.source === "demo" ? (
+            <button type="button" disabled={busy} onClick={() => onBuy("card")} className="min-h-12 rounded-xl bg-primary px-5 text-left text-primary-fg disabled:opacity-60">
+              <span className="block font-display text-2xl">{busy ? "Åbner betaling…" : "Betal med kort"}</span>
+              <span className="block text-xs opacity-90">Visa eller Mastercard · fornyes automatisk {PERIOD_EVERY[a.period].toLowerCase()}</span>
+            </button>
+          ) : null}
+          <button type="button" disabled={busy} onClick={() => onBuy("prepaid")} className="min-h-12 rounded-xl border border-line px-5 py-2 text-left disabled:opacity-60">
+            <span className="block font-display text-2xl">{mine?.hasAccess ? "Forlæng med en periode" : "Betal for perioden"}</span>
+            <span className="block text-xs text-muted">Apple Pay, Google Pay eller kort · ingen automatisk fornyelse</span>
+          </button>
+        </div>
+      )}
+      {error ? <p role="alert" className="mt-4 text-sm text-red-400">{error}</p> : null}
+      <p className="mt-3 text-xs text-muted">Aftalen giver samme adgang som Pro. Prisen gælder kun jeres konto.</p>
+    </section>
   );
 }

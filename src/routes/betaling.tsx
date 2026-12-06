@@ -5,8 +5,8 @@ import { SiteShell } from "@/components/site-shell";
 import { inputClass } from "@/components/auth-card";
 import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { connectRevolutWebhook, createCoupon, findBillingAccounts, getBillingAdmin, grantManualPro, saveBillingAdmin, syncBillingNow, updateCoupon } from "@/lib/billing";
-import { COUPON_PERCENTS, PERIODS, PERIOD_LABEL, TRIAL_DAYS, kr, type Period } from "@/lib/billing-shared";
+import { connectRevolutWebhook, createCoupon, endAgreement, findBillingAccounts, getBillingAdmin, grantManualPro, registerAgreementPayment, saveAgreement, saveBillingAdmin, syncBillingNow, updateCoupon } from "@/lib/billing";
+import { AGREEMENT_LABEL, AGREEMENT_PAYMENT_LABEL, COUPON_PERCENTS, PERIODS, PERIOD_LABEL, TRIAL_DAYS, kr, type AgreementKind, type AgreementPayment, type AgreementRow, type Period } from "@/lib/billing-shared";
 
 export const Route = createFileRoute("/betaling")({ component: BillingAdminPage });
 
@@ -33,6 +33,7 @@ function when(value: string) {
 const SOURCE_LABEL: Record<string, string> = {
   revolut: "Kort – automatisk",
   prepaid: "Betalt for perioden",
+  agreement: "Klub-/pubaftale",
   demo: "Test uden Revolut",
   trial: "Testpilot",
   manual: "Givet manuelt",
@@ -230,10 +231,12 @@ function BillingAdminPage() {
           </button>
         </section>
 
+        <AgreementsSection admin={admin} onChange={setAdmin} setError={setError} setNote={setNote} />
+
         <section className="mt-5 rounded-card border border-line bg-surface p-5">
           <h2 className="font-display text-3xl">Testpilot og gratis Pro</h2>
           <p className="mt-1 text-sm text-muted">
-            <b>Testpilot</b> giver en person en prøveperiode med alle Pro-rettigheder – fx til at teste scoreboardet før en turnering. <b>Gratis Pro</b> er til samarbejdspartnere eller klubber, der betaler på faktura. Adgangen låses op med det samme og udløber af sig selv.
+            <b>Testpilot</b> giver en person en prøveperiode med alle Pro-rettigheder – fx til at teste scoreboardet før en turnering. <b>Gratis Pro</b> er til samarbejdspartnere. Klubber og pubber med en særpris får en aftale ovenfor. Adgangen låses op med det samme og udløber af sig selv.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input className={`${inputClass} max-w-sm`} placeholder="Søg navn eller e-mail" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -558,6 +561,125 @@ function CouponsSection({ admin, onChange, setError, setNote }: {
           </table>
         </div>
       )}
+    </section>
+  );
+}
+
+/* ---------- Klub- og pubaftaler ---------- */
+
+function AgreementsSection({ admin, onChange, setError, setNote }: {
+  admin: Awaited<ReturnType<typeof getBillingAdmin>>;
+  onChange: (a: Awaited<ReturnType<typeof getBillingAdmin>>) => void;
+  setError: (s: string) => void;
+  setNote: (s: string) => void;
+}) {
+  const [query, setQuery] = useState("");
+  const [found, setFound] = useState<Awaited<ReturnType<typeof findBillingAccounts>>>([]);
+  const [target, setTarget] = useState<{ id: string; label: string } | null>(null);
+  const [kind, setKind] = useState<AgreementKind>("klub");
+  const [amount, setAmount] = useState("");
+  const [period, setPeriod] = useState<Period>("month");
+  const [payment, setPayment] = useState<AgreementPayment>("invoice");
+  const [noteText, setNoteText] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    if (query.trim().length < 2 || target) { setFound([]); return; }
+    const t = window.setTimeout(() => findBillingAccounts({ data: { query } }).then(setFound).catch(() => setFound([])), 250);
+    return () => window.clearTimeout(t);
+  }, [query, target]);
+
+  const run = async (work: () => Promise<Awaited<ReturnType<typeof getBillingAdmin>>>, ok: string) => {
+    setBusy(true); setError(""); setNote("");
+    try { onChange(await work()); setNote(ok); return true; } catch (e) { setError((e as Error).message); return false; } finally { setBusy(false); }
+  };
+
+  function edit(a: AgreementRow) {
+    setTarget({ id: a.userId, label: a.venueName || a.email });
+    setKind(a.kind); setAmount(String(a.amountOre / 100).replace(".", ",")); setPeriod(a.period); setPayment(a.payment); setNoteText(a.note);
+    window.scrollTo({ top: (document.getElementById("aftaler")?.offsetTop ?? 0) - 80, behavior: "smooth" });
+  }
+
+  async function submit() {
+    if (!target) return setError("Søg kontoen frem først.");
+    const kr = Number(amount.replace(/\./g, "").replace(",", "."));
+    const ok = await run(() => saveAgreement({ data: { targetUserId: target.id, kind, amountKr: kr, period, payment, note: noteText } }), `${AGREEMENT_LABEL[kind]} med ${target.label} er gemt.`);
+    if (ok) { setTarget(null); setQuery(""); setAmount(""); setNoteText(""); }
+  }
+
+  const agreements = admin.agreements ?? [];
+  const active = agreements.filter((a) => a.active);
+  return (
+    <section id="aftaler" className="mt-5 rounded-card border border-line bg-surface p-5">
+      <h2 className="font-display text-3xl">Klub- og pubaftaler</h2>
+      <p className="mt-1 text-sm text-muted">
+        En særpris til én bestemt pub eller klub. Aftalen giver samme rettigheder som Pro. Betaler de <b>online</b>, ser de kun deres egen pris og betaler selv. Betaler de på <b>faktura</b>, trykker du “Registrér betaling”, når pengene er kommet – så forlænges adgangen med én periode.
+      </p>
+
+      <div className="mt-4 grid gap-3 rounded-xl border border-line p-4 sm:grid-cols-2 lg:grid-cols-3">
+        <label className="grid gap-1 text-sm sm:col-span-2 lg:col-span-3">
+          <span>Pub eller klub</span>
+          {target ? (
+            <span className="flex flex-wrap items-center gap-2"><b className="text-base">{target.label}</b><button type="button" className="min-h-11 px-2 text-sm text-muted underline" onClick={() => { setTarget(null); setQuery(""); }}>Vælg en anden</button></span>
+          ) : (
+            <input className={inputClass} placeholder="Søg navn eller e-mail" value={query} onChange={(e) => setQuery(e.target.value)} />
+          )}
+        </label>
+        {!target && found.length ? (
+          <ul className="grid gap-1 sm:col-span-2 lg:col-span-3">
+            {found.map((a) => (
+              <li key={a.user_id}><button type="button" className="flex min-h-11 w-full items-center justify-between gap-2 rounded-xl border border-line px-3 text-left text-sm hover:border-primary" onClick={() => setTarget({ id: a.user_id, label: a.venue_name || a.email })}><span><b>{a.venue_name || a.email}</b> <span className="text-muted">{a.email}</span></span><span className="text-primary">Vælg</span></button></li>
+            ))}
+          </ul>
+        ) : null}
+        <label className="grid gap-1 text-sm"><span>Type</span>
+          <select className={inputClass} value={kind} onChange={(e) => setKind(e.target.value === "pub" ? "pub" : "klub")}><option value="klub">Klubaftale</option><option value="pub">Pubaftale</option></select>
+        </label>
+        <label className="grid gap-1 text-sm"><span>Pris i kr. {admin.vat ? "ekskl. moms" : "inkl. moms"}</span>
+          <input className={inputClass} inputMode="decimal" placeholder="Fx 299" value={amount} onChange={(e) => setAmount(e.target.value)} />
+        </label>
+        <label className="grid gap-1 text-sm"><span>Pr.</span>
+          <select className={inputClass} value={period} onChange={(e) => setPeriod(e.target.value as Period)}>{PERIODS.map((p) => <option key={p} value={p}>{PERIOD_LABEL[p]}</option>)}</select>
+        </label>
+        <label className="grid gap-1 text-sm sm:col-span-2 lg:col-span-1"><span>Betaling</span>
+          <select className={inputClass} value={payment} onChange={(e) => setPayment(e.target.value === "online" ? "online" : "invoice")}>
+            <option value="invoice">{AGREEMENT_PAYMENT_LABEL.invoice}</option><option value="online">{AGREEMENT_PAYMENT_LABEL.online}</option>
+          </select>
+        </label>
+        <label className="grid gap-1 text-sm sm:col-span-2"><span>Note (kun til jer, valgfri)</span>
+          <input className={inputClass} maxLength={300} placeholder="Fx Aftalt med Jens – 2 borde, faktura hver 3. måned" value={noteText} onChange={(e) => setNoteText(e.target.value)} />
+        </label>
+        <div className="sm:col-span-2 lg:col-span-3">
+          <button type="button" disabled={busy || !target || !amount} onClick={() => void submit()} className="min-h-12 rounded-xl bg-primary px-5 font-semibold text-primary-fg disabled:opacity-60">{busy ? "Gemmer…" : "Gem aftale"}</button>
+        </div>
+      </div>
+
+      {agreements.length ? (
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[44rem] text-left text-sm">
+            <thead className="text-muted"><tr><th className="py-2 pr-3">Pub / klub</th><th className="py-2 pr-3">Aftale</th><th className="py-2 pr-3">Pris</th><th className="py-2 pr-3">Betaling</th><th className="py-2 pr-3">Adgang</th><th className="py-2" /></tr></thead>
+            <tbody>
+              {agreements.map((a) => (
+                <tr key={a.userId} className={`border-t border-line align-top ${a.active ? "" : "opacity-50"}`}>
+                  <td className="py-2 pr-3"><b>{a.venueName || a.email}</b><span className="block text-xs text-muted">{a.email}</span>{a.note ? <span className="block text-xs text-muted">“{a.note}”</span> : null}</td>
+                  <td className="py-2 pr-3">{AGREEMENT_LABEL[a.kind]}{a.active ? "" : " (afsluttet)"}</td>
+                  <td className="py-2 pr-3">{kr(a.amountOre)} / {PERIOD_LABEL[a.period].toLowerCase()}</td>
+                  <td className="py-2 pr-3">{a.payment === "online" ? "Online" : "Faktura"}</td>
+                  <td className="py-2 pr-3">{a.accessUntil ? <span className="text-emerald-300">Til {new Date(a.accessUntil).toLocaleDateString("da-DK", { day: "numeric", month: "short", year: "numeric" })}</span> : <span className="text-amber-300">{a.payment === "online" ? "Har ikke betalt endnu" : "Afventer betaling"}</span>}</td>
+                  <td className="py-2">
+                    <span className="flex flex-wrap justify-end gap-1">
+                      {a.active && a.payment === "invoice" ? <button type="button" disabled={busy} className="min-h-11 rounded-xl bg-primary px-3 font-semibold text-primary-fg" onClick={() => window.confirm(`Registrér betaling for ${PERIOD_LABEL[a.period].toLowerCase()} (${kr(a.amountOre)}) fra ${a.venueName || a.email}? Adgangen forlænges med én periode.`) && void run(() => registerAgreementPayment({ data: { targetUserId: a.userId, periods: 1 } }), `Betaling registreret for ${a.venueName || a.email}.`)}>Registrér betaling</button> : null}
+                      <button type="button" disabled={busy} className="min-h-11 rounded-xl border border-line px-3" onClick={() => edit(a)}>{a.active ? "Ret" : "Genåbn"}</button>
+                      {a.active ? <button type="button" disabled={busy} className="min-h-11 px-2 text-red-300 underline" onClick={() => window.confirm(`Afslut aftalen med ${a.venueName || a.email}? Allerede betalt adgang løber perioden ud.`) && void run(() => endAgreement({ data: { targetUserId: a.userId } }), "Aftalen er afsluttet.")}>Afslut</button> : null}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="mt-2 text-xs text-muted">{active.length} aktive aftaler.</p>
+        </div>
+      ) : <p className="mt-3 text-sm text-muted">Ingen aftaler endnu.</p>}
     </section>
   );
 }
