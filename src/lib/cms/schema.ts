@@ -8,7 +8,7 @@
 
 export const BLOCK_TYPES = [
   "hero", "stats", "text", "mediatext", "image", "video", "slideshow", "quote", "notice", "buttons",
-  "features", "steps", "sports", "rules", "venues", "cta", "faq", "pagetop", "pagecontent",
+  "features", "steps", "sports", "rules", "venues", "events", "cta", "faq", "pagetop", "pagecontent",
 ] as const;
 export type BlockType = (typeof BLOCK_TYPES)[number];
 
@@ -24,6 +24,7 @@ export const BLOCK_LABEL: Record<BlockType, string> = {
   quote: "Citat / anmeldelse",
   notice: "Infoboks",
   buttons: "Knaprække",
+  events: "Kommende begivenheder",
   pagetop: "Sidens top (overskrift og indledning)",
   pagecontent: "Sidens faste indhold",
   features: "Punkter / kort",
@@ -60,6 +61,7 @@ export type MediaTextBlock = {
   id: string; type: "mediatext"; eyebrow: string; heading: string; body: string;
   imageId: string; videoUrl: string; alt: string; side: "left" | "right"; ctaLabel: string; ctaHref: string;
 };
+export type EventsBlock = { id: string; type: "events"; eyebrow: string; heading: string; count: number };
 export type VideoBlock = { id: string; type: "video"; heading: string; text: string; videoUrl: string; caption: string };
 export type QuoteBlock = { id: string; type: "quote"; text: string; name: string; role: string; imageId: string };
 export type NoticeTone = "info" | "success" | "warning" | "accent";
@@ -74,7 +76,7 @@ export type StatsBlock = { id: string; type: "stats"; eyebrow: string; heading: 
 export type VenueItem = { name: string; imageId: string; href: string };
 export type VenuesBlock = { id: string; type: "venues"; eyebrow: string; heading: string; text: string; items: VenueItem[] };
 export type FaqBlock = { id: string; type: "faq"; eyebrow: string; heading: string; items: { q: string; a: string }[] };
-export type Block = HeroBlock | StatsBlock | TextBlock | ImageBlock | SlideshowBlock | MediaTextBlock | VideoBlock | QuoteBlock | NoticeBlock | ButtonsBlock | PageTopBlock | PageContentBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
+export type Block = EventsBlock | HeroBlock | StatsBlock | TextBlock | ImageBlock | SlideshowBlock | MediaTextBlock | VideoBlock | QuoteBlock | NoticeBlock | ButtonsBlock | PageTopBlock | PageContentBlock | FeaturesBlock | StepsBlock | SportsBlock | RulesBlock | VenuesBlock | CtaBlock | FaqBlock;
 
 export type PageStatus = "draft" | "published";
 
@@ -253,6 +255,10 @@ export function sanitizeBlock(raw: unknown, index: number): Block | null {
         id, type: "buttons", align: b.align === "left" ? "left" : "center",
         items: list(b.items, 6, (x) => ({ label: clip(x.label, 40), href: safeHref(x.href), style: x.style === "ghost" ? "ghost" : "primary" }) as ButtonItem, (x) => Boolean(x.label && x.href)),
       };
+    case "events": {
+      const count = Math.round(Number(b.count));
+      return { id, type: "events", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), count: Number.isFinite(count) ? Math.max(1, Math.min(12, count)) : 3 };
+    }
     case "pagetop":
       return { id, type: "pagetop", eyebrow: clip(b.eyebrow, 60), heading: clip(b.heading, 140), text: clip(b.text, 1200), imageId: mediaId(b.imageId), videoUrl: videoHref(b.videoUrl) };
     case "pagecontent":

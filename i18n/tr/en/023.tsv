@@ -1,0 +1,152 @@
+3976	See all events
+3977	Button text (optional)
+3978	Text (optional)
+3979	Remove link
+3980	Facebook event
+3981	Your role cannot create events. You need permission to create tournaments (e.g. as a pub or club with a scoreboard).
+3982	What and when
+3983	Name of the event
+3984	E.g. Christmas 8-ball tournament
+3985	Starts
+3986	Ends (optional)
+3987	No tournament
+3988	Published – everyone can see it
+3989	Draft – only you can see it
+3990	Cancelled
+3991	E.g. Café Højden
+3992	Street 1, 5000 Odense
+3993	Tell people about the event
+3994	Programme, prizes, rules, food and drinks …
+3995	Social media
+3996	Registration and requirements
+3997	Registration
+3998	Registration here on the site
+3999	Registration elsewhere (link)
+4000	No registration – just show up
+4001	Link to registration
+4002	Number of places (optional)
+4003	Registration deadline (optional)
+4004	Entry fee / price in DKK (optional)
+4005	Payment link (optional)
+4006	How to pay (optional)
+4007	E.g. Pay on arrival or via MobilePay 12345 by 20 December
+4008	Requirements for participants (optional)
+4009	E.g. Min. 18 years · Own cue · Arrive 30 min. early
+4010	Save draft
+4011	Create event
+4012	Save as draft
+4013	CANCELLED
+4014	DRAFT
+4015	Registration via link
+4016	Entry fee
+4017	Sat
+4018	Sun
+4019	Previous month
+4020	Next month
+4021	Events
+4022	Upcoming events
+4023	LinkedIn Live
+4024	Facebook Live
+4025	TikTok Live
+4026	Give the event a name.
+4027	The end time is before the start.
+4028	Enter the registration link (https://…).
+4029	Number of places must be a number from 1 – or empty for unlimited.
+4030	The entry fee looks wrong.
+4031	The event has been cancelled.
+4032	The registration deadline has passed.
+4033	The event has started.
+4034	There are no more places.
+4035	The event does not exist.
+4036	Your role cannot create events. It requires permission to create tournaments.
+4037	Only the organiser can edit the event.
+4038	You can only link your own tournament.
+4039	There is no registration on this site.
+4040	Unknown registration.
+4041	Event · BanditBoard Live
+4042	The event does not exist
+4043	← Back to the event
+4044	Edit event
+4045	← All events
+4046	LIVE NOW
+4047	DRAFT – only you can see it
+4048	Organiser:
+4049	You are registered
+4050	Add to calendar
+4051	iPhone, Outlook and others (.ics)
+4052	Google Calendar
+4053	Share
+4054	Delete "{0}"? The registrations will also be deleted. If you just want to cancel, change the status to "Cancelled" instead.
+4055	"? The registrations will also be deleted. If you just want to cancel, change the status to "Cancelled" instead.
+4056	The stream can be watched here from
+4057	Livestream: {0}
+4058	Livestream:
+4059	The tournament
+4060	See standings, schedule and results
+4061	Practical info
+4062	Registered
+4063	Places left
+4064	Deadline
+4065	None – just show up
+4066	Pay here
+4067	Requirements for participants
+4068	Register here
+4069	. The organiser marks it when the payment has been received.
+4070	Unregister from the event?
+4071	You have been unregistered.
+4072	Registration is closed.
+4073	Log in to register
+4074	You are registered!
+4075	Your name (as it should appear in the tournament)
+4076	Phone or email (only for the organiser)
+4077	Phone or email
+4078	Message to the organiser (optional)
+4079	Registering…
+4080	Register me ({0} DKK)
+4081	Register me (
+4082	Paid
+4083	The names have been copied – paste them as participants when you create the tournament.
+4084	Copy names
+4085	Only you as the organiser can see the list and contact details.
+4086	Remove {0} from the registration?
+4087	No registrations yet.
+4088	Events · BanditBoard Live
+4089	Tournaments and events in billiards, darts and other sports – with registration, livestream and calendar.
+4090	CALENDAR
+4091	Tournaments and events – with registration, livestream and all the practical details.
+4092	List
+4093	Calendar
+4094	Loading events …
+4095	Your drafts
+4096	There are no upcoming events right now.
+4097	Create the first one!
+4098	Hide past events
+4099	Show past events
+4100	No past events in the last year.
+4101	Create event · BanditBoard Live
+4102	EVENTS
+4103	Date, place, description, livestream, social media and registration – all on one page you can share.
+4104	Number of events
+4105	+ Another event
+4106	📅 Create an event for the tournament
+4107	Add livestream
+4108	Add link
+4109	registered
+4110	places left
+4111	Mon
+4112	Tue
+4113	Wed
+4114	Thu
+4115	Fri
+4116	more
+4117	Link the event to one of your tournaments so standings and matches are shown.
+4118	Empty = unlimited.
+4119	0 = free.
+4120	E.g. your MobilePay Box or Revolut link.
+4121	Will the event be streamed? YouTube links are shown directly on the page; the others as buttons.
+4122	E.g. the event on Facebook, a post on Instagram or your Discord.
+4123	The section is hidden when there are no upcoming events.
+4124	Organiser
+4125	of
+4126	DKK
+4127	Entry fee {0} DKK

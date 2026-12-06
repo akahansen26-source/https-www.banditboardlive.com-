@@ -97,6 +97,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
     { label: "Sportsgrene og regler", node: <Link to="/sport">Sportsgrene og regler</Link> },
     { label: "Resultater", node: <Link to="/resultater">Resultater</Link> },
     { label: "Live", node: <Link to="/live">Live</Link> },
+    { label: "Begivenheder", node: <Link to="/begivenheder">Begivenheder</Link> },
     ...(billingOn ? [{ label: "Priser", node: <Link to="/priser" search={{ betaling: "" }}>Priser</Link> }] : []),
     { label: "App", node: <Link to="/app">App</Link> },
     ...navPages.map((p) => ({ label: p.title, node: <a href={`/side/${p.slug}`}>{p.title}</a> })),
@@ -117,7 +118,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const gateLock = onAdminPath && knownUser && (adminLock === "setup" || adminLock === "locked") ? adminLock : null;
   const checking = onAdminPath && knownUser && adminLock === null;
   const board = knownUser && role && canOpenBoard(role) && approved ? { href: "/board.html", label: canRunLiveBoard(role) ? "Scoreboard" : "Min tavle" } : null;
-  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
+  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, { to: "/begivenheder", label: "Begivenheder" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
   const extra: NavItem[] = knownUser
     ? [
         { to: "/konto", label: "Min konto" },
