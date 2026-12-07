@@ -19,6 +19,7 @@ import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as KontoRouteImport } from './routes/konto'
 import { Route as LiveRouteImport } from './routes/live'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as NytRouteImport } from './routes/nyt'
 import { Route as OpretRouteImport } from './routes/opret'
 import { Route as PriserRouteImport } from './routes/priser'
 import { Route as ResultaterRouteImport } from './routes/resultater'
@@ -105,6 +106,11 @@ const LiveRoute = LiveRouteImport.update({
 const LoginRoute = LoginRouteImport.update({
   id: '/login',
   path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NytRoute = NytRouteImport.update({
+  id: '/nyt',
+  path: '/nyt',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OpretRoute = OpretRouteImport.update({
@@ -304,6 +310,7 @@ export interface FileRoutesByFullPath {
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
+  '/nyt': typeof NytRoute
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
@@ -353,6 +360,7 @@ export interface FileRoutesByTo {
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
+  '/nyt': typeof NytRoute
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
@@ -403,6 +411,7 @@ export interface FileRoutesById {
   '/konto': typeof KontoRoute
   '/live': typeof LiveRoute
   '/login': typeof LoginRoute
+  '/nyt': typeof NytRoute
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
@@ -454,6 +463,7 @@ export interface FileRouteTypes {
     | '/konto'
     | '/live'
     | '/login'
+    | '/nyt'
     | '/opret'
     | '/priser'
     | '/resultater'
@@ -503,6 +513,7 @@ export interface FileRouteTypes {
     | '/konto'
     | '/live'
     | '/login'
+    | '/nyt'
     | '/opret'
     | '/priser'
     | '/resultater'
@@ -552,6 +563,7 @@ export interface FileRouteTypes {
     | '/konto'
     | '/live'
     | '/login'
+    | '/nyt'
     | '/opret'
     | '/priser'
     | '/resultater'
@@ -602,6 +614,7 @@ export interface RootRouteChildren {
   KontoRoute: typeof KontoRoute
   LiveRoute: typeof LiveRoute
   LoginRoute: typeof LoginRoute
+  NytRoute: typeof NytRoute
   OpretRoute: typeof OpretRoute
   PriserRoute: typeof PriserRoute
   ResultaterRoute: typeof ResultaterRoute
@@ -711,6 +724,13 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nyt': {
+      id: '/nyt'
+      path: '/nyt'
+      fullPath: '/nyt'
+      preLoaderRoute: typeof NytRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/opret': {
@@ -986,6 +1006,7 @@ const rootRouteChildren: RootRouteChildren = {
   KontoRoute: KontoRoute,
   LiveRoute: LiveRoute,
   LoginRoute: LoginRoute,
+  NytRoute: NytRoute,
   OpretRoute: OpretRoute,
   PriserRoute: PriserRoute,
   ResultaterRoute: ResultaterRoute,

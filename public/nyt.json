@@ -1,0 +1,28 @@
+{
+  "entries": [
+    { "id": "2026-12-07-holdformater", "date": "2026-12-07", "who": "steder", "important": true,
+      "title": "Holdkampe og ligaer på tavlen",
+      "text": "Sæt holdkampe op direkte på tavlen – alle mod alle, faste par eller DM 4-mandshold. Resultatet sendes på mail med ét tryk, og I kan lave jeres egne ligaformater.",
+      "link": "/board.html", "linkText": "Åbn tavlen" },
+    { "id": "2026-12-07-5kegler-3bande", "date": "2026-12-07", "who": "steder",
+      "title": "5-kegler og 3-bande",
+      "text": "To nye spiltyper efter DDBU's regler. 3-bande viser serie, snit og højeste serie.",
+      "link": "/board.html", "linkText": "Åbn tavlen" },
+    { "id": "2026-12-07-kartotek", "date": "2026-12-07", "who": "alle", "important": true,
+      "title": "Spillerkartotek for hele landet",
+      "text": "Opret din egen spillerprofil én gang og brug den på alle steder med BanditBoard. Retter du navn, klub eller foto, følger det med overalt.",
+      "link": "/spiller", "linkText": "Opret din profil" },
+    { "id": "2026-12-07-tolverpot", "date": "2026-12-07", "who": "steder",
+      "title": "12'er pot, elevatorpot og drikketid",
+      "text": "Tavlen tæller streger og afregner 12'er pot i kroner – og råber \"Drikketid!\", når to står lige.",
+      "link": "/board.html", "linkText": "Åbn tavlen" },
+    { "id": "2026-12-06-livestreams", "date": "2026-12-06", "who": "alle",
+      "title": "Livestreams fra klubber og pubber",
+      "text": "Se alle, der sender live på YouTube, Twitch og Kick, samlet på Live-siden – filtrér på land, region og sportsgren.",
+      "link": "/live", "linkText": "Se Live" },
+    { "id": "2026-12-06-designs", "date": "2026-12-06", "who": "steder",
+      "title": "Eget scoreboard til alle sportsgrene",
+      "text": "Hver sportsgren har sit eget scoreboard til OBS og storskærm, og I kan lave jeres eget med klubbens farver og logo.",
+      "link": "/board.html", "linkText": "Åbn tavlen" }
+  ]
+}
