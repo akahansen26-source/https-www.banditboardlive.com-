@@ -1,0 +1,15 @@
+4773	Osobne elementy – umieść je dowolnie
+4774	Chcecie tablicę na dole, sponsorów w innym miejscu albo czas na drinka i zwycięzcę w określonym rozmiarze? Dodajcie każdy element jako osobne źródło przeglądarki.
+4775	Tylko tablica (z paskiem info)
+4776	Tylko tablica (bez paska info)
+4777	Tylko pasek info (turniej, data, godzina, miejsce, timer)
+4778	Tylko pasek sponsorów
+4779	Tylko "Czas na drinka!"
+4780	Tylko ekran zwycięzcy
+4781	Ostry obraz:
+4782	Nie zmniejszajcie źródła przeciąganiem w OBS/Streamlabs. Zamiast tego ustawcie
+4783	szerokość
+4784	wysokość
+4785	we właściwościach źródła na rozmiar, jaki ma zajmować – wtedy jest rysowane dokładnie w tym rozmiarze. Osobne elementy zawsze wypełniają całe źródło. Jeśli używacie osobnych elementów, użyjcie “Tylko tablica” zamiast pełnej nakładki, aby czas na drinka i zwycięzca nie pojawiały się dwa razy.
+4786	Umieszczaj elementy nakładki dowolnie
+4787	Tablica, pasek info, pasek sponsorów, czas na drinka i ekran zwycięzcy mają teraz własne linki, więc możecie je umieścić gdziekolwiek w OBS i Streamlabs – w ostrej jakości i w wybranym rozmiarze.

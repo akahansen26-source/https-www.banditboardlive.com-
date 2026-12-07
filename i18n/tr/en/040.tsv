@@ -1,0 +1,15 @@
+4773	Separate parts – place them freely
+4774	Want the scoreboard at the bottom, the sponsors somewhere else, or drinking time and the winner in a specific size? Add each part as its own browser source.
+4775	Scoreboard only (with info line)
+4776	Scoreboard only (without info line)
+4777	Info line only (tournament, date, time, venue, timer)
+4778	Sponsor banner only
+4779	"Drinking time!" only
+4780	Winner screen only
+4781	Sharp picture:
+4782	Don't drag the source smaller in OBS/Streamlabs. Instead, set the
+4783	width
+4784	height
+4785	in the source properties to the size it should take up – then it is drawn at exactly that size. The separate parts always fill the whole source. If you use the separate parts, use “Scoreboard only” instead of the full overlay so drinking time and the winner aren't shown twice.
+4786	Place the overlay parts freely
+4787	Scoreboard, info line, sponsor banner, drinking time and winner screen now each have their own link, so you can place them wherever you like in OBS and Streamlabs – in sharp quality at the size you choose.
