@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "2026-12-07-obs-links",
+   "date": "2026-12-07",
+   "who": "steder",
+   "important": true,
+   "title": "Direkte links til OBS og Streamlabs",
+   "text": "Kopiér et færdigt link til overlay, grøn baggrund, storskærm, sponsorbånd eller turnering og sæt det ind som Browserkilde – det virker uden login.",
+   "link": "/board.html",
+   "linkText": "Åbn tavlen"
+  },
+  {
    "id": "2026-12-07-vinderskaerm",
    "date": "2026-12-07",
    "who": "steder",

@@ -4746,3 +4746,16 @@ Slog vinderskærm til
 Slog vinderskærm fra
 Vinderskærm med pokal
 Når en kamp slutter, popper vinderen op på tavlen, storskærmen og OBS – med billede, pokal, placeringer og score.
+Links til OBS / Streamlabs og TV
+Virker uden login – kopiér linket ind som
+i OBS eller Streamlabs (bredde 1920, højde 1080). Linket er personligt, så del det kun med dem, der skal bruge det.
+Scoreboard-overlay (gennemsigtig baggrund)
+Overlay med grøn baggrund (chroma key)
+Storskærm / TV
+Henter jeres personlige links …
+Et bestemt bord: sæt
+Linket er kopieret – sæt det ind som Browserkilde
+Kunne ikke kopiere – markér linket og kopiér det
+Dette link kræver login, og OBS/Streamlabs er ikke logget ind. Åbn scoreboardet → Indstillinger → Skærme og livestream, og kopiér linket under "Links til OBS / Streamlabs og TV". Det virker uden login.
+Direkte links til OBS og Streamlabs
+Kopiér et færdigt link til overlay, grøn baggrund, storskærm, sponsorbånd eller turnering og sæt det ind som Browserkilde – det virker uden login.
