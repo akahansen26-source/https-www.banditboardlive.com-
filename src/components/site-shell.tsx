@@ -9,6 +9,7 @@ import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { hasGateSessionMarker } from "@/lib/auth/gate-session-marker";
 import { signOut } from "@/lib/auth/client";
 import { getSiteSettings, getMe, type PublicSettings } from "@/lib/venues";
+import { NewsBanner, NewsBell } from "@/components/whats-new";
 import { canOpenBoard, canRunLiveBoard, hasPermission, type UserRole } from "@/lib/roles";
 import { getNavPages } from "@/lib/cms/api";
 import type { NavPage } from "@/lib/cms/schema";
@@ -99,6 +100,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
     { label: "Live", node: <Link to="/live">Live</Link> },
     { label: "Begivenheder", node: <Link to="/begivenheder">Begivenheder</Link> },
     { label: "Spillerkartotek", node: <Link to="/spillere" search={{ q: "" }}>Spillerkartotek</Link> },
+    { label: "Nyt i BanditBoard", node: <Link to="/nyt">Nyt i BanditBoard</Link> },
     ...(billingOn ? [{ label: "Priser", node: <Link to="/priser" search={{ betaling: "" }}>Priser</Link> }] : []),
     { label: "App", node: <Link to="/app">App</Link> },
     ...navPages.map((p) => ({ label: p.title, node: <a href={`/side/${p.slug}`}>{p.title}</a> })),
@@ -155,6 +157,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           ) : !knownUser && !isPending ? (
             <Link to="/opret" className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-primary px-4 font-display text-lg font-bold text-primary-fg">Opret bruger</Link>
           ) : null}
+          <NewsBell />
           <span className="hidden sm:inline-flex"><LanguagePicker compact /></span>
           <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="site-menu" className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl border border-line bg-surface px-3 text-sm font-semibold hover:border-primary">
             <span aria-hidden="true" className="grid gap-1">
@@ -188,6 +191,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </>
         ) : null}
       </header>
+      <NewsBanner />
       <main className="flex-1">
         {onAdminPath && isAdmin && !gateLock ? <AdminNav pathname={pathname} role={role} /> : null}
         {gateLock ? <AdminGate lock={gateLock} /> : checking ? <p className="mx-auto max-w-6xl px-4 py-16 text-muted">Tjekker adgang…</p> : children}
