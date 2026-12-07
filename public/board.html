@@ -1060,6 +1060,21 @@ a.btn{text-decoration:none}
 .hgames{display:grid;gap:8px}.hgames{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}.hgame{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--panel)}.hgame .hn{font-weight:800;opacity:.6}.hgame .hp{font-weight:700}.hgame .hp.r{text-align:right}.hgame .hp.w{color:var(--ok)}.hgame .hact{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.hgame .hact input{width:64px}
 @media (max-width:640px){.hline{grid-template-columns:1fr}}
 .nytbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 16px 0;padding:10px 14px;border-radius:14px;border:1px solid color-mix(in srgb,var(--accent,#ff6a13) 45%,transparent);background:color-mix(in srgb,var(--accent,#ff6a13) 12%,var(--panel))}.nytbar .mut{flex:1 1 260px}.nytpill{padding:2px 8px;border-radius:8px;background:var(--accent,#ff6a13);color:#111;font-size:12px;text-transform:uppercase}
+.cel{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 30%,rgba(255,200,60,.22),rgba(0,0,0,.78) 65%);animation:celin .4s ease-out;overflow:hidden}
+.cel .ccard{position:relative;width:min(1100px,96vw);max-height:94vh;overflow:auto;padding:26px 28px 22px;border-radius:30px;background:linear-gradient(180deg,#1b2536,#0e1522);color:#fff;box-shadow:0 30px 90px rgba(0,0,0,.6),inset 0 0 0 3px rgba(255,210,80,.5);text-align:center}
+.cel .chead{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}.cel .chead img{height:56px;max-width:180px;object-fit:contain}.cel .chead small{display:block;opacity:.75;font-size:16px;letter-spacing:.08em;text-transform:uppercase}.cel .chead b{font-size:clamp(26px,3.6vw,44px);font-weight:900}
+.cel .pod{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:end;gap:16px;margin-top:22px}.cel .pod.two{grid-template-columns:1.25fr 1fr}.cel .pod.one{grid-template-columns:1fr;max-width:460px;margin-inline:auto}
+.cel .pl{display:grid;justify-items:center;gap:8px;padding:18px 12px 16px;border-radius:22px;background:rgba(255,255,255,.06);animation:celup .6s cubic-bezier(.2,1.4,.4,1) both}
+.cel .pl.p1{background:linear-gradient(180deg,rgba(255,206,64,.28),rgba(255,206,64,.06));box-shadow:inset 0 0 0 3px #ffce40;padding-top:22px;animation-delay:.25s}.cel .pl.p2{box-shadow:inset 0 0 0 2px #c9d1dc;animation-delay:.1s}.cel .pl.p3{box-shadow:inset 0 0 0 2px #cd8b52;animation-delay:.4s}
+.cel .medal{font-size:clamp(40px,6vw,72px);line-height:1}.cel .pl.p1 .medal{font-size:clamp(56px,8vw,96px);animation:celbob 1.6s ease-in-out infinite}
+.cel .avs{display:flex;justify-content:center}.cel .avs .av{width:clamp(70px,9vw,120px);height:clamp(70px,9vw,120px);font-size:clamp(26px,3.4vw,44px);border:4px solid #0e1522}.cel .avs .av+.av{margin-left:-22px}.cel .pl.p1 .avs .av{width:clamp(96px,12vw,160px);height:clamp(96px,12vw,160px);border-color:#ffce40}
+.cel .nm{font-size:clamp(20px,2.6vw,34px);font-weight:900;line-height:1.1}.cel .pl.p1 .nm{font-size:clamp(26px,3.4vw,46px)}.cel .tm{opacity:.8;font-size:clamp(14px,1.6vw,20px)}.cel .sc{font-size:clamp(16px,1.9vw,24px);font-weight:800;color:#ffd866}.cel .plc{font-size:14px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.cel .rest{display:grid;gap:6px;margin:18px auto 0;max-width:640px;text-align:left}.cel .rest div{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);font-size:18px}.cel .rest b{min-width:34px}.cel .rest em{margin-left:auto;font-style:normal;color:#ffd866;font-weight:800}
+.cel .cx{position:absolute;top:12px;right:14px;width:44px;height:44px;border-radius:12px;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer}
+.cel .conf{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;opacity:.9;animation:celfall linear infinite}
+@keyframes celin{from{opacity:0}to{opacity:1}}@keyframes celup{from{transform:translateY(40px) scale(.9);opacity:0}to{transform:none;opacity:1}}@keyframes celbob{50%{transform:translateY(-8px) rotate(-6deg)}}@keyframes celfall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){.cel,.cel .pl,.cel .medal{animation:none}.cel .conf{display:none}}
+@media (max-width:640px){.cel .pod,.cel .pod.two{grid-template-columns:1fr}.cel .pl.p1{order:-1}}
 </style>
 </head>
 <body>
@@ -1403,7 +1418,7 @@ ${item('generelt',`<section class="card"><h2>Brugere og adgang</h2>
 ${item('design',colors)}
 ${item('design',lookCard())}
 ${item('design',vis)}
-${item('spil',`<section class="card"><h2>Sjov ved bordet</h2><label class="tog"><input type="checkbox" data-act="drinktog" ${st.drink!==false?'checked':''}><span><b>🍺 Drikketid</b><br><small class="mut">Vis "Drikketid!" på tavlen, storskærmen og OBS, når et stød får to spillere til at stå lige.</small></span></label></section>`)}
+${item('spil',`<section class="card"><h2>Sjov ved bordet</h2><label class="tog"><input type="checkbox" data-act="drinktog" ${st.drink!==false?'checked':''}><span><b>🍺 Drikketid</b><br><small class="mut">Vis "Drikketid!" på tavlen, storskærmen og OBS, når et stød får to spillere til at stå lige.</small></span></label><label class="tog"><input type="checkbox" data-act="celtog" ${st.celebrate!==false?'checked':''}><span><b>🏆 Vinderskærm</b><br><small class="mut">Vis vinderen og placeringerne med billede, pokal og score på tavlen, storskærmen og OBS, når en kamp slutter.</small></span></label></section>`)}
 ${item('spil',pointSettingsCard())}
 ${item('spil',dartInputCard())}
 ${item('tid',evCard())}
@@ -1951,7 +1966,7 @@ else if(MODE==='sponsor'||MODE==='sponsor-green')root.innerHTML=sponsorView();
 else if(MODE==='mig'||MODE.startsWith('profil/'))root.innerHTML=phoneView();
 else if(isRemoteMode())root.innerHTML=remoteView();
 else{const mf=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.bbmenu')?(document.activeElement.dataset.v||'btn'):null;root.innerHTML=header()+nytHTML()+`<main class="main">${({game:viewGame,players:viewPlayers,tour:viewTour,hold:viewHold,matrix:viewMatrix,rank:viewRank,history:viewHistory,media:viewMedia,settings:viewSettings})[tab]()}</main>`;if(mf)(mf==='btn'?document.getElementById('bbmenubtn'):document.querySelector(`#bbmenulist [data-v="${mf}"]`))?.focus()}
-if(MODE!=='sponsor'&&MODE!=='sponsor-green'&&MODE!=='turnering'&&!isRemoteMode()&&!(MODE==='mig'||MODE.startsWith('profil/'))&&(MODE||tab==='game'))root.insertAdjacentHTML('beforeend',drinkHTML());
+if(MODE!=='sponsor'&&MODE!=='sponsor-green'&&MODE!=='turnering'&&!isRemoteMode()&&!(MODE==='mig'||MODE.startsWith('profil/'))&&(MODE||tab==='game'))root.insertAdjacentHTML('beforeend',drinkHTML()+celebrateHTML());
 if(S.game)S.game.sides.forEach(s=>prev[s.id]=s.score);fitMatrix();syncFolderLooks();if(document.querySelector('.dsprev'))fitPrev()}
 function fitMatrix(){const tx=!MODE&&tab==='matrix'&&document.querySelector('.tmx');if(tx){fitText(tx);requestAnimationFrame(()=>fitText(tx))}}
 addEventListener('resize',()=>{clearTimeout(fitMatrix.t);fitMatrix.t=setTimeout(fitMatrix,120)});
@@ -2008,6 +2023,26 @@ let drinkSeen={};
 function drinkHTML(){const g=S.game;if(!g||!g.drink||S.settings.drink===false)return '';const d=g.drink;if(Math.abs(Date.now()-d.at)>90000)return '';
  if(!drinkSeen[d.id]){drinkSeen[d.id]=Date.now();setTimeout(render,6300)}if(Date.now()-drinkSeen[d.id]>6000)return '';
  return `<div class="drink" role="status">🍺 Drikketid!<small>${esc(d.names.join(' og '))} står lige på ${d.score}</small></div>`}
+/* ---- Vinderskærm: popper op på tavle, storskærm og OBS, når en kamp slutter ---- */
+function rankSides(g){const perf=x=>g.mode==='dart'?((x.dsets||0)*1000+(x.dlegs||0)):g.tolv?((g.tolv.st[x.id]||0)):g.dir==='down'?-x.score:x.score;
+ return g.sides.slice().sort((a,b)=>{const ra=a.id===g.winner?0:a.id===g.loser?3:a.place?1:2,rb=b.id===g.winner?0:b.id===g.loser?3:b.place?1:2;if(ra!==rb)return ra-rb;if(a.place&&b.place)return a.place-b.place;return perf(b)-perf(a)})}
+function celScore(g,x){if(g.mode==='dart')return g.dart&&g.dart.setsToWin?`${x.dsets||0} sæt · ${x.dlegs||0} legs`:`${x.dlegs||0} legs`;
+ if(g.tolv){const r=tolvRows(g).find(y=>y.sid===x.id);return `${r?r.st:0} streger${g.tolv.takst&&r?' · '+krFmt(r.kr):''}`}
+ if(g.mode==='kegle'){const n=(x.rounds||[]).length;return `${x.score} point · snit ${n?(x.score/n).toFixed(1):'0.0'}`}
+ if(g.dir==='down')return x.score<=0?'Gik ud':`${x.score} tilbage`;
+ return `${x.score} point`}
+const celAvs=x=>`<div class="avs">${x.pids.slice(0,2).map(id=>avatar(P(id))).join('')}</div>`;
+function celPl(g,x,pl){const team=x.teamId&&T(x.teamId)?T(x.teamId).name:'',names=x.pids.map(id=>fullName(P(id))).join(' & ');
+ return `<div class="pl p${pl}"><div class="medal" aria-hidden="true">${pl===1?'🏆':pl===2?'🥈':'🥉'}</div>${celAvs(x)}<div class="plc">${pl===1?'1. plads':pl===2?'2. plads':'3. plads'}</div><div class="nm">${esc(team||names)}</div>${team?`<div class="tm">${esc(names)}</div>`:(x.pids.length===1&&P(x.pids[0]).club?`<div class="tm">${esc(P(x.pids[0]).club)}</div>`:'')}<div class="sc">${esc(celScore(g,x))}</div></div>`}
+let celSeen={};
+function celebrateHTML(){const g=S.game;if(!g||!g.over||!g.celebrate||S.settings.celebrate===false)return '';const c=g.celebrate;if(Math.abs(Date.now()-c.at)>5*60000)return '';
+ if(!celSeen[c.id]){celSeen[c.id]=Date.now();setTimeout(render,15200)}if(celSeen[c.id]===-1||Date.now()-celSeen[c.id]>15000)return '';
+ const r=rankSides(g),n=r.length,cls=n>=3?'':n===2?'two':'one',top=r.slice(0,3),order=n>=3?[top[1],top[0],top[2]]:top;
+ const conf=Array.from({length:36},(_,i)=>`<i class="conf" style="left:${(i*37)%100}%;background:${['#ffce40','#ff6a13','#39b8ff','#22c55e','#f43f5e','#fff'][i%6]};animation-duration:${2.6+(i%7)*.45}s;animation-delay:${(i%9)*.25}s"></i>`).join('');
+ const rest=r.slice(3).map((x,i)=>`<div><b>${i+4}.</b>${avatar(P(x.pids[0]))}<span>${esc(sideFull(x))}</span><em>${esc(celScore(g,x))}</em></div>`).join('');
+ return `<div class="cel" role="dialog" aria-label="Vinder" ${MODE?'':'data-act="celok"'}>${conf}<div class="ccard">${MODE?'':'<button class="cx" data-act="celok" aria-label="Luk">✕</button>'}
+<div class="chead">${clubLogo()?`<img src="${clubLogo()}" alt="">`:''}<div><small>${esc(sportName(g.mode,g.disc))}${g.tolv?" · 12'er pot":g.variant==='elevator'?' · Elevatorpot':''} · ${esc(tableName())}</small><b>${g.winner?esc(sideFull(side(g,g.winner)))+' vinder!':'Uafgjort!'}</b></div></div>
+<div class="pod ${cls}">${order.map(x=>celPl(g,x,r.indexOf(x)+1)).join('')}</div>${rest?`<div class="rest">${rest}</div>`:''}</div></div>`}
 /* Kegler i stødet? true = ja, false = nej, null = ukendt (kun faste tal brugt) */
 function keglerInStroke(g){if(g.pending.some(x=>x&&x.k===true))return true;if(g.pending.some(x=>typeof x==='number'||x.k===null))return null;return false}
 function commit(confirmed){const g=live();if(!g||g.mode==='point')return;if(g.mode==='dart'){if(dMode(g)==='total')act('dtot');return}
@@ -2044,7 +2079,7 @@ const lastInInning=g.turn===g.sides.length-1;
 if(g.reached.length&&lastInInning){endGame(g,g.reached.length===1?g.reached[0]:null)}
 else{if(g.reached.length===1&&g.reached[0]===s.id)toast(`${sideName(s)} har nået målet – resten får deres sidste serie (nyt udlæg)`);passTurn(g)}
 save();render()}
-function finish(g){try{hFromGame(g)}catch(e){}const w=g.winner?side(g,g.winner):null;
+function finish(g){try{hFromGame(g)}catch(e){}g.celebrate={id:uid(),at:Date.now()};const w=g.winner?side(g,g.winner):null;
 if(g.mode==='dart')g.sides.forEach(x=>{x._rest=x.score});
 S.history.unshift({id:uid(),gid:g.id,at:Date.now(),table:tableName(),mode:g.mode,matchId:g.matchId||null,tround:g.tround||null,dart:g.mode==='dart'?{bestOf:g.dart.bestOf,setsBestOf:g.dart.setsBestOf,legs:g.dart.legsLog.slice()}:undefined,plog:(g.plog||[]).slice(),tour:S.settings.tourName||'',startLabel:g.startLabel,winner:w?sideFull(w):'',draw:!w,loser:g.loser?sideFull(side(g,g.loser)):'',sides:g.sides.map(s=>({names:s.pids.map(id=>fullName(P(id))),pids:s.pids.slice(),teamId:s.teamId||null,team:s.teamId&&T(s.teamId)?T(s.teamId).name:'',score:g.mode==='dart'?(g.dart.setsToWin?s.dsets:s.dlegs):s.score,avg:g.mode==='dart'?+dAvg(s):undefined,won:!!w&&w.id===s.id,last:g.loser===s.id,place:s.place||0,sk:Object.assign({},s.sk||{}),rounds:(s.rounds||[]).slice(),feed:(s.feed||[]).slice(-80)})),elim:!!g.elim,target:g.target,disc:g.disc||'',variant:g.variant||'normal',tolv:g.tolv?{takst:g.tolv.takst,rows:tolvRows(g).map(r=>({name:r.name,st:r.st,kr:r.kr}))}:undefined});
 }
@@ -2052,7 +2087,7 @@ function rematch(){const g=S.game,perf=s=>g.elim?(s.place?100-s.place:-1):(g.dir
 const order=[...g.sides].sort((a,b)=>perf(a)-perf(b)); // taber først, vinder sidst
 S.game=Object.assign({},g,{id:uid(),sides:order.map(s=>({id:uid(),pids:s.pids,teamId:s.teamId||null,sk:{},place:0,score:g.startScore,rounds:[],feed:[],cur:0,place:0,pscore:{}})),turn:0,round:1,plog:[],pending:[],entry:'',winner:null,over:false,reached:[],placed:0,loser:null,startedAt:Date.now()});
 if(S.game.mode==='dart')dartReset(S.game);
-if(S.game.tolv)S.game.tolv={takst:g.tolv.takst,st:{}};S.game.drink=null;
+if(S.game.tolv)S.game.tolv={takst:g.tolv.takst,st:{}};S.game.drink=null;S.game.celebrate=null;
 undo=[];prev={};save();render()}
 function openRules(){const kg=S.game&&S.game.mode==='kegle';if(S.game&&S.game.mode==='dart'){openModal(`<h2>Dart 501 – kort fortalt</h2><p>Alle starter på 501, og point tæller fra første pil (straight-in). Op til 3 pile pr. visit; summen trækkes fra.</p><p>Single = værdien, double = 2×, triple = 3×. Grøn bull = 25, rød bull = 50 og tæller som double.</p><p>Man skal ramme præcis 0, og sidste pil skal være en double eller bull. <b>Bust</b> – visiten annulleres, og det sidste noterede pointtal gælder – hvis man går under 0, lander på 1 eller rammer 0 uden double.</p><p>Bogey-tal (169, 168, 166, 165, 163, 162, 159) kan ikke lukkes på 3 pile. Den mindst mulige leg er 9 pile – en nine-darter.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`);return}if(S.game&&S.game.mode==='point'){openModal(`<h2>Pointtavle – sådan virker den</h2><p>Vælg hold eller spiller øverst (eller tryk på kortet), og tryk på en pointknap. Scoren ændres med det samme på alle skærme.</p><p>Blå knapper lægger til, røde trækker fra. <b>✕ Fortryd seneste point</b> tager den sidste registrering tilbage – den står stadig i historikken, så intet forsvinder.</p><p>Er der sat et mål, låses holdet når det nås (udspil), ellers afsluttes kampen. Knapperne kan tilpasses under Indstillinger → Pointmotor.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`);return}openModal(kg?`<h2>Kegle billard – kort fortalt</h2>
 <p>Kegle tæller 2 point, rødt (rød rammer begge hvide) 4 point. Serien fortsætter, indtil der laves fejl eller distancen er nået – tryk <b>Serie slut</b>.</p>
@@ -3058,6 +3093,8 @@ case 'tunpub':{const t=(gFmt||[]).find(x=>x.id===v);if(!t)break;ask(`Fjern “${
 case 'tdel':{const t=tEdit;if(!t)break;ask(`Slet formatet ${t.name}? Holdkampe, der allerede er oprettet, beholder deres kampe.`,'Slet',()=>{S.settings.htpls=(S.settings.htpls||[]).filter(x=>x.id!==t.id);logA('Slettede holdformat',t.name);tEdit=null;save();closeModal();render()});break}
 case 'hlgadd':HO();S.settings.leagues.push({name:'',email:''});save();render();break;
 case 'hlgdel':HO();S.settings.leagues.splice(+v,1);save();render();break;
+case 'celok':{const c=S.game&&S.game.celebrate;if(c)celSeen[c.id]=-1;render();break}
+case 'celtog':if(!isAdmin()){askPin();break}S.settings.celebrate=S.settings.celebrate===false;logA(S.settings.celebrate?'Slog vinderskærm til':'Slog vinderskærm fra','Indstillinger');save();render();break;
 case 'nytok':{const e=nytNote;nytNote=null;if(e){try{const s=JSON.parse(localStorage.getItem('bb.nyt.seen')||'[]');s.push(e.id);localStorage.setItem('bb.nyt.seen',JSON.stringify(s.slice(-200)))}catch(x){}}render();break}
 case 'gsearch':gRes=null;gModal();if(gQ.length>=2)gSearch(gQ);break;
 case 'gadd':gAdd(v);break;
@@ -3341,7 +3378,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-70';
+const BOARD_BUILD='2026-12-07-vinder';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
