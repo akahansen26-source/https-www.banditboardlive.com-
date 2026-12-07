@@ -1305,8 +1305,8 @@ ${g.mode==='dart'?`<span class="chip">Dart <b>501</b></span><span class="chip">L
 <span class="sp"></span>
 ${tmMini()}<button class="btn sm" data-act="vismod" title="Vælg hvad der vises i hvert modul">⚙ Tilpas</button><button class="btn sm ${arranging?'pri':''}" data-act="arrange" title="Træk panelerne rundt">✥ Flyt paneler</button>${g.mode!=='dart'&&vis('manual')&&!g.over?'<button class="btn sm" data-act="edit">✎ Ret tal</button>':''}${g.mode!=='dart'?'<button class="btn sm" data-act="breset">↺ Nulstil tavle</button>':''}
 <button class="btn sm" data-act="reserve">Reserver${S.reserve.length?` <b class="badge">${S.reserve.length}</b>`:''}</button>
-<button class="btn sm" data-act="win" data-v="tv">Storskærm-vindue</button>
-<button class="btn sm" data-act="win" data-v="overlay">Broadcast (OBS)</button>
+<button class="btn sm" data-act="obslink" data-v="tv">Storskærm-vindue</button>
+<button class="btn sm" data-act="obslink" data-v="overlay">Broadcast (OBS)</button>
 <button class="btn sm" data-act="sync">Tving sync</button>
 ${g.over?'':`<button class="btn sm ${g.paused?'pri':''}" data-act="rpause">${g.paused?'▶ Fortsæt':'⏸ Pause'}</button>`}<button class="btn sm ghost danger" data-act="end">Afslut</button></div>${g.paused?'<div class="resv" style="margin-bottom:12px">⏸ Kampen er sat på pause – pointindtastning er låst.</div>':''}`}
 
@@ -2437,7 +2437,16 @@ function pinClear(){S.settings.adminPin='';adminOk=true;closeModal();logA('Fjern
 function baseURL(){return (srv&&srv.urls&&srv.urls[0])||location.href.split('#')[0]}
 /* Links til OBS/Streamlabs, TV og andre skærme, der IKKE er logget ind: kontoens hemmelige nøgle i adressen (?obs=…). */
 let obsK=null,obsKLoading=false;
-function loadObsKey(){if(obsK||obsKLoading||!scheduleCloud.armed)return;obsKLoading=true;fetch('/api/board/state?link=1',{headers:bbHeaders(),credentials:'include',cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.key){obsK=j.key;render()}}).catch(()=>{}).finally(()=>{obsKLoading=false})}
+let obsKWait=[];
+function loadObsKey(cb){if(obsK){cb&&cb();return}if(cb)obsKWait.push(cb);if(obsKLoading||!scheduleCloud.armed)return;obsKLoading=true;fetch('/api/board/state?link=1',{headers:bbHeaders(),credentials:'include',cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.key){obsK=j.key;const w=obsKWait;obsKWait=[];if(w.length)w.forEach(f=>f());else render()}}).catch(()=>{}).finally(()=>{obsKLoading=false})}
+function obsModal(h){const tv=h==='tv',url=dispURL(h),grn=dispURL('overlay-green');
+ openModal(`<h2>${tv?'📺 Storskærm':'🎥 Broadcast (OBS / Streamlabs)'}</h2>
+<p class="mut">${tv?'Åbn linket på TV’et, en tablet eller en anden computer – det virker uden login og følger tavlen live.':'Sæt linket ind som <b>Browserkilde</b> i OBS eller Streamlabs. Det virker uden login, og baggrunden er gennemsigtig.'}</p>
+<code class="url" style="display:block;margin-top:10px;word-break:break-all">${esc(url)}</code>
+<div class="row" style="margin-top:10px"><button class="btn pri" data-act="cpyurl" data-v="${esc(url)}">Kopiér link</button><button class="btn" data-act="win" data-v="${h}">Åbn vindue</button>${tv?'<button class="btn" data-act="qrtv">QR til TV</button>':`<button class="btn" data-act="cpyurl" data-v="${esc(grn)}">Kopiér med grøn baggrund</button>`}</div>
+${tv?'':`<ol class="mut" style="margin:14px 0 0 18px;line-height:1.6"><li>Tryk <b>Kopiér link</b>.</li><li>I OBS/Streamlabs: tilføj en kilde → <b>Browser</b> (Browserkilde).</li><li>Indsæt linket som URL, og sæt bredde <b>1920</b> og højde <b>1080</b>.</li><li>Placér kilden øverst i scenen, så scoreboardet ligger over kameraet.</li></ol>`}
+<p class="mut" style="margin-top:10px">Flere links (sponsorbånd, turnering, bestemt bord) finder I under Indstillinger → Skærme og livestream. Linket er personligt – del det kun med dem, der skal bruge det.</p>
+<div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`)}
 function dispURL(hash){if(obsK)return location.origin+'/board.html?obs='+encodeURIComponent(obsK)+'#'+hash;loadObsKey();return baseURL()+'#'+hash}
 const OBS_LINKS=[['overlay','Scoreboard-overlay (gennemsigtig baggrund)'],['overlay-green','Overlay med grøn baggrund (chroma key)'],['tv','Storskærm / TV'],['sponsor','Sponsorbånd'],['turnering','Turneringsoversigt']];
 function obsLinksHTML(){if(!obsK){loadObsKey();return '<p class="mut" style="margin-top:12px">Henter jeres personlige links …</p>'}
@@ -3096,6 +3105,7 @@ case 'tgadd':if(tEdit){const l=tEdit.games[tEdit.games.length-1]||{kind:'single'
 case 'tgdel':if(tEdit){tEdit.games.splice(+v,1);tplModal()}break;
 case 'tbonus':if(tEdit){tEdit.bonus=!tEdit.bonus;tplModal()}break;
 case 'tsave':tplSave();break;
+case 'obslink':if(obsK)obsModal(v);else{toast('Henter jeres link …');loadObsKey(()=>obsModal(v))}break;
 case 'cpyurl':navigator.clipboard?.writeText(v).then(()=>toast('Linket er kopieret – sæt det ind som Browserkilde')).catch(()=>toast('Kunne ikke kopiere – markér linket og kopiér det'));break;
 case 'tpub':{const t=tplAll()[v];if(!t||t.site||t.builtin)break;ask(`Udgiv “${t.name}” til alle steder? Alle tavler kan derefter vælge formatet under Holdkampe.`,'Udgiv',()=>{closeModal();fetch('/api/hold-formats',{method:'POST',headers:Object.assign({'content-type':'application/json'},bbHeaders()),credentials:'include',body:JSON.stringify({id:String(v).replace(/^u/,''),name:t.name,info:t.info||'',email:t.email||'',bonus:!!t.bonus,games:t.games})}).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Kunne ikke udgive');toast('Formatet er udgivet til alle steder');logA('Udgav holdformat til alle steder',t.name);S.settings.htpls=(S.settings.htpls||[]).filter(x=>x.id!==v);save();loadGFmt(true)}).catch(e=>toast(e.message))});break}
 case 'tunpub':{const t=(gFmt||[]).find(x=>x.id===v);if(!t)break;ask(`Fjern “${t.name}” fra alle steder? Holdkampe, der allerede er oprettet, beholder deres kampe.`,'Fjern',()=>{closeModal();fetch('/api/hold-formats?id='+encodeURIComponent(v),{method:'DELETE',headers:bbHeaders(),credentials:'include'}).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Kunne ikke fjerne');toast('Formatet er fjernet fra alle steder');loadGFmt(true)}).catch(e=>toast(e.message))});break}
@@ -3387,7 +3397,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-obslinks';
+const BOARD_BUILD='2026-12-07-obsknap';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
@@ -3576,7 +3586,7 @@ async function startApp(){
   else S=local;
   if(me.venueName&&(!S.settings.venue||S.settings.venue==='Min klub')) S.settings.venue=me.venueName;
   if(me.contactName&&!S.settings.operator) S.settings.operator=me.contactName;
-  scheduleCloud.armed=true;setTimeout(()=>gRefresh(true),4000);setTimeout(nytLoad,2500);
+  scheduleCloud.armed=true;setTimeout(()=>gRefresh(true),4000);setTimeout(nytLoad,2500);setTimeout(()=>loadObsKey(),3000);
   const reload=()=>{if(sock&&sock.connected&&srvCore)return;const loc=S&&S.tables;S=bindTables(load());if(loc)S.tables=S.tables.map(t=>{const l=loc.find(x=>x.id===t.id);return l&&(l.rev||0)>(t.rev||0)?l:t});bumpTableRevs(false);render()};
   if(bc)bc.onmessage=reload;
   addEventListener('storage',e=>{if(e.key===KEY)reload()});

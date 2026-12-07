@@ -4759,3 +4759,14 @@ Kunne ikke kopiere – markér linket og kopiér det
 Dette link kræver login, og OBS/Streamlabs er ikke logget ind. Åbn scoreboardet → Indstillinger → Skærme og livestream, og kopiér linket under "Links til OBS / Streamlabs og TV". Det virker uden login.
 Direkte links til OBS og Streamlabs
 Kopiér et færdigt link til overlay, grøn baggrund, storskærm, sponsorbånd eller turnering og sæt det ind som Browserkilde – det virker uden login.
+📺 Storskærm
+🎥 Broadcast (OBS / Streamlabs)
+Åbn linket på TV’et, en tablet eller en anden computer – det virker uden login og følger tavlen live.
+Sæt linket ind som
+i OBS eller Streamlabs. Det virker uden login, og baggrunden er gennemsigtig.
+Kopiér link
+Åbn vindue
+Kopiér med grøn baggrund
+Henter jeres link …
+Flere links (sponsorbånd, turnering, bestemt bord) finder I under Indstillinger → Skærme og livestream. Linket er personligt – del det kun med dem, der skal bruge det.
+Placér kilden øverst i scenen, så scoreboardet ligger over kameraet.
