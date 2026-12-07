@@ -4512,3 +4512,85 @@ Skæve (elevator):
 Slog drikketid til
 Slog drikketid fra
 , elevatorpot
+Spillerkartotek
+Min spillerprofil
+Billedet skal være JPG, PNG eller WebP.
+Billedet er for stort. Prøv et mindre billede.
+Opdaterede sin spillerprofil
+Oprettede spillerprofil i landskartoteket
+Slettede sin spillerprofil
+Du har ingen spillerprofil.
+Opret din spillerprofil først.
+Tilføjede sig fra landskartoteket
+Landskartoteket på tavlen kræver Pro.
+Spilleren findes ikke i kartoteket.
+Hentede spiller fra landskartoteket
+Kun administratorer kan skjule spillere.
+Spilleren findes ikke.
+Skjulte spiller i landskartoteket
+Viste spiller i landskartoteket igen
+Stedets tavle kunne ikke læses.
+Kunne ikke gemme på stedets tavle.
+Log ind for at bruge landskartoteket.
+Min spillerprofil · BanditBoard Live
+Din profil er gemt – ændringerne kommer med på alle dine steder.
+Din spillerprofil er oprettet.
+Din profil er din egen og kan bruges på alle steder med BanditBoard. Du opretter den én gang, og så kan klubber og pubber hente dig ind på deres tavle. Retter du navn, klub eller foto, følger det med alle steder.
+✓ Du er tilføjet hos
+Du står nu på tavlen
+og er tilmeldt turneringen
+. Du kan lukke siden.
+Linket til stedet er ugyldigt eller udløbet. Scan QR-koden på tavlen igen.
+Tilføj dig hos
+Tryk på knappen, så kommer du med på stedets tavle med din profil.
+Udfyld din profil herunder først – så kan du tilføje dig med ét tryk.
+Tilmeld mig også stedets turnering
+Tilføj mig hos
+Din profil
+Opret din profil
+Skift foto
+Vælg foto
+Billedet er for stort – prøv et andet.
+Fjern foto
+Sponsor (valgfri)
+Vis mig i landskartoteket
+Klubber og pubber kan søge dig frem og hente dig ind på deres tavle. Andre kan se dit navn, klub, region og foto. Slår du det fra, kan du stadig selv tilføje dig via QR-koden på et sted.
+Din profil er skjult af en administrator og vises ikke i kartoteket.
+Gem profil
+Opret profil
+Dine steder
+Fjern dig fra
+? Stedet beholder dit navn i sin egen kamphistorik.
+Du er ikke tilføjet nogen steder endnu. Scan QR-koden på et steds tavle, eller bed stedet hente dig fra landskartoteket.
+Se hele kartoteket:
+Slet min spillerprofil
+Profilen slettes fra kartoteket. Stederne beholder dig som en almindelig spiller på deres egen tavle, men den er ikke længere koblet til dig.
+Slet din spillerprofil?
+Din spillerprofil er slettet.
+Slet profil
+Spillerkartotek · BanditBoard Live
+Find spillere fra klubber og pubber i hele landet.
+Spillere, der selv har oprettet en profil. Én profil kan bruges på alle steder med BanditBoard – navn, klub og foto følger med.
+Opret din spillerprofil
+Søg navn eller klub (mindst 2 bogstaver)
+Søg i spillerkartoteket
+Skriv et navn eller en klub for at søge.
+Spiller 1 sted
+Spiller {0} steder
+Skjul {0} i kartoteket?
+Egen profil i landskartoteket
+🌍 Hent fra landskartoteket
+🌍 Landskartotek
+Skriv mindst 2 bogstaver af navnet eller klubben.
+✓ På tavlen
+Spillere fra hele landet, som selv har oprettet en profil. Henter I en spiller ind, følger navn, klub og foto med, når spilleren retter dem.
+Søg i landskartoteket
+Spillerens egen profil fra landskartoteket.
+Navn, klub, sponsor og foto retter spilleren selv på banditboardlive.com/spiller – så følger det med alle steder.
+Spillerens eget foto
+Fjern kobling
+Fjernede kobling til landskartoteket
+Spilleren er nu kun lokal på jeres tavle
+🌍 Har du en spillerprofil? Tilføj dig med den
+HELE LANDET
+SPILLERKARTOTEK

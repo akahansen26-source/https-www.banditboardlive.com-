@@ -98,6 +98,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
     { label: "Resultater", node: <Link to="/resultater">Resultater</Link> },
     { label: "Live", node: <Link to="/live">Live</Link> },
     { label: "Begivenheder", node: <Link to="/begivenheder">Begivenheder</Link> },
+    { label: "Spillerkartotek", node: <Link to="/spillere" search={{ q: "" }}>Spillerkartotek</Link> },
     ...(billingOn ? [{ label: "Priser", node: <Link to="/priser" search={{ betaling: "" }}>Priser</Link> }] : []),
     { label: "App", node: <Link to="/app">App</Link> },
     ...navPages.map((p) => ({ label: p.title, node: <a href={`/side/${p.slug}`}>{p.title}</a> })),
@@ -122,6 +123,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const extra: NavItem[] = knownUser
     ? [
         { to: "/konto", label: "Min konto" },
+        { to: "/spiller", label: "Min spillerprofil" },
         ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/abonnement", label: "Abonnement", search: { betaling: "", demo: "" } }] : []),
         ...(role && canRunLiveBoard(role) && approved ? [{ href: "/board.html#remote", label: "Remote" }] : []),
         // Alt administrativt er samlet ét sted (og låst bag totrinslogin).

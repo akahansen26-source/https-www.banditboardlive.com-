@@ -22,6 +22,8 @@ import { Route as LoginRouteImport } from './routes/login'
 import { Route as OpretRouteImport } from './routes/opret'
 import { Route as PriserRouteImport } from './routes/priser'
 import { Route as ResultaterRouteImport } from './routes/resultater'
+import { Route as SpillerRouteImport } from './routes/spiller'
+import { Route as SpillereRouteImport } from './routes/spillere'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as SupportCenterRouteImport } from './routes/support-center'
 import { Route as TurneringRouteImport } from './routes/turnering'
@@ -45,12 +47,14 @@ import { Route as ApiBillingSyncRouteImport } from './routes/api/billing/sync'
 import { Route as ApiBillingWebhookRouteImport } from './routes/api/billing/webhook'
 import { Route as ApiBoardDesignsRouteImport } from './routes/api/board/designs'
 import { Route as ApiBoardPinResetRouteImport } from './routes/api/board/pin-reset'
+import { Route as ApiBoardPlayersRouteImport } from './routes/api/board/players'
 import { Route as ApiBoardSessionRouteImport } from './routes/api/board/session'
 import { Route as ApiBoardStateRouteImport } from './routes/api/board/state'
 import { Route as ApiLiveIndexRouteImport } from './routes/api/live/index'
 import { Route as ApiLiveRefreshRouteImport } from './routes/api/live/refresh'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
 import { Route as TavleDemoSportIdRouteImport } from './routes/tavle.demo.$sportId'
+import { Route as ApiSpillereIdFotoRouteImport } from './routes/api/spillere/$id.foto'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -115,6 +119,16 @@ const PriserRoute = PriserRouteImport.update({
 const ResultaterRoute = ResultaterRouteImport.update({
   id: '/resultater',
   path: '/resultater',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpillerRoute = SpillerRouteImport.update({
+  id: '/spiller',
+  path: '/spiller',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpillereRoute = SpillereRouteImport.update({
+  id: '/spillere',
+  path: '/spillere',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SupportRoute = SupportRouteImport.update({
@@ -232,6 +246,11 @@ const ApiBoardPinResetRoute = ApiBoardPinResetRouteImport.update({
   path: '/api/board/pin-reset',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBoardPlayersRoute = ApiBoardPlayersRouteImport.update({
+  id: '/api/board/players',
+  path: '/api/board/players',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiBoardSessionRoute = ApiBoardSessionRouteImport.update({
   id: '/api/board/session',
   path: '/api/board/session',
@@ -262,6 +281,11 @@ const TavleDemoSportIdRoute = TavleDemoSportIdRouteImport.update({
   path: '/tavle/demo/$sportId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiSpillereIdFotoRoute = ApiSpillereIdFotoRouteImport.update({
+  id: '/api/spillere/$id/foto',
+  path: '/api/spillere/$id/foto',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -277,6 +301,8 @@ export interface FileRoutesByFullPath {
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
+  '/spiller': typeof SpillerRoute
+  '/spillere': typeof SpillereRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
@@ -300,12 +326,14 @@ export interface FileRoutesByFullPath {
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
+  '/api/board/players': typeof ApiBoardPlayersRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live/': typeof ApiLiveIndexRoute
+  '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -321,6 +349,8 @@ export interface FileRoutesByTo {
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
+  '/spiller': typeof SpillerRoute
+  '/spillere': typeof SpillereRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
@@ -344,12 +374,14 @@ export interface FileRoutesByTo {
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
+  '/api/board/players': typeof ApiBoardPlayersRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live': typeof ApiLiveIndexRoute
+  '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -366,6 +398,8 @@ export interface FileRoutesById {
   '/opret': typeof OpretRoute
   '/priser': typeof PriserRoute
   '/resultater': typeof ResultaterRoute
+  '/spiller': typeof SpillerRoute
+  '/spillere': typeof SpillereRoute
   '/support': typeof SupportRoute
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
@@ -389,12 +423,14 @@ export interface FileRoutesById {
   '/api/billing/webhook': typeof ApiBillingWebhookRoute
   '/api/board/designs': typeof ApiBoardDesignsRoute
   '/api/board/pin-reset': typeof ApiBoardPinResetRoute
+  '/api/board/players': typeof ApiBoardPlayersRoute
   '/api/board/session': typeof ApiBoardSessionRoute
   '/api/board/state': typeof ApiBoardStateRoute
   '/api/live/refresh': typeof ApiLiveRefreshRoute
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live/': typeof ApiLiveIndexRoute
+  '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -412,6 +448,8 @@ export interface FileRouteTypes {
     | '/opret'
     | '/priser'
     | '/resultater'
+    | '/spiller'
+    | '/spillere'
     | '/support'
     | '/support-center'
     | '/turnering'
@@ -435,12 +473,14 @@ export interface FileRouteTypes {
     | '/api/billing/webhook'
     | '/api/board/designs'
     | '/api/board/pin-reset'
+    | '/api/board/players'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live/'
+    | '/api/spillere/$id/foto'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -456,6 +496,8 @@ export interface FileRouteTypes {
     | '/opret'
     | '/priser'
     | '/resultater'
+    | '/spiller'
+    | '/spillere'
     | '/support'
     | '/support-center'
     | '/turnering'
@@ -479,12 +521,14 @@ export interface FileRouteTypes {
     | '/api/billing/webhook'
     | '/api/board/designs'
     | '/api/board/pin-reset'
+    | '/api/board/players'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live'
+    | '/api/spillere/$id/foto'
   id:
     | '__root__'
     | '/'
@@ -500,6 +544,8 @@ export interface FileRouteTypes {
     | '/opret'
     | '/priser'
     | '/resultater'
+    | '/spiller'
+    | '/spillere'
     | '/support'
     | '/support-center'
     | '/turnering'
@@ -523,12 +569,14 @@ export interface FileRouteTypes {
     | '/api/billing/webhook'
     | '/api/board/designs'
     | '/api/board/pin-reset'
+    | '/api/board/players'
     | '/api/board/session'
     | '/api/board/state'
     | '/api/live/refresh'
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live/'
+    | '/api/spillere/$id/foto'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -545,6 +593,8 @@ export interface RootRouteChildren {
   OpretRoute: typeof OpretRoute
   PriserRoute: typeof PriserRoute
   ResultaterRoute: typeof ResultaterRoute
+  SpillerRoute: typeof SpillerRoute
+  SpillereRoute: typeof SpillereRoute
   SupportRoute: typeof SupportRoute
   SupportCenterRoute: typeof SupportCenterRoute
   TurneringRoute: typeof TurneringRoute
@@ -568,12 +618,14 @@ export interface RootRouteChildren {
   ApiBillingWebhookRoute: typeof ApiBillingWebhookRoute
   ApiBoardDesignsRoute: typeof ApiBoardDesignsRoute
   ApiBoardPinResetRoute: typeof ApiBoardPinResetRoute
+  ApiBoardPlayersRoute: typeof ApiBoardPlayersRoute
   ApiBoardSessionRoute: typeof ApiBoardSessionRoute
   ApiBoardStateRoute: typeof ApiBoardStateRoute
   ApiLiveRefreshRoute: typeof ApiLiveRefreshRoute
   ApiMediaIdRoute: typeof ApiMediaIdRoute
   TavleDemoSportIdRoute: typeof TavleDemoSportIdRoute
   ApiLiveIndexRoute: typeof ApiLiveIndexRoute
+  ApiSpillereIdFotoRoute: typeof ApiSpillereIdFotoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -667,6 +719,20 @@ declare module '@tanstack/react-router' {
       path: '/resultater'
       fullPath: '/resultater'
       preLoaderRoute: typeof ResultaterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/spiller': {
+      id: '/spiller'
+      path: '/spiller'
+      fullPath: '/spiller'
+      preLoaderRoute: typeof SpillerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/spillere': {
+      id: '/spillere'
+      path: '/spillere'
+      fullPath: '/spillere'
+      preLoaderRoute: typeof SpillereRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/support': {
@@ -830,6 +896,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiBoardPinResetRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/board/players': {
+      id: '/api/board/players'
+      path: '/api/board/players'
+      fullPath: '/api/board/players'
+      preLoaderRoute: typeof ApiBoardPlayersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/board/session': {
       id: '/api/board/session'
       path: '/api/board/session'
@@ -872,6 +945,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TavleDemoSportIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/spillere/$id/foto': {
+      id: '/api/spillere/$id/foto'
+      path: '/api/spillere/$id/foto'
+      fullPath: '/api/spillere/$id/foto'
+      preLoaderRoute: typeof ApiSpillereIdFotoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -889,6 +969,8 @@ const rootRouteChildren: RootRouteChildren = {
   OpretRoute: OpretRoute,
   PriserRoute: PriserRoute,
   ResultaterRoute: ResultaterRoute,
+  SpillerRoute: SpillerRoute,
+  SpillereRoute: SpillereRoute,
   SupportRoute: SupportRoute,
   SupportCenterRoute: SupportCenterRoute,
   TurneringRoute: TurneringRoute,
@@ -912,12 +994,14 @@ const rootRouteChildren: RootRouteChildren = {
   ApiBillingWebhookRoute: ApiBillingWebhookRoute,
   ApiBoardDesignsRoute: ApiBoardDesignsRoute,
   ApiBoardPinResetRoute: ApiBoardPinResetRoute,
+  ApiBoardPlayersRoute: ApiBoardPlayersRoute,
   ApiBoardSessionRoute: ApiBoardSessionRoute,
   ApiBoardStateRoute: ApiBoardStateRoute,
   ApiLiveRefreshRoute: ApiLiveRefreshRoute,
   ApiMediaIdRoute: ApiMediaIdRoute,
   TavleDemoSportIdRoute: TavleDemoSportIdRoute,
   ApiLiveIndexRoute: ApiLiveIndexRoute,
+  ApiSpillereIdFotoRoute: ApiSpillereIdFotoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
