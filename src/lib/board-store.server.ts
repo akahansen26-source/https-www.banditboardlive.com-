@@ -920,7 +920,7 @@ function publicPlayers(raw: string | null, venueName: string) {
   };
 }
 
-async function boardByOverlayKey(key: string, since?: string | null) {
+export async function boardByOverlayKey(key: string, since?: string | null) {
   if (!/^[A-Za-z0-9_-]{20,80}$/.test(key)) throw new Error("Linket er ugyldigt.");
   const sql = await getSql();
   const rows = await sql.query<{

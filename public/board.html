@@ -1053,6 +1053,7 @@ a.btn{text-decoration:none}
 .drink small{display:block;font-size:.34em;font-weight:800;margin-top:6px}
 @keyframes drinkpop{from{transform:translateX(-50%) scale(.4);opacity:0}to{transform:translateX(-50%) scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.drink{animation:none}}
+.gbadge{display:inline-block;margin-left:6px;font-size:.8em}.gres{display:grid;gap:8px;margin-top:12px;max-height:55vh;overflow:auto}.gitem{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:14px;background:color-mix(in srgb,currentColor 6%,transparent)}.gitem div{flex:1;min-width:0}.gitem b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gitem small{display:block;opacity:.75}.gnote{padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--ok) 14%,transparent);margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -1331,12 +1332,12 @@ return `<div class="desk ${noside?'noside':''} ${nomain?'nomain':''}" id="desk">
 
 function pgrid(){const q=pq.toLowerCase();const list=S.players.filter(p=>!q||[fullName(p),p.club,p.sponsor].join(' ').toLowerCase().includes(q));
 if(!list.length)return `<p class="mut">Ingen spillere matcher “${esc(pq)}”.</p>`;
-return list.map(p=>`<button class="pcard" data-act="editp" data-v="${p.id}">${avatar(p,'xl')}<b>${esc(fullName(p))}</b><span class="pnum">${p.number!=null?'#'+p.number+' · ':''}${esc(p.id)}${(()=>{const t=S.teams.find(x=>Array.isArray(x.pids)&&x.pids.includes(p.id));return t?' · '+esc(t.name):''})()}</span>${p.club?`<small>${esc(p.club)}</small>`:''}${p.sponsor?`<em>${esc(p.sponsor)}</em>`:''}</button>`).join('')}
+return list.map(p=>`<button class="pcard" data-act="editp" data-v="${p.id}">${avatar(p,'xl')}<b>${esc(fullName(p))}${p.gid?'<span class="gbadge" title="Egen profil i landskartoteket">🌍</span>':''}</b><span class="pnum">${p.number!=null?'#'+p.number+' · ':''}${esc(p.id)}${(()=>{const t=S.teams.find(x=>Array.isArray(x.pids)&&x.pids.includes(p.id));return t?' · '+esc(t.name):''})()}</span>${p.club?`<small>${esc(p.club)}</small>`:''}${p.sponsor?`<em>${esc(p.sponsor)}</em>`:''}</button>`).join('')}
 function viewPlayers(){
 const tabs=`<div class="seg" style="margin-bottom:14px"><button class="${ptab==='p'?'on':''}" data-act="ptab" data-v="p">Spillere (${S.players.length})</button><button class="${ptab==='t'?'on':''}" data-act="ptab" data-v="t">Hold (${S.teams.length})</button></div>`;
 if(ptab==='t')return `<div class="phead"><h1>Kartotek</h1><button class="btn pri" data-act="newt">Opret hold</button></div>${tabs}<div class="pgrid">${tgrid()}</div>`;
-if(!S.players.length)return `<div class="phead"><h1>Kartotek</h1></div>${tabs}<div class="empty"><h1>Kartoteket er tomt</h1><p>Opret klubbens spillere med navn, klub, sponsor og foto – eller lad dem oprette sig selv ved at scanne QR-koden.</p><div class="row"><button class="btn pri" data-act="newp">Opret spiller</button><button class="btn" data-act="import">📥 Importér fra fil</button><button class="btn" data-act="qrme">QR til spillerne</button><button class="btn" data-act="demo">Hent demo-spillere</button></div></div>`;
-return `<div class="phead"><h1>Kartotek</h1><input id="psearch" placeholder="Søg navn, klub eller sponsor" value="${esc(pq)}" aria-label="Søg"><button class="btn" data-act="import">📥 Importér spillere</button><button class="btn" data-act="qrme">QR til spillerne</button><button class="btn pri" data-act="newp">Opret spiller</button></div>${tabs}<div class="pgrid" id="pgrid">${pgrid()}</div>`}
+if(!S.players.length)return `<div class="phead"><h1>Kartotek</h1></div>${tabs}<div class="empty"><h1>Kartoteket er tomt</h1><p>Opret klubbens spillere med navn, klub, sponsor og foto – eller lad dem oprette sig selv ved at scanne QR-koden.</p><div class="row"><button class="btn pri" data-act="newp">Opret spiller</button><button class="btn" data-act="gsearch">🌍 Hent fra landskartoteket</button><button class="btn" data-act="import">📥 Importér fra fil</button><button class="btn" data-act="qrme">QR til spillerne</button><button class="btn" data-act="demo">Hent demo-spillere</button></div></div>`;
+return `<div class="phead"><h1>Kartotek</h1><input id="psearch" placeholder="Søg navn, klub eller sponsor" value="${esc(pq)}" aria-label="Søg"><button class="btn" data-act="gsearch">🌍 Landskartotek</button><button class="btn" data-act="import">📥 Importér spillere</button><button class="btn" data-act="qrme">QR til spillerne</button><button class="btn pri" data-act="newp">Opret spiller</button></div>${tabs}<div class="pgrid" id="pgrid">${pgrid()}</div>`}
 
 function viewTour(){const st=S.settings;const su=S.signups.filter(id=>S.players.some(p=>p.id===id));
 return `<div class="phead"><h1>Turneringer</h1><button class="btn" data-act="qrme">QR til tilmelding</button></div>
@@ -2051,12 +2052,26 @@ function openRules(){const kg=S.game&&S.game.mode==='kegle';if(S.game&&S.game.mo
 <p>Spillet kan kun afsluttes ved at vælte kegler, eller når modspilleren laver de nødvendige skæve. Der er ikke efterstød. I parskomar skiftes makkerne automatisk.</p>`)+`<p class="mut" style="margin-top:12px">Uddrag af DDBU's regler via billard.dk.</p><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`;}
 function openWin(m){const url=location.href.split('#')[0]+'#'+m;let w=null;try{w=window.open(url,'cueboard-'+m)}catch(e){}if(!w)toast('Vinduet blev blokeret. Kopiér linket under Indstillinger.')}
 
+/* ---------- landskartotek (spillerens egen profil, delt på tværs af steder) ---------- */
+let gRes=null,gQ='',gT=0;
+const gApi=(q,o)=>fetch('/api/board/players'+(q||''),Object.assign({headers:Object.assign({'content-type':'application/json'},bbHeaders()),credentials:'include',cache:'no-store'},o||{})).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Det gik galt – prøv igen.');return j});
+function gModal(){const list=gRes===null?`<p class="mut">${gQ.length>=2?'Søger …':'Skriv mindst 2 bogstaver af navnet eller klubben.'}</p>`:gRes.error?`<p class="warn">${esc(gRes.error)}</p>`:!gRes.length?`<p class="mut">Ingen spillere matcher “${esc(gQ)}”. Spilleren kan selv oprette sig på banditboardlive.com/spiller – eller scanne jeres QR-kode.</p>`:gRes.map(x=>{const on=S.players.some(p=>p.gid===x.id);return `<div class="gitem">${avatar({first:x.first,last:x.last,photo:x.photo})}<div><b>${esc((x.first+' '+x.last).trim())}</b><small>${esc([x.club,x.region].filter(Boolean).join(' · '))}</small></div>${on?'<span class="mut">✓ På tavlen</span>':`<button class="btn sm pri" data-act="gadd" data-v="${esc(x.id)}">Tilføj</button>`}</div>`}).join('');
+ openModal(`<h2>🌍 Landskartotek</h2><p class="mut">Spillere fra hele landet, som selv har oprettet en profil. Henter I en spiller ind, følger navn, klub og foto med, når spilleren retter dem.</p><input id="gq" data-gq value="${esc(gQ)}" placeholder="Søg navn eller klub" aria-label="Søg i landskartoteket" autocomplete="off"><div class="gres" id="gres">${list}</div><div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`);
+ const f=$('#gq');if(f){f.focus();f.setSelectionRange(f.value.length,f.value.length)}}
+function gSearch(q){gQ=q;clearTimeout(gT);if(q.trim().length<2){gRes=null;const el=$('#gres');if(el)el.innerHTML='<p class="mut">Skriv mindst 2 bogstaver af navnet eller klubben.</p>';return}
+ gT=setTimeout(()=>{gApi('?q='+encodeURIComponent(q.trim())).then(l=>{gRes=Array.isArray(l)?l:[]}).catch(e=>{gRes={error:e.message}}).finally(()=>{if($('#gq'))gModal()})},280)}
+function gAdd(id){if(!isAdmin()){askPin();return}const x=(Array.isArray(gRes)?gRes:[]).find(y=>y.id===id);if(!x||S.players.some(p=>p.gid===id))return;const lid=nextPlayerId();
+ gApi('',{method:'POST',body:JSON.stringify({playerId:id,localId:lid})}).then(bp=>{S.players.push({id:lid,number:null,first:bp.first,last:bp.last,club:bp.club,sponsor:bp.sponsor,pin:'',photo:bp.photo,gid:bp.gid});logA('Hentede spiller fra landskartoteket',(bp.first+' '+bp.last).trim());save();render();toast((bp.first+' '+bp.last).trim()+' er tilføjet');gModal()}).catch(e=>toast(e.message))}
+let gLast=0;function gRefresh(force){if(MODE||!scheduleCloud.armed)return;const ids=S.players.filter(p=>p.gid).map(p=>p.gid);if(!ids.length||(!force&&Date.now()-gLast<5*60000))return;gLast=Date.now();
+ gApi('?ids='+encodeURIComponent(ids.join(','))).then(l=>{let ch=0;(l||[]).forEach(bp=>{const p=S.players.find(x=>x.gid===bp.gid);if(!p)return;['first','last','club','sponsor','photo'].forEach(k=>{if(bp[k]!==undefined&&p[k]!==bp[k]){p[k]=bp[k];ch++}})});if(ch){save();render()}}).catch(()=>{})}
+setInterval(()=>gRefresh(false),60000);
 /* ---------- players ---------- */
 const field=(k,l,v,x='')=>`<label class="fld"><span>${l}</span><input id="f_${k}" value="${esc(v)}" ${x} autocomplete="off"></label>`;
 function editPlayer(id){const p=id?Object.assign({},P(id)):{id:nextPlayerId(),number:null,first:'',last:'',club:'',sponsor:'',pin:'',photo:''};editing=p;editing._new=!id;
-openModal(`<h2>${id?'Rediger spiller':'Opret spiller'}</h2><div class="pform"><label class="photo"><span id="pprev">${avatar(p,'xl')}</span><input type="file" id="pphoto" accept="image/*"><span class="mut">Tryk for foto</span></label>
-<div class="fields">${field('first','Fornavn',p.first)}${field('last','Efternavn',p.last)}${field('club','Klub',p.club)}${field('sponsor','Sponsor',p.sponsor)}${field('pin','PIN (4 cifre, valgfri)',p.pin,'inputmode="numeric" maxlength="4"')}</div></div>
-<div class="mact">${id?'<button class="btn ghost danger" data-act="delp">Slet spiller</button>':''}<span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="savep">Gem spiller</button></div>`)}
+const gl=!!p.gid,ro=gl?'readonly':'';
+openModal(`<h2>${id?'Rediger spiller':'Opret spiller'}</h2>${gl?`<p class="gnote">🌍 <b>Spillerens egen profil fra landskartoteket.</b> Navn, klub, sponsor og foto retter spilleren selv på banditboardlive.com/spiller – så følger det med alle steder.</p>`:''}<div class="pform"><label class="photo"><span id="pprev">${avatar(p,'xl')}</span>${gl?'<span class="mut">Spillerens eget foto</span>':'<input type="file" id="pphoto" accept="image/*"><span class="mut">Tryk for foto</span>'}</label>
+<div class="fields">${field('first','Fornavn',p.first,ro)}${field('last','Efternavn',p.last,ro)}${field('club','Klub',p.club,ro)}${field('sponsor','Sponsor',p.sponsor,ro)}${field('pin','PIN (4 cifre, valgfri)',p.pin,'inputmode="numeric" maxlength="4"')}</div></div>
+<div class="mact">${id?'<button class="btn ghost danger" data-act="delp">Slet spiller</button>':''}${gl?'<button class="btn ghost" data-act="gunlink">Fjern kobling</button>':''}<span class="sp"></span><button class="btn" data-act="close">Annuller</button><button class="btn pri" data-act="savep">Gem spiller</button></div>`)}
 function savePlayer(){if(!editing)return;['first','last','club','sponsor','pin'].forEach(k=>editing[k]=$('#f_'+k).value.trim());
 if(!editing.first)return toast('Skriv mindst et fornavn');
 if(editing.pin&&!/^\d{4}$/.test(editing.pin))return toast('PIN skal være 4 cifre');
@@ -2246,7 +2261,7 @@ function phoneView(){const st=S.settings;
 const liveCloud=net==='live'||scheduleCloud.armed||!!window.__bbJoin;
 const warn=liveCloud?'<p style="color:#34d399;font-weight:700">Forbundet til BanditBoard Live. Det du gemmer, kommer med på klubbens tavle.</p>':`<p class="warn">${net==='offline'?'Forbindelsen til klubbens BanditBoard Live er tabt.':'Ikke forbundet til klubbens BanditBoard Live.'} Ændringer gemmes kun på denne telefon.</p>`;
 const head=`<header class="ph">${brandMark('ph')}<span class="phv">${esc(st.venue)}</span></header>`;
-if(MODE==='mig')return head+`<main class="phm"><h1>Find dig selv</h1>${warn}<input id="msearch" placeholder="Søg dit navn" value="${esc(pq)}" aria-label="Søg"><div class="plist" id="mlist">${mlist()}</div><a class="btn pri big" href="#profil/ny">Opret mig som ny spiller</a></main>`;
+if(MODE==='mig')return head+`<main class="phm"><h1>Find dig selv</h1>${warn}${window.__bbJoin?`<a class="btn big" style="margin:6px 0 14px" href="/spiller?sted=${encodeURIComponent(window.__bbJoin)}">🌍 Har du en spillerprofil? Tilføj dig med den</a>`:''}<input id="msearch" placeholder="Søg dit navn" value="${esc(pq)}" aria-label="Søg"><div class="plist" id="mlist">${mlist()}</div><a class="btn pri big" href="#profil/ny">Opret mig som ny spiller</a></main>`;
 const id=MODE.split('/')[1],isNew=id==='ny',exists=S.players.some(p=>p.id===id);
 if(!isNew&&!exists)return head+`<main class="phm"><h1>Spilleren findes ikke</h1>${warn}<a class="btn" href="#mig">Find dig selv</a></main>`;
 const p=isNew?null:P(id);
@@ -2857,6 +2872,9 @@ case 'impdo':doImport();break;
 case 'imptpl':importTemplate(v);break;
 case 'editp':editPlayer(v);break;
 case 'savep':savePlayer();break;
+case 'gsearch':gRes=null;gModal();if(gQ.length>=2)gSearch(gQ);break;
+case 'gadd':gAdd(v);break;
+case 'gunlink':{if(!isAdmin()){askPin();break}const e=editing;if(!e||!e.gid)break;const gid=e.gid;gApi('?id='+encodeURIComponent(gid),{method:'DELETE'}).catch(()=>{});S.players.forEach(p=>{if(p.gid===gid)delete p.gid});logA('Fjernede kobling til landskartoteket',fullName(e));save();closeModal();toast('Spilleren er nu kun lokal på jeres tavle');render();break}
 case 'delp':{const id=editing.id,name=fullName(editing);ask(`Slet ${name}?`,'Slet spiller',()=>{logA('Slettede spiller',name);S.players=S.players.filter(p=>p.id!==id);S.teams.forEach(t=>{t.pids=t.pids.filter(x=>x!==id)});S.signups=S.signups.filter(x=>x!==id);setup.sel=setup.sel.filter(x=>x!==id);save();render();toast('Spiller slettet')});break}
 case 'demo':addDemo();break;
 case 'close':closeModal();break;
@@ -3052,6 +3070,7 @@ if(t.dataset&&t.dataset.dz&&dEdit){const k=t.dataset.dz;if(k.startsWith('c.'))dE
 if(t.dataset&&t.dataset.bz&&bEdit){const k=t.dataset.bz;bEdit[k]=k==='names'?t.value.split('\n').map(x=>x.trim()).filter(Boolean):t.value;refreshBPrev();return}
 if(t.dataset&&t.dataset.edit&&S.game){const s=side(S.game,t.dataset.edit),d=parseEdit(t.value,s?s.score:0),em=$(`[data-edp="${t.dataset.edit}"]`);t.classList.remove('err');if(em)em.textContent=d===null||!s?'':isNaN(d)?'?':'→ '+(S.game.dir==='down'?Math.max(0,s.score+d):s.score+d);return}
 if(t.id==='psearch'){pq=t.value;$('#pgrid').innerHTML=pgrid();return}
+if(t.id==='gq'){gSearch(t.value);return}
 if(t.id==='msearch'){pq=t.value;$('#mlist').innerHTML=mlist();return}
 if(t.id==='asearch'){aq=t.value;$('#alist').innerHTML=auditList();return}
 if(t.id==='hq'){hfl.q=t.value;hfl.limit=100;$('#htable').innerHTML=hTable();return}
@@ -3134,7 +3153,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-tolv';
+const BOARD_BUILD='2026-12-07-kartotek';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
@@ -3320,7 +3339,7 @@ async function startApp(){
   else S=local;
   if(me.venueName&&(!S.settings.venue||S.settings.venue==='Min klub')) S.settings.venue=me.venueName;
   if(me.contactName&&!S.settings.operator) S.settings.operator=me.contactName;
-  scheduleCloud.armed=true;
+  scheduleCloud.armed=true;setTimeout(()=>gRefresh(true),4000);
   const reload=()=>{if(sock&&sock.connected&&srvCore)return;const loc=S&&S.tables;S=bindTables(load());if(loc)S.tables=S.tables.map(t=>{const l=loc.find(x=>x.id===t.id);return l&&(l.rev||0)>(t.rev||0)?l:t});bumpTableRevs(false);render()};
   if(bc)bc.onmessage=reload;
   addEventListener('storage',e=>{if(e.key===KEY)reload()});
