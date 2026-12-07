@@ -4474,3 +4474,41 @@ Sender ikke lige nu
 Skjult af administrator
 ■ Stop markering
 ● Vi sender nu
+Pot
+Elevatorpot
+12'er pot
+Takst pr. streg
+Takst pr. streg i kroner
+1 kr
+5 kr
+10 kr
+Uden penge
+12'er pot (DDBU): 6 point i ét stød = 1 streg, 8 = 2, 10 = 3 osv. Konge alene = 5 ekstra streger. Skæve tæller man selv (elevator), og modstanderne får streger for dem (1 streg for 2 eller 4 skæve). Den, der går ud, får 5 streger. Til sidst afregnes forskellen i streger × takst.
+Elevatorpot: dine skæve lægges til din egen score – du ryger op igen i stedet for at give point til modstanderne.
++5 streger
+Konge alene: 6 point og 5 ekstra streger
+👑 Konge alene · 6 point + 5 streger
+12'er pot – afregning
+Sjov ved bordet
+🍺 Drikketid
+Vis "Drikketid!" på tavlen, storskærmen og OBS, når et stød får to spillere til at stå lige.
+streg
+streger
+Streger:
+Streger
+Afregning
+Forskellen i streger mellem hver to spillere ×
+Drikketid
+står lige på
+🍺 Drikketid!
+gik ud
+konge alene
+skæve – tæller selv (elevator)
+skæve (elevator)
+(elevator)
+skæve fra
+hver af de andre
+Skæve (elevator):
+Slog drikketid til
+Slog drikketid fra
+, elevatorpot
