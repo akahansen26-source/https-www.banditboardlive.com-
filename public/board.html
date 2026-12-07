@@ -1195,7 +1195,7 @@ function viewSetup(){
       ${(+setup.ptarget||0)>0?`<label class="tog"><input type="checkbox" data-act="elim" ${setup.elim?'checked':''}><span>Udspil – hold/spillere låses ved målet, resten spiller videre</span></label>`:''}`:b3?`<div class="fldrow"><span>Distance</span>${seg('btarget',[[15,'15'],[20,'20'],[25,'25'],[30,'30'],[40,'40']])}<input type="number" min="1" data-setup="btarget" value="${setup.btarget||30}" aria-label="Distance"></div>`
       :fm?`<div class="fldrow"><span>Distance</span>${seg('ftarget',[[40,'40'],[60,'60'],[80,'80'],[100,'100']])}<input type="number" min="1" data-setup="ftarget" value="${setup.ftarget||60}" aria-label="Distance"></div>`
       :k?`<div class="fldrow"><span>Mål</span>${seg('target',[[100,'100'],[200,'200'],[300,'300']])}<input type="number" min="1" data-setup="target" value="${setup.target}" aria-label="Mål"></div>`
-      :`<div class="fldrow"><span>Startscore</span>${seg('start',[[40,'40'],[60,'60'],[80,'80'],[100,'100']])}<input type="number" min="1" data-setup="start" value="${setup.start}" aria-label="Startscore"></div>
+      :`<div class="fldrow"><span>Startscore</span>${seg('start',[[40,'40'],[60,'60'],[70,'70'],[80,'80'],[100,'100']])}<input type="number" min="1" data-setup="start" value="${setup.start}" aria-label="Startscore"></div>
         <div class="fldrow"><span>Retning</span>${seg('dir',[['down','Tæl ned'],['up','Tæl op']])}</div>
         <div class="fldrow"><span>Pot</span>${seg('variant',[['normal','Almindelig'],['elevator','Elevatorpot'],['tolv',"12'er pot"]])}</div>
         ${setup.variant==='tolv'?`<div class="fldrow"><span>Takst pr. streg</span>${seg('takst',[[1,'1 kr'],[5,'5 kr'],[10,'10 kr'],[0,'Uden penge']])}<input type="number" min="0" step="1" data-setup="takst" value="${+setup.takst||0}" aria-label="Takst pr. streg i kroner"></div>
@@ -3341,7 +3341,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-nyt';
+const BOARD_BUILD='2026-12-07-70';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
