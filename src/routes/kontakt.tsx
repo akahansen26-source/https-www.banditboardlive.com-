@@ -11,7 +11,17 @@ import { companyCityLine, hasCompanyInfo } from "@/lib/company";
 import { SUPPORT_CATEGORIES } from "@/lib/support-shared";
 import { sendSupportMessage, supportBoardHints } from "@/lib/support";
 
-export const Route = createFileRoute("/kontakt")({ loader: () => loadFixedPage("kontakt"), component: ContactPage });
+type ContactSearch = { kategori?: string; emne?: string; besked?: string };
+export const Route = createFileRoute("/kontakt")({
+  // Felterne kan udfyldes på forhånd fra et link (fx "Bed om en liga" på tavlen).
+  validateSearch: (s: Record<string, unknown>): ContactSearch => ({
+    ...(typeof s.kategori === "string" ? { kategori: s.kategori.slice(0, 40) } : {}),
+    ...(typeof s.emne === "string" ? { emne: s.emne.slice(0, 140) } : {}),
+    ...(typeof s.besked === "string" ? { besked: s.besked.slice(0, 2000) } : {}),
+  }),
+  loader: () => loadFixedPage("kontakt"),
+  component: ContactPage,
+});
 
 function readUpload(file: File) {
   return new Promise<{ name: string; type: string; data: string }>((resolve, reject) => {
@@ -54,15 +64,16 @@ function CompanyCard() {
 
 function ContactPage() {
   const fixed = Route.useLoaderData();
+  const pre = Route.useSearch();
   const { user } = useCurrentUserState();
   const [form, setForm] = useState({
     name: "",
     email: "",
-    category: "Teknisk hjælp",
-    subject: "",
+    category: pre.kategori && (SUPPORT_CATEGORIES as readonly string[]).includes(pre.kategori) ? pre.kategori : "Teknisk hjælp",
+    subject: pre.emne ?? "",
     tournament: "",
     tableName: "",
-    message: "",
+    message: pre.besked ?? "",
     company: "",
   });
   const [file, setFile] = useState<{ name: string; type: string; data: string } | null>(null);

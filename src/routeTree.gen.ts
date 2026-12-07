@@ -30,6 +30,7 @@ import { Route as TurneringRouteImport } from './routes/turnering'
 import { Route as AdministrationIndexRouteImport } from './routes/administration.index'
 import { Route as AdministrationBundRouteImport } from './routes/administration.bund'
 import { Route as AdministrationLogRouteImport } from './routes/administration.log'
+import { Route as ApiHoldFormatsRouteImport } from './routes/api/hold-formats'
 import { Route as ApiSportsRouteImport } from './routes/api/sports'
 import { Route as BegivenhederIndexRouteImport } from './routes/begivenheder.index'
 import { Route as BegivenhederIdRouteImport } from './routes/begivenheder.$id'
@@ -159,6 +160,11 @@ const AdministrationBundRoute = AdministrationBundRouteImport.update({
 const AdministrationLogRoute = AdministrationLogRouteImport.update({
   id: '/administration/log',
   path: '/administration/log',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiHoldFormatsRoute = ApiHoldFormatsRouteImport.update({
+  id: '/api/hold-formats',
+  path: '/api/hold-formats',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiSportsRoute = ApiSportsRouteImport.update({
@@ -308,6 +314,7 @@ export interface FileRoutesByFullPath {
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
+  '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
@@ -356,6 +363,7 @@ export interface FileRoutesByTo {
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
+  '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
@@ -405,6 +413,7 @@ export interface FileRoutesById {
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
   '/administration/log': typeof AdministrationLogRoute
+  '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
@@ -455,6 +464,7 @@ export interface FileRouteTypes {
     | '/turnering'
     | '/administration/bund'
     | '/administration/log'
+    | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
@@ -503,6 +513,7 @@ export interface FileRouteTypes {
     | '/turnering'
     | '/administration/bund'
     | '/administration/log'
+    | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
@@ -551,6 +562,7 @@ export interface FileRouteTypes {
     | '/turnering'
     | '/administration/bund'
     | '/administration/log'
+    | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
@@ -600,6 +612,7 @@ export interface RootRouteChildren {
   TurneringRoute: typeof TurneringRoute
   AdministrationBundRoute: typeof AdministrationBundRoute
   AdministrationLogRoute: typeof AdministrationLogRoute
+  ApiHoldFormatsRoute: typeof ApiHoldFormatsRoute
   ApiSportsRoute: typeof ApiSportsRoute
   BegivenhederIdRoute: typeof BegivenhederIdRoute
   BegivenhederNyRoute: typeof BegivenhederNyRoute
@@ -775,6 +788,13 @@ declare module '@tanstack/react-router' {
       path: '/administration/log'
       fullPath: '/administration/log'
       preLoaderRoute: typeof AdministrationLogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/hold-formats': {
+      id: '/api/hold-formats'
+      path: '/api/hold-formats'
+      fullPath: '/api/hold-formats'
+      preLoaderRoute: typeof ApiHoldFormatsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/sports': {
@@ -976,6 +996,7 @@ const rootRouteChildren: RootRouteChildren = {
   TurneringRoute: TurneringRoute,
   AdministrationBundRoute: AdministrationBundRoute,
   AdministrationLogRoute: AdministrationLogRoute,
+  ApiHoldFormatsRoute: ApiHoldFormatsRoute,
   ApiSportsRoute: ApiSportsRoute,
   BegivenhederIdRoute: BegivenhederIdRoute,
   BegivenhederNyRoute: BegivenhederNyRoute,
