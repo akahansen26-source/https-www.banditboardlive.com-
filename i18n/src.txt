@@ -4607,3 +4607,57 @@ Kasino
 Højeste
 Billard – 3-bande
 Billard – 5-kegler
+Holdkampe
++ Ny holdkamp
+Ny holdkamp
+Ligaer og modtagere
+Skriv ligaens navn og e-mailen på den, der skal have resultaterne (fx turneringslederen). Så er modtageren udfyldt, når I sender.
++ Tilføj liga
+Holdkamp
+· afsluttet
+· sendt
+Ingen holdkampe endnu. Tryk “Ny holdkamp” for at sætte en op – hold mod hold, alle mod alle eller faste par.
+Fx Fyns Pub-liga
+E-mail til resultater
+Vælg spiller …
+– spiller
+← Alle holdkampe
+Holdopstilling
+Vælg jeres spillere fra kartoteket, og skriv modstandernes navne.
+Hver vundet kamp giver 1 point.
+Send til (e-mail)
+Bemærkning (valgfri)
+✉ Send resultat på e-mail
+Kopiér resultat
+Kampe (
+Faste par
+Alle mod alle
+Udfyld alle spillere, så kan kampene spilles.
+1 kamp mangler
+kampe mangler
+Alle kampe er spillet.
+Afslut holdkamp
+Mail åbnet
+Ingen liga
+Jeres hold
+Modstanderne
+Opret holdkamp
+kampe: spiller 1 mod 1, 2 mod 2 osv.
+kampe: hver spiller møder alle
+på modstanderholdet.
+Skriv navnene på begge hold
+Udfyld holdopstillingen først
+Afslut kampen på tavlen først – så kan holdkampen spilles her
+E-mailen ser forkert ud
+Resultatet er kopieret
+Kunne ikke kopiere
+Oprettede holdkamp
+Sendte holdkampresultat
+Afsluttede holdkamp
+Genåbnede holdkamp
+Slettede holdkamp
+Slet holdkampen
+▶ Spil på tavlen
+Fjern liga
+vandt
+mod
