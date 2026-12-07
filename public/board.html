@@ -1075,6 +1075,23 @@ a.btn{text-decoration:none}
 @keyframes celin{from{opacity:0}to{opacity:1}}@keyframes celup{from{transform:translateY(40px) scale(.9);opacity:0}to{transform:none;opacity:1}}@keyframes celbob{50%{transform:translateY(-8px) rotate(-6deg)}}@keyframes celfall{to{transform:translateY(110vh) rotate(720deg)}}
 @media (prefers-reduced-motion:reduce){.cel,.cel .pl,.cel .medal{animation:none}.cel .conf{display:none}}
 @media (max-width:640px){.cel .pod,.cel .pod.two{grid-template-columns:1fr}.cel .pl.p1{order:-1}}
+/* enkelte overlay-dele: tegnes i fast designstørrelse og zoomes skarpt til kildens størrelse */
+.ovpart{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
+.ovpin{display:inline-block}
+.ovpart .ovwrap{font-size:16px;width:1920px;padding:0}
+.ovpart.p-info .ovwrap{width:auto}.ovpart.p-info .evinfo{position:static;margin:0}
+.ovpart.p-bar .ovwrap,.ovpart.p-score .ovwrap{padding:.2em 0 .6em}
+.ovpart.p-spon .ovwrap{padding:0 0 .6em}
+.ovpart.p-drik .ovpin{padding:24px 48px 64px}
+.ovpart .drink{position:static;transform:none;max-width:none;font-size:84px;animation:drinkpop2 .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes drinkpop2{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.ovpart .cel{position:relative;inset:auto;padding:24px;background:none;overflow:visible}
+.ovpart .cel .ccard{box-shadow:0 10px 28px rgba(0,0,0,.55),inset 0 0 0 3px rgba(255,210,80,.5)}
+.ovpart .cel .ccard{width:1100px;max-height:none;overflow:visible}
+.ovpart .cel .chead b{font-size:44px}.ovpart .cel .medal{font-size:72px}.ovpart .cel .pl.p1 .medal{font-size:96px}
+.ovpart .cel .avs .av{width:120px;height:120px;font-size:44px}.ovpart .cel .pl.p1 .avs .av{width:160px;height:160px}
+.ovpart .cel .nm{font-size:34px}.ovpart .cel .pl.p1 .nm{font-size:46px}.ovpart .cel .tm{font-size:20px}.ovpart .cel .sc{font-size:24px}
+@media (prefers-reduced-motion:reduce){.ovpart .drink{animation:none}}
 </style>
 </head>
 <body>
@@ -1087,7 +1104,7 @@ const $=s=>document.querySelector(s);
 const uid=()=>Math.random().toString(36).slice(2,10);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let KEY='cueboard.v1.boot';
-let MODE=(location.hash||'').replace('#','');let TBL_ARG=null;{const mm=/^(tv|overlay|overlay-green)\/(\d+|alle)$/.exec(MODE);if(mm){MODE=mm[1];TBL_ARG=mm[2]}}
+let MODE=(location.hash||'').replace('#','');let TBL_ARG=null;{const mm=/^(tv|overlay(?:-[a-z]+)*)\/(\d+|alle)$/.exec(MODE);if(mm){MODE=mm[1];TBL_ARG=mm[2]}}
 const defaults=()=>({players:[],teams:[],audit:[],signups:[],replay:null,game:null,history:[],lastSetup:null,reserve:[],settings:{operator:'',adminPin:'',tourName:'Klubaften',scheme:'bandit',mode:'dark',font:'classic',view:'classic',venue:'Min klub',table:'Bord 1',ovTitle:'Finale bord',ovSub:'Livestream',sponsors:['City Café','Global Transport','Dansk Sportsudstyr','Pro-Kø','Stream Services']}});
 function load(){try{const r=JSON.parse(localStorage.getItem(KEY));if(r){const d=defaults();const o=Object.assign(d,r,{settings:Object.assign(d.settings,r.settings||{}),reserve:r.reserve||[],teams:r.teams||[],audit:r.audit||[],signups:r.signups||[]});const g=o.game;if(g){if(g.over===undefined)g.over=!!g.winner;g.reached=g.reached||[];g.rule=g.rule||{kegler:false};g.sides.forEach(x=>{x.feed=x.feed||[];x.cur=x.cur||0;x.sk=x.sk||{}})}return o}}catch(e){}return defaults()}
 /* ================= FLERE BORDE =================
@@ -1928,7 +1945,7 @@ function ovBig(M,tpl,spon,ev){const a=M.sides[0],b=M.sides[1];
  <div class="ccs">${stats(x)}</div></div>`;
  return `<div class="ovwrap big tpl-champ">${ev}<div class="bg"><div class="ct"><b>${esc(M.title||'Scoreboard')}</b><span>${esc(M.tour||M.sub)}</span></div><div class="cboard"></div>${card(a,0)}${card(b,1)}<div class="cinfo">${esc(info)}</div>${co?`<div class="cco">${co}</div>`:''}<div class="bgspon">${spon}</div></div></div>`}
 
-function overlay(){const g=S.game,st=S.settings;
+function overlay(part){const g=S.game,st=S.settings,noSp=!!part,evI=part==='score'?'':evInfo('ov');
 const board=activeBoard();
 const picked=pickedSponsors();
 const spon=picked.length?pickedStrip(picked,board):(board.id==='std'?sponBand():sponsorBoardHTML(board));
@@ -1936,22 +1953,35 @@ const cl=clubLogo(),bg=mediaUrl(M().band);
 const bgStyle=bg?` style="background-image:linear-gradient(rgba(12,23,45,.55),rgba(12,23,45,.8)),url('${bg}');background-size:cover;background-position:center"`:'';
 const mainAttr=` class="ovmain ${cl?'hasclub':''}"${bgStyle}`;
 const club=cl?`<span class="ovclub"><img src="${cl}" alt=""></span>`:'';
-if(!g||!g.sides.length)return `<div class="ovwrap ${ovTpl()}">${evInfo('ov')}<div${mainAttr}>${club}<div></div><div class="ovmid"><b>${esc(st.ovTitle)}</b><span>Næste kamp starter snart</span></div><div></div></div>${spon}</div>`;
+if(!g||!g.sides.length)return `<div class="ovwrap ${ovTpl()}">${evI}<div${mainAttr}>${club}<div></div><div class="ovmid"><b>${esc(st.ovTitle)}</b><span>Næste kamp starter snart</span></div><div></div></div>${noSp?'':spon}</div>`;
 const A=g.active||{},onId=g.over?null:A.teamId;
 const roster=s=>s.pids.length<2?'':`<span class="ovroster">${s.pids.map((pid,i)=>{const a=s.id===onId&&A.playerId===pid;return `<i class="${a?'act':''}">${a?'● '+esc(P(pid).first)+' – din tur':esc(P(pid).first)}</i>`}).join('')}</span>`;
 const scoreOf=s=>g.mode==='dart'?s.score:s.score;
 if(g.sides.length>2){const round=g.mode==='dart'?'Leg '+g.dart.legNo:'Runde '+(g.round||1);
- return `<div class="ovwrap ${ovTpl()}">${evInfo('ov')}<div class="ovtitle">${esc(st.ovTitle)} <span>${esc(st.ovSub)}</span> <span>${round} · ${esc(tableName())}</span>${ovClock()}</div><div class="ovmulti" style="--n:${g.sides.length}">${g.sides.map(s=>`<div class="ovteam ${s.id===onId?'on':''} ${s.place?'locked':''}"><div class="ovth"><span class="ova sm">${ovFace(s,A,onId)}</span><b class="ovtn">${esc(sideName(s))}${s.place?' 🔒':''}</b><div class="ovbox sm ${s.id===onId?'on':''}"><b>${scoreOf(s)}</b></div></div>${s.pids.length>1?roster(s):`<span class="ovroster">${s.id===onId?`<i class="act">● ${esc(P(s.pids[0]).first)} – din tur</i>`:`<i>${esc(P(s.pids[0]).club||'')}</i>`}</span>`}</div>`).join('')}</div>${g.over?resStrip(g):spon}</div>`}
+ return `<div class="ovwrap ${ovTpl()}">${evI}<div class="ovtitle">${esc(st.ovTitle)} <span>${esc(st.ovSub)}</span> <span>${round} · ${esc(tableName())}</span>${ovClock()}</div><div class="ovmulti" style="--n:${g.sides.length}">${g.sides.map(s=>`<div class="ovteam ${s.id===onId?'on':''} ${s.place?'locked':''}"><div class="ovth"><span class="ova sm">${ovFace(s,A,onId)}</span><b class="ovtn">${esc(sideName(s))}${s.place?' 🔒':''}</b><div class="ovbox sm ${s.id===onId?'on':''}"><b>${scoreOf(s)}</b></div></div>${s.pids.length>1?roster(s):`<span class="ovroster">${s.id===onId?`<i class="act">● ${esc(P(s.pids[0]).first)} – din tur</i>`:`<i>${esc(P(s.pids[0]).club||'')}</i>`}</span>`}</div>`).join('')}</div>${(noSp?'':g.over?resStrip(g):spon)}</div>`}
 const pl=(s,r)=>{const isOn=s.id===onId,multi=s.pids.length>1,p=isOn?P(A.playerId):multi?shooter(s):P(s.pids[0]);
  const head=p?fullName(p):sideName(s);const av=p?(p.photo?`<img src="${p.photo}" alt="">`:`<i>${esc(initials(p))}</i>`):(s.teamId&&T(s.teamId)&&T(s.teamId).photo?`<img src="${T(s.teamId).photo}" alt="">`:`<i>${esc(sideName(s).slice(0,2).toUpperCase())}</i>`);
  const sub=multi?`<span class="ovs">${esc(sideName(s))}${s.place?' · låst nr. '+s.place:''}</span>${roster(s)}`:`<span class="ovs">${esc([s.place?'Låst · nr. '+s.place:'',(p||{}).club].filter(Boolean).join(' / '))||'&nbsp;'}</span>`;
  return `<div class="ovp ${r?'r':''} ${isOn?'on':''} ${g.over&&g.winner===s.id?'won':''}"><span class="ovturn" title="Står for tur">S</span><span class="ova">${av}</span><div class="ovt"><b class="ovn">${esc(head)}</b>${sub}</div></div>`};
 const a=g.sides[0],b=g.sides[1]||null;
-if(!b)return `<div class="ovwrap ${ovTpl()}">${evInfo('ov')}<div${mainAttr}>${club}${pl(a,0)}<div class="ovc"><div class="ovbox on"><b>${scoreOf(a)}</b></div><div class="ovmid"><b>${esc(st.ovTitle)}</b><span>${g.mode==='dart'?'Leg '+g.dart.legNo:esc(st.ovSub)}</span></div></div><div></div></div>${spon}</div>`;
-{const T0=activeDesign().tpl;if(BIG_TPL.includes(T0))return ovBig(ovModel(g),T0,g.over?resStrip(g):spon,evInfo('ov'))}
+if(!b)return `<div class="ovwrap ${ovTpl()}">${evI}<div${mainAttr}>${club}${pl(a,0)}<div class="ovc"><div class="ovbox on"><b>${scoreOf(a)}</b></div><div class="ovmid"><b>${esc(st.ovTitle)}</b><span>${g.mode==='dart'?'Leg '+g.dart.legNo:esc(st.ovSub)}</span></div></div><div></div></div>${noSp?'':spon}</div>`;
+{const T0=activeDesign().tpl;if(BIG_TPL.includes(T0))return ovBig(ovModel(g),T0,(noSp?'':g.over?resStrip(g):spon),evI)}
 const mid=g.mode==='dart'&&!g.over?`<b>${esc(st.ovTitle)}</b><span>Legs ${a.dlegs}–${b.dlegs}${g.dart.setsToWin?' · Sæt '+a.dsets+'–'+b.dsets:''}</span>`:g.over?(g.winner?`<b>${esc(sideName(side(g,g.winner)))}</b><span>Vinder</span>`:`<b>Uafgjort</b><span>${esc(st.ovSub)}</span>`):g.paused?`<b>${esc(st.ovTitle)}</b><span>⏸ Pause</span>`:`<b>${esc(st.ovTitle)}</b>${ovClock()||`<span>${esc(st.ovSub)}</span>`}`;
-return `<div class="ovwrap ${ovTpl()}">${evInfo('ov')}<div${mainAttr}>${club}${pl(a,0)}<div class="ovc"><div class="ovbox ${a.id===onId?'on':''}"><b>${scoreOf(a)}</b></div><div class="ovmid">${mid}</div><div class="ovbox ${b.id===onId?'on':''}"><b>${scoreOf(b)}</b></div></div>${pl(b,1)}</div>${g.over?resStrip(g):spon}</div>`}
+return `<div class="ovwrap ${ovTpl()}">${evI}<div${mainAttr}>${club}${pl(a,0)}<div class="ovc"><div class="ovbox ${a.id===onId?'on':''}"><b>${scoreOf(a)}</b></div><div class="ovmid">${mid}</div><div class="ovbox ${b.id===onId?'on':''}"><b>${scoreOf(b)}</b></div></div>${pl(b,1)}</div>${(noSp?'':g.over?resStrip(g):spon)}</div>`}
 
+/* Enkelte dele af overlayet som egne links (#overlay-bar, -score, -info, -spon, -drik, -vinder).
+   Hver del fylder hele browserkilden og tegnes i den størrelse kilden har – så bliver det skarpt. */
+const OV_PARTS={bar:1,score:1,info:1,spon:1,drik:1,vinder:1};
+function ovPartOf(m){const x=/^overlay-([a-z]+)/.exec(m||'');return x&&OV_PARTS[x[1]]?x[1]:''}
+function ovPart(p){let h='';
+ if(p==='bar'||p==='score')h=overlay(p);
+ else if(p==='info')h=`<div class="ovwrap ${ovTpl()}">${evInfo('ov')}</div>`;
+ else if(p==='spon'){const b=activeBoard(),pk=pickedSponsors();h=`<div class="ovwrap ${ovTpl()}">${pk.length?pickedStrip(pk,b):(b.id==='std'?sponBand():sponsorBoardHTML(b))}</div>`}
+ else if(p==='drik')h=drinkHTML();
+ else if(p==='vinder')h=celebrateHTML();
+ return ovDesignStyle()+`<div class="ovpart p-${p}"><div class="ovpin">${h}</div></div>`}
+function fitPart(){const o=document.querySelector('.ovpin');if(!o)return;o.style.zoom='';const w=o.offsetWidth,h=o.offsetHeight;if(!w||!h)return;o.style.zoom=String(Math.min(innerWidth/w,innerHeight/h))}
+addEventListener('resize',()=>{if(ovPartOf(MODE))fitPart()});
 function tvView(){if(TBL_ARG==='alle')return allTablesView();const g=S.game,st=S.settings;const rp=S.replay&&S.history.find(h=>h.id===S.replay);if(rp)return replayBoard(rp);
 if(!g)return `<div class="tvidle">${brandMark('xl')}<b>${esc(st.venue)}</b><span>${esc(tableName())} er ledigt${S.reserve.length?' – reserveret af '+esc(S.reserve[0]):''}</span></div>`;
 VIS=visOf(st.view);if(st.view==='big')return bigBoard(g);
@@ -1960,16 +1990,17 @@ return `<div class="tvwrap">${g.over?`<div class="winbig" style="margin-bottom:1
 function render(){const blocked=boardBlockReason();if(blocked){const root=$('#root');if(root)root.innerHTML=boardDenied(blocked);return}VIS=null;applyTheme();document.body.classList.toggle('arrange',!!arranging&&tab==='game');const root=$('#root');
 if(MODE==='turnering'){root.innerHTML=tmDisplay();fitStage()}
 else if(MODE==='tv')root.innerHTML=tvView()+evInfo('tv')+'<div class="tvhint">Dobbelttryk for fuld skærm</div>';
+else if(ovPartOf(MODE)){root.innerHTML=ovPart(ovPartOf(MODE));fitPart();root.querySelectorAll('.ovpin img').forEach(im=>{if(!im.complete)im.addEventListener('load',fitPart,{once:true})})}
 else if(MODE.startsWith('overlay'))root.innerHTML=ovDesignStyle()+overlay();
 else if(MODE==='sponsor'||MODE==='sponsor-green')root.innerHTML=sponsorView();
 else if(MODE==='mig'||MODE.startsWith('profil/'))root.innerHTML=phoneView();
 else if(isRemoteMode())root.innerHTML=remoteView();
 else{const mf=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.bbmenu')?(document.activeElement.dataset.v||'btn'):null;root.innerHTML=header()+nytHTML()+`<main class="main">${({game:viewGame,players:viewPlayers,tour:viewTour,hold:viewHold,matrix:viewMatrix,rank:viewRank,history:viewHistory,media:viewMedia,settings:viewSettings})[tab]()}</main>`;if(mf)(mf==='btn'?document.getElementById('bbmenubtn'):document.querySelector(`#bbmenulist [data-v="${mf}"]`))?.focus()}
-if(MODE!=='sponsor'&&MODE!=='sponsor-green'&&MODE!=='turnering'&&!isRemoteMode()&&!(MODE==='mig'||MODE.startsWith('profil/'))&&(MODE||tab==='game'))root.insertAdjacentHTML('beforeend',drinkHTML()+celebrateHTML());
+if(MODE!=='sponsor'&&MODE!=='sponsor-green'&&MODE!=='turnering'&&!ovPartOf(MODE)&&!isRemoteMode()&&!(MODE==='mig'||MODE.startsWith('profil/'))&&(MODE||tab==='game'))root.insertAdjacentHTML('beforeend',drinkHTML()+celebrateHTML());
 if(S.game)S.game.sides.forEach(s=>prev[s.id]=s.score);fitMatrix();syncFolderLooks();if(document.querySelector('.dsprev'))fitPrev()}
 function fitMatrix(){const tx=!MODE&&tab==='matrix'&&document.querySelector('.tmx');if(tx){fitText(tx);requestAnimationFrame(()=>fitText(tx))}}
 addEventListener('resize',()=>{clearTimeout(fitMatrix.t);fitMatrix.t=setTimeout(fitMatrix,120)});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{fitMatrix();fitStage()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{fitMatrix();fitStage();fitPart()});
 
 /* ---------- game logic ---------- */
 function startGame(){const sides=groupSides();
@@ -2444,14 +2475,20 @@ function obsModal(h){const tv=h==='tv',url=dispURL(h),grn=dispURL('overlay-green
 <p class="mut">${tv?'Åbn linket på TV’et, en tablet eller en anden computer – det virker uden login og følger tavlen live.':'Sæt linket ind som <b>Browserkilde</b> i OBS eller Streamlabs. Det virker uden login, og baggrunden er gennemsigtig.'}</p>
 <code class="url" style="display:block;margin-top:10px;word-break:break-all">${esc(url)}</code>
 <div class="row" style="margin-top:10px"><button class="btn pri" data-act="cpyurl" data-v="${esc(url)}">Kopiér link</button><button class="btn" data-act="win" data-v="${h}">Åbn vindue</button>${tv?'<button class="btn" data-act="qrtv">QR til TV</button>':`<button class="btn" data-act="cpyurl" data-v="${esc(grn)}">Kopiér med grøn baggrund</button>`}</div>
-${tv?'':`<ol class="mut" style="margin:14px 0 0 18px;line-height:1.6"><li>Tryk <b>Kopiér link</b>.</li><li>I OBS/Streamlabs: tilføj en kilde → <b>Browser</b> (Browserkilde).</li><li>Indsæt linket som URL, og sæt bredde <b>1920</b> og højde <b>1080</b>.</li><li>Placér kilden øverst i scenen, så scoreboardet ligger over kameraet.</li></ol>`}
+${tv?'':`<ol class="mut" style="margin:14px 0 0 18px;line-height:1.6"><li>Tryk <b>Kopiér link</b>.</li><li>I OBS/Streamlabs: tilføj en kilde → <b>Browser</b> (Browserkilde).</li><li>Indsæt linket som URL, og sæt bredde <b>1920</b> og højde <b>1080</b>.</li><li>Placér kilden øverst i scenen, så scoreboardet ligger over kameraet.</li></ol>
+<h3 style="margin-top:16px">Enkelte dele – placér dem frit</h3><p class="mut">Vil I have scoreboardet i bunden, sponsorerne et andet sted eller drikketid og vinder i en bestemt størrelse? Læg hver del ind som sin egen browserkilde.</p>
+${OV_PART_LINKS.map(([k,l])=>`<div class="row" style="margin-top:6px;flex-wrap:nowrap;gap:8px;align-items:center"><span style="flex:1;min-width:0">${l}</span><button class="btn sm" data-act="cpyurl" data-v="${esc(dispURL(k))}">Kopiér</button></div>`).join('')}
+<p class="mut" style="margin-top:10px">${PART_TIP}</p>`}
 <p class="mut" style="margin-top:10px">Flere links (sponsorbånd, turnering, bestemt bord) finder I under Indstillinger → Skærme og livestream. Linket er personligt – del det kun med dem, der skal bruge det.</p>
 <div class="mact"><span class="sp"></span><button class="btn" data-act="close">Luk</button></div>`)}
+const PART_TIP='<b>Skarpt billede:</b> Træk ikke kilden mindre i OBS/Streamlabs. Sæt i stedet <b>bredde</b> og <b>højde</b> i kildens egenskaber til den størrelse, den skal fylde – så tegnes den i præcis den størrelse. De enkelte dele fylder altid hele kilden. Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samlede overlay, så drikketid og vinder ikke vises to gange.';
 function dispURL(hash){if(obsK)return location.origin+'/board.html?obs='+encodeURIComponent(obsK)+'#'+hash;loadObsKey();return baseURL()+'#'+hash}
-const OBS_LINKS=[['overlay','Scoreboard-overlay (gennemsigtig baggrund)'],['overlay-green','Overlay med grøn baggrund (chroma key)'],['tv','Storskærm / TV'],['sponsor','Sponsorbånd'],['turnering','Turneringsoversigt']];
+const OV_PART_LINKS=[['overlay-bar','Kun scoreboardet (med info-linje)'],['overlay-score','Kun scoreboardet (uden info-linje)'],['overlay-info','Kun info-linjen (turnering, dato, tid, sted, timer)'],['overlay-spon','Kun sponsorbåndet'],['overlay-drik','Kun "Drikketid!"'],['overlay-vinder','Kun vinderskærmen']];
+const OBS_LINKS=[['overlay','Scoreboard-overlay (gennemsigtig baggrund)'],['overlay-green','Overlay med grøn baggrund (chroma key)'],['tv','Storskærm / TV'],['sponsor','Sponsorbånd'],['turnering','Turneringsoversigt']].concat(OV_PART_LINKS);
 function obsLinksHTML(){if(!obsK){loadObsKey();return '<p class="mut" style="margin-top:12px">Henter jeres personlige links …</p>'}
  return `<h3 style="margin-top:14px">Links til OBS / Streamlabs og TV</h3><p class="mut">Virker uden login – kopiér linket ind som <b>Browserkilde</b> i OBS eller Streamlabs (bredde 1920, højde 1080). Linket er personligt, så del det kun med dem, der skal bruge det.</p>
 ${OBS_LINKS.map(([h,l])=>`<div class="obsl" style="margin-top:8px"><span class="mut">${l}</span><div class="row" style="flex-wrap:nowrap;gap:6px"><code class="url" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(dispURL(h))}</code><button class="btn sm" data-act="cpyurl" data-v="${esc(dispURL(h))}">Kopiér</button></div></div>`).join('')}
+<p class="mut" style="margin-top:10px">${PART_TIP}</p>
 ${S.tables&&S.tables.length>1?`<p class="mut" style="margin-top:8px">Et bestemt bord: sæt <b>/2</b>, <b>/3</b> … bag på linket, fx <code>#overlay/2</code>.</p>`:''}`}
 async function playerJoinUrl(){
   if(window.__bbJoin) return location.origin+'/board.html?spiller='+encodeURIComponent(window.__bbJoin)+'#mig';
@@ -3397,7 +3434,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-obsknap';
+const BOARD_BUILD='2026-12-07-ovdele';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
@@ -3473,7 +3510,7 @@ async function pullCloud(){
 function paintShell(){
   if(MODE==='turnering')document.body.className='tm';
   else if(MODE==='tv')document.body.className='tv';
-  else if(MODE.startsWith('overlay'))document.body.className='ov'+(MODE==='overlay-green'?' green':'');
+  else if(MODE.startsWith('overlay'))document.body.className='ov'+(/-green$/.test(MODE)?' green':'');
   else if(MODE==='sponsor'||MODE==='sponsor-green')document.body.className='ov'+(MODE==='sponsor-green'?' green':'');
   else if(MODE==='mig'||MODE.startsWith('profil/'))document.body.className='phone';
   else if(isRemoteMode()){document.body.className='remote';const rc=MODE.split('/')[1];if(rc){setRemoteCode(decodeURIComponent(rc).toUpperCase());history.replaceState(null,'','#remote')}}

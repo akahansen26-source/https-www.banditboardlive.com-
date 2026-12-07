@@ -1,0 +1,15 @@
+4773	Losse onderdelen – vrij te plaatsen
+4774	Wil je het scorebord onderaan, de sponsors ergens anders of drinktijd en winnaar in een bepaald formaat? Voeg elk onderdeel toe als eigen browserbron.
+4775	Alleen het scorebord (met infobalk)
+4776	Alleen het scorebord (zonder infobalk)
+4777	Alleen de infobalk (toernooi, datum, tijd, locatie, timer)
+4778	Alleen de sponsorbalk
+4779	Alleen "Drinktijd!"
+4780	Alleen het winnaarsscherm
+4781	Scherp beeld:
+4782	Sleep de bron in OBS/Streamlabs niet kleiner. Stel in plaats daarvan de
+4783	breedte
+4784	hoogte
+4785	in de broneigenschappen in op het formaat dat hij moet innemen – dan wordt hij precies op dat formaat getekend. De losse onderdelen vullen altijd de hele bron. Gebruik je de losse onderdelen, gebruik dan “Alleen het scorebord” in plaats van de volledige overlay, zodat drinktijd en winnaar niet dubbel verschijnen.
+4786	Plaats de overlay-onderdelen vrij
+4787	Scorebord, infobalk, sponsorbalk, drinktijd en winnaarsscherm hebben nu elk een eigen link, zodat je ze overal in OBS en Streamlabs kunt plaatsen – haarscherp op het formaat dat je kiest.

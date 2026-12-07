@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "2026-12-07-overlay-dele",
+   "date": "2026-12-07",
+   "who": "steder",
+   "important": true,
+   "title": "Placér overlayets dele frit",
+   "text": "Scoreboard, info-linje, sponsorbånd, drikketid og vinderskærm har nu hver sit link, så I kan lægge dem hvor I vil i OBS og Streamlabs – i skarp kvalitet i den størrelse, I vælger.",
+   "link": "/board.html",
+   "linkText": "Åbn tavlen"
+  },
+  {
    "id": "2026-12-07-obs-links",
    "date": "2026-12-07",
    "who": "steder",

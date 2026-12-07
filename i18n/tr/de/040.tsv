@@ -1,0 +1,15 @@
+4773	Einzelne Teile – frei platzieren
+4774	Wollt ihr das Scoreboard unten, die Sponsoren woanders oder Trinkzeit und Sieger in einer bestimmten Größe? Fügt jeden Teil als eigene Browserquelle hinzu.
+4775	Nur das Scoreboard (mit Infozeile)
+4776	Nur das Scoreboard (ohne Infozeile)
+4777	Nur die Infozeile (Turnier, Datum, Zeit, Ort, Timer)
+4778	Nur das Sponsorband
+4779	Nur "Trinkzeit!"
+4780	Nur der Siegerbildschirm
+4781	Scharfes Bild:
+4782	Zieht die Quelle in OBS/Streamlabs nicht kleiner. Stellt stattdessen
+4783	Breite
+4784	Höhe
+4785	in den Quelleneigenschaften auf die gewünschte Größe ein – dann wird sie genau in dieser Größe gezeichnet. Die einzelnen Teile füllen immer die ganze Quelle. Nutzt ihr die einzelnen Teile, verwendet “Nur das Scoreboard” statt des ganzen Overlays, damit Trinkzeit und Sieger nicht doppelt erscheinen.
+4786	Overlay-Teile frei platzieren
+4787	Scoreboard, Infozeile, Sponsorband, Trinkzeit und Siegerbildschirm haben jetzt je einen eigenen Link, sodass ihr sie in OBS und Streamlabs frei platzieren könnt – gestochen scharf in der Größe, die ihr wählt.

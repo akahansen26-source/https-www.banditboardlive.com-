@@ -1,0 +1,15 @@
+4773	Separata delar – placera dem fritt
+4774	Vill ni ha scoreboarden längst ner, sponsorerna någon annanstans eller dricktid och vinnare i en viss storlek? Lägg in varje del som en egen webbläsarkälla.
+4775	Endast scoreboarden (med inforad)
+4776	Endast scoreboarden (utan inforad)
+4777	Endast info raden (turnering, datum, tid, plats, timer)
+4778	Endast sponsorbandet
+4779	Endast "Dricktid!"
+4780	Endast vinnarskärmen
+4781	Skarp bild:
+4782	Dra inte källan mindre i OBS/Streamlabs. Ställ i stället in
+4783	bredd
+4784	höjd
+4785	i källans egenskaper till den storlek den ska ha – då ritas den i exakt den storleken. De separata delarna fyller alltid hela källan. Använder ni de separata delarna, använd “Endast scoreboarden” i stället för hela overlayn så att dricktid och vinnare inte visas två gånger.
+4786	Placera overlayns delar fritt
+4787	Scoreboard, inforad, sponsorband, dricktid och vinnarskärm har nu varsin länk, så ni kan lägga dem var ni vill i OBS och Streamlabs – i skarp kvalitet i den storlek ni väljer.

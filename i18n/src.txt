@@ -4770,3 +4770,18 @@ Kopiér med grøn baggrund
 Henter jeres link …
 Flere links (sponsorbånd, turnering, bestemt bord) finder I under Indstillinger → Skærme og livestream. Linket er personligt – del det kun med dem, der skal bruge det.
 Placér kilden øverst i scenen, så scoreboardet ligger over kameraet.
+Enkelte dele – placér dem frit
+Vil I have scoreboardet i bunden, sponsorerne et andet sted eller drikketid og vinder i en bestemt størrelse? Læg hver del ind som sin egen browserkilde.
+Kun scoreboardet (med info-linje)
+Kun scoreboardet (uden info-linje)
+Kun info-linjen (turnering, dato, tid, sted, timer)
+Kun sponsorbåndet
+Kun "Drikketid!"
+Kun vinderskærmen
+Skarpt billede:
+Træk ikke kilden mindre i OBS/Streamlabs. Sæt i stedet
+bredde
+højde
+i kildens egenskaber til den størrelse, den skal fylde – så tegnes den i præcis den størrelse. De enkelte dele fylder altid hele kilden. Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samlede overlay, så drikketid og vinder ikke vises to gange.
+Placér overlayets dele frit
+Scoreboard, info-linje, sponsorbånd, drikketid og vinderskærm har nu hver sit link, så I kan lægge dem hvor I vil i OBS og Streamlabs – i skarp kvalitet i den størrelse, I vælger.
