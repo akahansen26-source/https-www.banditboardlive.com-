@@ -4733,3 +4733,16 @@ Se alle, der sender live på YouTube, Twitch og Kick, samlet på Live-siden – 
 Se Live
 Eget scoreboard til alle sportsgrene
 Hver sportsgren har sit eget scoreboard til OBS og storskærm, og I kan lave jeres eget med klubbens farver og logo.
+🏆 Vinderskærm
+Vis vinderen og placeringerne med billede, pokal og score på tavlen, storskærmen og OBS, når en kamp slutter.
+1. plads
+2. plads
+3. plads
+vinder!
+Uafgjort!
+Gik ud
+tilbage
+Slog vinderskærm til
+Slog vinderskærm fra
+Vinderskærm med pokal
+Når en kamp slutter, popper vinderen op på tavlen, storskærmen og OBS – med billede, pokal, placeringer og score.
