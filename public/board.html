@@ -1118,7 +1118,7 @@ function logA(action,obj,user){const e={id:uid()+uid(),at:Date.now(),user:user||
 
 let sportsCat=null,sportsLoading=false;let menuOpen=false,tab='game',ptab='p',pq='',hf='all',editing=null,pendingYes=null,pendingNo=null,undo=[],prev={},arranging=false;
 if({game:1,players:1,tour:1,matrix:1,rank:1,history:1,media:1,settings:1}[MODE]){tab=MODE;MODE=''}
-let setup={sel:[],pairs:false,mode:'skomager',start:60,dir:'down',target:300,pind:true,elim:false,teams:[],variant:'normal',takst:10};
+let setup={sel:[],pairs:false,mode:'skomager',start:60,dir:'down',target:300,pind:true,elim:false,teams:[],variant:'normal',takst:10,btarget:30,ftarget:60};
 if(S.lastSetup)setup=Object.assign({},setup,S.lastSetup,{sel:[],teams:[]});
 
 /* helpers */
@@ -1141,7 +1141,7 @@ const ev=g=>{const n=Number(g.entry);return g.entry&&g.entry!=='-'&&!isNaN(n)?n:
 const roundTotal=g=>g.pending.reduce((a,x)=>a+pv(x),0)+ev(g);
 const shooter=s=>P(s.pids[(s.cur||0)%s.pids.length]);
 const bump=s=>(prev[s.id]!==undefined&&prev[s.id]!==s.score)?'bump':'';
-const kStats=(s,g)=>{const n=s.rounds.length;return `<span>Serie <b>${n?s.rounds[n-1]:0}</b></span><span>Snit <b>${n?(s.score/n).toFixed(1):'0.0'}</b></span><span>Mangler <b>${Math.max(0,g.target-s.score)}</b></span>`};
+const kStats=(s,g)=>{const n=s.rounds.length;return `<span>Serie <b>${n?s.rounds[n-1]:0}</b></span><span>Snit <b>${n?(s.score/n).toFixed(1):'0.0'}</b></span><span>Mangler <b>${Math.max(0,g.target-s.score)}</b></span>${g.disc==='bande3'?`<span>Højeste <b>${n?Math.max(...s.rounds):0}</b></span>`:''}`};
 const I={home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',game:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>',players:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',tour:'<path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/>',history:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',media:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>',rank:'<path d="M6 20V10M12 20V4M18 20v-7"/>',matrix:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M8.5 4v16M14 4v16"/>',settings:'<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>'};
 const ic=n=>`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),2600)}
@@ -1172,7 +1172,8 @@ function viewSetup(){
   const sides=groupSides();
   const last=S.lastSetup?S.lastSetup.sel.filter(id=>S.players.some(p=>p.id===id)):[];
   const pm=setup.mode==='point';
-  const k=setup.mode==='kegle';
+  const b3=setup.mode==='bande3',fm=setup.mode==='fem';
+  const k=setup.mode==='kegle'||b3;
   const seg=(key,opts)=>`<div class="seg">${opts.map(([v,l])=>`<button class="${String(setup[key])===String(v)?'on':''}" data-act="setp" data-k="${key}" data-v="${v}">${l}</button>`).join('')}</div>`;
   return `<div class="setup">
   <section class="card"><div class="ch"><h2>Vælg spillere</h2><span class="mut">Tryk i den rækkefølge, de skal støde</span></div>
@@ -1182,10 +1183,12 @@ function viewSetup(){
   </section>
   <section class="card"><h2>Spilleregler</h2>
     <div class="sports"><button class="sport ${setup.sport!=='dart'?'on':''}" data-act="setsport" data-v="billard">🎱<b>Billard</b><small>Skomager · Kegle · Pointtavle</small></button><button class="sport ${setup.sport==='dart'?'on':''}" data-act="setsport" data-v="dart">🎯<b>Dart</b><small>501 · double-out</small></button></div>
-    ${setup.sport==='dart'?dartSetupHTML():`<div class="fldrow"><span>Spiltype</span>${seg('mode',[['skomager','Skomager'],['kegle','Kegle billard'],['point','Pointtavle']])}</div>
+    ${setup.sport==='dart'?dartSetupHTML():`<div class="fldrow"><span>Spiltype</span>${seg('mode',[['skomager','Skomager'],['kegle','Kegle billard'],['fem','5-kegler'],['bande3','3-bande'],['point','Pointtavle']])}</div>
     ${pm?`<div class="fldrow"><span>Startscore</span>${seg('pstart',[[0,'0'],[20,'20'],[50,'50']])}<input type="number" min="0" data-setup="pstart" value="${setup.pstart||0}" aria-label="Startscore"></div>
       <div class="fldrow"><span>Mål</span>${seg('ptarget',[[0,'Intet'],[50,'50'],[70,'70'],[100,'100']])}<input type="number" min="0" data-setup="ptarget" value="${setup.ptarget||0}" aria-label="Mål"></div>
-      ${(+setup.ptarget||0)>0?`<label class="tog"><input type="checkbox" data-act="elim" ${setup.elim?'checked':''}><span>Udspil – hold/spillere låses ved målet, resten spiller videre</span></label>`:''}`:k?`<div class="fldrow"><span>Mål</span>${seg('target',[[100,'100'],[200,'200'],[300,'300']])}<input type="number" min="1" data-setup="target" value="${setup.target}" aria-label="Mål"></div>`
+      ${(+setup.ptarget||0)>0?`<label class="tog"><input type="checkbox" data-act="elim" ${setup.elim?'checked':''}><span>Udspil – hold/spillere låses ved målet, resten spiller videre</span></label>`:''}`:b3?`<div class="fldrow"><span>Distance</span>${seg('btarget',[[15,'15'],[20,'20'],[25,'25'],[30,'30'],[40,'40']])}<input type="number" min="1" data-setup="btarget" value="${setup.btarget||30}" aria-label="Distance"></div>`
+      :fm?`<div class="fldrow"><span>Distance</span>${seg('ftarget',[[40,'40'],[60,'60'],[80,'80'],[100,'100']])}<input type="number" min="1" data-setup="ftarget" value="${setup.ftarget||60}" aria-label="Distance"></div>`
+      :k?`<div class="fldrow"><span>Mål</span>${seg('target',[[100,'100'],[200,'200'],[300,'300']])}<input type="number" min="1" data-setup="target" value="${setup.target}" aria-label="Mål"></div>`
       :`<div class="fldrow"><span>Startscore</span>${seg('start',[[40,'40'],[60,'60'],[80,'80'],[100,'100']])}<input type="number" min="1" data-setup="start" value="${setup.start}" aria-label="Startscore"></div>
         <div class="fldrow"><span>Retning</span>${seg('dir',[['down','Tæl ned'],['up','Tæl op']])}</div>
         <div class="fldrow"><span>Pot</span>${seg('variant',[['normal','Almindelig'],['elevator','Elevatorpot'],['tolv',"12'er pot"]])}</div>
@@ -1193,7 +1196,7 @@ function viewSetup(){
           <p class="mut">12'er pot (DDBU): 6 point i ét stød = 1 streg, 8 = 2, 10 = 3 osv. Konge alene = 5 ekstra streger. Skæve tæller man selv (elevator), og modstanderne får streger for dem (1 streg for 2 eller 4 skæve). Den, der går ud, får 5 streger. Til sidst afregnes forskellen i streger × takst.</p>`:setup.variant==='elevator'?`<p class="mut">Elevatorpot: dine skæve lægges til din egen score – du ryger op igen i stedet for at give point til modstanderne.</p>`:''}
         <label class="tog"><input type="checkbox" data-act="pind" ${setup.pind!==false?'checked':''}><span>Afslut kun med væltede kegler (DDBU-regel)</span></label>
         ${setup.variant==='tolv'?'':`<label class="tog"><input type="checkbox" data-act="elim" ${setup.elim?'checked':''}><span>Udspil – spillere låses, når de når grænsen, og resten spiller videre, til én er tilbage</span></label>`}`}
-    <p class="mut" style="margin-top:10px">${pm?'Frie point med knapperne fra pointmotoren. Vælg hold/spiller og tryk – scoren opdateres med det samme.':k?'Kegle 2 · rødt 4 · lige mange serier til begge':'Kegle 2 · konge alene 6 · rødt/blegt 4 · hvid i hul 2 · alle kegler 16'}</p>
+    <p class="mut" style="margin-top:10px">${pm?'Frie point med knapperne fra pointmotoren. Vælg hold/spiller og tryk – scoren opdateres med det samme.':b3?'3-bande (DDBU): 1 point pr. karambolage – stødballen skal ramme mindst 3 bander, før den rammer den sidste bal. Man støder videre, så længe man scorer. Lige mange indgange til alle.':fm?'5-kegler (DDBU): hvid kegle 2 · rød kegle 4 · rød alene 10 · karambolage 4 · kasino 3. Ét stød ad gangen. Ved fejl får modstanderen pointene (fx 2 + scorede point).':k?'Kegle 2 · rødt 4 · lige mange serier til begge':'Kegle 2 · konge alene 6 · rødt/blegt 4 · hvid i hul 2 · alle kegler 16'}</p>
     `}
     <h3 style="margin-top:18px">Rækkefølge</h3>
     ${sides.length?`<ol class="order">${sides.map((pids,i)=>`<li><span class="ord">${i+1}</span>${ordItem(pids,i)}<button data-act="mv" data-v="${i}" data-d="-1" aria-label="Flyt op">↑</button><button data-act="mv" data-v="${i}" data-d="1" aria-label="Flyt ned">↓</button></li>`).join('')}</ol>`:`<p class="mut">Vælg mindst to spillere til venstre.</p>`}
@@ -1212,7 +1215,7 @@ return `<article class="side ${on?'on':''} ${s.place?'locked':''} ${g.over&&g.wi
 ${s.teamId&&T(s.teamId)?`<div class="thead">${tAvatar(T(s.teamId))}<b>${esc(T(s.teamId).name)}</b></div>`:''}<div class="who">${s.pids.map((id,j)=>{const p=P(id);return `<div class="pl ${isActP(g,s,id)?'shoot':''} ${!on&&s.pids.length>1&&j===sh&&!g.over?'nextup':''}">${avatar(p,'lg')}<div><b>${esc(fullName(p))}${capMark(s,id)}${skChip(s,id)}${isActP(g,s,id)&&s.pids.length>1?'<span class="dintur">DIN TUR</span>':''}</b>${p.club?`<small>${esc(p.club)}</small>`:''}${p.sponsor?`<em>${esc(p.sponsor)}</em>`:''}</div></div>`}).join('')}</div>
 <div class="lastr ${last?last.c||'':''}">${last&&vis('feed')?esc(last.t):''}</div>
 <div class="score ${bump(s)}">${s.score}</div>
-<div class="meta">${g.mode==='kegle'?kStats(s,g):`<span>Start: ${g.startLabel}</span>`}${g.tolv?`<span class="stmeta">Streger: <b>${stOf(g,s)}</b></span>`:''}${skTotal(s)?`<span class="skmeta">Skæve: <b>${skTotal(s)}</b></span>`:''}</div></article>`}
+<div class="meta">${g.mode==='kegle'?kStats(s,g):`<span>${g.disc==='fem'?'Distance':'Start'}: ${g.startLabel}</span>`}${g.tolv?`<span class="stmeta">Streger: <b>${stOf(g,s)}</b></span>`:''}${skTotal(s)?`<span class="skmeta">Skæve: <b>${skTotal(s)}</b></span>`:''}</div></article>`}
 
 function sideModern(s,i,g){const on=i===g.turn&&!g.over;
 return `<article class="side md ${on?'on':''} ${s.place?'locked':''} ${g.over&&g.winner===s.id?'won':''}" ${g.mode==='point'&&!g.over?`data-act="psel" data-v="${i}"`:''}>${s.place?`<span class="lock-tag">🔒 Nr. ${s.place}</span>`:''}${g.over&&g.loser===s.id?'<span class="lock-tag last">Sidst</span>':''}${g.elim&&!g.over?`<button class="lockbtn" data-act="lock" data-v="${s.id}" aria-label="${s.place?'Lås op':'Lås'} ${esc(sideName(s))}">${s.place?'Lås op':'Lås'}</button>`:''}<div class="mdh">${avatar(shooter(s))}<b>${esc(s.pids.length>1?shooter(s).first+' ('+sideName(s)+')':sideName(s))}</b>${vis('sk')&&skSide(s)?`<span class="skv ${skSide(s)<0?'n':'p'}">${skLab(skSide(s))}</span>`:''}${on?'<span class="dot" aria-label="Din tur"></span>':''}${g.over&&g.winner===s.id?'<span class="won-tag" style="position:static;margin-left:auto">Vinder</span>':''}</div>
@@ -1237,8 +1240,10 @@ ${standings(g).map((s,i)=>{const k=skSide(s);return `<div class="srow ${s.id===c
 
 const SK_RULES=[['kegle',2,true,'Kegle'],['konge',6,true,'Konge alene'],['roedt',4,false,'Rødt / blegt'],['hul',2,false,'Hvid i hul'],['alle',16,true,'Alle kegler']];
 const KB_RULES=[['kegle',2,true,'Kegle'],['roedt',4,false,'Rødt']];
+const B3_RULES=[['karambol',1,false,'Karambolage']];
+const FEM_RULES=[['hvid',2,true,'Hvid kegle'],['roed',4,true,'Rød kegle'],['roedalene',10,true,'Rød alene'],['karambol',4,false,'Karambolage'],['kasino',3,false,'Kasino']];
 function strokePanel(g){const tot=roundTotal(g),kg=g.mode==='kegle';
-const rules=(kg?KB_RULES:SK_RULES).map(([id,v,k,l])=>`<button data-act="add" data-v="${v}" data-kind="${id}" data-k="${k?1:0}"><span>${l}</span><b>+${v}</b>${g.tolv&&id==='konge'?'<small class="stmeta">+5 streger</small>':''}</button>`).join('');
+const rules=(g.disc==='bande3'?B3_RULES:g.disc==='fem'?FEM_RULES:kg?KB_RULES:SK_RULES).map(([id,v,k,l])=>`<button data-act="add" data-v="${v}" data-kind="${id}" data-k="${k?1:0}"><span>${l}</span><b>+${v}</b>${g.tolv&&id==='konge'?'<small class="stmeta">+5 streger</small>':''}</button>`).join('');
 return `<aside class="pad"><button class="modx" data-act="hidemod" data-v="pins" title="Skjul stødknapper" aria-label="Skjul stødknapper">×</button><div class="total"><span>${kg?'Serie':'Stød'}</span><strong>${tot}</strong><small>${g.pending.map(x=>fmtDelta(pv(x))).join(' ')}</small></div><div class="keys k2 rules ${kg?'kb':''}">${rules}</div></aside>`}
 function historyPanel(g){const kg=g.mode==='kegle';
 return `<aside class="pad"><button class="modx" data-act="hidemod" data-v="hist" title="Skjul historik" aria-label="Skjul historik">×</button>${vis('plog')?plogHTML(g,6):'<p class="mut">Pointhistorik er slået fra under Tilpas.</p>'}<div class="padfoot"><button data-act="kpad">${g.kpad==='num'?'Faste tal':'Skriv tal'}</button><button data-act="clr">Nulstil</button><button data-act="undo">Fortryd</button><button data-act="rules">Regler</button></div><div class="kbd">Mellemrum = ${kg?'Serie slut':'Næste'} · Esc = Fortryd</div></aside>`}
@@ -1267,15 +1272,15 @@ if(padOn('next'))shot.push(`<button class="next" data-act="next" ${g.over?'disab
 const shotrow=shot.length?`<div class="shotrow" style="grid-template-columns:${shot.length===1?'1fr':'1fr 1.35fr'}">${shot.join('')}</div>`:'';
 const foulBtns=[];
 if(!kg&&padOn('foul0'))foulBtns.push('<button data-act="foul" data-v="0"><span>Fejl</span><b>point</b></button>');
-if(!kg&&padOn('foul2'))foulBtns.push('<button data-act="foul" data-v="2"><span>Rød i hul</span><b>2 + point</b></button>');
-if(!kg&&padOn('foul6'))foulBtns.push('<button data-act="foul" data-v="6"><span>Fejl</span><b>6 + point</b></button>');
+if(!kg&&padOn('foul2'))foulBtns.push(g.disc==='fem'?'<button data-act="foul" data-v="2"><span>Fejl</span><b>2 + point</b></button>':'<button data-act="foul" data-v="2"><span>Rød i hul</span><b>2 + point</b></button>');
+if(!kg&&g.disc!=='fem'&&padOn('foul6'))foulBtns.push('<button data-act="foul" data-v="6"><span>Fejl</span><b>6 + point</b></button>');
 const fouls=foulBtns.length?`<div class="keys fouls" style="grid-template-columns:repeat(${foulBtns.length},1fr)">${foulBtns.join('')}</div>`:'';
 const empty=!nums&&!shotrow&&!fouls?'<p class="mut">Alle taster er skjult. Slå dem til igen herunder under Tilpas.</p>':'';
 return `<aside class="pad">${nums}${shotrow}${fouls}${skBar(g)}${empty}</aside>`}
 
 function gameBar(g){const v=S.settings.view;
 return `<div class="gbar"><div class="seg" role="group" aria-label="Visning">${[['classic','Klassisk'],['duo','2-spiller'],['modern','Moderne'],['big','TV']].map(([k,l])=>`<button class="${v===k?'on':''}" data-act="view" data-v="${k}">${l}</button>`).join('')}</div>
-${g.mode==='dart'?`<span class="chip">Dart <b>501</b></span><span class="chip">Leg <b>${g.dart.legNo}</b></span><span class="chip">Først til <b>${g.dart.legsToWin}</b>${g.dart.setsToWin?' legs · '+g.dart.setsToWin+' sæt':''}</span>`:g.mode==='kegle'?`<span class="chip">Mål <b>${g.target}</b></span><span class="chip">Indgang <b>${innings(g)}</b></span>`:`${g.dir==='up'&&!g.over&&(g.mode!=='point'||g.target>0)?`<span class="chip lim"><span>Grænse</span><button data-act="lim" data-v="-5" aria-label="Sænk grænsen med 5">−</button><button class="limv" data-act="limset" aria-label="Skriv ny grænse"><b>${g.target}</b></button><button data-act="lim" data-v="5" aria-label="Hæv grænsen med 5">+</button></span>`:`<span class="chip">${g.mode==='point'?'Pointtavle':g.dir==='down'?'Ned fra':'Op til'}${g.mode==='point'?'':' <b>'+g.startLabel+'</b>'}</span>`}${g.tolv?`<span class="chip">12'er pot${g.tolv.takst?` · <b>${g.tolv.takst} kr</b>/streg`:''}</span>`:g.variant==='elevator'?'<span class="chip">Elevatorpot</span>':''}${g.elim?`<span class="chip">Udspil · <b>${g.sides.filter(x=>!x.place).length}</b> tilbage</span>`:''}${g.rule&&g.rule.kegler?'<span class="chip">Afslut med kegler</span>':''}`}
+${g.mode==='dart'?`<span class="chip">Dart <b>501</b></span><span class="chip">Leg <b>${g.dart.legNo}</b></span><span class="chip">Først til <b>${g.dart.legsToWin}</b>${g.dart.setsToWin?' legs · '+g.dart.setsToWin+' sæt':''}</span>`:g.mode==='kegle'?`${g.disc==='bande3'?'<span class="chip">3-bande</span>':''}<span class="chip">Mål <b>${g.target}</b></span><span class="chip">Indgang <b>${innings(g)}</b></span>`:`${g.dir==='up'&&!g.over&&(g.mode!=='point'||g.target>0)?`<span class="chip lim"><span>Grænse</span><button data-act="lim" data-v="-5" aria-label="Sænk grænsen med 5">−</button><button class="limv" data-act="limset" aria-label="Skriv ny grænse"><b>${g.target}</b></button><button data-act="lim" data-v="5" aria-label="Hæv grænsen med 5">+</button></span>`:`<span class="chip">${g.mode==='point'?'Pointtavle':g.dir==='down'?'Ned fra':'Op til'}${g.mode==='point'?'':' <b>'+g.startLabel+'</b>'}</span>`}${g.disc==='bande3'?'<span class="chip">3-bande</span>':g.disc==='fem'?'<span class="chip">5-kegler</span>':''}${g.tolv?`<span class="chip">12'er pot${g.tolv.takst?` · <b>${g.tolv.takst} kr</b>/streg`:''}</span>`:g.variant==='elevator'?'<span class="chip">Elevatorpot</span>':''}${g.elim?`<span class="chip">Udspil · <b>${g.sides.filter(x=>!x.place).length}</b> tilbage</span>`:''}${g.rule&&g.rule.kegler?'<span class="chip">Afslut med kegler</span>':''}`}
 <span class="sp"></span>
 ${tmMini()}<button class="btn sm" data-act="vismod" title="Vælg hvad der vises i hvert modul">⚙ Tilpas</button><button class="btn sm ${arranging?'pri':''}" data-act="arrange" title="Træk panelerne rundt">✥ Flyt paneler</button>${g.mode!=='dart'&&vis('manual')&&!g.over?'<button class="btn sm" data-act="edit">✎ Ret tal</button>':''}${g.mode!=='dart'?'<button class="btn sm" data-act="breset">↺ Nulstil tavle</button>':''}
 <button class="btn sm" data-act="reserve">Reserver${S.reserve.length?` <b class="badge">${S.reserve.length}</b>`:''}</button>
@@ -1951,14 +1956,15 @@ function startGame(){const sides=groupSides();
 if(sides.length<(setup.sport==='dart'?1:2))return toast(setup.pairs?'Vælg spillere til mindst to sider':'Vælg mindst to spillere');
 if(setup.sport==='dart')return startDart(sides);
 if(sides.length>10)return toast('Højst 10 sider i én kamp');
-const k=setup.mode==='kegle',pm=setup.mode==='point',dir=k||pm?'up':setup.dir,start=Math.max(1,+setup.start||60),target=Math.max(1,+setup.target||300);
+const disc=setup.mode==='fem'?'fem':setup.mode==='bande3'?'bande3':'',em=disc==='fem'?'skomager':disc==='bande3'?'kegle':setup.mode;
+const k=em==='kegle',pm=em==='point',fm=disc==='fem',dir=k||pm||fm?'up':setup.dir,start=Math.max(1,+setup.start||60),target=Math.max(1,disc==='bande3'?(+setup.btarget||30):fm?(+setup.ftarget||60):(+setup.target||300));
 const pT=Math.max(0,+setup.ptarget||0),s0=k?0:pm?Math.max(0,+setup.pstart||0):(dir==='down'?start:0);
 const tms=sideTeams()||[];
 const vr=setup.mode==='skomager'&&['elevator','tolv'].includes(setup.variant)?setup.variant:'normal';
-S.game={id:uid(),mode:setup.mode,variant:vr,tolv:vr==='tolv'?{takst:Math.max(0,+setup.takst||0),st:{}}:null,dir,target:k?target:pm?pT:(dir==='down'?0:start),startLabel:k?target:pm?pT:start,startScore:s0,kpad:k?'num':'preset',rule:{kegler:!pm&&setup.pind!==false},elim:vr!=='tolv'&&!k&&!!setup.elim&&(!pm||pT>0),plog:[],placed:0,loser:null,
+S.game={id:uid(),mode:em,disc,variant:vr,tolv:vr==='tolv'?{takst:Math.max(0,+setup.takst||0),st:{}}:null,dir,target:k||fm?target:pm?pT:(dir==='down'?0:start),startLabel:k||fm?target:pm?pT:start,startScore:s0,kpad:k?'num':'preset',rule:{kegler:!pm&&!fm&&setup.pind!==false},elim:vr!=='tolv'&&!fm&&!k&&!!setup.elim&&(!pm||pT>0),plog:[],placed:0,loser:null,
   sides:sides.map((p,i)=>({id:uid(),pids:p,teamId:tms[i]||null,sk:{},score:s0,rounds:[],feed:[],cur:0,pscore:{}})),turn:0,round:1,pending:[],entry:'',winner:null,over:false,reached:[],startedAt:Date.now()};
 S.replay=null;S.lastSetup=Object.assign({},setup,{sel:[...setup.sel],teams:[...(setup.teams||[])]});undo=[];prev={};
-logA('Startede kamp',S.game.sides.map(sideName).join(' mod ')+` (${S.game.mode==='kegle'?'kegle, mål '+S.game.target:S.game.mode==='point'?'pointtavle'+(S.game.target?', mål '+S.game.target:''):'skomar '+S.game.startLabel}${S.game.variant==='tolv'?", 12'er pot, "+S.game.tolv.takst+' kr/streg':S.game.variant==='elevator'?', elevatorpot':''}${S.game.elim?', udspil':''})`);save();tab='game';render()}
+logA('Startede kamp',S.game.sides.map(sideName).join(' mod ')+` (${S.game.disc==='bande3'?'3-bande, distance '+S.game.target:S.game.disc==='fem'?'5-kegler, distance '+S.game.target:S.game.mode==='kegle'?'kegle, mål '+S.game.target:S.game.mode==='point'?'pointtavle'+(S.game.target?', mål '+S.game.target:''):'skomar '+S.game.startLabel}${S.game.variant==='tolv'?", 12'er pot, "+S.game.tolv.takst+' kr/streg':S.game.variant==='elevator'?', elevatorpot':''}${S.game.elim?', udspil':''})`);save();tab='game';render()}
 let skipUndo=false;
 function pushUndo(){if(skipUndo){skipUndo=false;return}undo.push(JSON.stringify(S.game));if(undo.length>80)undo.shift()}
 function doUndo(){if(!undo.length)return toast('Intet at fortryde');S.game=JSON.parse(undo.pop());if(!S.game.over)S.history=S.history.filter(h=>h.gid!==S.game.id);else syncHistSk(S.game);logA('Fortrød sidste handling','Kamp');save();render();toast('Sidste slag er fortrudt')}
@@ -2012,7 +2018,7 @@ if(finishing&&g.rule&&g.rule.kegler&&confirmed===undefined){const k=keglerInStro
 pushUndo();
 if(finishing&&g.rule&&g.rule.kegler&&confirmed===false){s.feed.push({t:'Ingen kegler',c:'n'});g.pending=[];passTurn(g);toast('Stødet tæller ikke – spillet skal afsluttes med kegler');save();render();return}
 const _snap=scoreSnap(g);
-logA('Registrerede '+fmtDelta(tot)+' point',shooter(s).first+(s.teamId?' ('+sideName(s)+')':''));const _o=s.score;s.rounds.push(tot);s.score=g.dir==='down'?Math.max(0,after):after;
+logA('Registrerede '+fmtDelta(tot)+' point',shooter(s).first+(s.teamId?' ('+sideName(s)+')':''));const _o=s.score;s.rounds.push(tot);s.score=g.dir==='down'?Math.max(0,after):g.disc==='fem'?Math.min(g.target,after):after;
 let _st=0;if(g.tolv){_st=stregOf(tot)+(konge?5:0)+(finishing?5:0)}
 plogAdd(g,s,tot,_o,s.score,_st?{stg:{[s.id]:_st}}:undefined);s.feed.push({t:fmtDelta(tot),c:''});g.pending=[];
 if(g.tolv){const a=stregOf(tot),b=konge?5:0;addStreg(g,s,a+b,konge?'konge alene':'');if(finishing)addStreg(g,s,5,'gik ud')}
@@ -2034,7 +2040,7 @@ else{if(g.reached.length===1&&g.reached[0]===s.id)toast(`${sideName(s)} har nåe
 save();render()}
 function finish(g){const w=g.winner?side(g,g.winner):null;
 if(g.mode==='dart')g.sides.forEach(x=>{x._rest=x.score});
-S.history.unshift({id:uid(),gid:g.id,at:Date.now(),table:tableName(),mode:g.mode,matchId:g.matchId||null,tround:g.tround||null,dart:g.mode==='dart'?{bestOf:g.dart.bestOf,setsBestOf:g.dart.setsBestOf,legs:g.dart.legsLog.slice()}:undefined,plog:(g.plog||[]).slice(),tour:S.settings.tourName||'',startLabel:g.startLabel,winner:w?sideFull(w):'',draw:!w,loser:g.loser?sideFull(side(g,g.loser)):'',sides:g.sides.map(s=>({names:s.pids.map(id=>fullName(P(id))),pids:s.pids.slice(),teamId:s.teamId||null,team:s.teamId&&T(s.teamId)?T(s.teamId).name:'',score:g.mode==='dart'?(g.dart.setsToWin?s.dsets:s.dlegs):s.score,avg:g.mode==='dart'?+dAvg(s):undefined,won:!!w&&w.id===s.id,last:g.loser===s.id,place:s.place||0,sk:Object.assign({},s.sk||{}),rounds:(s.rounds||[]).slice(),feed:(s.feed||[]).slice(-80)})),elim:!!g.elim,target:g.target,variant:g.variant||'normal',tolv:g.tolv?{takst:g.tolv.takst,rows:tolvRows(g).map(r=>({name:r.name,st:r.st,kr:r.kr}))}:undefined});
+S.history.unshift({id:uid(),gid:g.id,at:Date.now(),table:tableName(),mode:g.mode,matchId:g.matchId||null,tround:g.tround||null,dart:g.mode==='dart'?{bestOf:g.dart.bestOf,setsBestOf:g.dart.setsBestOf,legs:g.dart.legsLog.slice()}:undefined,plog:(g.plog||[]).slice(),tour:S.settings.tourName||'',startLabel:g.startLabel,winner:w?sideFull(w):'',draw:!w,loser:g.loser?sideFull(side(g,g.loser)):'',sides:g.sides.map(s=>({names:s.pids.map(id=>fullName(P(id))),pids:s.pids.slice(),teamId:s.teamId||null,team:s.teamId&&T(s.teamId)?T(s.teamId).name:'',score:g.mode==='dart'?(g.dart.setsToWin?s.dsets:s.dlegs):s.score,avg:g.mode==='dart'?+dAvg(s):undefined,won:!!w&&w.id===s.id,last:g.loser===s.id,place:s.place||0,sk:Object.assign({},s.sk||{}),rounds:(s.rounds||[]).slice(),feed:(s.feed||[]).slice(-80)})),elim:!!g.elim,target:g.target,disc:g.disc||'',variant:g.variant||'normal',tolv:g.tolv?{takst:g.tolv.takst,rows:tolvRows(g).map(r=>({name:r.name,st:r.st,kr:r.kr}))}:undefined});
 }
 function rematch(){const g=S.game,perf=s=>g.elim?(s.place?100-s.place:-1):(g.dir==='down'?-s.score:s.score);
 const order=[...g.sides].sort((a,b)=>perf(a)-perf(b)); // taber først, vinder sidst
@@ -2085,7 +2091,7 @@ d.forEach(([first,last,club,sponsor])=>S.players.push({id:nextPlayerId(),first,l
 function copyText(t){const fb=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove()};
 if(navigator.clipboard)return navigator.clipboard.writeText(t).catch(fb);fb();return Promise.resolve()}
 function exportCSV(){const rows=hRows();if(!rows.length)return toast('Ingen kampe at eksportere');
-const t=[['Dato','Sport','Turnering / event','Spillere / hold','Resultat','Vinder','Sidst','Status']].concat(rows.map(h=>[fmtDate(h.at),sportName(h.mode),h.tour||'',h.sides.map(sdName).join(' vs. '),hResult(h),h.winner||'',h.loser||'',hStatus(h)]));
+const t=[['Dato','Sport','Turnering / event','Spillere / hold','Resultat','Vinder','Sidst','Status']].concat(rows.map(h=>[fmtDate(h.at),sportName(h.mode,h.disc),h.tour||'',h.sides.map(sdName).join(' vs. '),hResult(h),h.winner||'',h.loser||'',hStatus(h)]));
 saveFile(`banditboard-historik-${stamp()}.csv`,new Blob(['\ufeff'+t.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\n')],{type:'text/csv'}))}
 function openReserve(){openModal(`<h2>Reserver bordet</h2><p class="mut">Op til to reservationer. Den første får bordet, når kampen er slut – det vises også på storskærmen.</p>
 <ol class="rlist">${S.reserve.map((n,i)=>`<li>${esc(n)}<button class="btn sm ghost danger" data-act="resdel" data-v="${i}">Fjern</button></li>`).join('')||'<li class="mut">Ingen reservationer</li>'}</ol>
@@ -2329,7 +2335,7 @@ sc.onload=()=>{if(!window.io)return staticSite();sock=window.io({auth:{code:remo
 
 /* ---------- historik & resultater ---------- */
 let hfl={q:'',sport:'all',status:'all',per:'all',from:'',to:'',tour:'all',sort:'desc',limit:100},hTour=null;
-const sportName=m=>m==='dart'?'Dart – 501':m==='kegle'?'Billard – Kegle':m==='point'?'Billard – Pointtavle':'Billard – Skomar';
+const sportName=(m,d)=>d==='bande3'?'Billard – 3-bande':d==='fem'?'Billard – 5-kegler':m==='dart'?'Dart – 501':m==='kegle'?'Billard – Kegle':m==='point'?'Billard – Pointtavle':'Billard – Skomar';
 const sdName=sd=>sd.team||(sd.names||[]).join(' & ');
 function liveRecord(t){const g=t.game;if(!g||g.over)return null;
 return {id:'live:'+t.id,tid:t.id,table:t.name,live:true,at:g.startedAt||Date.now(),mode:g.mode,tour:S.settings.tourName||'',startLabel:g.startLabel,
@@ -2353,7 +2359,7 @@ const fmtDate=t=>new Date(t).toLocaleString('da-DK',{day:'2-digit',month:'2-digi
 function hTable(){const rows=hRows(),shown=rows.slice(0,hfl.limit);
 if(!rows.length)return `<p class="mut" style="padding:16px">Ingen kampe matcher filtrene.</p>`;
 return `<div class="tscroll"><table class="rtable htab"><thead><tr><th><button class="thsort" data-act="hsort">Dato ${hfl.sort==='desc'?'↓':'↑'}</button></th><th>Sport</th><th>Turnering / event</th><th>Spillere / hold</th><th>Resultat</th><th>Status</th><th>Handlinger</th></tr></thead><tbody>
-${shown.map(h=>{const st=hStatus(h);return `<tr class="${h.live?'islive':''}"><td>${fmtDate(h.at)}</td><td>${sportName(h.mode)}</td><td>${h.table?`<span class="tst">${esc(h.table)}</span> `:''}${esc(h.tour||'–')}</td>
+${shown.map(h=>{const st=hStatus(h);return `<tr class="${h.live?'islive':''}"><td>${fmtDate(h.at)}</td><td>${sportName(h.mode,h.disc)}</td><td>${h.table?`<span class="tst">${esc(h.table)}</span> `:''}${esc(h.tour||'–')}</td>
 <td class="hp">${h.sides.map(s=>`<span class="${s.won?'w':''} ${s.last?'l':''}">${esc(sdName(s))}</span>`).join('<i> vs. </i>')}</td>
 <td class="hr">${hResult(h)}${h.edited?' <small title="Rettet">✎</small>':''}</td><td><span class="st st-${st==='Live'?'live':st==='Afbrudt'?'ab':'ok'}">${st}</span></td>
 <td class="ha">${h.live?`<button class="btn sm" data-act="hlive" data-v="${h.tid}">Se live</button>`:`<button class="btn sm" data-act="hsee" data-v="${h.id}">Se</button><button class="btn sm ghost" data-act="hedit" data-v="${h.id}">Rediger</button>`}</td></tr>`}).join('')}
@@ -2386,13 +2392,13 @@ ${hfl.q||hfl.sport!=='all'||hfl.status!=='all'||hfl.per!=='all'||hfl.tour!=='all
 function hDetail(id){const h=S.history.find(x=>x.id===id);if(!h)return;
 const rows=h.sides.map(s=>{const pl=(s.pids||[]).map((pid,i)=>{const v=(s.sk||{})[pid]||0;return `${esc((s.names||[])[i]||fullName(P(pid)))}${v?` <span class="skv ${v<0?'n':'p'}">${skLab(v)}</span>`:''}`}).join(', ');
  return `<tr><td><b>${esc(sdName(s))}</b>${s.team?`<br><small class="mut">${pl}</small>`:pl.includes('skv')?`<br><small>${pl}</small>`:''}</td><td class="r"><b>${s.score}</b></td><td>${s.won?'Vinder':s.last?'Sidst':s.place?'Nr. '+s.place:''}</td><td><small class="mut">${(s.feed||[]).map(f=>esc(f.t)).join(' · ')||(s.rounds||[]).map(fmtDelta).join(' · ')||'–'}</small></td></tr>`}).join('');
-openModal(`<h2>${esc(h.tour||'Kamp')}</h2><p class="mut">${fmtDate(h.at)} · ${sportName(h.mode)}${h.mode==='dart'?` · bedst af ${h.dart?h.dart.bestOf:'?'} legs${h.dart&&h.dart.setsBestOf?' / '+h.dart.setsBestOf+' sæt':''} · resultat i ${h.dart&&h.dart.setsBestOf?'sæt':'legs'}`:h.mode==='kegle'?' · mål '+(h.target||h.startLabel):h.mode==='point'?(h.target?' · mål '+h.target:''):' · '+h.startLabel}${h.elim?' · udspil':''} · ${hStatus(h)}${h.edited?` · rettet af ${esc(h.edited.user)} ${fmtDate(h.edited.at)}`:''}</p>
+openModal(`<h2>${esc(h.tour||'Kamp')}</h2><p class="mut">${fmtDate(h.at)} · ${sportName(h.mode,h.disc)}${h.mode==='dart'?` · bedst af ${h.dart?h.dart.bestOf:'?'} legs${h.dart&&h.dart.setsBestOf?' / '+h.dart.setsBestOf+' sæt':''} · resultat i ${h.dart&&h.dart.setsBestOf?'sæt':'legs'}`:h.mode==='kegle'?' · mål '+(h.target||h.startLabel):h.mode==='point'?(h.target?' · mål '+h.target:''):' · '+h.startLabel}${h.elim?' · udspil':''} · ${hStatus(h)}${h.edited?` · rettet af ${esc(h.edited.user)} ${fmtDate(h.edited.at)}`:''}</p>
 <div class="tscroll"><table class="rtable dtab"><thead><tr><th>Spiller / hold</th><th>Point</th><th>Resultat</th><th>Stød / serier</th></tr></thead><tbody>${rows}</tbody></table></div>${h.plog&&h.plog.length?plogHTML(h,50):''}
 <div class="mact"><button class="btn ghost danger" data-act="hdel" data-v="${h.id}">Slet</button><span class="sp"></span><button class="btn" data-act="hreplay" data-v="${h.id}">Vis på storskærm</button><button class="btn" data-act="hedit" data-v="${h.id}">Rediger</button><button class="btn pri" data-act="close">Luk</button></div>`)}
 
 let hEditId=null;
 function hEdit(id){const h=S.history.find(x=>x.id===id);if(!h)return;hEditId=id;const wi=h.sides.findIndex(s=>s.won);
-openModal(`<h2>Rediger kampresultat</h2><p class="mut">${fmtDate(h.at)} · ${sportName(h.mode)}. Ændringen gemmes i handlingsloggen.</p>
+openModal(`<h2>Rediger kampresultat</h2><p class="mut">${fmtDate(h.at)} · ${sportName(h.mode,h.disc)}. Ændringen gemmes i handlingsloggen.</p>
 <label class="fld"><span>Turnering / event</span><input id="he_tour" value="${esc(h.tour||'')}" list="he_tours"><datalist id="he_tours">${tourList().map(t=>`<option value="${esc(t.name)}">`).join('')}</datalist></label>
 ${h.sides.map((s,i)=>`<label class="fld"><span>Point – ${esc(sdName(s))}</span><input id="he_s${i}" type="number" value="${s.score}"></label>`).join('')}
 <div class="fld"><span>Vinder</span><div class="seg" id="he_w">${h.sides.map((s,i)=>`<button class="${wi===i?'on':''}" data-act="hewin" data-v="${i}">${esc(sdName(s))}</button>`).join('')}<button class="${wi<0&&!h.aborted?'on':''}" data-act="hewin" data-v="-1">Uafgjort</button><button class="${h.aborted?'on':''}" data-act="hewin" data-v="-2">Afbrudt</button></div></div>
@@ -2408,7 +2414,7 @@ logA('Ændrede kampresultat',`${before} → ${h.tour||'–'}: ${hResult(h)} (${h
 save();closeModal();render();toast('Resultatet er rettet')}
 
 function replayBoard(h){const st=S.settings;const order=[...h.sides].sort((a,b)=>(b.won?1:0)-(a.won?1:0)||(a.last?1:0)-(b.last?1:0)||(a.place&&b.place?a.place-b.place:0)||(h.mode==='skomager'&&!h.target?a.score-b.score:b.score-a.score));
-return `<div class="big"><div class="bigtop"><div class="nx"><div><span>Gensyn · ${fmtDate(h.at)}</span><b>${esc(h.aborted?'Afbrudt':h.winner?h.winner+' vandt':'Uafgjort')}</b></div></div><div class="tvbrand">${brandMark('tv')}</div><div class="tb"><span>${esc(h.tour||st.venue)}</span><b>${sportName(h.mode)}</b></div></div>
+return `<div class="big"><div class="bigtop"><div class="nx"><div><span>Gensyn · ${fmtDate(h.at)}</span><b>${esc(h.aborted?'Afbrudt':h.winner?h.winner+' vandt':'Uafgjort')}</b></div></div><div class="tvbrand">${brandMark('tv')}</div><div class="tb"><span>${esc(h.tour||st.venue)}</span><b>${sportName(h.mode,h.disc)}</b></div></div>
 <div class="stand"><div class="srow sh"><span>#</span><span>Navn</span><span>Point</span><span>Skæver</span><span>Status</span></div>
 ${order.map((s,i)=>{const v=(s.pids||[]).map(p=>(s.sk||{})[p]||0),k=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;return `<div class="srow ${s.won?'on':''}"><span class="sp1">${i+1}</span><span class="sn"><b>${esc(sdName(s))}</b></span><span class="spt">${s.score}</span><span class="ssk ${k<0?'n':k>0?'p':''}">${fmtDelta(k)}</span><span class="sst">${s.won?'Vinder':s.last?'Sidst':s.place?'Nr. '+s.place:''}</span></div>`}).join('')}</div></div>`}
 
@@ -2441,16 +2447,16 @@ function makeXlsx(sheets){const files=[
 return zipStore(files)}
 const stamp=()=>new Date().toISOString().slice(0,10);
 function exportXlsx(){const rows=hRows();if(!rows.length)return toast('Ingen kampe at eksportere');
-const k=[['Dato','Sport','Turnering / event','Spillere / hold','Resultat','Vinder','Sidst','Status']].concat(rows.map(h=>[fmtDate(h.at),sportName(h.mode),h.tour||'',h.sides.map(sdName).join(' vs. '),hResult(h),h.winner||(h.live?'':h.aborted?'':'Uafgjort'),h.loser||'',hStatus(h)]));
+const k=[['Dato','Sport','Turnering / event','Spillere / hold','Resultat','Vinder','Sidst','Status']].concat(rows.map(h=>[fmtDate(h.at),sportName(h.mode,h.disc),h.tour||'',h.sides.map(sdName).join(' vs. '),hResult(h),h.winner||(h.live?'':h.aborted?'':'Uafgjort'),h.loser||'',hStatus(h)]));
 const sp=[['Dato','Turnering / event','Sport','Spiller','Hold','Point','Skæver','Vandt','Sidst','Placering']];
-rows.forEach(h=>h.sides.forEach(s=>((s.pids&&s.pids.length)?s.pids:(s.names||[])).forEach((x,i)=>{const pid=s.pids&&s.pids.length?x:null;sp.push([fmtDate(h.at),h.tour||'',sportName(h.mode),(s.names||[])[i]||(pid?fullName(P(pid)):x),s.team||'',s.score,pid?((s.sk||{})[pid]||0):0,s.won?'Ja':'Nej',s.last?'Ja':'Nej',s.place||''])})));
+rows.forEach(h=>h.sides.forEach(s=>((s.pids&&s.pids.length)?s.pids:(s.names||[])).forEach((x,i)=>{const pid=s.pids&&s.pids.length?x:null;sp.push([fmtDate(h.at),h.tour||'',sportName(h.mode,h.disc),(s.names||[])[i]||(pid?fullName(P(pid)):x),s.team||'',s.score,pid?((s.sk||{})[pid]||0):0,s.won?'Ja':'Nej',s.last?'Ja':'Nej',s.place||''])})));
 const ph=[['Kamp (dato)','Turnering / event','Spiller / hold','Pointændring','Gammel score','Ny score','Tidspunkt','Registreret af','Note']];rows.forEach(h=>(h.plog||[]).forEach(e=>ph.push([fmtDate(h.at),h.tour||'',e.name,e.d,e.old,e.nw,new Date(e.at).toLocaleString('da-DK'),e.user||'',e.undo?'Fortrydelse':e.undone?'Fortrudt':e.foul?'Skæve (fejlstød)':''])));
 saveFile(`banditboard-historik-${stamp()}.xlsx`,makeXlsx([{name:'Kampe',rows:k,widths:[18,18,24,44,16,24,20,12]},{name:'Spillere',rows:sp,widths:[18,24,18,26,20,9,9,8,8,11]},{name:'Pointhistorik',rows:ph,widths:[18,22,26,13,13,11,20,18,18]}]))}
 function exportPdf(){const rows=hRows();if(!rows.length)return toast('Ingen kampe at eksportere');
 const f=[];if(hfl.tour!=='all')f.push('Turnering: '+hfl.tour);if(hfl.sport!=='all')f.push(sportName(hfl.sport));if(hfl.status!=='all')f.push(hfl.status);if(hfl.q)f.push('Søgning: '+hfl.q);if(hfl.per==='custom')f.push((hfl.from||'…')+' – '+(hfl.to||'…'));
 let el=$('#print');if(!el){el=document.createElement('div');el.id='print';document.body.appendChild(el)}
 el.innerHTML=`<h1>${esc(S.settings.venue)} – historik & resultater</h1><p>Udskrevet ${fmtDate(Date.now())}${f.length?' · '+esc(f.join(' · ')):''} · ${rows.length} kampe</p>
-<table><thead><tr><th>Dato</th><th>Sport</th><th>Turnering / event</th><th>Spillere / hold</th><th>Resultat</th><th>Status</th></tr></thead><tbody>${rows.map(h=>`<tr><td>${fmtDate(h.at)}</td><td>${sportName(h.mode)}</td><td>${h.table?`<span class="tst">${esc(h.table)}</span> `:''}${esc(h.tour||'–')}</td><td>${h.sides.map(s=>s.won?`<b>${esc(sdName(s))}</b>`:esc(sdName(s))).join(' vs. ')}</td><td>${hResult(h)}</td><td>${hStatus(h)}</td></tr>`).join('')}</tbody></table>`;
+<table><thead><tr><th>Dato</th><th>Sport</th><th>Turnering / event</th><th>Spillere / hold</th><th>Resultat</th><th>Status</th></tr></thead><tbody>${rows.map(h=>`<tr><td>${fmtDate(h.at)}</td><td>${sportName(h.mode,h.disc)}</td><td>${h.table?`<span class="tst">${esc(h.table)}</span> `:''}${esc(h.tour||'–')}</td><td>${h.sides.map(s=>s.won?`<b>${esc(sdName(s))}</b>`:esc(sdName(s))).join(' vs. ')}</td><td>${hResult(h)}</td><td>${hStatus(h)}</td></tr>`).join('')}</tbody></table>`;
 document.body.classList.add('printing');setTimeout(()=>{try{window.print()}catch(e){toast('Udskrift er ikke tilladt her')}setTimeout(()=>document.body.classList.remove('printing'),500)},50);
 logA('Eksporterede historik som PDF',rows.length+' kampe')}
 
@@ -3153,7 +3159,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)bbActive()
 function bbSlowOk(state){const idle=Date.now()-IDLE.last;const gap=idle<IDLE.AFTER+3600000?15*60000:60*60000;if(Date.now()-(state.t||0)<gap)return false;state.t=Date.now();return true}
 
 /* ---------- automatisk opdatering: åbne tavler henter selv en ny version, når den er lagt ud ---------- */
-const BOARD_BUILD='2026-12-07-kartotek';
+const BOARD_BUILD='2026-12-07-5kegler';
 function buildWatch(){setInterval(async()=>{try{if(IDLE.sleeping)return;
   const r=await fetch('/board.html?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const m=/const BOARD_BUILD='([^']+)'/.exec(await r.text());if(!m||m[1]===BOARD_BUILD)return;
