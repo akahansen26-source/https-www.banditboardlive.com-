@@ -1,0 +1,38 @@
+4477	Peli
+4478	Hissipeli
+4479	12-peli
+4480	Hinta per viiva
+4481	Hinta per viiva kruunuina
+4482	1 kr
+4483	5 kr
+4484	10 kr
+4485	Ilman rahaa
+4486	12-peli (DDBU): 6 pistettä yhdellä lyönnillä = 1 viiva, 8 = 2, 10 = 3 jne. Kuningas yksin = 5 lisäviivaa. Virhepisteet lasketaan itselle (hissi), ja vastustajat saavat niistä viivoja (1 viiva 2 tai 4 virhepisteestä). Ulos menevä saa 5 viivaa. Lopuksi viivojen erotus × hinta tilitetään.
+4487	Hissipeli: virhepisteesi lisätään omaan pistemäärääsi – nouset takaisin ylös sen sijaan, että antaisit pisteitä vastustajille.
+4488	+5 viivaa
+4489	Kuningas yksin: 6 pistettä ja 5 lisäviivaa
+4490	👑 Kuningas yksin · 6 pistettä + 5 viivaa
+4491	12-peli – tilitys
+4492	Hauskaa pöydän ääressä
+4493	🍺 Juoma-aika
+4494	Näytä "Juoma-aika!" taululla, isolla näytöllä ja OBS:ssä, kun lyönti tasoittaa kahden pelaajan tilanteen.
+4495	viiva
+4496	viivaa
+4497	Viivat:
+4498	Viivat
+4499	Tilitys
+4500	Viivojen erotus jokaisen pelaajaparin välillä ×
+4501	Juoma-aika
+4502	ovat tasan
+4503	🍺 Juoma-aika!
+4504	meni ulos
+4505	kuningas yksin
+4506	virhepistettä – omaan tiliin (hissi)
+4507	virhepistettä (hissi)
+4508	(hissi)
+4509	virhepisteet pelaajalta
+4510	jokaiselle muulle
+4511	Virhepisteet (hissi):
+4512	Juoma-aika päälle
+4513	Juoma-aika pois
+4514	, hissipeli
