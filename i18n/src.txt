@@ -4661,3 +4661,50 @@ Slet holdkampen
 Fjern liga
 vandt
 mod
+DM 4-mandshold (skomar)
+Fri opsætning
+Holdformater
+Lav jeres egne formater til de ligaer, I spiller i – fx Albani Cup eller en lokal liga. Start fra bunden, eller kopiér et eksisterende og ret det til.
++ Nyt holdformat
+✉ Bed om en liga
+Mangler jeres liga? Tryk “Bed om en liga”, så opretter vi den for alle steder.
+Udgiv til alle steder
+Fjern fra alle
+Gør formatet tilgængeligt på alle steders tavler
+· indbygget
+· fra BanditBoard
+· jeres eget
+Nyt holdformat
+Rediger holdformat
+Fx Albani Cup – herrer
+Beskrivelse (vises ved holdkampen)
+Fx 3 singler og 1 makker – 1 point pr. sejr
+Modtager af resultater (e-mail, valgfri)
+Kampe i en holdkamp
+Fjern kamp
++ Tilføj kamp
+1 bonuspoint til holdet med flest point i alt (ved lighed: vinderen af stafetten)
+point pr. holdkamp.
+Gem format
+Slet format
+Giv formatet et navn
+Tilføj mindst én kamp
+Formatet er udgivet til alle steder
+Formatet er fjernet fra alle steder
+Makker
+Point i alt (til bonuspointet):
+· bonuspointet afgøres, når alle kampe er spillet
+Skriv de scorede point for hver kamp (stafetten: summen af de 4 potter). Kampe spillet på tavlen udfyldes af sig selv.
+Vælg spillerne til kampen først
+Oprettede holdformat
+Rettede holdformat
+Slettede holdformat
+Udgav holdformat til alle steder
+Fjernede holdformat fra alle steder
+Kun administratorer kan udgive holdformater til alle steder.
+Kun administratorer kan fjerne holdformater.
+Formatet mangler kampe.
+Giv formatet et navn.
+Formatet findes ikke.
+Log ind først.
+Holdpoint
