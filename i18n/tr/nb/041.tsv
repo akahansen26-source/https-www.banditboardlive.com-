@@ -1,0 +1,160 @@
+4788	VAR-sjekk
+4789	Avgjørelse (f.eks. Mål godkjent)
+4790	Offside
+4791	Skade – behandling
+4792	Egen melding
+4793	Tekst på skjermen
+4794	6. frispark – 10 meter
+4795	Video support
+4796	Blått kort
+4797	Passivt spill
+4798	Videogjennomgang
+4799	Lagfeil – straffekast
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Tomt mål – ekstra utespiller
+4804	Utsatt straff
+4805	TMO
+4806	Gult kort – advarsel
+4807	Rødt kort – straff
+4808	Utvisning (gult + rødt)
+4809	Teknisk timeout
+4810	Inn ↔ ut (valgfritt)
+4811	Code violation
+4812	Straff (f.eks. Advarsel, Poengstraff)
+4813	Time violation
+4814	Hawk-Eye
+4815	Resultat (f.eks. Ute)
+4816	Let
+4817	Medisinsk timeout
+4818	Årsak (valgfritt)
+4819	Tidsoverskridelse
+4820	Rødt kort – feil
+4821	Svart kort – diskvalifikasjon
+4822	Legetilsyn
+4823	Gult + rødt kort – straffepoeng
+4824	Straffepoeng (1 eller 2)
+4825	Timeout (hvitt kort)
+4826	Expedite-regelen
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Skadepause
+4833	180!
+4834	Høy checkout
+4835	Checkout (f.eks. 170)
+4836	Ni-darter!
+4837	Fotfeil – advarsel
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Usportslig oppførsel
+4842	Extension
+4843	Push out
+4844	3 feil på rad – rack tapt
+4845	Golden break!
+4846	Free ball
+4847	Snookere kreves
+4848	Gjenplassert svart
+4849	147 – maksimumbreak!
+4850	Century break
+4851	Break (f.eks. 112)
+4852	Drikketid!
+4853	Hvem skal drikke (valgfritt)
+4854	Skjevt!
+4855	Joker brukt
+4856	Tiden er ute!
+4857	Bonusrunde
+4858	Bonusrunde slutt
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Perfekt spill – 300!
+4864	Foul – tråkket over linjen
+4865	Antall (f.eks. +1 eller +2)
+4866	Hole in one!
+4867	Hull (valgfritt)
+4868	Eagle!
+4869	Birdie
+4870	Spillet stoppet
+4871	Årsak (f.eks. Lyn i området)
+4872	Spillet gjenopptatt
+4873	Grønt flagg
+4874	Gult flagg
+4875	Dobbelt gult flagg
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Rødt flagg
+4880	Glatt bane
+4881	Blått flagg
+4882	Hvitt flagg
+4883	Svart/hvitt flagg
+4884	Svart flagg med oransje skive
+4885	Svart flagg
+4886	Raskeste runde
+4887	Tid (valgfritt)
+4888	Pitstopp
+4889	Brudd
+4890	Hvem/hvor mange (valgfritt)
+4891	Velt
+4892	Hvor (valgfritt)
+4893	Mekanisk feil
+4894	Nøytralisert
+4895	Løpet er i gang igjen
+4896	1 km igjen
+4897	Tidsstraff
+4898	Straff (f.eks. +20 s)
+4899	Bonussekunder
+4900	Sekunder (f.eks. 10)
+4901	Grønt kort – ikke skyld i tyvstart
+4902	Advarsel for tyvstart
+4903	Diskvalifisert – tyvstart
+4904	Rødt kort – diskvalifikasjon
+4905	Målfoto
+4906	Offisielt resultat
+4907	Ny rekord!
+4908	Rekord (f.eks. PB, SB, NR)
+4909	Hvitt flagg – gyldig
+4910	Rødt flagg – ugyldig
+4911	Diskvalifisert
+4912	Resultat under kontroll
+4913	Break – dommeren stopper
+4914	Kampen fortsetter
+4915	Legesjekk
+4916	Ulovlig slag
+4917	F.eks. lavt slag (valgfritt)
+4918	Matte
+4919	Senshu
+4920	Aktivitetsperiode (30 s)
+4921	Sjakk!
+4922	Ulovlig trekk
+4923	Remistilbud
+4924	Tidsnød
+4925	Teknisk pause
+4926	Spillet fortsetter
+4927	Taktisk timeout
+4928	Ace!
+4929	Skjerm: kort, flagg og meldinger
+4930	Deltaker
+4931	Andre gule kort – utvisning
+4932	Straffespark!
+4933	Straffesparket tas på nytt
+4934	7-meterkast!
+4935	Straffeslag!
+4936	Ugyldig forsøk
+4937	Knockdown
+4938	Skjermsignal
+4939	OBS / Streamlabs: enkeltdeler – plasser dem fritt
+4940	Legg inn hver del som sin egen nettleserkilde, så bestemmer dere selv hvor den står og hvor stor den er. Hver del fyller hele kilden – sett bredde og høyde i kildens egenskaper i stedet for å dra i hjørnene, så blir den skarp.
+4941	Kun scoreboardet
+4942	Kun pop-ups: kort, flagg og straffer
+4943	Kun statusbånd (f.eks. gult flagg, safety car, VAR)
+4944	Bruker dere enkeltdelene, bruk “Kun scoreboardet” i stedet for hele OBS-lenken, så pop-ups ikke vises to ganger.
+4945	Kort, flagg og straffer på skjermen
+4946	Gule og røde kort, flagg i motorsport, VAR, timeouts og mye mer dukker nå opp på tavlen, storskjermen og OBS i alle idretter. Scoreboard, pop-ups, statusbånd og vinner har også fått hver sin OBS-lenke.
+4947	Gå til idrettene

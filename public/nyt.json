@@ -1,6 +1,16 @@
 {
  "entries": [
   {
+   "id": "2026-12-08-signaler",
+   "date": "2026-12-08",
+   "who": "steder",
+   "important": true,
+   "title": "Kort, flag og straffe på skærmen",
+   "text": "Gule og røde kort, flag i motorsport, VAR, timeouts og meget mere popper nu op på tavlen, storskærmen og OBS i alle sportsgrene. Scoreboard, pop-ups, statusbånd og vinder har også fået hver sit OBS-link.",
+   "link": "/sport",
+   "linkText": "Gå til sportsgrenene"
+  },
+  {
    "id": "2026-12-07-overlay-dele",
    "date": "2026-12-07",
    "who": "steder",

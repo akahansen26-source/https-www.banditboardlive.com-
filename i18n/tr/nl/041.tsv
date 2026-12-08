@@ -1,0 +1,160 @@
+4788	VAR-check
+4789	Beslissing (bijv. Doelpunt toegekend)
+4790	Buitenspel
+4791	Blessure – behandeling
+4792	Eigen bericht
+4793	Tekst op het scherm
+4794	6e overtreding – 10 meter
+4795	Videosupport
+4796	Blauwe kaart
+4797	Passief spel
+4798	Videobeoordeling
+4799	Teamfouten – vrije worpen
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Leeg doel – extra veldspeler
+4804	Uitgestelde straf
+4805	TMO
+4806	Gele kaart – waarschuwing
+4807	Rode kaart – straf
+4808	Uitsluiting (geel + rood)
+4809	Technische time-out
+4810	In ↔ uit (optioneel)
+4811	Code violation
+4812	Straf (bijv. Waarschuwing, Puntstraf)
+4813	Time violation
+4814	Hawk-Eye
+4815	Resultaat (bijv. Uit)
+4816	Let
+4817	Medische time-out
+4818	Reden (optioneel)
+4819	Tijdsoverschrijding
+4820	Rode kaart – fout
+4821	Zwarte kaart – diskwalificatie
+4822	Medische verzorging
+4823	Geel + rood – strafpunten
+4824	Strafpunten (1 of 2)
+4825	Time-out (witte kaart)
+4826	Versnellingsregel
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Blessurepauze
+4833	180!
+4834	Hoge finish
+4835	Finish (bijv. 170)
+4836	Negendarter!
+4837	Voetfout – waarschuwing
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Onsportief gedrag
+4842	Extension
+4843	Push out
+4844	3 fouten op rij – rack verloren
+4845	Golden break!
+4846	Free ball
+4847	Snookers nodig
+4848	Zwarte opnieuw geplaatst
+4849	147 – maximum break!
+4850	Century break
+4851	Break (bijv. 112)
+4852	Drinktijd!
+4853	Wie moet drinken (optioneel)
+4854	Mis!
+4855	Joker ingezet
+4856	De tijd is om!
+4857	Bonusronde
+4858	Bonusronde voorbij
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Perfecte game – 300!
+4864	Foul – over de lijn gestapt
+4865	Aantal (bijv. +1 of +2)
+4866	Hole in one!
+4867	Hole (optioneel)
+4868	Eagle!
+4869	Birdie
+4870	Spel onderbroken
+4871	Reden (bijv. Onweer)
+4872	Spel hervat
+4873	Groene vlag
+4874	Gele vlag
+4875	Dubbel geel
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Rode vlag
+4880	Glad circuit
+4881	Blauwe vlag
+4882	Witte vlag
+4883	Zwart-witte vlag
+4884	Zwarte vlag met oranje schijf
+4885	Zwarte vlag
+4886	Snelste ronde
+4887	Tijd (optioneel)
+4888	Pitstop
+4889	Ontsnapping
+4890	Wie/hoeveel (optioneel)
+4891	Valpartij
+4892	Waar (optioneel)
+4893	Mechanisch defect
+4894	Geneutraliseerd
+4895	Koers hervat
+4896	Nog 1 km
+4897	Tijdstraf
+4898	Straf (bijv. +20 s)
+4899	Bonusseconden
+4900	Seconden (bijv. 10)
+4901	Groene kaart – geen valse start
+4902	Waarschuwing valse start
+4903	Gediskwalificeerd – valse start
+4904	Rode kaart – diskwalificatie
+4905	Fotofinish
+4906	Officieel resultaat
+4907	Nieuw record!
+4908	Record (bijv. PR, SB, NR)
+4909	Witte vlag – geldig
+4910	Rode vlag – ongeldig
+4911	Gediskwalificeerd
+4912	Resultaat wordt gecontroleerd
+4913	Break – scheidsrechter stopt
+4914	Het gevecht gaat verder
+4915	Doktercontrole
+4916	Onreglementaire slag
+4917	Bijv. lage slag (optioneel)
+4918	Matte
+4919	Senshu
+4920	Activiteitsperiode (30 s)
+4921	Schaak!
+4922	Onreglementaire zet
+4923	Remiseaanbod
+4924	Tijdnood
+4925	Technische pauze
+4926	Het spel gaat verder
+4927	Tactische time-out
+4928	Ace!
+4929	Scherm: kaarten, vlaggen en berichten
+4930	Deelnemer
+4931	Tweede gele kaart – rood
+4932	Strafschop!
+4933	Strafschop wordt overgenomen
+4934	Zevenmeter!
+4935	Penalty shot!
+4936	Ongeldige poging
+4937	Knockdown
+4938	Schermsignaal
+4939	OBS / Streamlabs: losse onderdelen – vrij te plaatsen
+4940	Voeg elk onderdeel toe als eigen browserbron, dan bepaal je zelf waar het staat en hoe groot het is. Elk onderdeel vult de hele bron – stel breedte en hoogte in bij de broneigenschappen in plaats van aan de hoeken te slepen, dan blijft het scherp.
+4941	Alleen het scorebord
+4942	Alleen pop-ups: kaarten, vlaggen en straffen
+4943	Alleen statusbalk (bijv. gele vlag, safety car, VAR)
+4944	Gebruik je de losse onderdelen, gebruik dan “Alleen het scorebord” in plaats van de volledige OBS-link, zodat pop-ups niet dubbel verschijnen.
+4945	Kaarten, vlaggen en straffen op het scherm
+4946	Gele en rode kaarten, vlaggen in de motorsport, VAR, time-outs en nog veel meer verschijnen nu in alle sporten op het bord, het grote scherm en in OBS. Scorebord, pop-ups, statusbalk en winnaar hebben ook elk een eigen OBS-link.
+4947	Naar de sporten

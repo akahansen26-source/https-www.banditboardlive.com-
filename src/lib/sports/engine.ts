@@ -14,6 +14,7 @@ import { attempts } from "./families/attempts.ts";
 import { combat } from "./families/combat.ts";
 import { chess, esport } from "./families/series.ts";
 import { lifecycle } from "./common.ts";
+import { applySignals, isSignal, signalById, signalsFor, validateSignal } from "./signals.ts";
 
 export const FAMILIES: Record<SportDef["family"], FamilyModule> = { teamscore, sets, tennis, x01, cricket, pool, snooker, custom, bowling, golf, race, attempts, combat, chess, esport };
 
@@ -105,21 +106,48 @@ export function ctxOf(m: MatchInput): MatchCtx {
   return { sport, rules: resolveValues(sport, m.rules), participants: m.participants, customEvents: m.customEvents ?? sport.customEvents ?? [] };
 }
 
+/** Signaler (kort, flag, beskeder på skærmen) ændrer ikke stillingen – sportsgrenens modul ser dem aldrig. */
+const play = (events: MatchEvent[]) => (events.some(isSignal) ? events.filter((e) => !isSignal(e)) : events);
+
 export function summarize(m: MatchInput, events: MatchEvent[], now = Date.now()): Summary {
   const ctx = ctxOf(m);
-  return FAMILIES[ctx.sport.family].summarize(ctx, events, now);
+  const s = FAMILIES[ctx.sport.family].summarize(ctx, play(events), now);
+  return applySignals(ctx.sport, events, s, (id) => ctx.participants.find((p) => p.id === id)?.name ?? "");
 }
 
 export function validateEvent(m: MatchInput, events: MatchEvent[], ev: MatchEvent): string | null {
   const ctx = ctxOf(m);
   if (ev.side && !ctx.participants.some((p) => p.id === ev.side)) return "Ukendt deltager.";
-  return FAMILIES[ctx.sport.family].validate(ctx, events, ev);
+  if (isSignal(ev)) return validateSignal(ctx.sport, ev);
+  return FAMILIES[ctx.sport.family].validate(ctx, play(events), ev);
+}
+
+/** Knapper til skærmsignaler for sportsgrenen. */
+export function signalActions(sport: SportDef): ActionDef[] {
+  // Feltkonkurrencer (motorsport, løb …) har mange deltagere: vælg deltageren i dialogen i stedet for en knap pr. række.
+  const pick = sport.shape === "field";
+  return signalsFor(sport).map((g) => ({
+    type: "signal",
+    label: g.label,
+    side: g.side && !pick,
+    tone: g.visual === "card" ? "card" : g.id === "custom" ? "info" : g.color === "#e10600" ? "penalty" : "info",
+    group: "Skærm: kort, flag og beskeder",
+    preset: { id: g.id },
+    hint: g.hint,
+    fields: [
+      ...(g.side && pick ? [{ key: "side", label: "Deltager", kind: "side" as const }] : []),
+      ...(g.player ? [{ key: "player", label: "Spiller (valgfri)", kind: "player" as const, optional: true }] : []),
+      ...(g.note ? [{ key: "note", label: g.note, kind: "text" as const, optional: !g.noteRequired }] : []),
+    ],
+  }));
 }
 
 export function actionsFor(m: MatchInput, events: MatchEvent[], now = Date.now()): ActionDef[] {
   const ctx = ctxOf(m);
-  return FAMILIES[ctx.sport.family].actions(ctx, events, now);
+  return [...FAMILIES[ctx.sport.family].actions(ctx, play(events), now), ...signalActions(ctx.sport)];
 }
+
+export { signalById };
 
 /** Genafspil alle aktive hændelser: finder den første, der ikke længere er gyldig (fx efter en annullering). */
 export function replayProblem(m: MatchInput, events: MatchEvent[]): { event: MatchEvent; error: string } | null {
@@ -139,13 +167,15 @@ export function eventLabels(m: MatchInput, events: MatchEvent[]): Record<string,
   const start: MatchEvent = { id: "_s", seq: 1, at: t, type: "start" };
   const states: MatchEvent[][] = [[], [start], [start, { id: "_e", seq: 2, at: t, type: "period_end" }], events];
   for (const st of states) {
-    try { for (const a of actionsFor(m, st)) out[a.type] ??= a.label; } catch { /* ignorér */ }
+    try { for (const a of actionsFor(m, st)) if (a.type !== "signal") out[a.type] ??= a.label; } catch { /* ignorér */ }
   }
+  out.signal = "Skærmsignal";
+  try { for (const g of signalsFor(ctxOf(m).sport)) out[`signal:${g.id}`] = `${g.emoji} ${g.label}`; } catch { /* ignorér */ }
   return out;
 }
 
 export function isStarted(events: MatchEvent[]) {
-  return lifecycle(events, Date.now()).period > 0;
+  return lifecycle(play(events), Date.now()).period > 0;
 }
 
 export function newId(prefix = "") {

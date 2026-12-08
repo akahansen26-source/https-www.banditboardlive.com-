@@ -1,0 +1,160 @@
+4788	VAR-Check
+4789	Entscheidung (z. B. Tor gegeben)
+4790	Abseits
+4791	Verletzung – Behandlung
+4792	Eigene Nachricht
+4793	Text auf dem Bildschirm
+4794	6. Foul – 10 Meter
+4795	Video-Support
+4796	Blaue Karte
+4797	Passives Spiel
+4798	Videobeweis
+4799	Teamfouls – Freiwürfe
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Leeres Tor – zusätzlicher Feldspieler
+4804	Verzögerte Strafe
+4805	TMO
+4806	Gelbe Karte – Verwarnung
+4807	Rote Karte – Strafe
+4808	Hinausstellung (Gelb + Rot)
+4809	Technische Auszeit
+4810	Rein ↔ raus (optional)
+4811	Code violation
+4812	Strafe (z. B. Verwarnung, Punktabzug)
+4813	Time violation
+4814	Hawk-Eye
+4815	Ergebnis (z. B. Aus)
+4816	Let
+4817	Medizinische Auszeit
+4818	Grund (optional)
+4819	Zeitüberschreitung
+4820	Rote Karte – Fehler
+4821	Schwarze Karte – Disqualifikation
+4822	Ärztliche Behandlung
+4823	Gelb + Rot – Strafpunkte
+4824	Strafpunkte (1 oder 2)
+4825	Auszeit (weiße Karte)
+4826	Wechselmethode
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Verletzungspause
+4833	180!
+4834	Hohes Checkout
+4835	Checkout (z. B. 170)
+4836	Neun-Darter!
+4837	Fußfehler – Verwarnung
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Unsportliches Verhalten
+4842	Extension
+4843	Push out
+4844	3 Fouls in Folge – Rack verloren
+4845	Golden break!
+4846	Free ball
+4847	Snooker benötigt
+4848	Schwarze neu aufgesetzt
+4849	147 – Maximum Break!
+4850	Century break
+4851	Break (z. B. 112)
+4852	Trinkzeit!
+4853	Wer trinkt (optional)
+4854	Daneben!
+4855	Joker gespielt
+4856	Die Zeit ist um!
+4857	Bonusrunde
+4858	Bonusrunde vorbei
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Perfektes Spiel – 300!
+4864	Foul – Linie übertreten
+4865	Anzahl (z. B. +1 oder +2)
+4866	Hole in one!
+4867	Loch (optional)
+4868	Eagle!
+4869	Birdie
+4870	Spiel unterbrochen
+4871	Grund (z. B. Gewitter)
+4872	Spiel fortgesetzt
+4873	Grüne Flagge
+4874	Gelbe Flagge
+4875	Doppelt Gelb
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Rote Flagge
+4880	Rutschige Strecke
+4881	Blaue Flagge
+4882	Weiße Flagge
+4883	Schwarz-weiße Flagge
+4884	Schwarze Flagge mit orangem Kreis
+4885	Schwarze Flagge
+4886	Schnellste Runde
+4887	Zeit (optional)
+4888	Boxenstopp
+4889	Ausreißer
+4890	Wer/wie viele (optional)
+4891	Sturz
+4892	Wo (optional)
+4893	Defekt
+4894	Neutralisiert
+4895	Rennen läuft wieder
+4896	Noch 1 km
+4897	Zeitstrafe
+4898	Strafe (z. B. +20 s)
+4899	Bonussekunden
+4900	Sekunden (z. B. 10)
+4901	Grüne Karte – kein Fehlstart
+4902	Verwarnung Fehlstart
+4903	Disqualifiziert – Fehlstart
+4904	Rote Karte – Disqualifikation
+4905	Zielfoto
+4906	Offizielles Ergebnis
+4907	Neuer Rekord!
+4908	Rekord (z. B. PB, SB, DR)
+4909	Weiße Flagge – gültig
+4910	Rote Flagge – ungültig
+4911	Disqualifiziert
+4912	Ergebnis wird geprüft
+4913	Break – Ringrichter stoppt
+4914	Kampf geht weiter
+4915	Ärztliche Untersuchung
+4916	Unerlaubter Schlag
+4917	Z. B. Tiefschlag (optional)
+4918	Matte
+4919	Senshu
+4920	Aktivitätszeit (30 s)
+4921	Schach!
+4922	Unzulässiger Zug
+4923	Remisangebot
+4924	Zeitnot
+4925	Technische Pause
+4926	Spiel geht weiter
+4927	Taktische Auszeit
+4928	Ace!
+4929	Bildschirm: Karten, Flaggen und Nachrichten
+4930	Teilnehmer
+4931	Gelb-Rot – Platzverweis
+4932	Elfmeter!
+4933	Elfmeter wird wiederholt
+4934	Siebenmeter!
+4935	Penaltyschuss!
+4936	Ungültiger Versuch
+4937	Knockdown
+4938	Bildschirmsignal
+4939	OBS / Streamlabs: einzelne Teile – frei platzieren
+4940	Fügt jeden Teil als eigene Browserquelle hinzu, dann bestimmt ihr selbst, wo er steht und wie groß er ist. Jeder Teil füllt die ganze Quelle – stellt Breite und Höhe in den Quelleneigenschaften ein, statt an den Ecken zu ziehen, dann bleibt er scharf.
+4941	Nur das Scoreboard
+4942	Nur Pop-ups: Karten, Flaggen und Strafen
+4943	Nur Statusleiste (z. B. Gelbe Flagge, Safety Car, VAR)
+4944	Nutzt ihr die einzelnen Teile, verwendet “Nur das Scoreboard” statt des ganzen OBS-Links, damit Pop-ups nicht doppelt erscheinen.
+4945	Karten, Flaggen und Strafen auf dem Bildschirm
+4946	Gelbe und rote Karten, Flaggen im Motorsport, VAR, Auszeiten und vieles mehr erscheinen jetzt in allen Sportarten auf der Tafel, dem Großbildschirm und in OBS. Scoreboard, Pop-ups, Statusleiste und Sieger haben außerdem eigene OBS-Links.
+4947	Zu den Sportarten

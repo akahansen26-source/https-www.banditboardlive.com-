@@ -170,6 +170,8 @@ export type MatchView = {
   id: string; sportId: string; ruleLabel: string; rules: RuleValues; customEvents: CustomEvent[]; title: string; round: string; group: string; participants: Participant[];
   status: string; approved: boolean; approvedBy: string; isPublic: boolean; tournamentId: string | null; viewKey?: string; updatedAt: string; events: MatchEvent[]; summary: Summary;
   can: { score: boolean; decide: boolean; manage: boolean };
+  /** Serverens ur, så tavlen kan rette for forskel i klokkeslæt (pop-ups vises i et fast tidsrum) */
+  serverNow: number;
 };
 
 function mapEvents(rows: EventRow[]): MatchEvent[] {
@@ -191,7 +193,7 @@ function view(m: MatchRow, events: MatchEvent[], perms: { score: boolean; decide
   return {
     id: m.id, sportId: m.sport_id, ruleLabel: m.rule_label, rules: input.rules, customEvents: input.customEvents, title: m.title, round: m.round_label, group: m.group_label, participants: input.participants,
     status: m.status, approved: Boolean(m.approved), approvedBy: m.approved_by, isPublic: Boolean(m.is_public), tournamentId: m.tournament_id, viewKey: showKey ? m.view_key : undefined, updatedAt: asText(m.updated_at),
-    events, summary: summarize(input, events), can: perms,
+    events, summary: summarize(input, events), can: perms, serverNow: Date.now(),
   };
 }
 

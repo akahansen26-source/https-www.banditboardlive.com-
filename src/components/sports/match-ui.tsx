@@ -145,6 +145,7 @@ export function ActionPanel({ actions, participants, shape, summary, onSubmit, b
     let player: string | undefined;
     for (const f of a.fields ?? []) {
       const v = values[f.key];
+      if (f.kind === "side" && f.key === "side") { if (!v && !f.optional) { setErr(`Vælg "${f.label}".`); return; } if (v) side = String(v); continue; }
       if (f.kind === "player") { if (v) player = String(v).trim(); if (f.key !== "player" && v) data[f.key] = String(v).trim(); continue; }
       if (v === undefined || v === "") { if (!f.optional && f.kind !== "bool") { setErr(`Udfyld "${f.label}".`); return; } if (f.kind === "bool") data[f.key] = false; continue; }
       if (f.kind === "int") { const n = Number(String(v).replace(",", ".")); if (!Number.isInteger(n)) { setErr(`"${f.label}" skal være et helt tal.`); return; } data[f.key] = n; }
@@ -240,11 +241,11 @@ export function EventLog({ events, participants, onVoid, canVoid, labels = {} }:
         <li key={e.id} className={`flex flex-wrap items-center gap-2 rounded-lg border border-line px-3 py-1.5 ${e.voided ? "opacity-50" : ""}`}>
           <span className="w-8 text-xs text-muted tabular-nums">#{e.seq}</span>
           <span className={`min-w-0 flex-1 ${e.voided ? "line-through" : ""}`}>
-            <b className="font-semibold">{TYPE_LABEL[e.type] ?? labels[e.type] ?? e.type}</b>
+            <b className="font-semibold">{TYPE_LABEL[e.type] ?? (e.type === "signal" ? labels[`signal:${String(e.data?.id ?? "")}`] : undefined) ?? labels[e.type] ?? e.type}</b>
             {e.side ? ` · ${name(e.side)}` : ""}
             {e.player ? ` · ${e.player}` : ""}
             {e.minute ? ` · ${e.minute}'` : ""}
-            {e.data && Object.keys(e.data).length ? ` · ${Object.entries(e.data).filter(([, v]) => v !== "" && v !== false).map(([k, v]) => `${k}: ${typeof v === "object" ? JSON.stringify(v) : v}`).join(", ")}` : ""}
+            {e.data && Object.keys(e.data).length ? ` · ${Object.entries(e.data).filter(([k, v]) => v !== "" && v !== false && !(e.type === "signal" && k === "id")).map(([k, v]) => `${k}: ${typeof v === "object" ? JSON.stringify(v) : v}`).join(", ")}` : ""}
           </span>
           <span className="text-xs text-muted">{new Date(e.at).toLocaleTimeString("da-DK")}{e.byName ? ` · ${e.byName}` : ""}</span>
           {e.voided ? <Badge tone="danger">Annulleret: {e.voided.reason}</Badge> : canVoid && onVoid ? <button type="button" className="rounded-lg border border-line px-2 py-1 text-xs hover:border-danger hover:text-danger" onClick={() => onVoid(e)}>Annullér</button> : null}
