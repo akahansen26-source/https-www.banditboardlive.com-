@@ -1,0 +1,160 @@
+4788	VAR check
+4789	Decision (e.g. Goal confirmed)
+4790	Offside
+4791	Injury – treatment
+4792	Custom message
+4793	Text on screen
+4794	6th foul – 10 metres
+4795	Video support
+4796	Blue card
+4797	Passive play
+4798	Video review
+4799	Team fouls – free throws
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Empty net – extra skater
+4804	Delayed penalty
+4805	TMO
+4806	Yellow card – warning
+4807	Red card – penalty
+4808	Expulsion (yellow + red)
+4809	Technical timeout
+4810	In ↔ out (optional)
+4811	Code violation
+4812	Penalty (e.g. Warning, Point penalty)
+4813	Time violation
+4814	Hawk-Eye
+4815	Result (e.g. Out)
+4816	Let
+4817	Medical timeout
+4818	Reason (optional)
+4819	Time violation
+4820	Red card – fault
+4821	Black card – disqualification
+4822	Medical attention
+4823	Yellow + red card – penalty points
+4824	Penalty points (1 or 2)
+4825	Timeout (white card)
+4826	Expedite system
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Injury break
+4833	180!
+4834	High checkout
+4835	Checkout (e.g. 170)
+4836	Nine-darter!
+4837	Foot fault – warning
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Unsporting conduct
+4842	Extension
+4843	Push out
+4844	3 fouls in a row – rack lost
+4845	Golden break!
+4846	Free ball
+4847	Snookers required
+4848	Re-spotted black
+4849	147 – maximum break!
+4850	Century break
+4851	Break (e.g. 112)
+4852	Drinking time!
+4853	Who drinks (optional)
+4854	Miss!
+4855	Joker played
+4856	Time's up!
+4857	Bonus round
+4858	Bonus round over
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Perfect game – 300!
+4864	Foul – stepped over the line
+4865	Number (e.g. +1 or +2)
+4866	Hole in one!
+4867	Hole (optional)
+4868	Eagle!
+4869	Birdie
+4870	Play suspended
+4871	Reason (e.g. Lightning nearby)
+4872	Play resumed
+4873	Green flag
+4874	Yellow flag
+4875	Double yellow flag
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Red flag
+4880	Slippery track
+4881	Blue flag
+4882	White flag
+4883	Black and white flag
+4884	Black flag with orange disc
+4885	Black flag
+4886	Fastest lap
+4887	Time (optional)
+4888	Pit stop
+4889	Breakaway
+4890	Who/how many (optional)
+4891	Crash
+4892	Where (optional)
+4893	Mechanical
+4894	Neutralised
+4895	Racing resumed
+4896	1 km to go
+4897	Time penalty
+4898	Penalty (e.g. +20 s)
+4899	Bonus seconds
+4900	Seconds (e.g. 10)
+4901	Green card – not responsible for false start
+4902	False start warning
+4903	Disqualified – false start
+4904	Red card – disqualification
+4905	Photo finish
+4906	Official result
+4907	New record!
+4908	Record (e.g. PB, SB, NR)
+4909	White flag – valid
+4910	Red flag – invalid
+4911	Disqualified
+4912	Result under review
+4913	Break – referee stops the bout
+4914	Fight continues
+4915	Doctor check
+4916	Illegal blow
+4917	E.g. low blow (optional)
+4918	Matte
+4919	Senshu
+4920	Activity period (30 s)
+4921	Check!
+4922	Illegal move
+4923	Draw offer
+4924	Time trouble
+4925	Technical pause
+4926	Play continues
+4927	Tactical timeout
+4928	Ace!
+4929	Screen: cards, flags and messages
+4930	Participant
+4931	Second yellow – sent off
+4932	Penalty!
+4933	Penalty to be retaken
+4934	7-metre throw!
+4935	Penalty shot!
+4936	Invalid attempt
+4937	Knockdown
+4938	Screen signal
+4939	OBS / Streamlabs: separate parts – place them freely
+4940	Add each part as its own browser source so you decide where it sits and how big it is. Each part fills the whole source – set width and height in the source properties instead of dragging the corners, and it stays sharp.
+4941	Scoreboard only
+4942	Pop-ups only: cards, flags and penalties
+4943	Status bar only (e.g. yellow flag, safety car, VAR)
+4944	If you use the separate parts, use “Scoreboard only” instead of the full OBS link so pop-ups aren't shown twice.
+4945	Cards, flags and penalties on screen
+4946	Yellow and red cards, motorsport flags, VAR, timeouts and much more now pop up on the board, big screen and OBS in every sport. Scoreboard, pop-ups, status bar and winner also have their own OBS links.
+4947	Go to the sports

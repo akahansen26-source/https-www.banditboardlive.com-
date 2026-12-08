@@ -1,0 +1,160 @@
+4788	VAR-kontroll
+4789	Beslut (t.ex. Mål godkänt)
+4790	Offside
+4791	Skada – behandling
+4792	Eget meddelande
+4793	Text på skärmen
+4794	6:e frispark – 10 meter
+4795	Video support
+4796	Blått kort
+4797	Passivt spel
+4798	Videogranskning
+4799	Lagfel – straffkast
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Tom bur – extra utespelare
+4804	Fördröjd utvisning
+4805	TMO
+4806	Gult kort – varning
+4807	Rött kort – straff
+4808	Utvisning (gult + rött)
+4809	Teknisk timeout
+4810	In ↔ ut (valfritt)
+4811	Code violation
+4812	Straff (t.ex. Varning, Poängstraff)
+4813	Time violation
+4814	Hawk-Eye
+4815	Resultat (t.ex. Ute)
+4816	Let
+4817	Medicinsk timeout
+4818	Orsak (valfritt)
+4819	Tidsöverträdelse
+4820	Rött kort – fel
+4821	Svart kort – diskvalificering
+4822	Läkarundersökning
+4823	Gult + rött kort – straffpoäng
+4824	Straffpoäng (1 eller 2)
+4825	Timeout (vitt kort)
+4826	Expedite-regeln
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Skadepaus
+4833	180!
+4834	Hög checkout
+4835	Checkout (t.ex. 170)
+4836	Nio-pilare!
+4837	Fotfel – varning
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Osportsligt uppträdande
+4842	Extension
+4843	Push out
+4844	3 fel i rad – racket förlorat
+4845	Golden break!
+4846	Free ball
+4847	Snookers krävs
+4848	Återplacerad svart
+4849	147 – maximalt break!
+4850	Century break
+4851	Break (t.ex. 112)
+4852	Dricktid!
+4853	Vem ska dricka (valfritt)
+4854	Snett!
+4855	Joker använd
+4856	Tiden är ute!
+4857	Bonusrunda
+4858	Bonusrundan slut
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Perfekt serie – 300!
+4864	Foul – trampat över linjen
+4865	Antal (t.ex. +1 eller +2)
+4866	Hole in one!
+4867	Hål (valfritt)
+4868	Eagle!
+4869	Birdie
+4870	Spelet avbrutet
+4871	Orsak (t.ex. Åska i området)
+4872	Spelet återupptaget
+4873	Grön flagga
+4874	Gul flagga
+4875	Dubbel gul flagga
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Röd flagga
+4880	Hal bana
+4881	Blå flagga
+4882	Vit flagga
+4883	Svart/vit flagga
+4884	Svart flagga med orange skiva
+4885	Svart flagga
+4886	Snabbaste varv
+4887	Tid (valfritt)
+4888	Depåstopp
+4889	Utbrytning
+4890	Vem/hur många (valfritt)
+4891	Vurpa
+4892	Var (valfritt)
+4893	Mekaniskt fel
+4894	Neutraliserat
+4895	Loppet är igång igen
+4896	1 km kvar
+4897	Tidsstraff
+4898	Straff (t.ex. +20 s)
+4899	Bonussekunder
+4900	Sekunder (t.ex. 10)
+4901	Grönt kort – inte skyldig till tjuvstart
+4902	Varning för tjuvstart
+4903	Diskvalificerad – tjuvstart
+4904	Rött kort – diskvalificering
+4905	Målfoto
+4906	Officiellt resultat
+4907	Nytt rekord!
+4908	Rekord (t.ex. PB, SB, SR)
+4909	Vit flagga – godkänt
+4910	Röd flagga – ogiltigt
+4911	Diskvalificerad
+4912	Resultat under kontroll
+4913	Break – domaren stoppar
+4914	Matchen fortsätter
+4915	Läkarkontroll
+4916	Otillåtet slag
+4917	T.ex. lågt slag (valfritt)
+4918	Matte
+4919	Senshu
+4920	Aktivitetsperiod (30 s)
+4921	Schack!
+4922	Otillåtet drag
+4923	Remierbjudande
+4924	Tidsnöd
+4925	Teknisk paus
+4926	Spelet fortsätter
+4927	Taktisk timeout
+4928	Ace!
+4929	Skärm: kort, flaggor och meddelanden
+4930	Deltagare
+4931	Andra gula kortet – utvisning
+4932	Straff!
+4933	Straffen slås om
+4934	7-meterskast!
+4935	Straffslag!
+4936	Ogiltigt försök
+4937	Knockdown
+4938	Skärmsignal
+4939	OBS / Streamlabs: separata delar – placera dem fritt
+4940	Lägg in varje del som en egen webbläsarkälla, så bestämmer ni var den står och hur stor den är. Varje del fyller hela källan – ställ in bredd och höjd i källans egenskaper i stället för att dra i hörnen, så blir den skarp.
+4941	Endast scoreboarden
+4942	Endast popup-rutor: kort, flaggor och straff
+4943	Endast statusrad (t.ex. gul flagga, safety car, VAR)
+4944	Använder ni de separata delarna, använd “Endast scoreboarden” i stället för hela OBS-länken så att popup-rutor inte visas två gånger.
+4945	Kort, flaggor och straff på skärmen
+4946	Gula och röda kort, flaggor i motorsport, VAR, timeouts och mycket mer dyker nu upp på tavlan, storbildsskärmen och OBS i alla sporter. Scoreboard, popup-rutor, statusrad och vinnare har också egna OBS-länkar.
+4947	Gå till sporterna

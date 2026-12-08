@@ -7,7 +7,7 @@
  * Hvor reglerne varierer mellem forbund eller turneringer, er det skrevet i `source.note`,
  * og administratoren skal vælge/indstille regelsættet.
  */
-import { THEME_OPTIONS } from "./themes";
+import { THEME_OPTIONS } from "./themes.ts";
 import type { CustomEvent, RuleDef, RuleValue, SectionId, SportDef } from "./types.ts";
 import type { TeamSpec } from "./families/teamscore.ts";
 import type { CombatSpec } from "./families/combat.ts";

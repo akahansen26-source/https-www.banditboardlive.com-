@@ -11,6 +11,13 @@ export const Route = createFileRoute("/kamp/$id")({ component: MatchConsole });
 
 type History = Awaited<ReturnType<typeof getSportMatchHistory>>;
 
+const OBS_PARTS: [string, string][] = [
+  ["tavle", "Kun scoreboardet"],
+  ["besked", "Kun pop-ups: kort, flag og straffe"],
+  ["status", "Kun statusbånd (fx gult flag, safety car, VAR)"],
+  ["vinder", "Kun vinderskærmen"],
+];
+
 function MatchConsole() {
   const { id } = Route.useParams();
   const navigate = useNavigate();
@@ -73,6 +80,22 @@ function MatchConsole() {
             <a href={liveUrl} target="_blank" rel="noreferrer" className={btnGhost}>Live-tavle ↗</a>
             <button type="button" className={btnGhost} onClick={() => void navigator.clipboard?.writeText(obsUrl)}>Kopiér OBS-link</button>
           </div>
+          <details className="w-full rounded-xl border border-line bg-surface px-4 py-2 text-sm">
+            <summary className="cursor-pointer font-semibold">OBS / Streamlabs: enkelte dele – placér dem frit</summary>
+            <p className="mt-2 text-muted">Læg hver del ind som sin egen browserkilde, så I selv bestemmer, hvor den står, og hvor stor den er. Hver del fylder hele kilden – sæt bredde og højde i kildens egenskaber i stedet for at trække i hjørnerne, så bliver den skarp.</p>
+            <ul className="mt-2 grid gap-1.5">
+              {OBS_PARTS.map(([part, label]) => {
+                const url = `${obsUrl}&del=${part}`;
+                return (
+                  <li key={part} className="flex flex-wrap items-center gap-2">
+                    <span className="mr-auto">{label}</span>
+                    <button type="button" className={btnGhost} onClick={() => void navigator.clipboard?.writeText(url)}>Kopiér</button>
+                  </li>
+                );
+              })}
+            </ul>
+            <p className="mt-2 text-muted">Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samlede OBS-link, så pop-ups ikke vises to gange.</p>
+          </details>
         </header>
 
         {err ? <p className="rounded-xl border border-danger/40 bg-danger/10 px-3 py-2 text-sm text-danger" role="alert">{err}</p> : null}

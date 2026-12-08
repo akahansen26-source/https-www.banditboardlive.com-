@@ -4785,3 +4785,163 @@ højde
 i kildens egenskaber til den størrelse, den skal fylde – så tegnes den i præcis den størrelse. De enkelte dele fylder altid hele kilden. Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samlede overlay, så drikketid og vinder ikke vises to gange.
 Placér overlayets dele frit
 Scoreboard, info-linje, sponsorbånd, drikketid og vinderskærm har nu hver sit link, så I kan lægge dem hvor I vil i OBS og Streamlabs – i skarp kvalitet i den størrelse, I vælger.
+VAR-tjek
+Afgørelse (fx Mål godkendt)
+Offside
+Skade – behandling
+Egen besked
+Tekst på skærmen
+6. frispark – 10 meter
+Video support
+Blåt kort
+Passivt spil
+Videogennemsyn
+Holdfejl – straffekast
+Challenge
+Instant replay
+Power play
+Tomt mål – ekstra markspiller
+Udsat straf
+TMO
+Gult kort – advarsel
+Rødt kort – straf
+Udvisning (gult + rødt)
+Teknisk timeout
+Ind ↔ ud (valgfri)
+Code violation
+Straf (fx Advarsel, Pointstraf)
+Time violation
+Hawk-Eye
+Resultat (fx Ude)
+Let
+Medicinsk timeout
+Årsag (valgfri)
+Tidsoverskridelse
+Rødt kort – fejl
+Sort kort – diskvalifikation
+Lægetilsyn
+Gult + rødt kort – strafpoint
+Strafpoint (1 eller 2)
+Timeout (hvidt kort)
+Expedite-reglen
+Stroke
+No let
+Conduct warning
+Conduct stroke
+Conduct game
+Skadepause
+180!
+Høj checkout
+Checkout (fx 170)
+Ni-darter!
+Fodfejl – advarsel
+White horse!
+Ball in hand
+Break and run!
+Usportslig opførsel
+Extension
+Push out
+3 fejl i træk – rack tabt
+Golden break!
+Free ball
+Snookers krævet
+Genplaceret sort
+147 – maksimum break!
+Century break
+Break (fx 112)
+Drikketid!
+Hvem skal drikke (valgfri)
+Skæv!
+Joker brugt
+Tiden er gået!
+Bonusrunde
+Bonusrunde slut
+Strike!
+Spare
+Turkey – 3 strikes!
+Split
+Perfekt spil – 300!
+Foul – trådt over linjen
+Antal (fx +1 eller +2)
+Hole in one!
+Hul (valgfri)
+Eagle!
+Birdie
+Spil stoppet
+Årsag (fx Lyn i området)
+Spillet genoptaget
+Grønt flag
+Gult flag
+Dobbelt gult flag
+Full course yellow
+Safety car
+Virtual safety car
+Rødt flag
+Glat bane
+Blåt flag
+Hvidt flag
+Sort/hvidt flag
+Sort flag med orange skive
+Sort flag
+Hurtigste omgang
+Tid (valgfri)
+Pitstop
+Udbrud
+Hvem/hvor mange (valgfri)
+Styrt
+Hvor (valgfri)
+Mekanisk defekt
+Neutraliseret
+Løbet er i gang igen
+1 km tilbage
+Tidsstraf
+Straf (fx +20 sek.)
+Bonussekunder
+Sekunder (fx 10)
+Grønt kort – ikke skyld i tyvstart
+Advarsel for tyvstart
+Diskvalificeret – tyvstart
+Rødt kort – diskvalifikation
+Fotofinish
+Officielt resultat
+Ny rekord!
+Rekord (fx PB, SB, DR)
+Hvidt flag – gyldigt
+Rødt flag – ugyldigt
+Diskvalificeret
+Resultat under kontrol
+Break – dommeren stopper
+Kampen fortsætter
+Lægetjek
+Ulovligt slag
+Fx lavt slag (valgfri)
+Matte
+Senshu
+Aktivitetsperiode (30 sek.)
+Skak!
+Ulovligt træk
+Remistilbud
+Tidsnød
+Teknisk pause
+Spillet fortsætter
+Taktisk timeout
+Ace!
+Skærm: kort, flag og beskeder
+Deltager
+Andet gule kort – udvisning
+Straffespark!
+Straffesparket gentages
+7-meterkast!
+Straffeslag!
+Ugyldigt forsøg
+Knockdown
+Skærmsignal
+OBS / Streamlabs: enkelte dele – placér dem frit
+Læg hver del ind som sin egen browserkilde, så I selv bestemmer, hvor den står, og hvor stor den er. Hver del fylder hele kilden – sæt bredde og højde i kildens egenskaber i stedet for at trække i hjørnerne, så bliver den skarp.
+Kun scoreboardet
+Kun pop-ups: kort, flag og straffe
+Kun statusbånd (fx gult flag, safety car, VAR)
+Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samlede OBS-link, så pop-ups ikke vises to gange.
+Kort, flag og straffe på skærmen
+Gule og røde kort, flag i motorsport, VAR, timeouts og meget mere popper nu op på tavlen, storskærmen og OBS i alle sportsgrene. Scoreboard, pop-ups, statusbånd og vinder har også fået hver sit OBS-link.
+Gå til sportsgrenene

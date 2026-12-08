@@ -207,7 +207,7 @@ export interface FeedItem {
   text: string;
   minute?: number;
   side?: string;
-  kind?: "score" | "card" | "penalty" | "info" | "result";
+  kind?: "score" | "card" | "penalty" | "info" | "result" | "signal";
 }
 
 export interface StandingRow {
@@ -252,6 +252,8 @@ export interface Summary {
   results: ParticipantResult[];
   /** Ekstra info til tavlen (fx "Kaster: …", "Server: …", "Checkout: T20 T20 D20") */
   info: string[];
+  /** Aktivt statussignal (fx gult flag, safety car, VAR-tjek) – vises som bånd, indtil det ophæves */
+  track?: { id: string; label: string; emoji: string; color: string; color2?: string; pattern?: string; visual: string; note?: string; seq: number };
 }
 
 /** En knap i kampstyringen. */

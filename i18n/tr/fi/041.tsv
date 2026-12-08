@@ -1,0 +1,160 @@
+4788	VAR-tarkistus
+4789	Päätös (esim. Maali hyväksytty)
+4790	Paitsio
+4791	Loukkaantuminen – hoito
+4792	Oma viesti
+4793	Teksti näytöllä
+4794	6. virhe – 10 metriä
+4795	Videotuki
+4796	Sininen kortti
+4797	Passiivinen peli
+4798	Videotarkistus
+4799	Joukkuevirheet – vapaaheitot
+4800	Challenge
+4801	Instant replay
+4802	Power play
+4803	Tyhjä maali – lisäkenttäpelaaja
+4804	Viivästetty rangaistus
+4805	TMO
+4806	Keltainen kortti – varoitus
+4807	Punainen kortti – rangaistus
+4808	Ulosajo (keltainen + punainen)
+4809	Tekninen aikalisä
+4810	Sisään ↔ ulos (valinnainen)
+4811	Code violation
+4812	Rangaistus (esim. Varoitus, Pisterangaistus)
+4813	Time violation
+4814	Hawk-Eye
+4815	Tulos (esim. Ulkona)
+4816	Let
+4817	Lääkinnällinen aikalisä
+4818	Syy (valinnainen)
+4819	Aikarikkomus
+4820	Punainen kortti – virhe
+4821	Musta kortti – hylkäys
+4822	Lääkärin tarkastus
+4823	Keltainen + punainen – rangaistuspisteet
+4824	Rangaistuspisteet (1 tai 2)
+4825	Aikalisä (valkoinen kortti)
+4826	Expedite-sääntö
+4827	Stroke
+4828	No let
+4829	Conduct warning
+4830	Conduct stroke
+4831	Conduct game
+4832	Loukkaantumistauko
+4833	180!
+4834	Korkea checkout
+4835	Checkout (esim. 170)
+4836	Yhdeksän tikan leg!
+4837	Jalkavirhe – varoitus
+4838	White horse!
+4839	Ball in hand
+4840	Break and run!
+4841	Epäurheilijamainen käytös
+4842	Extension
+4843	Push out
+4844	3 virhettä peräkkäin – räkki menetetty
+4845	Golden break!
+4846	Free ball
+4847	Snookereita tarvitaan
+4848	Musta palautettu
+4849	147 – maksimibreikki!
+4850	Century break
+4851	Breikki (esim. 112)
+4852	Juoma-aika!
+4853	Kuka juo (valinnainen)
+4854	Ohi!
+4855	Jokeri käytetty
+4856	Aika loppui!
+4857	Bonuskierros
+4858	Bonuskierros ohi
+4859	Strike!
+4860	Spare
+4861	Turkey – 3 strikes!
+4862	Split
+4863	Täydellinen sarja – 300!
+4864	Virhe – yli viivan
+4865	Määrä (esim. +1 tai +2)
+4866	Hole in one!
+4867	Reikä (valinnainen)
+4868	Eagle!
+4869	Birdie
+4870	Peli keskeytetty
+4871	Syy (esim. Ukkonen)
+4872	Peli jatkuu
+4873	Vihreä lippu
+4874	Keltainen lippu
+4875	Kaksoiskeltainen lippu
+4876	Full course yellow
+4877	Safety car
+4878	Virtual safety car
+4879	Punainen lippu
+4880	Liukas rata
+4881	Sininen lippu
+4882	Valkoinen lippu
+4883	Musta-valkoinen lippu
+4884	Musta lippu oranssilla kiekolla
+4885	Musta lippu
+4886	Nopein kierros
+4887	Aika (valinnainen)
+4888	Varikkokäynti
+4889	Irtiotto
+4890	Kuka/montako (valinnainen)
+4891	Kaatuminen
+4892	Missä (valinnainen)
+4893	Mekaaninen vika
+4894	Neutraloitu
+4895	Kilpailu jatkuu
+4896	1 km jäljellä
+4897	Aikarangaistus
+4898	Rangaistus (esim. +20 s)
+4899	Bonussekunnit
+4900	Sekunnit (esim. 10)
+4901	Vihreä kortti – ei syyllinen varaslähtöön
+4902	Varoitus varaslähdöstä
+4903	Hylätty – varaslähtö
+4904	Punainen kortti – hylkäys
+4905	Maalikamera
+4906	Virallinen tulos
+4907	Uusi ennätys!
+4908	Ennätys (esim. PB, SB, SE)
+4909	Valkoinen lippu – hyväksytty
+4910	Punainen lippu – hylätty
+4911	Hylätty
+4912	Tulos tarkistettavana
+4913	Break – tuomari keskeyttää
+4914	Ottelu jatkuu
+4915	Lääkärin tarkastus
+4916	Laiton isku
+4917	Esim. vyön alle (valinnainen)
+4918	Matte
+4919	Senshu
+4920	Aktiivisuusjakso (30 s)
+4921	Shakki!
+4922	Laiton siirto
+4923	Tasapeliehdotus
+4924	Aikapula
+4925	Tekninen tauko
+4926	Peli jatkuu
+4927	Taktinen aikalisä
+4928	Ace!
+4929	Näyttö: kortit, liput ja viestit
+4930	Osallistuja
+4931	Toinen keltainen – ulosajo
+4932	Rangaistuspotku!
+4933	Rangaistuspotku uusitaan
+4934	7 metrin heitto!
+4935	Rangaistuslaukaus!
+4936	Hylätty yritys
+4937	Knockdown
+4938	Näyttösignaali
+4939	OBS / Streamlabs: erilliset osat – sijoita vapaasti
+4940	Lisää jokainen osa omaksi selainlähteekseen, niin päätätte itse, missä se on ja kuinka suuri se on. Jokainen osa täyttää koko lähteen – aseta leveys ja korkeus lähteen ominaisuuksissa kulmista vetämisen sijaan, niin se pysyy terävänä.
+4941	Vain tulostaulu
+4942	Vain ponnahdukset: kortit, liput ja rangaistukset
+4943	Vain tilapalkki (esim. keltainen lippu, safety car, VAR)
+4944	Jos käytätte erillisiä osia, käyttäkää “Vain tulostaulu” koko OBS-linkin sijaan, ettei ponnahduksia näy kahdesti.
+4945	Kortit, liput ja rangaistukset näytöllä
+4946	Keltaiset ja punaiset kortit, moottoriurheilun liput, VAR, aikalisät ja paljon muuta näkyvät nyt kaikissa lajeissa taululla, isolla näytöllä ja OBS:ssä. Tulostaululla, ponnahduksilla, tilapalkilla ja voittajalla on myös omat OBS-linkit.
+4947	Siirry lajeihin
