@@ -5,6 +5,7 @@ import { SiteShell } from "@/components/site-shell";
 import { FixedSections, FixedTop } from "@/components/cms-blocks";
 import { loadFixedPage } from "@/lib/cms/fixed";
 import { BillingNotice } from "@/components/billing-notice";
+import { CurrencyNote, CurrencySelect, fmt, useDisplayCurrency } from "@/components/price-currency";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getBillingPublic, getMySubscription, previewCoupon, startCheckout } from "@/lib/billing";
 import {
@@ -41,6 +42,9 @@ function PricesPage() {
   const [codeInput, setCodeInput] = useState("");
   const [coupon, setCoupon] = useState<{ code: string; percent: number; duration: "once" | "forever" } | null>(null);
   const [codeMsg, setCodeMsg] = useState("");
+  const [cur, setCur] = useDisplayCurrency(info?.fx);
+  /** Pris i den valgte visningsvaluta (vejledende) – der trækkes altid i kroner. */
+  const show = (ore: number) => fmt(ore, cur, info?.fx, kr);
 
   useEffect(() => {
     if (isPending) return;
@@ -136,7 +140,8 @@ function PricesPage() {
           </div>
         ) : null}
 
-        <div role="radiogroup" aria-label="Betalingsperiode" className="mt-8 inline-flex flex-wrap gap-1 rounded-xl border border-line bg-surface p-1">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
+        <div role="radiogroup" aria-label="Betalingsperiode" className="inline-flex flex-wrap gap-1 rounded-xl border border-line bg-surface p-1">
           {available.map((p) => {
             const save = perMonth(info.prices, "pro", p)?.save ?? 0;
             return (
@@ -153,6 +158,8 @@ function PricesPage() {
               </button>
             );
           })}
+        </div>
+        <CurrencySelect fx={info.fx} value={cur} onChange={setCur} />
         </div>
 
         <div className="mt-6 grid gap-5 md:grid-cols-2">
@@ -180,8 +187,8 @@ function PricesPage() {
                 {coupon ? (
                   <>
                     <p className="mt-2 flex flex-wrap items-baseline gap-3">
-                      <span className="font-display text-5xl">{kr(Math.max(100, Math.round((price.amountOre * (100 - coupon.percent)) / 100)))}</span>
-                      <s className="text-xl text-muted">{kr(price.amountOre)}</s>
+                      <span className="font-display text-5xl">{show(Math.max(100, Math.round((price.amountOre * (100 - coupon.percent)) / 100)))}</span>
+                      <s className="text-xl text-muted">{show(price.amountOre)}</s>
                       <span className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-fg">−{coupon.percent} %</span>
                     </p>
                     <p className="mt-1 text-sm text-muted">
@@ -190,15 +197,16 @@ function PricesPage() {
                   </>
                 ) : (
                   <>
-                    <p className="mt-2 font-display text-5xl">{kr(price.amountOre)}</p>
+                    <p className="mt-2 font-display text-5xl">{show(price.amountOre)}</p>
                     <p className="mt-1 text-sm text-muted">
                       {PERIOD_EVERY[chosen]} · {vatNote}
-                      {chosen !== "month" && pm ? ` · svarer til ${kr(Math.round(pm.monthly))} pr. måned` : ""}
+                      {chosen !== "month" && pm ? ` · svarer til ${show(Math.round(pm.monthly))} pr. måned` : ""}
                     </p>
                   </>
                 )}
               </>
             ) : null}
+            {price ? <CurrencyNote cur={cur} fx={info.fx} kr={kr} payOre={Math.round((coupon ? Math.max(100, Math.round((price.amountOre * (100 - coupon.percent)) / 100)) : price.amountOre) * (info.vat ? 1.25 : 1))} /> : null}
             {info.trialDays > 0 ? <p className="mt-2 text-sm text-primary">{info.trialDays} dages gratis prøveperiode</p> : null}
             <ul className="mt-5 grid gap-2 text-sm">
               {PLAN_FEATURES.pro.map((f) => (

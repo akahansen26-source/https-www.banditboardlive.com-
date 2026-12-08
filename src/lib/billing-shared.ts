@@ -1,4 +1,5 @@
 /** Abonnementer – fælles for klient og server (ingen hemmeligheder her). */
+import type { FxRates } from "./fx-shared";
 import type { UserRole } from "@/lib/roles";
 
 export const PLANS = ["basis", "pro"] as const;
@@ -110,6 +111,8 @@ export type BillingPublic = {
   publicCoupon: Pick<Coupon, "code" | "percent" | "duration" | "validUntil"> | null;
   /** Den indloggede kontos klub-/pubaftale (særpris), hvis der er en. */
   agreement: AgreementTerms | null;
+  /** Dagskurser til vejledende visning i andre valutaer (null = vis kun kroner). Der trækkes altid i DKK. */
+  fx: FxRates | null;
 };
 
 export type MySubscription = {
