@@ -1,3 +1,4 @@
+import { getFxRates } from "./fx.server";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { getRequest } from "@tanstack/react-start/server";
 import { getSql } from "@/lib/db";
@@ -479,6 +480,7 @@ export async function billingPublic(userId: string | null): Promise<BillingPubli
     trialDays: settings.trialDays,
     prices: visible ? publicPrices(await readPrices()).filter((p) => p.active) : [],
     publicCoupon: visible ? await readPublicCoupon() : null,
+    fx: visible ? await getFxRates().catch(() => null) : null,
   };
 }
 

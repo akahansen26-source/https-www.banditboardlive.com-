@@ -4945,3 +4945,19 @@ Bruger I de enkelte dele, så brug “Kun scoreboardet” i stedet for det samle
 Kort, flag og straffe på skærmen
 Gule og røde kort, flag i motorsport, VAR, timeouts og meget mere popper nu op på tavlen, storskærmen og OBS i alle sportsgrene. Scoreboard, pop-ups, statusbånd og vinder har også fået hver sit OBS-link.
 Gå til sportsgrenene
+Vis priser i
+Danske kroner (DKK)
+Euro (EUR)
+US-dollar (USD)
+Britiske pund (GBP)
+Svenske kroner (SEK)
+Norske kroner (NOK)
+Polske zloty (PLN)
+Schweizerfranc (CHF)
+Du betaler
+(danske kroner). Beløbet i
+er kun vejledende – omregnet med Den Europæiske Centralbanks kurs fra
+. Din bank omregner selv og kan tage et gebyr. Prisen er den samme, uanset hvilket land du betaler fra.
+Priser i din valuta
+Se abonnementspriserne i euro, dollar, pund, svenske og norske kroner, zloty eller franc. Du betaler altid det samme beløb i danske kroner – uanset hvilket land du betaler fra.
+Se priserne
