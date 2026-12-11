@@ -9,6 +9,7 @@ export const SUPPORT_CATEGORIES = [
   "Fejlrapport",
   "Samarbejde",
   "Køb af udstyr",
+  "Lån af udstyr",
   "Andet",
 ] as const;
 

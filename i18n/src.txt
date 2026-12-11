@@ -5017,3 +5017,39 @@ Anbefalet (står først)
 Gem vare
 Ingen varer endnu.
 Kun administratorer kan styre butikken.
+Giv mig besked
+Giv mig besked, når den er på lager
+Lån og test
+Køb/spørg
+Bestil eller stil et spørgsmål
+Du står på listen
+Du står allerede på listen
+Tak – vi har modtaget din forespørgsel
+Vi skriver til dig, så snart varen er på lager igen.
+Vi vender tilbage om, hvornår du kan låne den. Intet koster noget, før du har sagt ja.
+Telefon (valgfri)
+Sted eller klub
+Sted eller klub (valgfri)
+Ønsket start (valgfri)
+Besked (valgfri)
+Send
+Vi bruger kun dine oplysninger til at svare på denne henvendelse.
+Udsolgt lige nu.
+Du betaler i danske kroner – beløbet i anden valuta er vejledende.
+Priser i anden valuta er vejledende. Du betaler altid i danske kroner.
+Pakke: måneder Pro med i prisen
+Kan lånes i antal dage
+Pro-måneder gives ikke automatisk. Når pakken er solgt, giver du Pro under Administration → Brugere og steder.
+Lagerliste
+Vare
+Åbne køb
+Venter på besked
+Lån (ønsket / ude)
+Skriv til dem, der venter
+Forespørgsler og udlån
+Kun åbne
+Venter
+Har fået besked
+Udlånt
+Returneret
+Lån af udstyr

@@ -8,8 +8,8 @@ import { RedirectToSignIn } from "@/lib/auth/gates";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { getMe } from "@/lib/venues";
 import { hasPermission, type UserRole } from "@/lib/roles";
-import { deleteShopProduct, getShopAdmin, saveShopProduct, saveShopSettings } from "@/lib/shop";
-import { MAX_IMAGES, STOCK, STOCK_LABEL, TABLET_TEMPLATE, parseSpecs, specsText, type ShopInput, type ShopProduct, type StockStatus } from "@/lib/shop-shared";
+import { changeShopRequest, deleteShopProduct, getShopAdmin, notifyWaiting, removeShopRequest, saveShopProduct, saveShopSettings } from "@/lib/shop";
+import { MAX_IMAGES, REQUEST_KIND_LABEL, REQUEST_STATUS, STOCK, STOCK_LABEL, TABLET_TEMPLATE, parseSpecs, specsText, type RequestKind, type ShopInput, type ShopProduct, type ShopRequest, type StockStatus } from "@/lib/shop-shared";
 
 export const Route = createFileRoute("/administration/butik")({
   head: () => ({ meta: [{ title: "Butik · Administration" }, { name: "robots", content: "noindex" }] }),
@@ -22,6 +22,8 @@ type Form = {
   stockStatus: StockStatus; stockQty: string; delivery: string; specs: string; featured: boolean; published: boolean; sort: number;
   /** "id:<billed-id>" for gemte billeder, data-URL for nye; preview = det, der vises */
   images: { key: string; preview: string }[];
+  proMonths: string;
+  loanDays: string;
 };
 
 const field = "min-h-11 w-full rounded-xl border border-line bg-bg px-3 text-base text-fg outline-none focus-visible:border-primary";
@@ -30,12 +32,13 @@ const btn = "inline-flex min-h-11 items-center justify-center gap-2 rounded-xl p
 const kr = (ore: number | null) => (ore == null ? "" : String(ore / 100).replace(".", ","));
 const empty = (): Form => ({
   title: "", slug: "", summary: "", body: "", category: "", priceKr: "", beforeKr: "", stockStatus: "in_stock", stockQty: "", delivery: "",
-  specs: "", featured: false, published: false, sort: 0, images: [],
+  specs: "", featured: false, published: false, sort: 0, images: [], proMonths: "", loanDays: "",
 });
 const toForm = (p: ShopProduct): Form => ({
   id: p.id, title: p.title, slug: p.slug, summary: p.summary, body: p.body, category: p.category, priceKr: kr(p.priceOre), beforeKr: kr(p.beforeOre),
   stockStatus: p.stockStatus, stockQty: p.stockQty == null ? "" : String(p.stockQty), delivery: p.delivery, specs: specsText(p.specs),
   featured: p.featured, published: p.published, sort: p.sort, images: p.imageIds.map((id, i) => ({ key: `id:${id}`, preview: p.images[i] })),
+  proMonths: p.proMonths == null ? "" : String(p.proMonths), loanDays: p.loanDays == null ? "" : String(p.loanDays),
 });
 
 /** Gør billedet højst 1600 px og JPEG, så det fylder under ca. 600 kB. */
@@ -120,6 +123,7 @@ function ShopAdmin() {
         id: form.id, title: form.title, slug: form.slug, summary: form.summary, body: form.body, category: form.category,
         priceKr: form.priceKr, beforeKr: form.beforeKr, stockStatus: form.stockStatus, stockQty: form.stockQty, delivery: form.delivery,
         specs: parseSpecs(form.specs), featured: form.featured, published: form.published, sort: form.sort, images: form.images.map((i) => i.key),
+        proMonths: form.proMonths, loanDays: form.loanDays,
       };
       const p = await saveShopProduct({ data: input });
       setNote(`"${p.title}" er gemt${p.published ? "" : " som kladde"}.`);
@@ -235,7 +239,10 @@ function ShopAdmin() {
             </label>
             <label className="grid gap-1 text-sm">Antal på lager<input className={field} inputMode="numeric" value={form.stockQty} onChange={(e) => set("stockQty", e.target.value.replace(/\D/g, ""))} placeholder="Tom = vis ikke antal" /></label>
             <label className="grid gap-1 text-sm">Rækkefølge<input className={field} type="number" value={form.sort} onChange={(e) => set("sort", Number(e.target.value) || 0)} /></label>
+            <label className="grid gap-1 text-sm">Pakke: måneder Pro med i prisen<input className={field} inputMode="numeric" value={form.proMonths} onChange={(e) => set("proMonths", e.target.value.replace(/\D/g, "").slice(0, 2))} placeholder="Tom = ikke en pakke" /></label>
+            <label className="grid gap-1 text-sm">Kan lånes i antal dage<input className={field} inputMode="numeric" value={form.loanDays} onChange={(e) => set("loanDays", e.target.value.replace(/\D/g, "").slice(0, 2))} placeholder="Tom = kan ikke lånes (fx 14)" /></label>
           </div>
+          {form.proMonths ? <p className="text-sm text-muted">Pro-måneder gives ikke automatisk. Når pakken er solgt, giver du Pro under Administration → Brugere og steder.</p> : null}
 
           <div className="grid gap-1 text-sm">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -257,6 +264,9 @@ function ShopAdmin() {
       ) : (
         <button type="button" onClick={() => setForm(empty())} className={`${btn} w-fit bg-primary text-primary-fg`}><Plus className="size-4" aria-hidden />Ny vare</button>
       )}
+
+      <StockList admin={admin} busy={busy} onNotified={async (n) => { setNote(`${n} er markeret som underrettet.`); await load(); }} onError={setError} />
+      <Requests admin={admin} onChanged={load} onError={setError} />
 
       <section className="grid gap-3">
         <h2 className="font-display text-3xl">Varer ({admin.products.length})</h2>
@@ -280,5 +290,110 @@ function ShopAdmin() {
         )}
       </section>
     </div>
+  );
+}
+
+const dkDate = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString("da-DK", { day: "numeric", month: "short", year: "numeric" }) : "");
+
+/** Lagerliste: status, antal og hvor mange der spørger, venter eller vil låne. */
+function StockList({ admin, busy, onNotified, onError }: { admin: Admin; busy: boolean; onNotified: (n: number) => Promise<void>; onError: (m: string) => void }) {
+  if (!admin.products.length) return null;
+  const notify = async (p: ShopProduct) => {
+    const emails = admin.requests.filter((r) => r.productId === p.id && r.kind === "notify" && r.status === "new").map((r) => r.email);
+    if (!emails.length) return;
+    const url = `${window.location.origin}/butik/${p.slug}`;
+    const body = `Hej\n\n${p.title} er nu på lager igen hos BanditBoard Live.\n\nSe den her: ${url}\n\nVenlig hilsen\nBanditBoard Live`;
+    window.location.href = `mailto:?bcc=${encodeURIComponent(emails.join(","))}&subject=${encodeURIComponent(`${p.title} er på lager igen`)}&body=${encodeURIComponent(body)}`;
+    if (window.confirm(`Er mailen til ${emails.length} sendt? Så markerer jeg dem som underrettet.`)) {
+      try { await onNotified(await notifyWaiting({ data: { productId: p.id } }).then((r) => r.count)); } catch (e) { onError((e as Error).message); }
+    }
+  };
+  return (
+    <section className="grid gap-3">
+      <h2 className="font-display text-3xl">Lagerliste</h2>
+      <div className="overflow-x-auto rounded-card border border-line">
+        <table className="w-full min-w-[720px] text-sm">
+          <thead className="bg-surface text-left text-xs uppercase tracking-wide text-muted">
+            <tr><th className="px-3 py-2">Vare</th><th className="px-3 py-2">Status</th><th className="px-3 py-2 text-right">På lager</th><th className="px-3 py-2 text-right">Åbne køb</th><th className="px-3 py-2 text-right">Venter på besked</th><th className="px-3 py-2 text-right">Lån (ønsket / ude)</th><th className="px-3 py-2" /></tr>
+          </thead>
+          <tbody>
+            {admin.products.map((p) => {
+              const st = admin.stock.find((x) => x.productId === p.id);
+              const canNotify = (st?.waiting ?? 0) > 0 && p.stockStatus !== "sold_out" && p.stockStatus !== "coming";
+              return (
+                <tr key={p.id} className="border-t border-line">
+                  <td className="px-3 py-2 font-semibold">{p.title}</td>
+                  <td className="px-3 py-2">{STOCK_LABEL[p.stockStatus]}</td>
+                  <td className="px-3 py-2 text-right tabular-nums">{p.stockQty ?? "–"}</td>
+                  <td className="px-3 py-2 text-right tabular-nums">{st?.inquiries ?? 0}</td>
+                  <td className={`px-3 py-2 text-right tabular-nums ${(st?.waiting ?? 0) > 0 ? "font-bold text-amber-300" : ""}`}>{st?.waiting ?? 0}</td>
+                  <td className="px-3 py-2 text-right tabular-nums">{p.loanDays ? `${st?.loansOpen ?? 0} / ${st?.loansOut ?? 0}` : "–"}</td>
+                  <td className="px-3 py-2 text-right">
+                    {canNotify ? <button type="button" disabled={busy} onClick={() => void notify(p)} className="min-h-9 rounded-lg bg-primary px-3 text-xs font-semibold text-primary-fg">Skriv til dem, der venter</button> : null}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-xs text-muted">"Skriv til dem, der venter" vises, når en vare, folk venter på, ikke længere er udsolgt. Den åbner dit mailprogram med alle modtagere som Bcc.</p>
+    </section>
+  );
+}
+
+/** Forespørgsler: køb/spørg, giv mig besked og udlån – med status. */
+function Requests({ admin, onChanged, onError }: { admin: Admin; onChanged: () => Promise<void>; onError: (m: string) => void }) {
+  const [kind, setKind] = useState<RequestKind | "">("");
+  const [openOnly, setOpenOnly] = useState(true);
+  const list = admin.requests.filter((r) => (!kind || r.kind === kind) && (!openOnly || r.status === "new" || r.status === "approved" || r.status === "out"));
+  const change = async (r: ShopRequest, status: string) => {
+    try { await changeShopRequest({ data: { id: r.id, status } }); await onChanged(); } catch (e) { onError((e as Error).message); }
+  };
+  const remove = async (r: ShopRequest) => {
+    if (!window.confirm(`Slet forespørgslen fra ${r.name || r.email}? Det kan ikke fortrydes.`)) return;
+    try { await removeShopRequest({ data: { id: r.id } }); await onChanged(); } catch (e) { onError((e as Error).message); }
+  };
+  return (
+    <section className="grid gap-3">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <h2 className="font-display text-3xl">Forespørgsler og udlån</h2>
+        <div className="flex flex-wrap items-center gap-2">
+          {(["", "inquiry", "notify", "loan"] as const).map((k) => (
+            <button key={k || "alle"} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}
+              className={`min-h-10 rounded-xl border px-3 text-sm font-semibold ${kind === k ? "border-primary bg-primary text-primary-fg" : "border-line text-muted"}`}>
+              {k ? REQUEST_KIND_LABEL[k] : "Alle"}
+            </button>
+          ))}
+          <label className="inline-flex min-h-10 items-center gap-2 text-sm"><input type="checkbox" className="size-4" checked={openOnly} onChange={(e) => setOpenOnly(e.target.checked)} />Kun åbne</label>
+        </div>
+      </div>
+      {!list.length ? <p className="text-muted">Ingen forespørgsler{openOnly ? " åbne" : ""}.</p> : (
+        <ul className="grid gap-2">
+          {list.map((r) => {
+            const late = r.kind === "loan" && r.status === "out" && r.dueAt && new Date(r.dueAt).getTime() < Date.now();
+            return (
+              <li key={r.id} className="grid gap-2 rounded-card border border-line bg-surface p-3 text-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p><span className="mr-2 rounded-md bg-surface-2 px-2 py-0.5 text-xs font-bold uppercase">{REQUEST_KIND_LABEL[r.kind]}</span><b>{r.productTitle}</b> · <span className="text-muted">{dkDate(r.createdAt)}</span></p>
+                  <div className="flex items-center gap-2">
+                    <select aria-label="Status" value={r.status} onChange={(e) => void change(r, e.target.value)} className="min-h-10 rounded-lg border border-line bg-bg px-2">
+                      {REQUEST_STATUS[r.kind].map((s) => <option key={s.id} value={s.id}>{s.label}</option>)}
+                    </select>
+                    <button type="button" onClick={() => void remove(r)} aria-label="Slet forespørgsel" className="grid size-10 place-items-center rounded-lg border border-line text-red-300"><Trash2 className="size-4" aria-hidden /></button>
+                  </div>
+                </div>
+                <p>{[r.name, r.venue, r.city].filter(Boolean).join(" · ")} {r.name || r.venue ? "·" : ""} <a href={`mailto:${r.email}`} className="text-primary underline">{r.email}</a>{r.phone ? <> · <a href={`tel:${r.phone}`} className="text-primary underline">{r.phone}</a></> : null}</p>
+                {r.quantity ? <p className="text-muted">Antal: {r.quantity}</p> : null}
+                {r.startDate ? <p className="text-muted">Ønsket start: {r.startDate}</p> : null}
+                {r.kind === "loan" && r.status === "out" ? <p className={late ? "font-semibold text-red-300" : "text-muted"}>Udlånt {dkDate(r.outAt)} · skal retur {dkDate(r.dueAt)}{late ? " – overskredet" : ""}</p> : null}
+                {r.message ? <p className="whitespace-pre-line text-muted">{r.message}</p> : null}
+                {r.ticketCode ? <p><Link to="/support" search={{ sag: r.ticketCode, k: "" }} className="text-primary underline">Supportsag {r.ticketCode}</Link></p> : null}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
   );
 }

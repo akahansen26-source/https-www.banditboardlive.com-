@@ -1,3 +1,4 @@
+import type { FxRates } from "./fx-shared";
 /** Butik – fælles for klient og server. */
 
 export const STOCK = ["in_stock", "order", "clearance", "coming", "sold_out"] as const;
@@ -43,6 +44,10 @@ export type ShopProduct = {
   images: string[];
   imageIds: string[];
   updatedAt: string;
+  /** Pakke: antal måneder Pro-abonnement, der følger med (null = ikke en pakke) */
+  proMonths: number | null;
+  /** Kan lånes og testes i så mange dage (null = kan ikke lånes) */
+  loanDays: number | null;
 };
 
 export type ShopPublic = {
@@ -52,6 +57,8 @@ export type ShopPublic = {
   visible: boolean;
   intro: string;
   products: ShopProduct[];
+  /** Dagskurser til vejledende priser i andre valutaer (der betales altid i kroner) */
+  fx: FxRates | null;
 };
 
 export type ShopInput = {
@@ -72,7 +79,66 @@ export type ShopInput = {
   sort: number;
   /** Billeder i rækkefølge: eksisterende id'er ("id:…") eller nye data-URL'er */
   images: string[];
+  proMonths: string;
+  loanDays: string;
 };
+
+/* ---------- forespørgsler ---------- */
+
+export const REQUEST_KINDS = ["inquiry", "notify", "loan"] as const;
+export type RequestKind = (typeof REQUEST_KINDS)[number];
+export const REQUEST_KIND_LABEL: Record<RequestKind, string> = { inquiry: "Køb/spørg", notify: "Giv mig besked", loan: "Lån og test" };
+
+export const REQUEST_STATUS: Record<RequestKind, { id: string; label: string }[]> = {
+  inquiry: [{ id: "new", label: "Ny" }, { id: "done", label: "Afsluttet" }],
+  notify: [{ id: "new", label: "Venter" }, { id: "notified", label: "Har fået besked" }],
+  loan: [
+    { id: "new", label: "Ny" },
+    { id: "approved", label: "Godkendt" },
+    { id: "out", label: "Udlånt" },
+    { id: "returned", label: "Returneret" },
+    { id: "declined", label: "Afvist" },
+  ],
+};
+export const OPEN_STATUSES = ["new", "approved", "out"];
+
+export type ShopRequestInput = {
+  productId: string;
+  kind: RequestKind;
+  name: string;
+  email: string;
+  phone: string;
+  venue: string;
+  city: string;
+  message: string;
+  startDate: string;
+  quantity: string;
+  /** Honningkrukke mod spam – skal være tom */
+  company: string;
+};
+
+export type ShopRequest = {
+  id: string;
+  productId: string | null;
+  productTitle: string;
+  kind: RequestKind;
+  status: string;
+  name: string;
+  email: string;
+  phone: string;
+  venue: string;
+  city: string;
+  message: string;
+  startDate: string;
+  quantity: number | null;
+  ticketCode: string;
+  outAt: string | null;
+  dueAt: string | null;
+  createdAt: string;
+};
+
+/** Optælling pr. vare til lagerlisten. */
+export type StockRow = { productId: string; inquiries: number; waiting: number; loansOpen: number; loansOut: number };
 
 export const MAX_IMAGES = 8;
 export const MAX_IMAGE_CHARS = 900_000;

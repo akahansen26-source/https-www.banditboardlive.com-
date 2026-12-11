@@ -86,7 +86,7 @@ export function parseTicketCode(value: string) {
   return match ? Number(match[1]) : 0;
 }
 
-async function hitRate(key: string, limit: number) {
+export async function hitRate(key: string, limit: number) {
   const sql = await db();
   const rows = await sql<{ hits: number }>`
     insert into support_rate (key, hits, window_start)
