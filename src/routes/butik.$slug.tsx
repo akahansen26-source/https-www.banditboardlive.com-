@@ -3,10 +3,12 @@ import { useEffect, useState } from "react";
 import { ArrowLeft, ImageOff, Truck } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { RichText } from "@/components/cms-blocks";
-import { Price, ShopPreviewNotice, StockBadge } from "@/components/shop-ui";
+import { Price, ProductTags, RequestForm, ShopPreviewNotice, StockBadge } from "@/components/shop-ui";
+import { CurrencySelect, useDisplayCurrency } from "@/components/price-currency";
+import type { FxRates } from "@/lib/fx-shared";
+import type { RequestKind } from "@/lib/shop-shared";
 import { getShopProduct } from "@/lib/shop";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { kr } from "@/lib/billing-shared";
 import type { ShopProduct } from "@/lib/shop-shared";
 
 export const Route = createFileRoute("/butik/$slug")({
@@ -14,17 +16,19 @@ export const Route = createFileRoute("/butik/$slug")({
   component: ProductPage,
 });
 
-type Data = { product: ShopProduct | null; previewOnly: boolean; visible: boolean };
+type Data = { product: ShopProduct | null; previewOnly: boolean; visible: boolean; fx: FxRates | null };
 
 function ProductPage() {
   const { slug } = Route.useParams();
   const { user, isPending } = useCurrentUserState();
   const [data, setData] = useState<Data | null>(null);
   const [img, setImg] = useState(0);
+  const [open, setOpen] = useState<RequestKind | null>(null);
+  const [cur, setCur] = useDisplayCurrency(data?.fx);
 
   useEffect(() => {
     if (isPending) return;
-    getShopProduct({ data: { slug } }).then((d) => { setData(d); setImg(0); }).catch(() => setData({ product: null, previewOnly: false, visible: false }));
+    getShopProduct({ data: { slug } }).then((d) => { setData(d); setImg(0); }).catch(() => setData({ product: null, previewOnly: false, visible: false, fx: null }));
   }, [slug, isPending, user?.id]);
 
   useEffect(() => {
@@ -32,15 +36,8 @@ function ProductPage() {
   }, [data?.product]);
 
   const p = data?.product;
-  const canBuy = p && p.stockStatus !== "sold_out";
-  const ask = p
-    ? {
-        kategori: "Køb af udstyr",
-        emne: `${p.stockStatus === "coming" ? "Forudbestilling" : "Bestilling"}: ${p.title}`.slice(0, 120),
-        besked: `Hej BanditBoard\n\nJeg er interesseret i "${p.title}"${p.priceOre != null ? ` (${kr(p.priceOre, p.priceOre % 100 !== 0)})` : ""}.\n\nAntal: 1\nLevering til (adresse/by): \nSpørgsmål: \n`,
-      }
-    : null;
-
+  const waitList = p && (p.stockStatus === "sold_out" || p.stockStatus === "coming");
+  const buyLabel = p?.stockStatus === "coming" ? "Forudbestil" : p?.stockStatus === "order" ? "Bestil" : "Køb / spørg";
   return (
     <SiteShell>
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-10">
@@ -76,17 +73,25 @@ function ProductPage() {
                 {p.category ? <p className="text-sm font-semibold uppercase tracking-widest text-primary">{p.category}</p> : null}
                 <h1 className="font-display text-5xl leading-tight">{p.title}</h1>
                 {p.summary ? <p className="text-lg text-muted">{p.summary}</p> : null}
-                <Price p={p} big />
-                <p className="text-sm text-muted">{p.priceOre != null ? "Inkl. 25 % moms." : null}</p>
+                <Price p={p} big cur={cur} fx={data.fx} />
+                <p className="text-sm text-muted">{p.priceOre != null ? "Inkl. 25 % moms." : null}{p.priceOre != null && cur !== "DKK" ? " Du betaler i danske kroner – beløbet i anden valuta er vejledende." : null}</p>
+                <CurrencySelect fx={data.fx} value={cur} onChange={setCur} />
+                <ProductTags p={p} />
                 <StockBadge p={p} />
                 {p.delivery ? <p className="inline-flex items-center gap-2 text-sm"><Truck className="size-4 text-primary" aria-hidden />{p.delivery}</p> : null}
-                {canBuy && ask ? (
-                  <Link to="/kontakt" search={ask} className="inline-flex min-h-12 w-fit items-center rounded-xl bg-primary px-6 font-display text-xl text-primary-fg">
-                    {p.stockStatus === "coming" ? "Forudbestil" : p.stockStatus === "order" ? "Bestil" : "Køb / spørg"}
-                  </Link>
-                ) : (
-                  <p className="text-sm text-muted">Udsolgt. <Link to="/kontakt" search={ask ?? {}} className="text-primary underline">Skriv til os</Link>, så hører du, når den er tilbage.</p>
-                )}
+                {p.stockStatus === "sold_out" ? <p className="text-sm text-muted">Udsolgt lige nu.</p> : null}
+                <div className="flex flex-wrap gap-2">
+                  {p.stockStatus !== "sold_out" ? (
+                    <button type="button" onClick={() => setOpen("inquiry")} aria-expanded={open === "inquiry"} className="inline-flex min-h-12 items-center rounded-xl bg-primary px-6 font-display text-xl text-primary-fg">{buyLabel}</button>
+                  ) : null}
+                  {waitList ? (
+                    <button type="button" onClick={() => setOpen("notify")} aria-expanded={open === "notify"} className={`inline-flex min-h-12 items-center rounded-xl px-5 font-semibold ${p.stockStatus === "sold_out" ? "bg-primary font-display text-xl text-primary-fg" : "border border-line"}`}>Giv mig besked</button>
+                  ) : null}
+                  {p.loanDays ? (
+                    <button type="button" onClick={() => setOpen("loan")} aria-expanded={open === "loan"} className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 font-semibold hover:border-primary">Lån og test i {p.loanDays} dage</button>
+                  ) : null}
+                </div>
+                {open ? <RequestForm key={open} p={p} kind={open} email={user?.primaryEmail ?? ""} name={user?.displayName ?? ""} onClose={() => setOpen(null)} /> : null}
                 <p className="text-xs text-muted">Vi vender tilbage med pris på fragt og betaling. Intet bliver købt, før du har sagt ja.</p>
               </div>
             </div>

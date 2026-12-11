@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { SiteShell } from "@/components/site-shell";
 import { RichText } from "@/components/cms-blocks";
 import { ProductCard, ShopPreviewNotice } from "@/components/shop-ui";
+import { CurrencySelect, useDisplayCurrency } from "@/components/price-currency";
 import { getShop } from "@/lib/shop";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import type { ShopPublic } from "@/lib/shop-shared";
@@ -17,6 +18,7 @@ function ShopPage() {
   const [shop, setShop] = useState<ShopPublic | null>(null);
   const [error, setError] = useState("");
   const [cat, setCat] = useState("");
+  const [cur, setCur] = useDisplayCurrency(shop?.fx);
 
   useEffect(() => {
     if (isPending) return;
@@ -47,6 +49,7 @@ function ShopPage() {
                 <p className="mt-2 max-w-3xl text-muted">Tablets, touchskærme og tilbehør, som vi har testet med scoreboardet.</p>
               )}
             </header>
+            <div className="flex flex-wrap items-center justify-between gap-3">
             {cats.length > 1 ? (
               <div role="tablist" aria-label="Kategorier" className="flex flex-wrap gap-2">
                 {["", ...cats].map((c) => (
@@ -56,10 +59,13 @@ function ShopPage() {
                   </button>
                 ))}
               </div>
-            ) : null}
+            ) : <span />}
+            <CurrencySelect fx={shop.fx} value={cur} onChange={setCur} />
+            </div>
+            {cur !== "DKK" ? <p className="text-xs text-muted">Priser i anden valuta er vejledende. Du betaler altid i danske kroner.</p> : null}
             {list.length ? (
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {list.map((p) => <ProductCard key={p.id} p={p} />)}
+                {list.map((p) => <ProductCard key={p.id} p={p} cur={cur} fx={shop.fx} />)}
               </div>
             ) : (
               <p className="rounded-card border border-line bg-surface p-6 text-muted">
