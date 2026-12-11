@@ -4961,3 +4961,59 @@ er kun vejledende – omregnet med Den Europæiske Centralbanks kurs fra
 Priser i din valuta
 Se abonnementspriserne i euro, dollar, pund, svenske og norske kroner, zloty eller franc. Du betaler altid det samme beløb i danske kroner – uanset hvilket land du betaler fra.
 Se priserne
+Butik
+BUTIK
+Udstyr til BanditBoard
+Tablets, touchskærme og tilbehør, som vi har testet med scoreboardet.
+Der er ingen varer endnu.
+Opret den første vare
+Butikken er ikke åbnet endnu.
+Alle varer
+Varen findes ikke, eller butikken er ikke åbnet endnu.
+Kladde.
+Varen er ikke udgivet, så kun administratorer kan se den.
+Anbefalet
+Inkl. 25 % moms.
+Pris på forespørgsel
+Køb / spørg
+Bestil
+Forudbestil
+, så hører du, når den er tilbage.
+Udsolgt.
+Vi vender tilbage med pris på fragt og betaling. Intet bliver købt, før du har sagt ja.
+Specifikationer
+På lager
+Bestillingsvare
+Restlager
+Udsolgt
+Køb af udstyr
+Butikken er lukket, så andre kan ikke se den. Du åbner den under
+Administration → Butik
+Varer med billeder, pris og lager. Lukket, indtil du åbner den.
+Opret varer med tekst, billeder, pris og lager. Butikken er lukket, indtil du åbner den – så kan kun administratorer se den.
+Butikken er åben
+Butikken er lukket
+Alle kan se butikken og de udgivne varer.
+Kun administratorer kan se butikken. Den står ikke i menuen for andre.
+Se butikken
+Luk butikken
+Åbn butikken
+Ja, åbn for alle
+Tekst øverst i butikken (valgfri)
+Gem tekst
+Ny vare
+Ret vare
+Navn på varen
+Kort tekst (vises på varekortet)
+Tilføj billeder
+Pris i kr. inkl. moms
+Før-pris i kr. (valgfri)
+Levering
+Lagerstatus
+Antal på lager
+Brug skabelon til tablet/touchskærm
+Udgivet (ellers kladde)
+Anbefalet (står først)
+Gem vare
+Ingen varer endnu.
+Kun administratorer kan styre butikken.

@@ -15,6 +15,7 @@ import { getNavPages } from "@/lib/cms/api";
 import type { NavPage } from "@/lib/cms/schema";
 import { LanguagePicker, useStartI18n } from "@/components/language-picker";
 import { getBillingPublic } from "@/lib/billing";
+import { getShopMode } from "@/lib/shop";
 import { AdminGate, ReauthDialog } from "@/components/admin-lock";
 import { ADMIN_PATHS, isAdminRoleName, type AdminLock } from "@/lib/admin-security-shared";
 
@@ -26,7 +27,7 @@ const emptySettings: PublicSettings = {
 };
 
 /** Huskes mellem sideskift, så menuen ikke blinker, mens rolle og indstillinger hentes igen. */
-const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; fullRole: UserRole | null; lock: AdminLock | null; status: string; billingOn: boolean | null } = { nav: null, settings: null, userId: null, role: null, fullRole: null, lock: null, status: "approved", billingOn: null };
+const cache: { nav: NavPage[] | null; settings: PublicSettings | null; userId: string | null; role: UserRole | null; fullRole: UserRole | null; lock: AdminLock | null; status: string; billingOn: boolean | null; shopOn: boolean | null } = { nav: null, settings: null, userId: null, role: null, fullRole: null, lock: null, status: "approved", billingOn: null, shopOn: null };
 
 type NavItem = { to?: string; href?: string; label: string; search?: Record<string, string> };
 
@@ -49,6 +50,15 @@ export function SiteShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     getNavPages()
       .then((x) => { cache.nav = x; setNavPages(x); })
+      .catch(() => undefined);
+  }, []);
+
+  // Butik: vises kun i menuen, når den er åbnet for alle (administratorer ser den altid).
+  const [shopOn, setShopOn] = useState<boolean>(cache.shopOn ?? false);
+  useEffect(() => {
+    if (cache.shopOn !== null) return;
+    getShopMode()
+      .then((m) => { cache.shopOn = m === "on"; setShopOn(m === "on"); })
       .catch(() => undefined);
   }, []);
 
@@ -121,7 +131,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const gateLock = onAdminPath && knownUser && (adminLock === "setup" || adminLock === "locked") ? adminLock : null;
   const checking = onAdminPath && knownUser && adminLock === null;
   const board = knownUser && role && canOpenBoard(role) && approved ? { href: "/board.html", label: canRunLiveBoard(role) ? "Scoreboard" : "Min tavle" } : null;
-  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, { to: "/begivenheder", label: "Begivenheder" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
+  const main: NavItem[] = [{ to: "/sport", label: "Sport" }, ...navPages.map((p) => ({ href: `/side/${p.slug}`, label: p.title })), { to: "/resultater", label: "Resultater" }, { to: "/live", label: "Live" }, { to: "/begivenheder", label: "Begivenheder" }, ...(billingOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/priser", label: "Priser" }] : []), ...(shopOn || (role && hasPermission(role, "MANAGE_SETTINGS")) ? [{ to: "/butik", label: "Butik" }] : []), ...(knownUser ? [{ to: "/turnering", label: "Turnering" }] : []), { to: "/app", label: "App" }];
   const extra: NavItem[] = knownUser
     ? [
         { to: "/konto", label: "Min konto" },
@@ -290,6 +300,7 @@ function AdminNav({ pathname, role }: { pathname: string; role: UserRole | null 
     { to: "/administration", label: "Oversigt", show: true },
     { to: "/admin", label: "Brugere og steder", show: Boolean(role && (hasPermission(role, "MANAGE_USERS") || hasPermission(role, "MANAGE_PUBS"))) },
     { to: "/betaling", label: "Betaling", show: Boolean(role && hasPermission(role, "MANAGE_SETTINGS")) },
+    { to: "/administration/butik", label: "Butik", show: Boolean(role && hasPermission(role, "MANAGE_SETTINGS")) },
     { to: "/indhold", label: "Hjemmeside", show: Boolean(role && hasPermission(role, "MANAGE_CONTENT")) },
     { to: "/support-center", label: "Support", show: Boolean(role && hasPermission(role, "MANAGE_SUPPORT")) },
     { to: "/administration/bund", label: "Bund og sociale medier", show: Boolean(role && (hasPermission(role, "MANAGE_SETTINGS") || hasPermission(role, "MANAGE_SOCIAL"))) },

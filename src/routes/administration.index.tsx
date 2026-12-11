@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useState, type ReactNode } from "react";
-import { CreditCard, FileText, LifeBuoy, ListChecks, Lock, LogOut, RefreshCw, Share2, ShieldCheck, Smartphone, Users } from "lucide-react";
+import { CreditCard, FileText, LifeBuoy, ListChecks, Lock, LogOut, RefreshCw, Share2, ShieldCheck, ShoppingBag, Smartphone, Users } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { RecoveryCodes, SetupFlow } from "@/components/admin-lock";
 import { RedirectToSignIn } from "@/lib/auth/gates";
@@ -49,6 +49,7 @@ function Overview({ role, lock }: { role: UserRole; lock: string }) {
       stat: stats?.pendingAccounts ? `${stats.pendingAccounts} venter på godkendelse` : stats?.accounts != null ? `${stats.accounts} konti` : null },
     { to: "/betaling", title: "Betaling", text: "Priser, Revolut, Testpilot, gratis Pro og rabatkoder.", icon: <CreditCard className="size-6" />, show: can("MANAGE_SETTINGS"),
       stat: stats?.pro != null ? `${stats.pro} med Pro` : null },
+    { to: "/administration/butik", title: "Butik", text: "Varer med billeder, pris og lager. Lukket, indtil du åbner den.", icon: <ShoppingBag className="size-6" />, show: can("MANAGE_SETTINGS") },
     { to: "/indhold", title: "Hjemmeside", text: "Forsiden, de faste sider, egne sider, billeder og video.", icon: <FileText className="size-6" />, show: can("MANAGE_CONTENT"),
       stat: stats?.pages != null ? `${stats.pages} udgivne sider` : null },
     { to: "/support-center", title: "Support", text: "Besvar henvendelser fra pubber, klubber og spillere.", icon: <LifeBuoy className="size-6" />, show: can("MANAGE_SUPPORT"),
