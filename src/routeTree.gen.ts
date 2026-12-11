@@ -30,12 +30,15 @@ import { Route as SupportCenterRouteImport } from './routes/support-center'
 import { Route as TurneringRouteImport } from './routes/turnering'
 import { Route as AdministrationIndexRouteImport } from './routes/administration.index'
 import { Route as AdministrationBundRouteImport } from './routes/administration.bund'
+import { Route as AdministrationButikRouteImport } from './routes/administration.butik'
 import { Route as AdministrationLogRouteImport } from './routes/administration.log'
 import { Route as ApiHoldFormatsRouteImport } from './routes/api/hold-formats'
 import { Route as ApiSportsRouteImport } from './routes/api/sports'
 import { Route as BegivenhederIndexRouteImport } from './routes/begivenheder.index'
 import { Route as BegivenhederIdRouteImport } from './routes/begivenheder.$id'
 import { Route as BegivenhederNyRouteImport } from './routes/begivenheder.ny'
+import { Route as ButikIndexRouteImport } from './routes/butik.index'
+import { Route as ButikSlugRouteImport } from './routes/butik.$slug'
 import { Route as KampIdRouteImport } from './routes/kamp.$id'
 import { Route as KampNyRouteImport } from './routes/kamp.ny'
 import { Route as LiveKanalerRouteImport } from './routes/live_.kanaler'
@@ -56,6 +59,7 @@ import { Route as ApiLiveIndexRouteImport } from './routes/api/live/index'
 import { Route as ApiLiveRefreshRouteImport } from './routes/api/live/refresh'
 import { Route as ApiMediaIdRouteImport } from './routes/api/media/$id'
 import { Route as TavleDemoSportIdRouteImport } from './routes/tavle.demo.$sportId'
+import { Route as ApiButikBilledeIdRouteImport } from './routes/api/butik/billede.$id'
 import { Route as ApiSpillereIdFotoRouteImport } from './routes/api/spillere/$id.foto'
 
 const IndexRoute = IndexRouteImport.update({
@@ -163,6 +167,11 @@ const AdministrationBundRoute = AdministrationBundRouteImport.update({
   path: '/administration/bund',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdministrationButikRoute = AdministrationButikRouteImport.update({
+  id: '/administration/butik',
+  path: '/administration/butik',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdministrationLogRoute = AdministrationLogRouteImport.update({
   id: '/administration/log',
   path: '/administration/log',
@@ -191,6 +200,16 @@ const BegivenhederIdRoute = BegivenhederIdRouteImport.update({
 const BegivenhederNyRoute = BegivenhederNyRouteImport.update({
   id: '/begivenheder/ny',
   path: '/begivenheder/ny',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ButikIndexRoute = ButikIndexRouteImport.update({
+  id: '/butik/',
+  path: '/butik/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ButikSlugRoute = ButikSlugRouteImport.update({
+  id: '/butik/$slug',
+  path: '/butik/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const KampIdRoute = KampIdRouteImport.update({
@@ -293,6 +312,11 @@ const TavleDemoSportIdRoute = TavleDemoSportIdRouteImport.update({
   path: '/tavle/demo/$sportId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiButikBilledeIdRoute = ApiButikBilledeIdRouteImport.update({
+  id: '/api/butik/billede/$id',
+  path: '/api/butik/billede/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiSpillereIdFotoRoute = ApiSpillereIdFotoRouteImport.update({
   id: '/api/spillere/$id/foto',
   path: '/api/spillere/$id/foto',
@@ -320,11 +344,13 @@ export interface FileRoutesByFullPath {
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
+  '/administration/butik': typeof AdministrationButikRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
+  '/butik/$slug': typeof ButikSlugRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/live/kanaler': typeof LiveKanalerRoute
@@ -334,6 +360,7 @@ export interface FileRoutesByFullPath {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration/': typeof AdministrationIndexRoute
   '/begivenheder/': typeof BegivenhederIndexRoute
+  '/butik/': typeof ButikIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -347,6 +374,7 @@ export interface FileRoutesByFullPath {
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live/': typeof ApiLiveIndexRoute
+  '/api/butik/billede/$id': typeof ApiButikBilledeIdRoute
   '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRoutesByTo {
@@ -370,11 +398,13 @@ export interface FileRoutesByTo {
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
+  '/administration/butik': typeof AdministrationButikRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
+  '/butik/$slug': typeof ButikSlugRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/live/kanaler': typeof LiveKanalerRoute
@@ -384,6 +414,7 @@ export interface FileRoutesByTo {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration': typeof AdministrationIndexRoute
   '/begivenheder': typeof BegivenhederIndexRoute
+  '/butik': typeof ButikIndexRoute
   '/sport': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -397,6 +428,7 @@ export interface FileRoutesByTo {
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live': typeof ApiLiveIndexRoute
+  '/api/butik/billede/$id': typeof ApiButikBilledeIdRoute
   '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRoutesById {
@@ -421,11 +453,13 @@ export interface FileRoutesById {
   '/support-center': typeof SupportCenterRoute
   '/turnering': typeof TurneringRoute
   '/administration/bund': typeof AdministrationBundRoute
+  '/administration/butik': typeof AdministrationButikRoute
   '/administration/log': typeof AdministrationLogRoute
   '/api/hold-formats': typeof ApiHoldFormatsRoute
   '/api/sports': typeof ApiSportsRoute
   '/begivenheder/$id': typeof BegivenhederIdRoute
   '/begivenheder/ny': typeof BegivenhederNyRoute
+  '/butik/$slug': typeof ButikSlugRoute
   '/kamp/$id': typeof KampIdRoute
   '/kamp/ny': typeof KampNyRoute
   '/live_/kanaler': typeof LiveKanalerRoute
@@ -435,6 +469,7 @@ export interface FileRoutesById {
   '/turneringer/$id': typeof TurneringerIdRoute
   '/administration/': typeof AdministrationIndexRoute
   '/begivenheder/': typeof BegivenhederIndexRoute
+  '/butik/': typeof ButikIndexRoute
   '/sport/': typeof SportIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/billing/sync': typeof ApiBillingSyncRoute
@@ -448,6 +483,7 @@ export interface FileRoutesById {
   '/api/media/$id': typeof ApiMediaIdRoute
   '/tavle/demo/$sportId': typeof TavleDemoSportIdRoute
   '/api/live/': typeof ApiLiveIndexRoute
+  '/api/butik/billede/$id': typeof ApiButikBilledeIdRoute
   '/api/spillere/$id/foto': typeof ApiSpillereIdFotoRoute
 }
 export interface FileRouteTypes {
@@ -473,11 +509,13 @@ export interface FileRouteTypes {
     | '/support-center'
     | '/turnering'
     | '/administration/bund'
+    | '/administration/butik'
     | '/administration/log'
     | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
+    | '/butik/$slug'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/live/kanaler'
@@ -487,6 +525,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/administration/'
     | '/begivenheder/'
+    | '/butik/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -500,6 +539,7 @@ export interface FileRouteTypes {
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live/'
+    | '/api/butik/billede/$id'
     | '/api/spillere/$id/foto'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -523,11 +563,13 @@ export interface FileRouteTypes {
     | '/support-center'
     | '/turnering'
     | '/administration/bund'
+    | '/administration/butik'
     | '/administration/log'
     | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
+    | '/butik/$slug'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/live/kanaler'
@@ -537,6 +579,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/administration'
     | '/begivenheder'
+    | '/butik'
     | '/sport'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -550,6 +593,7 @@ export interface FileRouteTypes {
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live'
+    | '/api/butik/billede/$id'
     | '/api/spillere/$id/foto'
   id:
     | '__root__'
@@ -573,11 +617,13 @@ export interface FileRouteTypes {
     | '/support-center'
     | '/turnering'
     | '/administration/bund'
+    | '/administration/butik'
     | '/administration/log'
     | '/api/hold-formats'
     | '/api/sports'
     | '/begivenheder/$id'
     | '/begivenheder/ny'
+    | '/butik/$slug'
     | '/kamp/$id'
     | '/kamp/ny'
     | '/live_/kanaler'
@@ -587,6 +633,7 @@ export interface FileRouteTypes {
     | '/turneringer/$id'
     | '/administration/'
     | '/begivenheder/'
+    | '/butik/'
     | '/sport/'
     | '/api/auth/$'
     | '/api/billing/sync'
@@ -600,6 +647,7 @@ export interface FileRouteTypes {
     | '/api/media/$id'
     | '/tavle/demo/$sportId'
     | '/api/live/'
+    | '/api/butik/billede/$id'
     | '/api/spillere/$id/foto'
   fileRoutesById: FileRoutesById
 }
@@ -624,11 +672,13 @@ export interface RootRouteChildren {
   SupportCenterRoute: typeof SupportCenterRoute
   TurneringRoute: typeof TurneringRoute
   AdministrationBundRoute: typeof AdministrationBundRoute
+  AdministrationButikRoute: typeof AdministrationButikRoute
   AdministrationLogRoute: typeof AdministrationLogRoute
   ApiHoldFormatsRoute: typeof ApiHoldFormatsRoute
   ApiSportsRoute: typeof ApiSportsRoute
   BegivenhederIdRoute: typeof BegivenhederIdRoute
   BegivenhederNyRoute: typeof BegivenhederNyRoute
+  ButikSlugRoute: typeof ButikSlugRoute
   KampIdRoute: typeof KampIdRoute
   KampNyRoute: typeof KampNyRoute
   LiveKanalerRoute: typeof LiveKanalerRoute
@@ -638,6 +688,7 @@ export interface RootRouteChildren {
   TurneringerIdRoute: typeof TurneringerIdRoute
   AdministrationIndexRoute: typeof AdministrationIndexRoute
   BegivenhederIndexRoute: typeof BegivenhederIndexRoute
+  ButikIndexRoute: typeof ButikIndexRoute
   SportIndexRoute: typeof SportIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiBillingSyncRoute: typeof ApiBillingSyncRoute
@@ -651,6 +702,7 @@ export interface RootRouteChildren {
   ApiMediaIdRoute: typeof ApiMediaIdRoute
   TavleDemoSportIdRoute: typeof TavleDemoSportIdRoute
   ApiLiveIndexRoute: typeof ApiLiveIndexRoute
+  ApiButikBilledeIdRoute: typeof ApiButikBilledeIdRoute
   ApiSpillereIdFotoRoute: typeof ApiSpillereIdFotoRoute
 }
 
@@ -803,6 +855,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdministrationBundRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/administration/butik': {
+      id: '/administration/butik'
+      path: '/administration/butik'
+      fullPath: '/administration/butik'
+      preLoaderRoute: typeof AdministrationButikRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/administration/log': {
       id: '/administration/log'
       path: '/administration/log'
@@ -843,6 +902,20 @@ declare module '@tanstack/react-router' {
       path: '/begivenheder/ny'
       fullPath: '/begivenheder/ny'
       preLoaderRoute: typeof BegivenhederNyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/butik/': {
+      id: '/butik/'
+      path: '/butik'
+      fullPath: '/butik/'
+      preLoaderRoute: typeof ButikIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/butik/$slug': {
+      id: '/butik/$slug'
+      path: '/butik/$slug'
+      fullPath: '/butik/$slug'
+      preLoaderRoute: typeof ButikSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/kamp/$id': {
@@ -985,6 +1058,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TavleDemoSportIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/butik/billede/$id': {
+      id: '/api/butik/billede/$id'
+      path: '/api/butik/billede/$id'
+      fullPath: '/api/butik/billede/$id'
+      preLoaderRoute: typeof ApiButikBilledeIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/spillere/$id/foto': {
       id: '/api/spillere/$id/foto'
       path: '/api/spillere/$id/foto'
@@ -1016,11 +1096,13 @@ const rootRouteChildren: RootRouteChildren = {
   SupportCenterRoute: SupportCenterRoute,
   TurneringRoute: TurneringRoute,
   AdministrationBundRoute: AdministrationBundRoute,
+  AdministrationButikRoute: AdministrationButikRoute,
   AdministrationLogRoute: AdministrationLogRoute,
   ApiHoldFormatsRoute: ApiHoldFormatsRoute,
   ApiSportsRoute: ApiSportsRoute,
   BegivenhederIdRoute: BegivenhederIdRoute,
   BegivenhederNyRoute: BegivenhederNyRoute,
+  ButikSlugRoute: ButikSlugRoute,
   KampIdRoute: KampIdRoute,
   KampNyRoute: KampNyRoute,
   LiveKanalerRoute: LiveKanalerRoute,
@@ -1030,6 +1112,7 @@ const rootRouteChildren: RootRouteChildren = {
   TurneringerIdRoute: TurneringerIdRoute,
   AdministrationIndexRoute: AdministrationIndexRoute,
   BegivenhederIndexRoute: BegivenhederIndexRoute,
+  ButikIndexRoute: ButikIndexRoute,
   SportIndexRoute: SportIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiBillingSyncRoute: ApiBillingSyncRoute,
@@ -1043,6 +1126,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiMediaIdRoute: ApiMediaIdRoute,
   TavleDemoSportIdRoute: TavleDemoSportIdRoute,
   ApiLiveIndexRoute: ApiLiveIndexRoute,
+  ApiButikBilledeIdRoute: ApiButikBilledeIdRoute,
   ApiSpillereIdFotoRoute: ApiSpillereIdFotoRoute,
 }
 export const routeTree = rootRouteImport
